@@ -2619,5 +2619,1621 @@
   "generated": "2026-12-08",
   "source": "Wikipedia (CC BY-SA), summarised with AI",
   "v": 2
+ },
+ "iris-t-slm": {
+  "type_en": "Surface-to-air missile system",
+  "type_nl": "Grond-luchtraketsysteem",
+  "manufacturer": "Diehl Defence",
+  "in_service": "2020-present",
+  "role_en": "The IRIS-T SLM is a surface-to-air air defense missile system designed to defend areas and critical assets from various aerial threats. It is capable of engaging aircraft including jet fighters, helicopters, cruise missiles, and drones, even when they feature stealth characteristics. The system is operated in combined fire units consisting of target designation radars, command posts, and launchers.",
+  "role_nl": "De IRIS-T SLM is een grond-luchtraketsysteem dat is ontworpen om gebieden en kritieke infrastructuur te verdedigen tegen diverse luchtdreigingen. Het is in staat om vliegtuigen, waaronder straaljagers, helikopters, kruisraketten en drones te engageren, zelfs wanneer deze stealth-kenmerken hebben. Het systeem wordt ingezet in gecombineerde vuureenheden die bestaan uit doelwitwederkenningsradars, commando-posten en lanceerinrichtingen.",
+  "specs": [
+   {
+    "label_en": "Primary variants",
+    "label_nl": "Primaire varianten",
+    "value": "IRIS-T SLS, IRIS-T SLM, IRIS-T SLX"
+   }
+  ],
+  "subsystems": [
+   {
+    "group": "sensors",
+    "name": "Hensoldt TRML-4D",
+    "desc_en": "A mobile radar used to detect and track targets, providing guidance for the missile system.",
+    "desc_nl": "Een mobiele radar die wordt gebruikt om doelen te detecteren en te volgen, en die begeleiding biedt voor het raketsysteem.",
+    "details": []
+   },
+   {
+    "group": "communications",
+    "name": "Airbus Fortion IBMS-FC",
+    "desc_en": "Integrated Battle Management Software Fire Control command post used for managing operations.",
+    "desc_nl": "Integrated Battle Management Software Fire Control commandopost die wordt gebruikt voor het beheren van operaties.",
+    "details": []
+   },
+   {
+    "group": "weapons",
+    "name": "IRIS-T SLM Launchers",
+    "desc_en": "Launchers typically holding multiple ready-to-fire surface-to-air missiles.",
+    "desc_nl": "Lanceerinrichtingen die doorgaans meerdere startklare grond-luchtraketten bevatten.",
+    "details": []
+   }
+  ],
+  "strengths_en": [
+   "Capable of intercepting stealthy aircraft, helicopters, cruise missiles, and drones.",
+   "Flexible modular configuration integrating various radars and chassis platforms like MAN HX2.",
+   "Proven operational use in active conflict environments like Ukraine.",
+   "Interoperability with standard command systems like Airbus Fortion IBMS-FC."
+  ],
+  "strengths_nl": [
+   "In staat om stealth-vliegtuigen, helikopters, kruisraketten en drones te onderscheppen.",
+   "Flexibele, modulaire configuratie die diverse radars en chassisplatformen zoals de MAN HX2 integreert.",
+   "Bewezen operationeel gebruik in actieve conflictomgevingen zoals Oekraïne.",
+   "Interoperabiliteit met standaardsystemen voor commando-voering zoals de Airbus Fortion IBMS-FC."
+  ],
+  "weaknesses_en": [
+   "High procurement costs and dependence on specialized supply chains.",
+   "Relatively complex logistical footprint requiring dedicated support and transport vehicles."
+  ],
+  "weaknesses_nl": [
+   "Hoge aanschafkosten en afhankelijkheid van gespecialiseerde toeleveringsketens.",
+   "Relatief complexe logistieke voetafdruk die gespecialiseerde steun- en transportvoertuigen vereist."
+  ],
+  "operators": [
+   {
+    "iso2": "eg",
+    "country_en": "Egypt",
+    "country_nl": "Egypte",
+    "quantity": "7",
+    "year": "2018",
+    "status": "current"
+   },
+   {
+    "iso2": "ee",
+    "country_en": "Estonia",
+    "country_nl": "Estland",
+    "quantity": "3",
+    "year": "2023",
+    "status": "current"
+   },
+   {
+    "iso2": "se",
+    "country_en": "Sweden",
+    "country_nl": "Zweden",
+    "quantity": "2",
+    "year": "2013",
+    "status": "current"
+   },
+   {
+    "iso2": "ua",
+    "country_en": "Ukraine",
+    "country_nl": "Oekraïne",
+    "quantity": "18",
+    "year": "2026",
+    "status": "current"
+   },
+   {
+    "iso2": "no",
+    "country_en": "Norway",
+    "country_nl": "Noorwegen",
+    "quantity": "1",
+    "year": "2024",
+    "status": "current"
+   },
+   {
+    "iso2": "de",
+    "country_en": "Germany",
+    "country_nl": "Duitsland",
+    "quantity": "6",
+    "year": "2023",
+    "status": "current"
+   }
+  ],
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/MAN_10_t_mil_gl_IRIS-T_SL.jpg/960px-MAN_10_t_mil_gl_IRIS-T_SL.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:MAN_10_t_mil_gl_IRIS-T_SL.jpg",
+   "artist": "Boevaya mashina",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "wiki_url": "https://en.wikipedia.org/wiki/IRIS-T_SL",
+  "generated": "2026-12-08",
+  "source": "Wikipedia (CC BY-SA), summarised with AI",
+  "v": 2
+ },
+ "krasukha": {
+  "type_en": "Electronic warfare system",
+  "type_nl": "Elektronisch oorlogsvoeringssysteem",
+  "manufacturer": "KRET",
+  "in_service": null,
+  "role_en": "The Krasukha is a mobile, ground‑based electronic warfare system designed to jam airborne radio‑electronics such as UAVs and radar‑guided systems. It is used by the Russian Armed Forces and exported to several countries for counter‑drone and GPS‑denial missions. The system can be mounted on various wheeled platforms for rapid deployment.",
+  "role_nl": "De Krasukha is een mobiel, grondgebonden elektronisch oorlogsvoeringssysteem dat is ontworpen om luchtgebonden radio‑elektronica zoals UAV's en radargestuurde systemen te blokkeren. Het wordt gebruikt door de Russische strijdkrachten en geëxporteerd naar diverse landen voor anti‑drone‑ en GPS‑ontkenningsmissies. Het systeem kan op verschillende wielenplatformen worden gemonteerd voor snelle inzet.",
+  "specs": [],
+  "subsystems": [],
+  "strengths_en": [
+   "Mobile and can be mounted on various wheeled platforms",
+   "Effective against UAVs and GPS‑guided systems",
+   "Deployed in multiple conflict zones, showing operational use"
+  ],
+  "strengths_nl": [
+   "Mobiel en kan op verschillende wielenplatformen worden gemonteerd",
+   "Effectief tegen UAV's en GPS‑gestuurde systemen",
+   "In verschillende conflictgebieden ingezet, wat operationele bruikbaarheid aantoont"
+  ],
+  "weaknesses_en": [
+   "Limited publicly available technical data",
+   "Effectiveness against advanced anti‑jamming technologies not confirmed"
+  ],
+  "weaknesses_nl": [
+   "Beperkte publiek beschikbare technische gegevens",
+   "Effectiviteit tegen geavanceerde anti‑jamming technologieën niet bevestigd"
+  ],
+  "operators": [
+   {
+    "iso2": "dz",
+    "country_en": "Algeria",
+    "country_nl": "Algerije",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "et",
+    "country_en": "Ethiopia",
+    "country_nl": "Ethiopië",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "ir",
+    "country_en": "Iran",
+    "country_nl": "Iran",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "ly",
+    "country_en": "Libya",
+    "country_nl": "Libië",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "ru",
+    "country_en": "Russia",
+    "country_nl": "Rusland",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "rs",
+    "country_en": "Serbia",
+    "country_nl": "Servië",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "vn",
+    "country_en": "Vietnam",
+    "country_nl": "Vietnam",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   }
+  ],
+  "image": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/50/Krasukha-2_%28%D0%9A%D1%80%D0%B0%D1%81%D1%83%D1%85%D0%B0-2%29_Unloaded.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Krasukha-2_(%D0%9A%D1%80%D0%B0%D1%81%D1%83%D1%85%D0%B0-2)_Unloaded.jpg",
+   "artist": "Vitaly V. Kuzmin",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "wiki_url": "https://en.wikipedia.org/wiki/Krasukha",
+  "generated": "2026-12-08",
+  "source": "Wikipedia (CC BY-SA), summarised with AI",
+  "v": 2
+ },
+ "smart-l": {
+  "type_en": "Naval search radar",
+  "type_nl": "Marinezoekradar",
+  "manufacturer": "Thales Nederland",
+  "in_service": "2002-present",
+  "role_en": "SMART-L is a long-range naval search radar designed for air and surface surveillance as well as target tracking. It provides detection capabilities against patrol aircraft and stealthy missiles, with extended software upgrades enabling ballistic missile detection. It is used on modern naval vessels to maintain situational awareness and support air defense operations.",
+  "role_nl": "SMART-L is een lange-afstands marinezoekradar ontworpen voor lucht- en oppervlaktebewaking en het volgen van doelen. Het biedt detectiemogelijkheden tegen patrouillevliegtuigen en stealth-raketten, waarbij uitgebreide software-upgrades ballistische raketdetectie mogelijk maken. Het wordt gebruikt op moderne marineschepen om het situational awareness te behouden en luchtverdedigingsoperaties te ondersteunen.",
+  "specs": [
+   {
+    "label_en": "Frequency band",
+    "label_nl": "Frequentieband",
+    "value": "L band"
+   },
+   {
+    "label_en": "Maximum range (aircraft)",
+    "label_nl": "Maximale bereik (vliegtuigen)",
+    "value": "400 km"
+   },
+   {
+    "label_en": "Maximum range (ballistic missiles)",
+    "label_nl": "Maximale bereik (ballistische raketten)",
+    "value": "2000 km (with ELR upgrade)"
+   },
+   {
+    "label_en": "Rotational speed",
+    "label_nl": "Rotatiesnelheid",
+    "value": "12 rpm"
+   },
+   {
+    "label_en": "Track capacity airborne",
+    "label_nl": "Volgcapaciteit lucht",
+    "value": "1000 targets"
+   },
+   {
+    "label_en": "Antenna weight",
+    "label_nl": "Antenne-gewicht",
+    "value": "7,800 kg"
+   }
+  ],
+  "subsystems": [
+   {
+    "group": "sensors",
+    "name": "SMART-L Radar Antenna",
+    "desc_en": "Digital antenna array utilizing digital beamforming for vertical elevation and electronic ship movement compensation.",
+    "desc_nl": "Digitale antenne-array die gebruikmaakt van digitale bundelvorming voor verticale elevatie en elektronische compensatie van scheepsbewegingen.",
+    "details": [
+     {
+      "label_en": "Frequency",
+      "label_nl": "Frequentie",
+      "value": "L band"
+     },
+     {
+      "label_en": "Elements",
+      "label_nl": "Elementen",
+      "value": "24 elements"
+     },
+     {
+      "label_en": "Rotation speed",
+      "label_nl": "Rotatiesnelheid",
+      "value": "12 rpm"
+     }
+    ]
+   },
+   {
+    "group": "sensors",
+    "name": "IFF System",
+    "desc_en": "Integrated Identification Friend or Foe system operating in D band.",
+    "desc_nl": "Geïntegreerd Vriend-of-Vijand-identificatiesysteem werkend in de D-band.",
+    "details": [
+     {
+      "label_en": "Band",
+      "label_nl": "Band",
+      "value": "D band"
+     }
+    ]
+   }
+  ],
+  "strengths_en": [
+   "Very long detection range of up to 400 km against patrol aircraft",
+   "Capable of ballistic missile detection up to 2000 km with the Extended Long Range (ELR) Mode software upgrade",
+   "High target tracking capacity with up to 1000 airborne and 100 seaborne targets",
+   "Digital beamforming allows electronic vertical elevation and ship movement compensation"
+  ],
+  "strengths_nl": [
+   "Sehr lange detektieafstand tot 400 km tegen patrouillevliegtuigen",
+   "In staat tot detectie van ballistische raketten tot 2000 km met de Extended Long Range (ELR) Mode software-upgrade",
+   "Hoge capaciteit voor het volgen van doelen met tot 1000 luchtdoelen en 100 zeedoelen",
+   "Digitale bundelvorming maakt elektronische verticale elevatie en compensatie van scheepsbewegingen mogelijk"
+  ],
+  "weaknesses_en": [
+   "Shorter baseline detection range against stealthy missiles compared to conventional aircraft",
+   "Relies on software upgrades to unlock ballistic missile tracking capabilities",
+   "Requires mechanical rotation for horizontal training"
+  ],
+  "weaknesses_nl": [
+   "Kortere basisdetectieafstand tegen stealth-raketten in vergelijking met conventionele vliegtuigen",
+   "Afhankelijk van software-upgrades om volgmogelijkheden voor ballistische raketten te ontgrendelen",
+   "Vereist mechanische rotatie voor horizontale training"
+  ],
+  "operators": [
+   {
+    "iso2": "nl",
+    "country_en": "Netherlands",
+    "country_nl": "Nederland",
+    "quantity": "4",
+    "year": 2018,
+    "status": "current"
+   }
+  ],
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/SmartLR.jpg/960px-SmartLR.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:SmartLR.jpg",
+   "artist": "Rebell18190 at English Wikipedia",
+   "license": "Public domain",
+   "license_url": null
+  },
+  "wiki_url": "https://en.wikipedia.org/wiki/SMART-L",
+  "generated": "2026-12-08",
+  "source": "Wikipedia (CC BY-SA), summarised with AI",
+  "v": 2
+ },
+ "f-16": {
+  "type_en": "Multirole fighter aircraft",
+  "type_nl": "Multirole gevechtsvliegtuig",
+  "manufacturer": "General Dynamics / Lockheed Martin",
+  "in_service": "1978–present",
+  "role_en": "The F-16 Fighting Falcon is a compact, highly agile multirole fighter aircraft designed for air superiority, strike, and suppression of enemy air defenses. Over decades of service, it has evolved into an all-weather platform capable of conducting precision bombing, close air support, and intercept missions. It serves as a mainstay of tactical airpower for numerous air forces worldwide and participates in contractor aggressor roles.",
+  "role_nl": "De F-16 Fighting Falcon is een compact, zeer wendbaar multirole gevechtsvliegtuig dat is ontworpen voor luchtguurste, aanvallen en het uitschakelen van vijandelijke luchtverdediging. In de loop der decennia is het geëvolueerd tot een all-weather platform dat in staat is tot precisiebombardementen, nabije luchtsteun en interceptiemissies. Het dient als de pijler van de tactische luchtmacht voor talrijke luchtmachten wereldwijd en vervult contractant-agressortaken.",
+  "specs": [
+   {
+    "label_en": "Crew",
+    "label_nl": "Bemanning",
+    "value": "1"
+   },
+   {
+    "label_en": "Length",
+    "label_nl": "Lengte",
+    "value": "49 ft 5 in (15.06 m)"
+   },
+   {
+    "label_en": "Wingspan",
+    "label_nl": "Spandwijdte",
+    "value": "32 ft 8 in (9.96 m)"
+   },
+   {
+    "label_en": "Empty weight",
+    "label_nl": "Leeggewicht",
+    "value": "18,900 lb (8,573 kg)"
+   },
+   {
+    "label_en": "Maximum speed",
+    "label_nl": "Maximumsnelheid",
+    "value": "Mach 2.05 at 40,000 feet, clean"
+   },
+   {
+    "label_en": "Combat range",
+    "label_nl": "Gevechtsbereik",
+    "value": "295 nmi (339 mi, 546 km) on a hi-lo-hi mission with 4 × 1,000 lb bombs"
+   }
+  ],
+  "subsystems": [
+   {
+    "group": "sensors",
+    "name": "Westinghouse AN/APG-66",
+    "desc_en": "Fire-control radar fitted to early F-16 variants, featuring low and medium pulse-repetition frequency modes.",
+    "desc_nl": "Vuurleidingsradar gemonteerd op vroege F-16 varianten, voorzien van lage en middelgrote puls-herhalingsfrequentiemodi.",
+    "details": [
+     {
+      "label_en": "Operating frequencies",
+      "label_nl": "Operationele frequenties",
+      "value": "Four operating frequencies within the X band"
+     }
+    ]
+   },
+   {
+    "group": "sensors",
+    "name": "AN/APG-68",
+    "desc_en": "Evolution of the APG-66 introduced with the F-16C/D Block 25, offering greater range, resolution, and multiple operating modes.",
+    "desc_nl": "Evolutie van de APG-66 geïntroduceerd met de F-16C/D Block 25, met een groter bereik, resolutie en meerdere operationele modi.",
+    "details": [
+     {
+      "label_en": "Target tracking",
+      "label_nl": "Doelvolging",
+      "value": "Track while scan for up to 10 targets"
+     }
+    ]
+   },
+   {
+    "group": "sensors",
+    "name": "Northrop Grumman AN/APG-80",
+    "desc_en": "Active electronically scanned array (AESA) radar outfitted on the F-16E/F.",
+    "desc_nl": "Actieve elektronisch gescande array (AESA) radar uitgerust op de F-16E/F.",
+    "details": []
+   },
+   {
+    "group": "weapons",
+    "name": "M61A1 Vulcan",
+    "desc_en": "Internal 20 mm six-barrel rotary cannon mounted inside the fuselage to the left of the cockpit.",
+    "desc_nl": "Interne 20 mm zeskantige roterende kanon gemonteerd in de romp links van de cockpit.",
+    "details": [
+     {
+      "label_en": "Calibre",
+      "label_nl": "Kaliber",
+      "value": "20 mm"
+     },
+     {
+      "label_en": "Ammunition",
+      "label_nl": "Munitie",
+      "value": "500 rounds"
+     }
+    ]
+   },
+   {
+    "group": "weapons",
+    "name": "Hardpoints",
+    "desc_en": "External stations capable of carrying missiles, rockets, bombs, pods, and fuel tanks.",
+    "desc_nl": "Externe stations die geschikt zijn voor het dragen van raketten, raketpods, bommen, pods en brandstoftanks.",
+    "details": [
+     {
+      "label_en": "Capacity",
+      "label_nl": "Capaciteit",
+      "value": "Up to 17,000 lb (7,700 kg) of stores"
+     }
+    ]
+   },
+   {
+    "group": "propulsion",
+    "name": "Pratt & Whitney F100",
+    "desc_en": "Afterburning turbofan family initially selected for the single-engined F-16.",
+    "desc_nl": "Nabehandelde turbofanfamilie aanvankelijk geselecteerd voor de eenmotorig F-16.",
+    "details": [
+     {
+      "label_en": "Thrust",
+      "label_nl": "Stuwduwkracht",
+      "value": "Up to 29,160 lbf (129.7 kN) with afterburner (F100-PW-229)"
+     }
+    ]
+   },
+   {
+    "group": "propulsion",
+    "name": "General Electric F110",
+    "desc_en": "Alternative afterburning turbofan engine family providing high thrust variants for later blocks.",
+    "desc_nl": "Alternatieve nabehandelde turbofanmotorfamilie die varianten met hoge stuwkracht levert voor latere blokken.",
+    "details": [
+     {
+      "label_en": "Thrust",
+      "label_nl": "Stuwduwkracht",
+      "value": "Up to 32,500 lbf (145 kN) with afterburner (F110-GE-132)"
+     }
+    ]
+   },
+   {
+    "group": "protection",
+    "name": "Ejection Seat",
+    "desc_nl": "Schietstoel 30 graden achterover hellend vanaf verticaal om het effect van g-krachten op de piloot te verminderen.",
+    "desc_en": "Ejection seat reclined 30 degrees from vertical to reduce the effect of g-forces on the pilot.",
+    "details": []
+   }
+  ],
+  "strengths_en": [
+   "High agility enabled by relaxed static stability and a fly-by-wire flight control system.",
+   "Excellent cockpit visibility provided by a frameless bubble canopy.",
+   "Versatile multirole capability spanning air superiority, strike, and SEAD missions.",
+   "Extensive global user base and proven combat history across multiple major conflicts."
+  ],
+  "strengths_nl": [
+   "Hoge wendbaarheid mogelijk gemaakt door relaxte statische stabiliteit en een fly-by-wire vluchtbesturingssysteem.",
+   "Uitstekend zicht vanuit de cockpit dankzij een frameloze bubbeloverkapping.",
+   "Veelzijdige multirole-capaciteit die luchtoverwicht, aanvallen en SEAD-missies omspant.",
+   "Uitgebreide mondiale gebruikersbasis en bewezen gevechtsgeschiedenis in meerdere grote conflicten."
+  ],
+  "weaknesses_en": [
+   "Early engine variants experienced compressor stalls and rollbacks.",
+   "Single-engine design offers less redundancy compared to twin-engine fighters."
+  ],
+  "weaknesses_nl": [
+   "Vroege motorvarianten kenden compressorstoringen en terugvallen in stuwkracht.",
+   "Het ontwerpen met één motor biedt minder redundantie in vergelijking met tweemotorige jagers."
+  ],
+  "operators": [
+   {
+    "iso2": "ar",
+    "country_en": "Argentina",
+    "country_nl": "Argentinië",
+    "quantity": "24",
+    "year": "2024",
+    "status": "current"
+   },
+   {
+    "iso2": "ro",
+    "country_en": "Romania",
+    "country_nl": "Roemenië",
+    "quantity": "32",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "ua",
+    "country_en": "Ukraine",
+    "country_nl": "Oekraïne",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "jo",
+    "country_en": "Jordan",
+    "country_nl": "Jordanië",
+    "quantity": "6",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "cl",
+    "country_en": "Chile",
+    "country_nl": "Chili",
+    "quantity": "36",
+    "year": "2005",
+    "status": "current"
+   },
+   {
+    "iso2": "dk",
+    "country_en": "Denmark",
+    "country_nl": "Denemarken",
+    "quantity": null,
+    "year": "2024",
+    "status": "former"
+   },
+   {
+    "iso2": "it",
+    "country_en": "Italy",
+    "country_nl": "Italië",
+    "quantity": "34",
+    "year": null,
+    "status": "former"
+   },
+   {
+    "iso2": "nl",
+    "country_en": "Netherlands",
+    "country_nl": "Nederland",
+    "quantity": "213",
+    "year": null,
+    "status": "former"
+   },
+   {
+    "iso2": "no",
+    "country_en": "Norway",
+    "country_nl": "Noorwegen",
+    "quantity": null,
+    "year": "2022",
+    "status": "former"
+   }
+  ],
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/F-16_June_2008.jpg/960px-F-16_June_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:F-16_June_2008.jpg",
+   "artist": "Master Sgt. Andy Dunaway",
+   "license": "Public domain",
+   "license_url": null
+  },
+  "wiki_url": "https://en.wikipedia.org/wiki/General_Dynamics_F-16_Fighting_Falcon",
+  "generated": "2026-12-08",
+  "source": "Wikipedia (CC BY-SA), summarised with AI",
+  "v": 2
+ },
+ "f-35": {
+  "type_en": "Stealth strike fighter",
+  "type_nl": "Stealth-jachtvliegtuig",
+  "manufacturer": "Lockheed Martin",
+  "in_service": "2015",
+  "role_en": "The F-35 Lightning II is a multirole combat aircraft designed for air superiority and strike missions, while also providing electronic warfare and intelligence, surveillance, and reconnaissance capabilities. It serves as a network-centric platform where advanced sensors work together to create a cohesive image of the local battlespace and improve the pilot's situational awareness. The aircraft operates in three main variants—conventional, short takeoff and vertical-landing, and carrier-capable—to replace older tactical fighters across multiple allied nations.",
+  "role_nl": "De F-35 Lightning II is een gevechtsvliegtuig voor meerdere taken, ontworpen voor luchtoverwicht en aanvalsmissies, en beschikt tevens over capaciteiten voor elektronische oorlogsvoering en inlichtingen, bewaking en verkenning. Het dient als een netwerkgericht platform waarbij geavanceerde sensoren samenwerken om een samenhangend beeld van het lokale luchtruim te creëren en het situational awareness van de piloot te verbeteren. Het vliegtuig opereert in drie hoofdvarianten — conventioneel, kort opstijgend en verticaal landend, en vliegdekschipgeschikt — ter vervanging van verouderde tactische jagers bij verschillende geallieerde naties.",
+  "specs": [
+   {
+    "label_en": "Engine",
+    "label_nl": "Motor",
+    "value": "F135"
+   },
+   {
+    "label_en": "Software code",
+    "label_nl": "Softwarecode",
+    "value": "8.6 million lines (Block 3F)"
+   },
+   {
+    "label_en": "Design service life",
+    "label_nl": "Ontworpen levensduur",
+    "value": "8,000 hours"
+   },
+   {
+    "label_en": "Internal gun rounds (F-35A)",
+    "label_nl": "Interne munitie boordkanon (F-35A)",
+    "value": "182 rounds"
+   },
+   {
+    "label_en": "Pod gun rounds (F-35B/C)",
+    "label_nl": "Container munitie boordkanon (F-35B/C)",
+    "value": "220 rounds"
+   }
+  ],
+  "subsystems": [
+   {
+    "group": "sensors",
+    "name": "AN/APG-81",
+    "desc_en": "An active electronically scanned array (AESA) radar featuring electronic scanning for rapid beam agility, passive and active air-to-air modes, strike modes, and synthetic aperture radar capability.",
+    "desc_nl": "Een active electronically scanned array (AESA)-radar met elektronische scanfuncties voor snelle bundelbehendigheid, passieve en actieve lucht-luchtmodi, aanvalsmodi en synthetic aperture radar-functionaliteit.",
+    "details": [
+     {
+      "label_en": "Range",
+      "label_nl": "Bereik",
+      "value": "In excess of 80 nmi (150 km)"
+     }
+    ]
+   },
+   {
+    "group": "sensors",
+    "name": "AN/ASQ-239 Barracuda",
+    "desc_en": "An electronic warfare system providing all-aspect radar warning, sensor fusion of radio frequency and infrared tracking, geolocation threat targeting, and multispectral imaging.",
+    "desc_nl": "Een elektronisch oorlogvoeringssysteem dat rondom radarwaarschuwing, sensorfusie van radiofrequentie- en infraroodtracking, geolocatie-bedreigingsdoelwitten en multispectrale beeldvorming biedt.",
+    "details": [
+     {
+      "label_en": "Antennas",
+      "label_nl": "Antennes",
+      "value": "Ten radio frequency antennas embedded into the edges of the wing and tail"
+     }
+    ]
+   },
+   {
+    "group": "sensors",
+    "name": "AN/AAQ-37 DAS",
+    "desc_en": "An electro-optical Distributed Aperture System consisting of six infrared sensors that track targets and provide all-round missile warning and spherical night-vision imagery.",
+    "desc_nl": "Een electro-optical Distributed Aperture System bestaande uit zes infraroodsensoren die doelen volgen en rondom raketwaarschuwing en sferische nachtzichtbeelden leveren.",
+    "details": [
+     {
+      "label_en": "Sensors",
+      "label_nl": "Sensoren",
+      "value": "Six infrared sensors"
+     }
+    ]
+   },
+   {
+    "group": "sensors",
+    "name": "AN/AAQ-40 EOTS",
+    "desc_en": "An Electro-Optical Targeting System complementing the aircraft's targeting suite.",
+    "desc_nl": "Een Electro-Optical Targeting System dat de richtset van het vliegtuig aanvult.",
+    "details": []
+   },
+   {
+    "group": "sensors",
+    "name": "AN/ASQ-242 CNI",
+    "desc_en": "A Communications, Navigation, and Identification suite integrated into the mission systems.",
+    "desc_nl": "Een Communications, Navigation, and Identification-suite geïntegreerd in de missiesystemen.",
+    "details": []
+   },
+   {
+    "group": "weapons",
+    "name": "GAU-22/A",
+    "desc_en": "A lighter four-barrel variant of the 25 mm GAU-12/U Equalizer rotary cannon.",
+    "desc_nl": "Een lichtere vierloopsvariant van het 25 mm GAU-12/U Equalizer-roterende kanon.",
+    "details": [
+     {
+      "label_en": "Calibre",
+      "label_nl": "Kaliber",
+      "value": "25 mm"
+     }
+    ]
+   },
+   {
+    "group": "weapons",
+    "name": "Internal Weapons Bays",
+    "desc_en": "Two internal weapons bays, each with two weapons stations designed to preserve stealth shaping.",
+    "desc_nl": "Twee interne wapenruimten, elk met twee wapenstations ontworpen om de stealth-vormgeving te behouden.",
+    "details": [
+     {
+      "label_en": "Outboard station limit (F-35A/C)",
+      "label_nl": "Limiet buitenste station (F-35A/C)",
+      "value": "Up to 2,500 lb (1,100 kg)"
+     },
+     {
+      "label_en": "Outboard station limit (F-35B)",
+      "label_nl": "Limiet buitenste station (F-35B)",
+      "value": "1,500 lb (680 kg)"
+     }
+    ]
+   },
+   {
+    "group": "protection",
+    "name": "Countermeasures Dispensers",
+    "desc_en": "Compartments behind the weapons bays containing flares, chaff, and towed decoys.",
+    "desc_nl": "Compartimenten achter de wapenruimten die fakkels, chaff en weggesleepte lokmiddelen bevatten.",
+    "details": []
+   }
+  ],
+  "strengths_en": [
+   "Unmatched sensor fusion and situational awareness capabilities",
+   "Advanced stealth shaping with internal weapons bays",
+   "High commonality across three distinct operational variants",
+   "Extensive global network of allied operators and interoperability"
+  ],
+  "strengths_nl": [
+   "Ongeëvenaarde sensorfusie en situational awareness-capaciteiten",
+   "Geavanceerde stealth-vormgeving met interne wapenruimten",
+   "Grote mate van gemeenschappelijkheid over drie verschillende operationele varianten",
+   "Uitgebreid wereldwijd netwerk van geallieerde gebruikers en interoperabiliteit"
+  ],
+  "weaknesses_en": [
+   "Unprecedented program size, complexity, and ballooning costs",
+   "Delayed deliveries and software development challenges",
+   "Initial weight growth issues requiring expensive redesign efforts",
+   "Historical accuracy and mounting problems with the internal GAU-22/A cannon"
+  ],
+  "weaknesses_nl": [
+   "Ongekende programmagrootte, complexiteit en exploderende kosten",
+   "Vertraagde leveringen en uitdagingen bij de softwareontwikkeling",
+   "Initiële gewichtsgroeiproblemen die dure herontwerpinspanningen vereisten",
+   "Historische nauwkeurigheids- en bevestigingsproblemen met het interne GAU-22/A-kanon"
+  ],
+  "operators": [
+   {
+    "iso2": "au",
+    "country_en": "Australia",
+    "country_nl": "Australië",
+    "quantity": "72",
+    "year": "2024",
+    "status": "current"
+   },
+   {
+    "iso2": "be",
+    "country_en": "Belgium",
+    "country_nl": "België",
+    "quantity": "34",
+    "year": "2019",
+    "status": "current"
+   },
+   {
+    "iso2": "ca",
+    "country_en": "Canada",
+    "country_nl": "Canada",
+    "quantity": "88",
+    "year": "2023",
+    "status": "current"
+   },
+   {
+    "iso2": "dk",
+    "country_en": "Denmark",
+    "country_nl": "Denemarken",
+    "quantity": "43",
+    "year": "2025",
+    "status": "current"
+   },
+   {
+    "iso2": "fi",
+    "country_en": "Finland",
+    "country_nl": "Finland",
+    "quantity": "64",
+    "year": "2022",
+    "status": "current"
+   },
+   {
+    "iso2": "de",
+    "country_en": "Germany",
+    "country_nl": "Duitsland",
+    "quantity": "35",
+    "year": "2022",
+    "status": "current"
+   },
+   {
+    "iso2": "il",
+    "country_en": "Israel",
+    "country_nl": "Israël",
+    "quantity": "100",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "it",
+    "country_en": "Italy",
+    "country_nl": "Italië",
+    "quantity": "115",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "jp",
+    "country_en": "Japan",
+    "country_nl": "Japan",
+    "quantity": "147",
+    "year": "2025",
+    "status": "current"
+   }
+  ],
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/F-35A_flight_%28cropped%29.jpg/960px-F-35A_flight_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:F-35A_flight_(cropped).jpg",
+   "artist": "U.S. Air Force photo by Master Sgt. Donald R. Allen",
+   "license": "Public domain",
+   "license_url": null
+  },
+  "wiki_url": "https://en.wikipedia.org/wiki/Lockheed_Martin_F-35_Lightning_II",
+  "generated": "2026-12-08",
+  "source": "Wikipedia (CC BY-SA), summarised with AI",
+  "v": 2
+ },
+ "su-34": {
+  "type_en": "Fighter-bomber / strike aircraft",
+  "type_nl": "Jachtbommenwerper / aanvalsvliegtuig",
+  "manufacturer": "Sukhoi",
+  "in_service": "2014",
+  "role_en": "The Sukhoi Su-34 is a twin-engine, twin-seat, all-weather supersonic medium-range fighter-bomber and strike aircraft designed primarily for tactical deployment against ground and naval targets. It operates on solo and group missions in daytime and at night, under favorable and adverse weather conditions, and in hostile environments with counter-fire and electronic warfare counter-measures. Additionally, it performs aerial reconnaissance and is planned to eventually replace older tactical and long-range bombers.",
+  "role_nl": "De Sukhoi Su-34 is een tweemotorig, tweezits, all-weather supersonisch jachtbommenwerper- en aanvalsvliegtuig voor de middellange afstand, voornamelijk ontworpen voor tactische inzet tegen grond- en doelen op zee. Het voert solo- en groepsmissies uit overdag en 's nachts, onder gunstige en ongunstige weersomstandigheden, en in vijandige omgevingen met tegenvuur en elektronische oorlogsvoeringsmaatregelen. Daarnaast voert het luchtverkennen uit en is het ontworpen om uiteindelijk oudere tactische en lange-afstandsbommenwerpers te vervangen.",
+  "specs": [
+   {
+    "label_en": "Crew",
+    "label_nl": "Bemanning",
+    "value": "2 (side by side seating)"
+   },
+   {
+    "label_en": "Length",
+    "label_nl": "Lengte",
+    "value": "23.34 m (76 ft 7 in)"
+   },
+   {
+    "label_en": "Wingspan",
+    "label_nl": "Spanwijdte",
+    "value": "14.7 m (48 ft 3 in)"
+   },
+   {
+    "label_en": "Max takeoff weight",
+    "label_nl": "Maximale startmassa",
+    "value": "45,100 kg (99,428 lb)"
+   },
+   {
+    "label_en": "Maximum speed",
+    "label_nl": "Maximumsnelheid",
+    "value": "1,900 km/h (Mach 1.8) at altitude"
+   },
+   {
+    "label_en": "Service ceiling",
+    "label_nl": "Plafond",
+    "value": "17,000 m (56,000 ft)"
+   }
+  ],
+  "subsystems": [
+   {
+    "group": "sensors",
+    "name": "V004 Radar",
+    "desc_en": "Passive electronically scanned array radar used for targeting and navigation.",
+    "desc_nl": "Passieve elektronisch gezwenkte array-radar gebruikt voor doelaanwijzing en navigatie.",
+    "details": [
+     {
+      "label_en": "Type",
+      "label_nl": "Type",
+      "value": "Passive electronically scanned array radar"
+     }
+    ]
+   },
+   {
+    "group": "sensors",
+    "name": "L150 Pastel",
+    "desc_en": "Radar warning receiver to detect hostile radar emissions.",
+    "desc_nl": "Radarwaarschuwingsontvanger om vijandelijke radaruitzendingen te detecteren.",
+    "details": [
+     {
+      "label_en": "Type",
+      "label_nl": "Type",
+      "value": "Radar warning receiver"
+     }
+    ]
+   },
+   {
+    "group": "sensors",
+    "name": "UKR-RT",
+    "desc_en": "SIGINT radio surveillance system for intelligence gathering.",
+    "desc_nl": "SIGINT-radiosurveillancesysteem voor inlichtingenverzameling.",
+    "details": [
+     {
+      "label_en": "Type",
+      "label_nl": "Type",
+      "value": "SIGINT radio surveillance system"
+     }
+    ]
+   },
+   {
+    "group": "weapons",
+    "name": "GSh-30-1 Autocannon",
+    "desc_en": "Internal cannon retained from the Su-27 family for close-range defense.",
+    "desc_nl": "Interne autocanon behouden van de Su-27-familie voor verdediging op korte afstand.",
+    "details": [
+     {
+      "label_en": "Calibre",
+      "label_nl": "Kaliber",
+      "value": "30 mm"
+     },
+     {
+      "label_en": "Ammunition",
+      "label_nl": "Munitie",
+      "value": "180 rounds"
+     }
+    ]
+   },
+   {
+    "group": "weapons",
+    "name": "Hardpoints and Ordnance",
+    "desc_en": "Twelve hardpoints capable of carrying a wide array of precision-guided weapons, missiles, rockets, and bombs.",
+    "desc_nl": "Twaalf ophangpunten die geschikt zijn voor het vervoeren van een breed scala aan precisiewapens, raketten en bommen.",
+    "details": [
+     {
+      "label_en": "Hardpoints",
+      "label_nl": "Ophangpunten",
+      "value": "12"
+     },
+     {
+      "label_en": "Capacity",
+      "label_nl": "Capaciteit",
+      "value": "12,000–14,000 kg (26,000–31,000 lb)"
+     },
+     {
+      "label_en": "Max single munition weight",
+      "label_nl": "Max gewicht enkel munitiedeel",
+      "value": "4,000 kg (8,800 lb)"
+     }
+    ]
+   },
+   {
+    "group": "protection",
+    "name": "Cockpit Armour",
+    "desc_en": "Wider, armored cockpit designed to increase crew comfort and safety.",
+    "desc_nl": "Brede, gepantserde cockpit ontworpen om het comfort en de veiligheid van de bemanning te vergroten.",
+    "details": [
+     {
+      "label_en": "Type",
+      "label_nl": "Type",
+      "value": "Armoured cockpit"
+     }
+    ]
+   },
+   {
+    "group": "communications",
+    "name": "Khibiny ECM System",
+    "desc_en": "Electronic countermeasures system fitted as standard to jam enemy systems.",
+    "desc_nl": "Elektronisch tegenmaatregelensysteem dat standaard is gemonteerd om vijandelijke systemen te storen.",
+    "details": [
+     {
+      "label_en": "Type",
+      "label_nl": "Type",
+      "value": "Khibiny electronic countermeasures system"
+     }
+    ]
+   },
+   {
+    "group": "communications",
+    "name": "SAP-14 and SAP-518",
+    "desc_en": "Additional electronic countermeasures systems.",
+    "desc_nl": "Aanvullende elektronische tegenmaatregelensystemen.",
+    "details": [
+     {
+      "label_en": "Type",
+      "label_nl": "Type",
+      "value": "Electronic countermeasures systems"
+     }
+    ]
+   },
+   {
+    "group": "propulsion",
+    "name": "Saturn AL-31FM1",
+    "desc_en": "Pair of afterburning turbofan engines providing propulsion and high G-load handling.",
+    "desc_nl": "Paar naverbranding turbofanmotoren die voor voortstuwing en hoge G-belasting zorgen.",
+    "details": [
+     {
+      "label_en": "Engine count",
+      "label_nl": "Aantal motoren",
+      "value": "2"
+     },
+     {
+      "label_en": "Power",
+      "label_nl": "Vermogen",
+      "value": "132 kN (30,000 lbf) with afterburner each"
+     }
+    ]
+   }
+  ],
+  "strengths_en": [
+   "Wide, armored cockpit with side-by-side seating that increases crew comfort and eliminates the need for duplicate instruments.",
+   "High maneuverability and ability to handle high G-loads up to +9 g.",
+   "Large payload capacity of 12,000–14,000 kg across 12 hardpoints supporting diverse precision-guided munitions.",
+   "Advanced integrated electronic warfare and countermeasures suite including Khibiny as standard."
+  ],
+  "strengths_nl": [
+   "Brede, gepantserde cockpit met stoelen naast elkaar die het comfort van de bemanning vergroot en dubbele instrumenten overbodig maakt.",
+   "Hoge manoeuvreerbaarheid en het vermogen om hoge G-belastingen tot +9 g aan te kunnen.",
+   "Grote laadcapaciteit van 12.000–14.000 kg verdeeld over 12 ophangpunten met ondersteuning voor diverse precisiewapens.",
+   "Geavanceerd geïntegreerd elektronisch oorlogvoerings- en tegenmaatregelenpakket inclusief Khibiny als standaard."
+  ],
+  "weaknesses_en": [
+   "Slower maximum speed at altitude compared to the standard Su-27."
+  ],
+  "weaknesses_nl": [
+   "Lagere maximumsnelheid op hoogte in vergelijking met de standaard Su-27."
+  ],
+  "operators": [
+   {
+    "iso2": "ru",
+    "country_en": "Russia",
+    "country_nl": "Rusland",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "dz",
+    "country_en": "Algeria",
+    "country_nl": "Algerije",
+    "quantity": "14",
+    "year": null,
+    "status": "current"
+   }
+  ],
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/MAKS2015part1-10_%28cropped%29.jpg/960px-MAKS2015part1-10_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:MAKS2015part1-10_(cropped).jpg",
+   "artist": "Vitaly V. Kuzmin",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "wiki_url": "https://en.wikipedia.org/wiki/Sukhoi_Su-34",
+  "generated": "2026-12-08",
+  "source": "Wikipedia (CC BY-SA), summarised with AI",
+  "v": 2
+ },
+ "ka-52": {
+  "type_en": "Attack helicopter",
+  "type_nl": "Aanvalshelikopter",
+  "manufacturer": "Progress company",
+  "in_service": "1995",
+  "role_en": "The Kamov Ka-52 Alligator is a high-performance combat helicopter designed to defeat air targets and heavily armoured tanks. It serves as a heavily armed scout helicopter with day and night operational capabilities. The aircraft is utilized for reconnaissance, fire support, and anti-tank warfare.",
+  "role_nl": "De Kamov Ka-52 Alligator is een hoogwaardige gevechtshelikopter ontworpen om doelen in de lucht en zwaar gepantserde tanks te verslaan. Hij dient als zwaar bewapende verkenningshelikopter met dag- en nachtoperatiemogelijkheden. Het toestel wordt ingezet voor verkenning, vuursteun en antitankoorlogvoering.",
+  "specs": [
+   {
+    "label_en": "Crew",
+    "label_nl": "Bemanning",
+    "value": "1 (Ka-50 base) / 2 (Ka-52)"
+   },
+   {
+    "label_en": "Maximum speed",
+    "label_nl": "Maximumsnelheid",
+    "value": "315 km/h"
+   },
+   {
+    "label_en": "Combat range",
+    "label_nl": "Gevechtsbereik",
+    "value": "470 km"
+   },
+   {
+    "label_en": "Service ceiling",
+    "label_nl": "Plafond",
+    "value": "5,500 m"
+   },
+   {
+    "label_en": "Max takeoff weight",
+    "label_nl": "Maximale startgewicht",
+    "value": "10,800 kg"
+   },
+   {
+    "label_en": "Main powerplant",
+    "label_nl": "Belangrijkste krachtbron",
+    "value": "2 × Klimov VK-2500 turboshaft engines"
+   }
+  ],
+  "subsystems": [
+   {
+    "group": "sensors",
+    "name": "Phazotron cockpit radio-locator",
+    "desc_en": "Enables flights in adverse meteorological conditions and at night by transferring acquired information to multi-functional displays.",
+    "desc_nl": "Maakt vluchten mogelijk onder slechte weersomstandigheden en 's nachts door verkregen informatie over te dragen naar multifunctionele displays.",
+    "details": [
+     {
+      "label_en": "Type",
+      "label_nl": "Type",
+      "value": "Cockpit radio-locator"
+     }
+    ]
+   },
+   {
+    "group": "sensors",
+    "name": "Forward-looking infrared (FLIR)",
+    "desc_en": "Provides thermal imaging capabilities for day and night navigation and targeting.",
+    "desc_nl": "Biedt thermische beeldvormingsmogelijkheden voor navigatie en doelwitbepaling bij dag en nacht.",
+    "details": [
+     {
+      "label_en": "Type",
+      "label_nl": "Type",
+      "value": "FLIR"
+     }
+    ]
+   },
+   {
+    "group": "weapons",
+    "name": "Shipunov 2A42 autocannon",
+    "desc_en": "A semi-rigidly fixed 30 mm cannon mounted near the centre of gravity for high accuracy.",
+    "desc_nl": "Een semi-rigide vastgezette 30 mm kanon gemonteerd nabij het zwaartepunt voor hoge nauwkeurigheid.",
+    "details": [
+     {
+      "label_en": "Calibre",
+      "label_nl": "Kaliber",
+      "value": "30 mm"
+     },
+     {
+      "label_en": "Ammunition",
+      "label_nl": "Munitie",
+      "value": "460 rounds (high-fragmentation, explosive incendiary, or armour-piercing)"
+     },
+     {
+      "label_en": "Rate of fire",
+      "label_nl": "Vuursnelheid",
+      "value": "200 to 800 rounds per minute"
+     }
+    ]
+   },
+   {
+    "group": "weapons",
+    "name": "Vikhr anti-tank missiles",
+    "desc_en": "Laser-guided anti-tank missiles providing long-range strike capability against armoured vehicles.",
+    "desc_nl": "Lasergeleide antitankraketten die lange-afstandsaanvalsmogelijkheden bieden tegen gepantserde voertuigen.",
+    "details": [
+     {
+      "label_en": "Maximum range",
+      "label_nl": "Maximale bereik",
+      "value": "some 8 km"
+     },
+     {
+      "label_en": "Guidance",
+      "label_nl": "Geleiding",
+      "value": "Laser-guided"
+     }
+    ]
+   },
+   {
+    "group": "protection",
+    "name": "Cockpit Armour",
+    "desc_en": "Extensive all-round armour protecting the crew against heavy machine gun fire and projectile fragments.",
+    "desc_nl": "Uitgebreide rondom-pantsering die de bemanning beschermt tegen zwaar machinegeweervuur en projectielfragmenten.",
+    "details": [
+     {
+      "label_en": "Composition",
+      "label_nl": "Samenstelling",
+      "value": "Layered steel and aluminium plates with spaced aluminium plates"
+     },
+     {
+      "label_en": "Protection level",
+      "label_nl": "Beschermingsniveau",
+      "value": "12.7 mm armour-piercing bullets and 23 mm projectile fragments"
+     }
+    ]
+   },
+   {
+    "group": "protection",
+    "name": "Countermeasures",
+    "desc_en": "Aerodynamic cases at wing ends holding chaff and flare dispensers to counter incoming threats.",
+    "desc_nl": "Aerodynamische behuizingen aan de uiteinden van de vleugels met lokmiddelverspreiders om dreigingen tegen te gaan.",
+    "details": [
+     {
+      "label_en": "Dispensers",
+      "label_nl": "Verspreiders",
+      "value": "UV-26 dispensers (32 x 26 mm countermeasures each)"
+     }
+    ]
+   },
+   {
+    "group": "protection",
+    "name": "Rescue ejection system",
+    "desc_en": "World's first operational helicopter rocket-assisted ejection system that detaches rotor blades before pilot escape.",
+    "desc_nl": "'s Werelds eerste operationele raket-ondersteunde schietstoelsysteem voor helikopters dat rotorbladen loskoppelt vóór de ontsnapping van de piloot.",
+    "details": [
+     {
+      "label_en": "System",
+      "label_nl": "Systeem",
+      "value": "K-37-800 rocket-assisted ejection system by NPP Zvezda"
+     }
+    ]
+   },
+   {
+    "group": "propulsion",
+    "name": "Klimov VK-2500 engines",
+    "desc_en": "Twin turboshaft engines powering the coaxial rotor system.",
+    "desc_nl": "Dubbele turboshaftmotoren die het coaxiale rotorsysteem aandrijven.",
+    "details": [
+     {
+      "label_en": "Power",
+      "label_nl": "Vermogen",
+      "value": "1,800 kW (2,400 shp) each"
+     }
+    ]
+   },
+   {
+    "group": "communications",
+    "name": "Digital Coded Communication System",
+    "desc_en": "Enables precise target designation and real-time exchange of target coordinates between helicopters and ground posts.",
+    "desc_nl": "Maakt nauwkeurige doelaanduiding en real-time uitwisseling van doelcoördinaten mogelijk tussen helikopters en grondposten.",
+    "details": [
+     {
+      "label_en": "Function",
+      "label_nl": "Functie",
+      "value": "Exchange of precise enemy coordinates"
+     }
+    ]
+   }
+  ],
+  "strengths_en": [
+   "High agility and speed designed for improved survivability and lethality.",
+   "Extensive cockpit armour protecting against 12.7 mm armour-piercing rounds.",
+   "Unique rescue ejection system allowing pilot escape at all altitudes and speeds.",
+   "Coaxial rotor system eliminates the need for a tail rotor, increasing survivability if the tail is damaged."
+  ],
+  "strengths_nl": [
+   "Hoge wendbaarheid en snelheid ontworpen voor verbeterde overlevingsefficiëntie en dodelijkheid.",
+   "Uitgebreide cockpitpantarsering die beschermt tegen 12.7 mm pantserdoorborende munitie.",
+   "Uniek schietstoelsysteem dat ontsnapping van de piloot bij alle hoogtes en snelheden mogelijk maakt.",
+   "Coaxiaal rotorsysteem heft de noodzaak van een staartrotor op, wat de overlevingskansen vergroot bij beschadiging van de staart."
+  ],
+  "weaknesses_en": [
+   "Must often hover a few hundred feet off the ground to guide laser-guided missiles, leaving it briefly exposed.",
+   "Heavy combat losses documented during the Russo-Ukrainian war.",
+   "Single-seat variants lack crew division of labor (though addressed in the two-seat Ka-52 variant)."
+  ],
+  "weaknesses_nl": [
+   "Moet vaak enkele honderden voeten boven de grond zweven om lasergeleide raketten te geleiden, waardoor het kortstondig kwetsbaar is.",
+   "Zware gevechtsverliezen gedocumenteerd tijdens de Russisch-Oekraïense oorlog.",
+   "Eenpersoonsvarianten ontberen een taakverdeling voor de bemanning (hoewel opgelost in de tweepersoons Ka-52 variant)."
+  ],
+  "operators": [
+   {
+    "iso2": "eg",
+    "country_en": "Egypt",
+    "country_nl": "Egypte",
+    "quantity": "46",
+    "year": 2022,
+    "status": "current"
+   },
+   {
+    "iso2": "ru",
+    "country_en": "Russia",
+    "country_nl": "Rusland",
+    "quantity": "133",
+    "year": 2022,
+    "status": "current"
+   }
+  ],
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Russian_Air_Force_Kamov_Ka-50.jpg/960px-Russian_Air_Force_Kamov_Ka-50.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Russian_Air_Force_Kamov_Ka-50.jpg",
+   "artist": "Dmitriy Pichugin",
+   "license": "GFDL 1.2",
+   "license_url": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html"
+  },
+  "wiki_url": "https://en.wikipedia.org/wiki/Kamov_Ka-50",
+  "generated": "2026-12-08",
+  "source": "Wikipedia (CC BY-SA), summarised with AI",
+  "v": 2
+ },
+ "ah-64": {
+  "type_en": "Attack helicopter",
+  "type_nl": "Gevechtshelikopter",
+  "manufacturer": "Hughes Helicopters / McDonnell Douglas / Boeing",
+  "in_service": "1986–present",
+  "role_en": "The AH-64 Apache is an American twin-turboshaft attack helicopter designed to perform front-line close combat attack missions by day or night and during adverse weather conditions. It provides anti-armour capabilities, ground support, and reconnaissance, utilizing advanced targeting systems and a variety of munitions such as Hellfire missiles and rockets. Operating primarily with the U.S. Army and international partners, it has seen combat in numerous global conflicts.",
+  "role_nl": "De AH-64 Apache is een Amerikaanse gevechtshelikopter met twee turbomotoren die is ontworpen om missies voor nabije gevechtssteun uit te voeren, zowel overdag als 's nachts en onder slechte weersomstandigheden. De helikopter biedt anti-tankmogelijkheden, grondondersteuning en verkenning door gebruik te maken van geavanceerde richtsystemen en diverse munitie zoals Hellfire-raketten en raketten. De Apache is hoofdzakelijk in dienst bij het Amerikaanse leger en internationale partners, en is ingezet in tal van wereldwijde conflicten.",
+  "specs": [
+   {
+    "label_en": "Crew",
+    "label_nl": "Bemanning",
+    "value": "2 (pilot, and co-pilot/gunner)"
+   },
+   {
+    "label_en": "Empty weight",
+    "label_nl": "Leeggewicht",
+    "value": "11,387 lb (5,165 kg)"
+   },
+   {
+    "label_en": "Maximum speed",
+    "label_nl": "Maximumsnelheid",
+    "value": "158 kn (182 mph, 293 km/h)"
+   },
+   {
+    "label_en": "Range",
+    "label_nl": "Bereik",
+    "value": "257 nmi (296 mi, 476 km) with Longbow radar mast"
+   },
+   {
+    "label_en": "Service ceiling",
+    "label_nl": "Plafond",
+    "value": "20,000 ft (6,100 m)"
+   },
+   {
+    "label_en": "Main rotor diameter",
+    "label_nl": "Hoofdrotordiameter",
+    "value": "48 ft 0 in (14.63 m)"
+   }
+  ],
+  "subsystems": [
+   {
+    "group": "sensors",
+    "name": "Target Acquisition and Designation System / Pilot Night Vision System (TADS/PNVS)",
+    "desc_en": "Nose-mounted sensors that help acquire targets, provide night vision, and enable operation in adverse weather conditions.",
+    "desc_nl": "Op de neus gemonteerde sensoren die helpen bij het verwerven van doelen, nachtzicht bieden en operaties bij slecht weer mogelijk maken.",
+    "details": [
+     {
+      "label_en": "System",
+      "label_nl": "Systeem",
+      "value": "TADS/PNVS (replaced by Lockheed Martin's Arrowhead / MTADS on modern AH-64s)"
+     }
+    ]
+   },
+   {
+    "group": "sensors",
+    "name": "AN/APG-78 Longbow Fire-Control Radar",
+    "desc_en": "A mast-mounted fire-control radar used on Longbow-equipped Apaches to locate multiple targets simultaneously.",
+    "desc_nl": "Een op de mast gemonteerde vuurleidingsradar die wordt gebruikt op met Longbow uitgeruste Apaches om gelijktijdig meerdere doelen te lokaliseren.",
+    "details": [
+     {
+      "label_en": "Targets tracked",
+      "label_nl": "Gevolgde doelen",
+      "value": "Up to 256 targets simultaneously"
+     },
+     {
+      "label_en": "Range",
+      "label_nl": "Bereik",
+      "value": "Within 50 km (31 mi)"
+     }
+    ]
+   },
+   {
+    "group": "sensors",
+    "name": "Ground Fire Acquisition System (GFAS)",
+    "desc_en": "Detects and targets ground-based weapons fire sources using sensor pods and a thermographic camera.",
+    "desc_nl": "Detecteert en richt op grondgebonden wapenvuurbronnen met behulp van sensorpods en een thermografische camera.",
+    "details": [
+     {
+      "label_en": "Visual field",
+      "label_nl": "Gezichtsveld",
+      "value": "120° visual field"
+     }
+    ]
+   },
+   {
+    "group": "weapons",
+    "name": "M230 Chain Gun",
+    "desc_en": "An automatic 30 mm chain gun mounted under the forward fuselage, which can be slaved to the helmet display or fixed.",
+    "desc_nl": "Een automatische 30 mm-kettingkanon gemonteerd onder de voorste romp, dat kan worden gekoppeld aan de helmdisplay of vastgezet.",
+    "details": [
+     {
+      "label_en": "Calibre",
+      "label_nl": "Kaliber",
+      "value": "30 mm (1.18 in)"
+     },
+     {
+      "label_en": "Ammunition",
+      "label_nl": "Munitie",
+      "value": "1,200 rounds"
+     }
+    ]
+   },
+   {
+    "group": "weapons",
+    "name": "AGM-114 Hellfire",
+    "desc_en": "Anti-tank missiles carried on stub-wing pylons to defeat stationary or moving tanks.",
+    "desc_nl": "Anti-tankraketten gedragen op vleugelstomp-pylonen om stilstaande of bewegende tanks te vernietigen.",
+    "details": [
+     {
+      "label_en": "Range",
+      "label_nl": "Bereik",
+      "value": "As far away as 6,500 meters"
+     }
+    ]
+   },
+   {
+    "group": "weapons",
+    "name": "Hydra 70 Rockets",
+    "desc_en": "General-purpose unguided 70 mm rockets carried in pods on the stub-wing pylons.",
+    "desc_nl": "Algemene ongeleide 70 mm-raketten vervoerd in pods op de vleugelstomp-pylonen.",
+    "details": [
+     {
+      "label_en": "Calibre",
+      "label_nl": "Kaliber",
+      "value": "70 mm (2.756 in)"
+     }
+    ]
+   },
+   {
+    "group": "protection",
+    "name": "Redundant Systems and Countermeasures",
+    "desc_en": "Redundant systems help the helicopter survive combat damage, supplemented by passive infrared countermeasures.",
+    "desc_nl": "Redundante systemen helpen de helikopter gevechtsschade te doorstaan, aangevuld met passieve infraroodtegenmaatregelen.",
+    "details": []
+   },
+   {
+    "group": "propulsion",
+    "name": "General Electric T700 Turboshaft Engines",
+    "desc_en": "Twin turboshaft engines powering the helicopter.",
+    "desc_nl": "Twee turbomotoren die de helikopter aandrijven.",
+    "details": [
+     {
+      "label_en": "Power",
+      "label_nl": "Vermogen",
+      "value": "1,690 shp (1,260 kW) each (upgraded to 1,890 shp / 1,409 kW T700-GE-701C from 1990)"
+     }
+    ]
+   },
+   {
+    "group": "communications",
+    "name": "Smart Onboard Data Interface Module (SMODIM) & Datalinks",
+    "desc_en": "Transmits Apache data to ground stations and provides communication for UAV interoperability.",
+    "desc_nl": "Transmiteert Apache-gegevens naar grondstations en biedt communicatie voor UAV-interoperabiliteit.",
+    "details": []
+   }
+  ],
+  "strengths_en": [
+   "High survivability thanks to redundant systems designed to withstand combat damage.",
+   "Advanced targeting capabilities with TADS/PNVS, Arrowhead, and Longbow radar allowing multi-target tracking.",
+   "Versatile armament options including Hellfire missiles, 30 mm chain gun, and rockets for various combat roles.",
+   "Helmet Mounted Display (IHADSS) allows intuitive cueing of weapons like the chain gun to head movements."
+  ],
+  "strengths_nl": [
+   "Hoge overleefbaarheid dankzij redundante systemen die ontworpen zijn om gevechtsschade te doorstaan.",
+   "Geavanceerde richtmogelijkheden met TADS/PNVS, Arrowhead en Longbow-radar voor het volgen van meerdere doelen.",
+   "Veelzijdige bewapeningsopties inclusief Hellfire-raketten, 30 mm-kettingkanon en raketten voor diverse gevechtstaken.",
+   "Helmdiplay (IHADSS) maakt intuïtieve aansturing van wapens zoals het kettingkanon op hoofdbewegingen mogelijk."
+  ],
+  "weaknesses_en": [
+   "Initial AH-64E lacked the ability to use Stinger missiles to make room for self-defense equipment.",
+   "Older low-definition black-and-white imaging systems required upgrades to high-resolution color imagery."
+  ],
+  "weaknesses_nl": [
+   "Eerdere AH-64E miste aanvankelijk de capaciteit om Stinger-raketten te gebruiken om plaats te maken voor zelfverdedigingsapparatuur.",
+   "Oudere zwart-witbeeldvormingssystemen met lage definitie vereisten upgrades naar hogeresolutiekleurenbeelden."
+  ],
+  "operators": [
+   {
+    "iso2": "au",
+    "country_en": "Australia",
+    "country_nl": "Australië",
+    "quantity": "29",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "eg",
+    "country_en": "Egypt",
+    "country_nl": "Egypte",
+    "quantity": "46",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "gr",
+    "country_en": "Greece",
+    "country_nl": "Griekenland",
+    "quantity": "28",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "in",
+    "country_en": "India",
+    "country_nl": "India",
+    "quantity": "28",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "id",
+    "country_en": "Indonesia",
+    "country_nl": "Indonesië",
+    "quantity": "8",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "il",
+    "country_en": "Israel",
+    "country_nl": "Israël",
+    "quantity": "78",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "jp",
+    "country_en": "Japan",
+    "country_nl": "Japan",
+    "quantity": "12",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "kw",
+    "country_en": "Kuwait",
+    "country_nl": "Koeweit",
+    "quantity": "24",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "ma",
+    "country_en": "Morocco",
+    "country_nl": "Marokko",
+    "quantity": "36",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "nl",
+    "country_en": "Netherlands",
+    "country_nl": "Nederland",
+    "quantity": "28",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "pl",
+    "country_en": "Poland",
+    "country_nl": "Polen",
+    "quantity": "104",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "qa",
+    "country_en": "Qatar",
+    "country_nl": "Qatar",
+    "quantity": "24",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "sa",
+    "country_en": "Saudi Arabia",
+    "country_nl": "Saoedi-Arabië",
+    "quantity": "59",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "sg",
+    "country_en": "Singapore",
+    "country_nl": "Singapore",
+    "quantity": "19",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "kr",
+    "country_en": "South Korea",
+    "country_nl": "Zuid-Korea",
+    "quantity": "72",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "tw",
+    "country_en": "Taiwan (Republic of China)",
+    "country_nl": "Taiwan (Republiek China)",
+    "quantity": "29",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "ae",
+    "country_en": "United Arab Emirates",
+    "country_nl": "Verenigde Arabische Emiraten",
+    "quantity": "28",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "gb",
+    "country_en": "United Kingdom",
+    "country_nl": "Verenigd Koninkrijk",
+    "quantity": "50",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "us",
+    "country_en": "United States",
+    "country_nl": "Verenigde Staten",
+    "quantity": "750",
+    "year": 2025,
+    "status": "current"
+   }
+  ],
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/AH-64D_Apache_Longbow.jpg/960px-AH-64D_Apache_Longbow.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:AH-64D_Apache_Longbow.jpg",
+   "artist": "\"Photo Courtesy of U.S. Army\" - by Tech. Sgt. Andy Dunaway",
+   "license": "Public domain",
+   "license_url": null
+  },
+  "wiki_url": "https://en.wikipedia.org/wiki/Boeing_AH-64_Apache",
+  "generated": "2026-12-08",
+  "source": "Wikipedia (CC BY-SA), summarised with AI",
+  "v": 2
  }
 }
