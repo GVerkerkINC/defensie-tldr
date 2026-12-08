@@ -90,6 +90,8 @@ def update_status(items, conflicts, today, llm_json):
             lines.append(f"[{c['key']}] {c['name']['en']}\n" + "\n".join(
                 f"- {it['id']} | {it['source']} | {it.get('title_en') or it['title_orig']}" for it in rel))
     assess = llm_json(ASSESS_SYSTEM, "\n\n".join(lines), max_tokens=4000) or {} if lines else {}
+    log("status assessment: " + json.dumps({k: {x: v.get(x) for x in ("ceasefire", "ended")} for k, v in assess.items()
+                                             if isinstance(v, dict) and (v.get("ceasefire") or v.get("ended"))}))
     by_id = {it["id"]: it for it in items}
     for c in conflicts:
         key = c["key"]

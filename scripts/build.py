@@ -582,6 +582,11 @@ def main():
     }
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    log("summary: field " + json.dumps(dict(__import__("collections").Counter(p.get("status") for p in field_posts))) +
+        f", classified {sum(1 for p in field_posts if p.get('classified'))}; losses " +
+        json.dumps({k: [len(x) for x in v["sides"]] + [len(v["total"])] for k, v in (stats.get("losses") or {}).items() if any(v["sides"]) or v["total"]}) +
+        f"; items with loss claims {sum(1 for it in items if it.get('loss_claims'))}; status " +
+        json.dumps({c["key"]: c["status"]["status"] for c in conflict_out if c["status"]["status"] != "active"}))
     log(f"wrote {OUT} ({OUT.stat().st_size // 1024} KB), {_llm_calls} model calls")
     set_output("changed", "true")
 
