@@ -12,6 +12,8 @@ import json
 import os
 import re
 import sys
+import time
+import urllib.error
 import urllib.parse
 import urllib.request
 from datetime import date, timedelta
@@ -35,10 +37,20 @@ def log(*a):
 
 
 def api(base, **params):
-    url = base + "?" + urllib.parse.urlencode({**params, "format": "json", "formatversion": "2"})
-    req = urllib.request.Request(url, headers={"User-Agent": UA})
-    with urllib.request.urlopen(req, timeout=40) as r:
-        return json.loads(r.read())
+    url = base + "?" + urllib.parse.urlencode({**params, "format": "json", "formatversion": "2", "maxlag": "5"})
+    for attempt in range(4):
+        req = urllib.request.Request(url, headers={"User-Agent": UA, "Api-User-Agent": UA})
+        try:
+            with urllib.request.urlopen(req, timeout=40) as r:
+                data = json.loads(r.read())
+            time.sleep(1)  # be gentle with Wikimedia
+            return data
+        except urllib.error.HTTPError as ex:
+            if ex.code != 429 or attempt == 3:
+                raise
+            wait = int(ex.headers.get("Retry-After") or 10 * (attempt + 1))
+            log(f"  Wikimedia 429, waiting {wait}s")
+            time.sleep(min(wait, 60))
 
 
 def wiki_article(title):
@@ -71,7 +83,7 @@ def commons_image(name):
         return None
     meta = info.get("extmetadata", {})
     lic = (meta.get("LicenseShortName") or {}).get("value", "")
-    if not re.search(r"^(cc|public domain|pd)", lic, re.I) and "CC" not in lic:
+    if not re.search(r"^(cc|public domain|pd|gfdl|attribution)", lic, re.I) and "CC" not in lic:
         log(f"  image {name}: licence '{lic}' not free, skipped")
         return None
     artist = re.sub(r"<[^>]+>", "", html.unescape((meta.get("Artist") or {}).get("value", ""))).strip()
@@ -121,19 +133,37 @@ def generate(system):
 
 
 def update_images(systems):
-    """Fetch a freely licensed Commons photo for every system (no AI needed)."""
+    """Fetch a freely licensed Commons photo for every system (no AI needed), in batched requests."""
     images = json.loads(IMAGES.read_text(encoding="utf-8")) if IMAGES.exists() else {}
-    for s in systems:
-        if s["id"] in images and images[s["id"]]:
-            continue
+    todo = [s for s in systems if not images.get(s["id"])]
+    if not todo:
+        return
+    try:
+        res = api("https://en.wikipedia.org/w/api.php", action="query", prop="pageimages", redirects=1,
+                  titles="|".join(s["wiki"] for s in todo), piprop="name", pilicense="any")
+    except Exception as ex:  # noqa: BLE001
+        log(f"image lookup failed: {ex}")
+        return
+    q = res["query"]
+    alias = {}
+    for k in ("normalized", "redirects"):
+        for x in q.get(k, []):
+            alias[x["from"]] = x["to"]
+
+    def final(title):
+        seen = 0
+        while title in alias and seen < 5:
+            title, seen = alias[title], seen + 1
+        return title
+    page_img = {p["title"]: p.get("pageimage") for p in q["pages"]}
+    for s in todo:
+        name = page_img.get(final(s["wiki"].replace("_", " "))) or page_img.get(final(s["wiki"]))
         try:
-            res = api("https://en.wikipedia.org/w/api.php", action="query", prop="pageimages", redirects=1,
-                      titles=s["wiki"], piprop="name")
-            name = res["query"]["pages"][0].get("pageimage")
             images[s["id"]] = commons_image(name)
-            log(f"image {s['id']}: {name} -> {'ok' if images[s['id']] else 'none'}")
         except Exception as ex:  # noqa: BLE001
             log(f"image {s['id']} failed: {ex}")
+            continue
+        log(f"image {s['id']}: {name} -> {'ok' if images[s['id']] else 'none'}")
     IMAGES.write_text(json.dumps(images, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
 
