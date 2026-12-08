@@ -8,7 +8,7 @@
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛡️</text></svg>">
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/lipis/flag-icons@7.2.3/css/flag-icons.min.css">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=dev">
 </head>
 <body>
   <header class="top">
@@ -56,13 +56,13 @@
     <section class="conf-top">
       <div class="col-news">
         <h2 data-i18n="conflict_news"></h2>
-        <div class="scroll-box"><div id="conf-news" class="conf-scroll"></div><div class="scroll-hint" data-i18n="scroll_more"></div></div>
+        <div class="scroll-box"><div id="conf-news" class="conf-scroll"></div><div class="scroll-hint" aria-hidden="true"></div></div>
       </div>
       <div class="col-map">
         <div id="map"></div>
         <div id="map-legend" class="map-legend"></div>
       </div>
-      <div class="scroll-box panel-box"><aside id="panel" class="panel"></aside><div class="scroll-hint" data-i18n="scroll_more"></div></div>
+      <div class="scroll-box panel-box"><aside id="panel" class="panel"></aside><div class="scroll-hint" aria-hidden="true"></div></div>
     </section>
 
 
@@ -117,6 +117,6 @@
   </footer>
 
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
-  <script src="app.js"></script>
+  <script src="app.js?v=dev"></script>
 </body>
 </html>

@@ -279,7 +279,7 @@ h1 .st { font-size: .7rem; margin-left: 6px; }
   content: attr(data-tip); position: absolute; bottom: calc(100% + 6px); left: 0; background: #000; color: #fff; font-size: .72rem; font-weight: 400;
   text-transform: none; letter-spacing: 0; padding: 4px 8px; border-radius: 4px; width: max-content; max-width: 260px; white-space: normal; z-index: 30; pointer-events: none; }
 
-.conf-scroll { max-height: calc(var(--top-h) - 36px); overflow-y: auto; padding-right: 6px; display: flex; flex-direction: column; gap: 10px; scrollbar-width: thin; scrollbar-color: var(--line) transparent; }
+.conf-scroll { max-height: calc(var(--top-h) - 36px); overflow-y: auto; padding-right: 6px; display: flex; flex-direction: column; gap: 10px; }
 .col-news .conf-scroll .card + .card { margin-top: 0; }
 
 .period { font-size: .78rem; color: var(--muted); margin: 4px 0 6px !important; }
@@ -306,12 +306,16 @@ h1 .st { font-size: .7rem; margin-left: 6px; }
 /* equal-height scrolling columns next to the map, with a visible scrollbar and a "scroll for more" hint */
 .scroll-box { position: relative; min-width: 0; }
 .panel-box .panel { max-height: var(--top-h); overflow-y: auto; }
-.conf-scroll, .panel-box .panel { scrollbar-width: thin; scrollbar-color: #4a5868 transparent; }
-.conf-scroll::-webkit-scrollbar, .panel-box .panel::-webkit-scrollbar { width: 8px; }
-.conf-scroll::-webkit-scrollbar-thumb, .panel-box .panel::-webkit-scrollbar-thumb { background: #4a5868; border-radius: 8px; }
-.conf-scroll::-webkit-scrollbar-track, .panel-box .panel::-webkit-scrollbar-track { background: rgba(255,255,255,.04); border-radius: 8px; }
-.scroll-hint { display: none; position: absolute; left: 1px; right: 12px; bottom: 1px; height: 64px; align-items: flex-end; justify-content: center; padding-bottom: 8px;
-  background: linear-gradient(to bottom, rgba(15,20,25,0), rgba(15,20,25,.95) 70%); color: var(--accent); font-size: .8rem; font-weight: 600; cursor: pointer; border-radius: 0 0 var(--radius) var(--radius); }
+/* always-visible scrollbar: overflow-y: scroll + ::-webkit-scrollbar gives a classic (non-overlay) bar in
+   Chrome, Edge and Safari, also on macOS; Firefox gets its own thin bar */
+.conf-scroll, .panel-box .panel { overflow-y: scroll; }
+@supports (-moz-appearance: none) { .conf-scroll, .panel-box .panel { scrollbar-width: auto; scrollbar-color: #6b7a8b #1e2731; } }
+.conf-scroll::-webkit-scrollbar, .panel-box .panel::-webkit-scrollbar { width: 10px; }
+.conf-scroll::-webkit-scrollbar-thumb, .panel-box .panel::-webkit-scrollbar-thumb { background: #6b7a8b; border-radius: 8px; border: 2px solid #1e2731; }
+.conf-scroll::-webkit-scrollbar-thumb:hover, .panel-box .panel::-webkit-scrollbar-thumb:hover { background: #8b98a6; }
+.conf-scroll::-webkit-scrollbar-track, .panel-box .panel::-webkit-scrollbar-track { background: #1e2731; border-radius: 8px; }
+.scroll-hint { display: none; position: absolute; left: 1px; right: 16px; bottom: 1px; height: 48px; pointer-events: none;
+  background: linear-gradient(to bottom, rgba(15,20,25,0), rgba(15,20,25,.95) 70%); border-radius: 0 0 var(--radius) var(--radius); }
 .panel-box .scroll-hint { background: linear-gradient(to bottom, rgba(23,30,38,0), rgba(23,30,38,.97) 70%); }
 .scroll-box.more-below .scroll-hint { display: flex; }
 @media (max-width: 1150px) {
@@ -319,3 +323,5 @@ h1 .st { font-size: .7rem; margin-left: 6px; }
   .scroll-box.more-below .scroll-hint { display: none; }
 }
 .map-legend { min-height: 20px; }
+
+@media (max-width: 1150px) { .conf-scroll, .panel-box .panel { overflow: visible; } }

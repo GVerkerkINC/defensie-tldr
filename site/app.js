@@ -889,9 +889,6 @@ function updateScrollHints() {
   });
 }
 document.querySelectorAll(".scroll-box > :first-child").forEach((el) => el.addEventListener("scroll", updateScrollHints, { passive: true }));
-document.querySelectorAll(".scroll-box .scroll-hint").forEach((h) => h.addEventListener("click", () => {
-  const el = h.parentElement.firstElementChild; el.scrollBy({ top: el.clientHeight * 0.8, behavior: "smooth" });
-}));
 window.addEventListener("resize", updateScrollHints);
 $("#field").addEventListener("click", (e) => {
   const b = e.target.closest("[data-pm]"); if (!b) return;
