@@ -1482,5 +1482,1142 @@
   "wiki_url": "https://en.wikipedia.org/wiki/CAESAR_self-propelled_howitzer",
   "generated": "2026-12-08",
   "source": "Wikipedia (CC BY-SA), summarised with Gemini"
+ },
+ "m1-abrams": {
+  "type_en": "Main battle tank",
+  "type_nl": "Gevechtstank",
+  "manufacturer": "Chrysler Defense (now General Dynamics Land Systems)",
+  "in_service": "1980–present",
+  "role_en": "Conceived for modern armored ground warfare, the M1 Abrams serves as the main battle tank of the United States Army and several international operators. It is designed to engage and destroy enemy armor, fortifications, and personnel using advanced firepower and mobility. Today, it continues to be maintained and operated through continuous upgrades in optics, armor, and weaponry.",
+  "role_nl": "Ontworpen voor moderne gepantserde grondoorlogvoering, dient de M1 Abrams als de belangrijkste gevechtstank van het Amerikaanse leger en diverse internationale gebruikers. Hij is ontworpen om vijandelijk pantser, versterkingen en personeel uit te schakelen en te vernietigen met behulp van geavanceerde vuurkracht en mobiliteit. Vandaag de dag wordt de tank nog steeds ingezet en onderhouden via continue upgrades van optiek, pantser en bewapening.",
+  "specs": [
+   {
+    "label_en": "Weight",
+    "label_nl": "Gewicht",
+    "value": "73.6 short tons (66.8 metric tons)"
+   },
+   {
+    "label_en": "Top Speed",
+    "label_nl": "Topsnelheid",
+    "value": "45 mph (72 km/h) on paved roads"
+   },
+   {
+    "label_en": "Engine Power",
+    "label_nl": "Motorvermogen",
+    "value": "1,500 shaft horsepower (1,100 kW)"
+   },
+   {
+    "label_en": "Primary Armament",
+    "label_nl": "Primaire bewapening",
+    "value": "M256 120 mm smoothbore gun (later variants)"
+   }
+  ],
+  "subsystems": [
+   {
+    "group": "weapons",
+    "name": "M256 120 mm smoothbore gun",
+    "desc_en": "The primary armament for M1A1 and M1A2 variants, designed by Rheinmetall and manufactured under license in the U.S.",
+    "desc_nl": "De primaire bewapening voor de M1A1- en M1A2-varianten, ontworpen door Rheinmetall en onder licentie geproduceerd in de VS.",
+    "details": [
+     {
+      "label_en": "Calibre",
+      "label_nl": "Kaliber",
+      "value": "120 mm"
+     },
+     {
+      "label_en": "Elevation",
+      "label_nl": "Elevatie",
+      "value": "-9 to +20 degrees"
+     }
+    ]
+   },
+   {
+    "group": "weapons",
+    "name": "M68A1 rifled gun",
+    "desc_en": "The main armament of the original model M1 and IPM1, using a license-made tube of the British Royal Ordnance L7 gun.",
+    "desc_nl": "De hoofdbewapening van de originele M1- en IPM1-modellen, gebruikmakend van een onder licentie gemaakte loop van het Britse Royal Ordnance L7-kanon.",
+    "details": [
+     {
+      "label_en": "Calibre",
+      "label_nl": "Kaliber",
+      "value": "105 mm"
+     }
+    ]
+   },
+   {
+    "group": "protection",
+    "name": "Chobham composite armor",
+    "desc_en": "Advanced composite armor introduced to provide high protection against modern anti-tank threats.",
+    "desc_nl": "Geavanceerd composietpantser geïntroduceerd om hoge bescherming te bieden tegen moderne antitankdreigingen.",
+    "details": []
+   },
+   {
+    "group": "protection",
+    "name": "Blowout compartment",
+    "desc_en": "Separate ammunition storage designed to vent explosions away from the crew compartment for safety.",
+    "desc_nl": "Afzonderlijke munitieopslag ontworpen om explosies van de bemanning af te leiden voor extra veiligheid.",
+    "details": []
+   },
+   {
+    "group": "propulsion",
+    "name": "AGT1500 gas turbine engine",
+    "desc_en": "A multifuel gas turbine engine providing high power output and quiet operation.",
+    "desc_nl": "Een multi-fuel gasurbinemotor die een hoog vermogen en een stille werking levert.",
+    "details": [
+     {
+      "label_en": "Power",
+      "label_nl": "Vermogen",
+      "value": "1,500 shaft horsepower (1,100 kW)"
+     }
+    ]
+   }
+  ],
+  "strengths_en": [
+   "High lethality and range provided by advanced smoothbore and rifled cannon options",
+   "Reliable gas turbine propulsion system with high power output",
+   "Advanced composite armor and separate ammunition blowout compartments for crew safety",
+   "Continuous upgrade path ensuring relevance through variants like the M1A1 and M1A2"
+  ],
+  "strengths_nl": [
+   "Hoge dodelijkheid en bereik dankzij geavanceerde kanonopties met gladde loop en getrokken loop",
+   "Betrouwbaar gasturbine-voortstuwingssysteem met een hoog vermogen",
+   "Geavanceerd composietpantser en afzonderlijke munitiecompartimenten met uitblaaspanelen voor bemanningsveiligheid",
+   "Doorlopend upgradetraject dat relevantie waarborgt via varianten zoals de M1A1 en M1A2"
+  ],
+  "weaknesses_en": [
+   "Extremely heavy weight of nearly 73.6 short tons",
+   "Very high fuel consumption creating a serious logistical burden",
+   "Vulnerability to modern anti-tank threats and explosive reactive armor when inadequately supported",
+   "High maintenance and operational costs"
+  ],
+  "weaknesses_nl": [
+   "Extreem hoog gewicht van bijna 73,6 short tons",
+   "Zeer hoog brandstofverbruik dat een zware logistieke last vormt",
+   "Kwetsbaarheid voor moderne antitankdreigingen en explosief reactief pantser bij onvoldoende ondersteuning",
+   "Hoge onderhouds- en operationele kosten"
+  ],
+  "operators": [
+   {
+    "iso2": "au",
+    "country_en": "Australia",
+    "country_nl": "Australië",
+    "quantity": "27",
+    "year": 2025,
+    "status": "current"
+   },
+   {
+    "iso2": "eg",
+    "country_en": "Egypt",
+    "country_nl": "Egypte",
+    "quantity": "1,130",
+    "year": 2025,
+    "status": "current"
+   },
+   {
+    "iso2": "iq",
+    "country_en": "Iraq",
+    "country_nl": "Irak",
+    "quantity": "100",
+    "year": 2025,
+    "status": "current"
+   },
+   {
+    "iso2": "kw",
+    "country_en": "Kuwait",
+    "country_nl": "Koeweit",
+    "quantity": "218",
+    "year": 2025,
+    "status": "current"
+   },
+   {
+    "iso2": "ma",
+    "country_en": "Morocco",
+    "country_nl": "Marokko",
+    "quantity": "222",
+    "year": 2025,
+    "status": "current"
+   },
+   {
+    "iso2": "pl",
+    "country_en": "Poland",
+    "country_nl": "Polen",
+    "quantity": "116",
+    "year": 2026,
+    "status": "current"
+   }
+  ],
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/M1A2_SEP_v3.jpg/960px-M1A2_SEP_v3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:M1A2_SEP_v3.jpg",
+   "artist": "Spc. Kali Ecton",
+   "license": "Public domain",
+   "license_url": null
+  },
+  "wiki_url": "https://en.wikipedia.org/wiki/M1_Abrams",
+  "generated": "2026-12-08",
+  "source": "Wikipedia (CC BY-SA), summarised with AI",
+  "v": 2
+ },
+ "pzh-2000": {
+  "type_en": "Self-propelled howitzer",
+  "type_nl": "Zelfrijdende howitser",
+  "manufacturer": "KNDS Deutschland (formerly Krauss-Maffei Wegmann) and Rheinmetall",
+  "in_service": "1998-present",
+  "role_en": "The Panzerhaubitze 2000 is a heavily armored 155 mm self-propelled howitzer designed to provide indirect fire support for ground forces. It features automated shell replenishment, rapid multiple round simultaneous impact capabilities, and high mobility derived from Leopard 2 components. Today, it is used by multiple armies for long-range precision artillery strikes, as demonstrated in Afghanistan and Ukraine.",
+  "role_nl": "De Panzerhaubitze 2000 is een zwaar gepantserde 155 mm zelfrijdende howitser ontworpen om indirecte vuursteun te bieden aan grondtroepen. Het systeem beschikt over automatische munitieaanvulling, snelle vuurmogelijkheden voor meerdere treffers tegelijkertijd, en een hoge mobiliteit afgeleid van Leopard 2-componenten. Vandaag de dag wordt het door meerdere legers ingezet voor langere-afstands artillerieaanvallen, zoals gedemonstreerd in Afghanistan en Oekraïne.",
+  "specs": [
+   {
+    "label_en": "Calibre",
+    "label_nl": "Kaliber",
+    "value": "155 mm"
+   },
+   {
+    "label_en": "Barrel length",
+    "label_nl": "Looplengte",
+    "value": "52-calibre (8 m)"
+   },
+   {
+    "label_en": "Maximum range",
+    "label_nl": "Maximale bereik",
+    "value": "Up to 67 km"
+   },
+   {
+    "label_en": "Ammunition capacity",
+    "label_nl": "Munitiecapaciteit",
+    "value": "60 shells"
+   }
+  ],
+  "subsystems": [
+   {
+    "group": "sensors",
+    "name": "Muzzle velocity radar",
+    "desc_en": "A phased array radar mounted on the front glacis measures the muzzle velocity of each fired round.",
+    "desc_nl": "Een phased array-radar op de voorste glacis meet de mondingssnelheid van elk afgevuurd projectiel.",
+    "details": [
+     {
+      "label_en": "Location",
+      "label_nl": "Locatie",
+      "value": "Front glacis"
+     }
+    ]
+   },
+   {
+    "group": "weapons",
+    "name": "155 mm L52 Howitzer",
+    "desc_en": "A rifled gun compliant with JBMOU, featuring a chromium lining over its entire length and a muzzle brake.",
+    "desc_nl": "Een getrokken kanon conform JBMOU, voorzien van een chroomlaag over de volledige lengte en een mondingsrem.",
+    "details": [
+     {
+      "label_en": "Calibre",
+      "label_nl": "Kaliber",
+      "value": "155 mm"
+     },
+     {
+      "label_en": "Max range standard",
+      "label_nl": "Max bereik standaard",
+      "value": "54 km with M2005 V-LAP"
+     },
+     {
+      "label_en": "Max range ERC",
+      "label_nl": "Max bereik ERC",
+      "value": "67 km with M2005 V-LAP"
+     }
+    ]
+   },
+   {
+    "group": "protection",
+    "name": "Armour and NBC system",
+    "desc_en": "Provides considerable protection against counter-fire, with additional roof armor fitted to protect against mortar rounds.",
+    "desc_nl": "Biedt aanzienlijke bescherming tegen tegenvuur, met extra pantser op het dak ter bescherming tegen mortiergranaten.",
+    "details": [
+     {
+      "label_en": "Add-on protection",
+      "label_nl": "Extra bescherming",
+      "value": "Additional armour on the roof"
+     }
+    ]
+   },
+   {
+    "group": "communications",
+    "name": "Encrypted Radio",
+    "desc_en": "Allows automatic transmission of firing data directly from the battery fire direction centre.",
+    "desc_nl": "Maakt automatische overdracht van vuurgegevens rechtstreeks vanuit het vuurleidingscentrum mogelijk.",
+    "details": []
+   },
+   {
+    "group": "propulsion",
+    "name": "Chassis and Tracks",
+    "desc_en": "Supplied by Wegmann, sharing components with the Leopard 2 and providing continuous tracks for superb cross-country performance.",
+    "desc_nl": "Geleverd door Wegmann, deelt componenten met de Leopard 2 en gebruikt rupsbanden voor uitstekende prestaties op ruw terrein.",
+    "details": []
+   }
+  ],
+  "strengths_en": [
+   "High accuracy and effectiveness demonstrated in combat",
+   "Rapid automated loading and multiple round simultaneous impact capabilities",
+   "Superb cross-country performance sharing Leopard 2 components",
+   "Long operational range reaching up to 67 km with advanced charges"
+  ],
+  "strengths_nl": [
+   "Hoge nauwkeurigheid en effectiviteit bewezen in gevecht",
+   "Snelle geautomatiseerde lader en mogelijkheden voor meerdere treffers tegelijkertijd",
+   "Uitstekende terreinmobiliteit dankzij gedeelde Leopard 2-componenten",
+   "Groot operationeel bereik tot 67 km met geavanceerde ladingen"
+  ],
+  "weaknesses_en": [
+   "Ammo loading mechanisms prone to breakdown under heavy strain exceeding design limits",
+   "NBC system struggled with high levels of dust in Afghanistan",
+   "Requires shade when not firing and suffers a significant 'cold gun' effect",
+   "Susceptibility to damage when traveling on poorly built roads"
+  ],
+  "weaknesses_nl": [
+   "Munitielaadmechanismen gevoelig voor storingen bij zware belasting boven de ontwerplimieten",
+   "NBC-systeem had moeite met hoge stofniveaus in Afghanistan",
+   "Vereist schaduw wanneer niet vurende en lijdt onder een significant 'koud kanor'-effect",
+   "Gevoeligheid voor schade bij het rijden over slecht aangelegde wegen"
+  ],
+  "operators": [
+   {
+    "iso2": "hr",
+    "country_en": "Croatia",
+    "country_nl": "Kroatië",
+    "quantity": "16",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "de",
+    "country_en": "Germany",
+    "country_nl": "Duitsland",
+    "quantity": "134",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "gr",
+    "country_en": "Greece",
+    "country_nl": "Griekenland",
+    "quantity": "25",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "hu",
+    "country_en": "Hungary",
+    "country_nl": "Hongarije",
+    "quantity": "24",
+    "year": "2024",
+    "status": "current"
+   },
+   {
+    "iso2": "it",
+    "country_en": "Italy",
+    "country_nl": "Italië",
+    "quantity": "64",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "lt",
+    "country_en": "Lithuania",
+    "country_nl": "Litouwen",
+    "quantity": "21",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "nl",
+    "country_en": "Netherlands",
+    "country_nl": "Nederland",
+    "quantity": "49",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "qa",
+    "country_en": "Qatar",
+    "country_nl": "Qatar",
+    "quantity": "12",
+    "year": "2024",
+    "status": "current"
+   },
+   {
+    "iso2": "ua",
+    "country_en": "Ukraine",
+    "country_nl": "Oekraïne",
+    "quantity": "38",
+    "year": null,
+    "status": "current"
+   }
+  ],
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Lithuanian_PzH_2000_%282%29.jpg/960px-Lithuanian_PzH_2000_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Lithuanian_PzH_2000_(2).jpg",
+   "artist": "Lithuanian MoD",
+   "license": "GFDL",
+   "license_url": "http://www.gnu.org/copyleft/fdl.html"
+  },
+  "wiki_url": "https://en.wikipedia.org/wiki/Panzerhaubitze_2000",
+  "generated": "2026-12-08",
+  "source": "Wikipedia (CC BY-SA), summarised with AI",
+  "v": 2
+ },
+ "2s19": {
+  "type_en": "Self-propelled howitzer",
+  "type_nl": "Zelfrijdende howitzer",
+  "manufacturer": "Uraltransmash",
+  "in_service": "1989",
+  "role_en": "The 2S19 Msta-S is a 152.4 mm self-propelled howitzer designed to provide indirect fire support to ground forces. It uses the running gear of the T-80 and a T-72 diesel engine for mobility across various terrains. It has seen combat use in multiple conflicts including the Second Chechen War and the Russo-Ukrainian War.",
+  "role_nl": "De 2S19 Msta-S is een 152,4 mm zelfrijdende howitzer ontworpen om indirecte vuursteun te verlenen aan grondtroepen. Het voertuig gebruikt het onderstel van de T-80 en een T-72 dieselmotor voor mobiliteit op verschillende terreinen. Het is ingezet in diverse conflicten, waaronder de Tweede Tsjetsjeense Oorlog en de Russisch-Oekraïense Oorlog.",
+  "specs": [
+   {
+    "label_en": "Calibre",
+    "label_nl": "Kaliber",
+    "value": "152.4 mm"
+   },
+   {
+    "label_en": "Standard range",
+    "label_nl": "Standaard bereik",
+    "value": "24.7 km"
+   },
+   {
+    "label_en": "Base-bleed range",
+    "label_nl": "Base-bleed bereik",
+    "value": "28.9 km"
+   },
+   {
+    "label_en": "Rocket-assisted range",
+    "label_nl": "Raketaangedreven bereik",
+    "value": "36 km"
+   },
+   {
+    "label_en": "Rate of fire",
+    "label_nl": "Vuursnelheid",
+    "value": "6–8 rounds per minute"
+   },
+   {
+    "label_en": "Unit of fire",
+    "label_nl": "Munitievoorraad",
+    "value": "50 rounds"
+   }
+  ],
+  "subsystems": [
+   {
+    "group": "weapons",
+    "name": "152.4 mm howitzer",
+    "desc_en": "Main armament providing artillery support with various ammunition types.",
+    "desc_nl": "Hoofdbewapening die artillerie-ondersteuning biedt met diverse munitietypen.",
+    "details": [
+     {
+      "label_en": "Calibre",
+      "label_nl": "Kaliber",
+      "value": "152.4 mm"
+     },
+     {
+      "label_en": "Elevation",
+      "label_nl": "Elevatie",
+      "value": "−4° to +68°"
+     },
+     {
+      "label_en": "Traverse",
+      "label_nl": "Traverse",
+      "value": "360°"
+     }
+    ]
+   },
+   {
+    "group": "propulsion",
+    "name": "Diesel engine",
+    "desc_en": "Powerplant utilized for vehicle mobility, adopting the diesel engine of the T-72.",
+    "desc_nl": "Motor gebruikt voor de mobiliteit van het voertuig, waarbij de dieselmotor van de T-72 is overgenomen.",
+    "details": [
+     {
+      "label_en": "Engine origin",
+      "label_nl": "Motorherkomst",
+      "value": "T-72"
+     },
+     {
+      "label_en": "Running gear",
+      "label_nl": "Loopwerk",
+      "value": "T-80"
+     }
+    ]
+   }
+  ],
+  "strengths_en": [
+   "High rate of fire up to 8 rounds per minute in base variants and 10 in modernised variants",
+   "Versatile ammunition options including standard, base-bleed, and rocket-assisted rounds",
+   "Proven combat track record across multiple major modern conflicts",
+   "Shares automotive components with established main battle tanks like the T-72 and T-80"
+  ],
+  "strengths_nl": [
+   "Hoge vuursnelheid tot 8 schoten per minuut in basisvarianten en 10 in gemoderniseerde varianten",
+   "Veelzijdige munitie-opties waaronder standaard, base-bleed en raketaangedreven granaten",
+   "Bewezen gevechtsinzet in meerdere grote moderne conflicten",
+   "Deelt automobielcomponenten met gevestigde gevechtstanks zoals de T-72 en T-80"
+  ],
+  "weaknesses_en": [
+   "Vehicles are wearing out from continued intensive combat use since 2014",
+   "The 152 mm caliber is gradually becoming obsolete for some operators",
+   "Significant combat losses documented in recent conflicts",
+   "Long deployment time of 22 minutes"
+  ],
+  "weaknesses_nl": [
+   "Voertuigen verslijten door langdurig intensief gevechtsgebruik sinds 2014",
+   "Het 152 mm kaliber raakt geleidelijk verouderd voor sommige gebruikers",
+   "Aanzienlijke gevechtsverliezen gedocumenteerd in recente conflicten",
+   "Lange inzettijd van 22 minuten"
+  ],
+  "operators": [
+   {
+    "iso2": "et",
+    "country_en": "Ethiopia",
+    "country_nl": "Ethiopië",
+    "quantity": "About a dozen",
+    "year": 1998,
+    "status": "current"
+   }
+  ],
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/AlabinoTraining0904-34.jpg/960px-AlabinoTraining0904-34.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:AlabinoTraining0904-34.jpg",
+   "artist": "Vitaly V. Kuzmin",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "wiki_url": "https://en.wikipedia.org/wiki/2S19_Msta-S",
+  "generated": "2026-12-08",
+  "source": "Wikipedia (CC BY-SA), summarised with AI",
+  "v": 2
+ },
+ "patriot": {
+  "type_en": "Surface-to-air missile system",
+  "type_nl": "Grond-luchtraketsysteem",
+  "manufacturer": "Raytheon",
+  "in_service": "1984–present",
+  "role_en": "The MIM-104 Patriot is a mobile surface-to-air missile system serving as the primary high to medium air defense and terminal-phase anti-ballistic missile system for the United States Army and allied states. It is deployed to defend against aircraft, tactical ballistic missiles, and cruise missiles. Today, it is actively operated in various global conflicts to intercept incoming aerial threats including drones and ballistic missiles.",
+  "role_nl": "De MIM-104 Patriot is een mobiel grond-luchtraketsysteem dat dient als het primaire luchtafweersysteem voor grote tot middelhoge hoogten en als ballistisch raketafweersysteem voor het Amerikaanse leger en geallieerde staten. Het wordt ingezet ter verdediging tegen vliegtuigen, tactische ballistische raketten en kruisraketten. Vandaag de dag wordt het actief ingezet in verschillende wereldwijde conflicten om inkomende luchtdreigingen zoals drones en ballistische raketten te onderscheppen.",
+  "specs": [
+   {
+    "label_en": "Primary radar",
+    "label_nl": "Primaire radar",
+    "value": "AN/MPQ-53 Phased Array Tracking Radar to Intercept on Target"
+   },
+   {
+    "label_en": "Expected service life",
+    "label_nl": "Verwachte levensduur",
+    "value": "Until at least 2040"
+   }
+  ],
+  "subsystems": [
+   {
+    "group": "sensors",
+    "name": "AN/MPQ-53 Radar",
+    "desc_en": "Phased array tracking radar that forms the heart of the weapon system, providing target acquisition, tracking, and guidance.",
+    "desc_nl": "Phased-array-volgradar die het hart vormt van het wapensysteem en zorgt voor doeldetectie, tracking en geleiding.",
+    "details": [
+     {
+      "label_en": "Designation",
+      "label_nl": "Aanduiding",
+      "value": "AN/MPQ-53"
+     }
+    ]
+   }
+  ],
+  "strengths_en": [
+   "High effectiveness against tactical ballistic missiles, aircraft, and drones.",
+   "Proven combat record across multiple conflicts including the Gulf War, Iraq War, and Russo-Ukrainian War.",
+   "Advanced aerial interceptor and high-performance radar capabilities.",
+   "Mobile system allowing flexible deployment across allied territories."
+  ],
+  "strengths_nl": [
+   "Hoge effectiviteit tegen tactische ballistische raketten, vliegtuigen en drones.",
+   "Bewezen gevechtsrecord in meerdere conflicten, waaronder de Golfoorlog, de Irak-oorlog en de Russisch-Oekraïense oorlog.",
+   "Geavanceerde luchtonderscheppingsraket en krachtige radarmogelijkheden.",
+   "Mobiel systeem dat flexibele inzet op geallieerd grondgebied mogelijk maakt."
+  ],
+  "weaknesses_en": [
+   "High operational complexity requiring extensive training for crews.",
+   "Instances of friendly fire or operational limitations against specific saturation attacks.",
+   "Significant costs associated with batteries, interceptors, and maintenance.",
+   "Vulnerability to sophisticated combined drone and missile saturation attacks as noted in incidents like the Abqaiq–Khurais attack."
+  ],
+  "weaknesses_nl": [
+   "Hoge operationele complexiteit die uitgebreide training voor bemanningen vereist.",
+   "Gevallen van vriendelijk vuur of operationele beperkingen bij specifieke saturatie-aanvallen.",
+   "Aanzienlijke kosten verbonden aan batterijen, interceptors en onderhoud.",
+   "Kwetsbaarheid voor geavanceerde gecombineerde drone- en raket-saturatie-aanvallen zoals opgemerkt bij incidenten zoals de Abqaiq-Khurais-aanval."
+  ],
+  "operators": [
+   {
+    "iso2": "us",
+    "country_en": "United States",
+    "country_nl": "Verenigde Staten",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "il",
+    "country_en": "Israel",
+    "country_nl": "Israël",
+    "quantity": null,
+    "year": null,
+    "status": "former"
+   },
+   {
+    "iso2": "sa",
+    "country_en": "Saudi Arabia",
+    "country_nl": "Saoedi-Arabië",
+    "quantity": "6",
+    "year": "2019",
+    "status": "current"
+   },
+   {
+    "iso2": "ae",
+    "country_en": "United Arab Emirates",
+    "country_nl": "Verenigde Arabische Emiraten",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "ro",
+    "country_en": "Romania",
+    "country_nl": "Roemenië",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "pl",
+    "country_en": "Poland",
+    "country_nl": "Polen",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "se",
+    "country_en": "Sweden",
+    "country_nl": "Zweden",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "ua",
+    "country_en": "Ukraine",
+    "country_nl": "Oekraïne",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "de",
+    "country_en": "Germany",
+    "country_nl": "Duitsland",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "nl",
+    "country_en": "Netherlands",
+    "country_nl": "Nederland",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   }
+  ],
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/U-s-service-members-stand-by-a-patriot-missile-battery-in-gaziantep-turkey.jpg/960px-U-s-service-members-stand-by-a-patriot-missile-battery-in-gaziantep-turkey.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:U-s-service-members-stand-by-a-patriot-missile-battery-in-gaziantep-turkey.jpg",
+   "artist": "DoD Photo By Glenn Fawcett",
+   "license": "Public domain",
+   "license_url": null
+  },
+  "wiki_url": "https://en.wikipedia.org/wiki/MIM-104_Patriot",
+  "generated": "2026-12-08",
+  "source": "Wikipedia (CC BY-SA), summarised with AI",
+  "v": 2
+ },
+ "nasams": {
+  "type_en": "Ground-based air defense system",
+  "type_nl": "Luchtverdedigingssysteem op de grond",
+  "manufacturer": "Kongsberg Defence & Aerospace and RTX Corporation",
+  "in_service": "1998–present",
+  "role_en": "NASAMS is a short- to medium-range ground-based air defense system designed to protect against unmanned aerial vehicles, helicopters, cruise missiles, unmanned combat aerial vehicles, and fixed wing aircraft. It provides critical airspace defense for high-value assets and population centers, operating with high success rates in modern conflicts. The system integrates multiple radar and launcher configurations and features proven interoperability with longer-range systems like Patriot.",
+  "role_nl": "NASAMS is een grondgebonden luchtverdedigingssysteem voor de korte tot middellange afstand, ontworpen ter bescherming tegen onbemande luchtvaartuigen, helikopters, kruisvluchtwapens, gevechtsdrones en Vliegtuigen met vaste vleugels. Het biedt cruciale luchtruimbescherming voor hoogwaardige objecten en bevolkingscentra, en presteert met hoge slagingspercentages in moderne conflicten. Het systeem integreert verschillende radar- en lanceeropstellingen en heeft bewezen interoperabiliteit met langere-afstandssystemen zoals Patriot.",
+  "specs": [
+   {
+    "label_en": "System Type",
+    "label_nl": "Systeemtype",
+    "value": "Ground-based air defense system"
+   },
+   {
+    "label_en": "Primary Missiles",
+    "label_nl": "Primaire raketten",
+    "value": "AIM-120 AMRAAM, AIM-9X Sidewinder, AMRAAM-ER"
+   },
+   {
+    "label_en": "Operational Variants",
+    "label_nl": "Operationele varianten",
+    "value": "NASAMS, NASAMS 2, NASAMS 3"
+   }
+  ],
+  "subsystems": [
+   {
+    "group": "sensors",
+    "name": "AN/MPQ-64F1 Improved Sentinel",
+    "desc_en": "A 3D targeting radar used to detect and track aerial threats for the fire unit.",
+    "desc_nl": "Een 3D-doelwitaanwijzingsradar die wordt gebruikt om luchtdreigingen te detecteren en te volgen voor de vuureenheid.",
+    "details": [
+     {
+      "label_en": "Radar Type",
+      "label_nl": "Radartype",
+      "value": "3D targeting radar"
+     }
+    ]
+   },
+   {
+    "group": "sensors",
+    "name": "MSP-600 Electro-Optical Sensor Vehicle",
+    "desc_en": "An electro-optical sensor vehicle housing a 3D-tracking Saphir heat camera, laser distance measuring instrument, and daytime camera.",
+    "desc_nl": "Een elektro-optisch sensorvoertuig met een 3D-volgende Saphir-warmtebeeldcamera, laserafstandsmeter en daglichtcamera.",
+    "details": [
+     {
+      "label_en": "Laser Range",
+      "label_nl": "Laserafstand",
+      "value": "Up to 40 km"
+     }
+    ]
+   },
+   {
+    "group": "weapons",
+    "name": "Launchers and Munitions",
+    "desc_en": "Canister launchers capable of firing a wide range of existing missiles including AMRAAM, Sidewinder, and AMRAAM-ER.",
+    "desc_nl": "Containerlanceerinrichtingen die een breed scala aan bestaande raketten kunnen afvuren, waaronder AMRAAM, Sidewinder en AMRAAM-ER.",
+    "details": [
+     {
+      "label_en": "Missiles",
+      "label_nl": "Raketten",
+      "value": "AIM-120 AMRAAM, AIM-9X Sidewinder, AMRAAM-ER"
+     }
+    ]
+   }
+  ],
+  "strengths_en": [
+   "High combat success rate and proven effectiveness against missile attacks",
+   "Interoperable with longer-range systems such as Patriot",
+   "Ability to fire a wide range of existing and upgraded missiles",
+   "Modular architecture allowing continuous upgrades (NASAMS 2 and NASAMS 3)"
+  ],
+  "strengths_nl": [
+   "Hoge slagingskans in gevechten en bewezen effectiviteit tegen raketaanvallen",
+   "Interoperabel met systemen voor langere bereiken zoals Patriot",
+   "Capabel om een breed scala aan bestaande en opgewaardeerde raketten af te vuren",
+   "Modulaire architectuur die continue upgrades mogelijk maakt (NASAMS 2 en NASAMS 3)"
+  ],
+  "weaknesses_en": [
+   "Manufacturing new systems from scratch can take up to two years",
+   "Dependence on international supply chains and multi-nation components"
+  ],
+  "weaknesses_nl": [
+   "Het vanaf de grond af produceren van nieuwe systemen kan tot twee jaar duren",
+   "Afhankelijkheid van internationale toeleveringsketens en multinationale componenten"
+  ],
+  "operators": [
+   {
+    "iso2": "au",
+    "country_en": "Australia",
+    "country_nl": "Australië",
+    "quantity": "6 NASAMS-3 fire units",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "cl",
+    "country_en": "Chile",
+    "country_nl": "Chili",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "dk",
+    "country_en": "Denmark",
+    "country_nl": "Denemarken",
+    "quantity": "2",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "fi",
+    "country_en": "Finland",
+    "country_nl": "Finland",
+    "quantity": "8 NASAMS-2 fire units",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "hu",
+    "country_en": "Hungary",
+    "country_nl": "Hongarije",
+    "quantity": "7 NASAMS-3 fire units",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "id",
+    "country_en": "Indonesia",
+    "country_nl": "Indonesië",
+    "quantity": "2 NASAMS-2 fire units",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "lt",
+    "country_en": "Lithuania",
+    "country_nl": "Litouwen",
+    "quantity": "at least 3 NASAMS-3 fire units",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "nl",
+    "country_en": "Netherlands",
+    "country_nl": "Nederland",
+    "quantity": "8",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "no",
+    "country_en": "Norway",
+    "country_nl": "Noorwegen",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "om",
+    "country_en": "Oman",
+    "country_nl": "Oman",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "us",
+    "country_en": "United States",
+    "country_nl": "Verenigde Staten",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "qa",
+    "country_en": "Qatar",
+    "country_nl": "Qatar",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "ua",
+    "country_en": "Ukraine",
+    "country_nl": "Oekraïne",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "es",
+    "country_en": "Spain",
+    "country_nl": "Spanje",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   }
+  ],
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Norwegian_Advanced_Surface_to_Air_Missile_System.jpg/960px-Norwegian_Advanced_Surface_to_Air_Missile_System.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Norwegian_Advanced_Surface_to_Air_Missile_System.jpg",
+   "artist": "Soldatnytt from Oslo, Norway",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "wiki_url": "https://en.wikipedia.org/wiki/NASAMS",
+  "generated": "2026-12-08",
+  "source": "Wikipedia (CC BY-SA), summarised with AI",
+  "v": 2
+ },
+ "s-400": {
+  "type_en": "Mobile surface-to-air missile system",
+  "type_nl": "Mobiel grond-luchtraketsysteem",
+  "manufacturer": "NPO Almaz",
+  "in_service": "2007–present",
+  "role_en": "The S-400 Triumf is a mobile surface-to-air missile system developed as an upgrade to the S-300 family. It is designed to engage aerial targets and ballistic missiles across extended ranges. The system is deployed globally by several nations for strategic air defense.",
+  "role_nl": "De S-400 Triumf is een mobiel grond-luchtraketsysteem dat is ontwikkeld als een upgrade van de S-300-familie. Het is ontworpen om luchtdoelen en ballistische raketten op grote afstanden te bestrijden. Het systeem wordt wereldwijd door verschillende landen ingezet voor strategische luchtverdediging.",
+  "specs": [
+   {
+    "label_en": "Maximum target speed",
+    "label_nl": "Maximale doelsnelheid",
+    "value": "4.8 kilometres per second"
+   },
+   {
+    "label_en": "System response time",
+    "label_nl": "Reactietijd van het systeem",
+    "value": "9–10 seconds"
+   },
+   {
+    "label_en": "Road speed",
+    "label_nl": "Snelheid op de weg",
+    "value": "60 km/h"
+   },
+   {
+    "label_en": "Off-road speed",
+    "label_nl": "Snelheid onverhard",
+    "value": "up to 25 km/h"
+   },
+   {
+    "label_en": "Battalion price",
+    "label_nl": "Prijs per bataljon",
+    "value": "US$200 million"
+   }
+  ],
+  "subsystems": [
+   {
+    "group": "weapons",
+    "name": "40N6 Interceptor Missile",
+    "desc_en": "Longest-ranged interceptor missile used by the S-400 system.",
+    "desc_nl": "Interceptorraket met het langste bereik die door het S-400-systeem wordt gebruikt.",
+    "details": [
+     {
+      "label_en": "Purported range",
+      "label_nl": "Beweerd bereik",
+      "value": "400 km"
+     }
+    ]
+   }
+  ],
+  "strengths_en": [
+   "Long engagement range up to 400 km with the 40N6 missile",
+   "High target speed capability up to 4.8 km/s",
+   "Rapid system response time of 9-10 seconds",
+   "High mobility on roads and off-road"
+  ],
+  "strengths_nl": [
+   "Groot inzetbereik tot 400 km met de 40N6-raket",
+   "Geschikt voor hoge doelsnelheden tot 4,8 km/s",
+   "Snelle reactietijd van het systeem van 9-10 seconden",
+   "Hoge mobiliteit op de weg en onverhard"
+  ],
+  "weaknesses_en": [
+   "High financial cost per battalion",
+   "Acquisition has led to geopolitical tensions and sanctions for buyers"
+  ],
+  "weaknesses_nl": [
+   "Hoge financiële kosten per bataljon",
+   "Aanschaf heeft geleid tot geopolitieke spanningen en sancties voor kopers"
+  ],
+  "operators": [
+   {
+    "iso2": "dz",
+    "country_en": "Algeria",
+    "country_nl": "Algerije",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "by",
+    "country_en": "Belarus",
+    "country_nl": "Wit-Rusland",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "cn",
+    "country_en": "China",
+    "country_nl": "China",
+    "quantity": "six batteries",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "in",
+    "country_en": "India",
+    "country_nl": "India",
+    "quantity": "5 systems",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "ru",
+    "country_en": "Russia",
+    "country_nl": "Rusland",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "tr",
+    "country_en": "Turkey",
+    "country_nl": "Turkije",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   }
+  ],
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/%D0%A1-400_%C2%AB%D0%A2%D1%80%D0%B8%D1%83%D0%BC%D1%84%C2%BB.JPG/960px-%D0%A1-400_%C2%AB%D0%A2%D1%80%D0%B8%D1%83%D0%BC%D1%84%C2%BB.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%A1-400_%C2%AB%D0%A2%D1%80%D0%B8%D1%83%D0%BC%D1%84%C2%BB.JPG",
+   "artist": "Соколрус",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "wiki_url": "https://en.wikipedia.org/wiki/S-400_missile_system",
+  "generated": "2026-12-08",
+  "source": "Wikipedia (CC BY-SA), summarised with AI",
+  "v": 2
+ },
+ "iron-dome": {
+  "type_en": "Mobile air defense system",
+  "type_nl": "Mobiel luchtverdedigingssysteem",
+  "manufacturer": "Rafael Advanced Defense Systems and Israel Aerospace Industries",
+  "in_service": "2011–present",
+  "role_en": "Iron Dome is an Israeli mobile all-weather air defense system designed to intercept and destroy short-range rockets, artillery shells, and other airborne threats. It is used to protect populated areas, strategic sites, and military forces from incoming projectiles by calculating trajectories and firing interceptor missiles. The system operates both on land and at sea, where variants protect offshore gas platforms.",
+  "role_nl": "Iron Dome is een Israëlisch mobiel en weersonafhankelijk luchtverdedigingssysteem dat is ontworpen om raketten voor de korte afstand, artilleriegranaten en andere luchtdreigingen te onderscheppen en te vernietigen. Het wordt ingezet om bevolkte gebieden, strategische locaties en strijdkrachten te beschermen tegen naderende projectielen door trajecten te berekenen en onderscheppingsraketten af te vuren. Het systeem is zowel op land als op zee operationeel, waar varianten offshore gasplatformen beschermen.",
+  "specs": [
+   {
+    "label_en": "Minimum Range",
+    "label_nl": "Minimale bereik",
+    "value": "4 kilometres"
+   },
+   {
+    "label_en": "Maximum Range",
+    "label_nl": "Maximale bereik",
+    "value": "70 kilometres"
+   },
+   {
+    "label_en": "Interception Success Rate",
+    "label_nl": "Onderscheppingssuccespercentage",
+    "value": "90%"
+   },
+   {
+    "label_en": "Cost per Interceptor",
+    "label_nl": "Kosten per onderscheppingsraket",
+    "value": "US$70,000–100,000"
+   }
+  ],
+  "subsystems": [
+   {
+    "group": "sensors",
+    "name": "EL/M-2084 Radar",
+    "desc_en": "Detection and tracking radar built by Elta and the IDF to detect rocket launches and track trajectories.",
+    "desc_nl": "Detectie- en volgradar gebouwd door Elta en de IDF om raketlanceringen te detecteren en trajecten te volgen.",
+    "details": [
+     {
+      "label_en": "Builder",
+      "label_nl": "Bouwer",
+      "value": "Elta and IDF"
+     }
+    ]
+   },
+   {
+    "group": "communications",
+    "name": "Battle Management & Weapon Control (BMC)",
+    "desc_en": "Control center that calculates impact points and determines threats to designated areas.",
+    "desc_nl": "Controlecentrum dat inslagpunten berekent en dreigingen voor aangewezen gebieden bepaalt.",
+    "details": [
+     {
+      "label_en": "Builder",
+      "label_nl": "Bouwer",
+      "value": "mPrest Systems"
+     }
+    ]
+   },
+   {
+    "group": "weapons",
+    "name": "Tamir Interceptor Missile",
+    "desc_en": "Missile equipped with electro-optic sensors and steering fins for high maneuverability.",
+    "desc_nl": "Raket uitgerust met elektro-optische sensoren en stuurvinnen voor een hoge manoeuvreerbaarheid.",
+    "details": [
+     {
+      "label_en": "Builder",
+      "label_nl": "Bouwer",
+      "value": "Rafael"
+     },
+     {
+      "label_en": "Launchers per Battery",
+      "label_nl": "Lanceerinrichtingen per batterij",
+      "value": "3–4 launchers (20 missiles per launcher)"
+     }
+    ]
+   }
+  ],
+  "strengths_en": [
+   "High success rate of around 90% against rockets headed for populated areas",
+   "Operates day and night under adverse weather conditions",
+   "Capable of responding to multiple threats simultaneously",
+   "Rapid development from drawing board to combat readiness in less than four years"
+  ],
+  "strengths_en_nl": null,
+  "strengths_nl": [
+   "Hoge slagingskans van ongeveer 90% tegen raketten die op bevolkte gebieden zijn gericht",
+   "Werkt dag en nacht onder ongunstige weersomstandigheden",
+   "In staat om gelijktijdig op meerdere dreigingen te reageren",
+   "Snelle ontwikkeling van tekentafel tot gevechtsgereedheid in minder dan vier jaar"
+  ],
+  "weaknesses_en": [
+   "High cost per interceptor ranging between $70,000 and $100,000",
+   "Vulnerable to being fiscally and physically overwhelmed by massive rocket arsenals and dozens of incoming salvos",
+   "Some missile components were sourced from a toy car due to tight schedule and low-cost constraints"
+  ],
+  "weaknesses_nl": [
+   "Hoge kosten per onderschepper, variërend tussen $70.000 en $100.000",
+   "Kwetsbaar om financieel en fysiek overweldigd te worden door massale raketarsenalen en tientallen incoming salvo's",
+   "Sommige raketcomponenten zijn afkomstig van een speelgoedauto vanwege strakke tijdschema's en lage kosten"
+  ],
+  "operators": [
+   {
+    "iso2": "il",
+    "country_en": "Israel",
+    "country_nl": "Israël",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "us",
+    "country_en": "United States",
+    "country_nl": "Verenigde Staten",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "ae",
+    "country_en": "United Arab Emirates",
+    "country_nl": "Verenigde Arabische Emiraten",
+    "quantity": null,
+    "year": 2026,
+    "status": "current"
+   }
+  ],
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/IDF_Iron_Dome_2021.jpg/960px-IDF_Iron_Dome_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:IDF_Iron_Dome_2021.jpg",
+   "artist": "IDF Spokesperson's Unit photographer",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "wiki_url": "https://en.wikipedia.org/wiki/Iron_Dome",
+  "generated": "2026-12-08",
+  "source": "Wikipedia (CC BY-SA), summarised with AI",
+  "v": 2
  }
 }
