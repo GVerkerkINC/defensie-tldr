@@ -7,6 +7,34 @@ const I18N = {
     tab_news: "Nieuws & conflicten",
     tab_systems: "Wapensystemen",
     tab_archive: "Archief",
+    tab_situation: "Situatiebeeld",
+    sit_title: "Situatiebeeld",
+    sit_intro: "Militaire vliegtuigen en brandhaarden binnen het gebied van elk conflict, elk uur bijgewerkt. Klik op een vliegtuig of brand om nieuws en veldposts uit dezelfde omgeving en dezelfde uren te zien.",
+    sit_all: "Alle conflicten", sit_layers: "Lagen", sit_aircraft: "Vliegtuigen", sit_fires: "Brandhaarden", sit_only_key: "Alleen opvallend",
+    sit_overview: "Activiteit per conflict", sit_notable: "Opvallend", sit_none: "Op dit moment niets opvallends in dit gebied.",
+    sit_air_now: (n) => `${n} vliegtuig${n === 1 ? "" : "en"}`, sit_fire_now: (n) => `${n} brand${n === 1 ? "" : "en"} (24 u)`,
+    sit_norm: (n) => `normaal ±${n}`, sit_above: "Boven normaal", sit_new_fires: (n) => `${n} nieuwe brandhaard${n === 1 ? "" : "en"}`,
+    sit_baseline: "Normaalbeeld wordt nog opgebouwd", sit_back: "← Terug naar overzicht",
+    sit_fires_off: "Brandhaarden staan nog uit: de NASA FIRMS-sleutel is nog niet ingesteld.",
+    sit_fires_failed: "Brandhaarden konden dit uur niet worden opgehaald.",
+    sit_air_failed: "Vliegtuigdata kon dit uur niet worden opgehaald.",
+    sit_limits: "Je ziet alleen toestellen met hun transponder aan. Dat zijn vooral NAVO-toestellen; Russische, Iraanse en Chinese militaire vliegtuigen zie je zelden. Een brand is een warmtebron gezien vanuit een satelliet: dat kan een inslag zijn, maar ook een bosbrand, landbouw of industrie.",
+    sit_attrib: "Bronnen", sit_snapshot: "Momentopname",
+    role_tanker: "Tanker", role_awacs: "AWACS / vroegtijdige waarschuwing", role_isr: "Verkenning (ISR)", role_drone: "Drone", role_bomber: "Bommenwerper",
+    role_fighter: "Jachtvliegtuig", role_helicopter: "Helikopter", role_transport: "Transport", role_other: "Overig",
+    sit_fire: "Brandhaard", sit_detections: (n) => `${n} detectie${n === 1 ? "" : "s"}`, sit_frp: "Max. stralingsvermogen",
+    sit_fire_new: "Nieuw: deze plek brandde de afgelopen 14 dagen (bijna) niet.", sit_fire_recurring: (n) => `Komt vaker voor: deze plek brandde op ${n} van de afgelopen 14 dagen.`,
+    sit_seen: "Gezien", sit_alt: "Hoogte", sit_speed: "Snelheid", sit_ground: "op de grond", sit_operator: "Operator", sit_type: "Type", sit_callsign: "Roepnaam",
+    sit_trail: (h) => `Spoor: posities van de afgelopen ${h} uur`,
+    sit_related: "Mogelijke verbanden", sit_rel_news_near: "Nieuws uit dezelfde omgeving en dezelfde uren", sit_rel_news_conf: "Ander nieuws over dit conflict rond die tijd",
+    sit_rel_field: "Veldposts rond die tijd", sit_rel_air: "Vliegtuigen in de buurt", sit_rel_fires: "Nieuwe brandhaarden in de buurt",
+    sit_rel_none: "Geen nieuws of posts gevonden uit dezelfde omgeving en tijd.", sit_km: (n) => `${n} km`,
+    sit_rel_note: "Een verband is een aanwijzing op basis van plaats en tijd, geen bevestiging.",
+    sit_link: "Situatiebeeld (vliegtuigen, branden)",
+    sit_nodata: "Er is nog geen situatiebeeld. Het eerste wordt bij de volgende uurlijkse update gemaakt.",
+    sit_det_label: "Detecties", sit_new: "Nieuw", sit_pos: "Positie",
+    sit_leg_all: "kleur = conflict; omcirkeld = tanker, AWACS, verkenning, drone of bommenwerper", sit_leg_new: "nieuwe brandhaard", sit_leg_old: "terugkerende brand",
+    sit_in_conflict: "Conflict", sit_view_track: "Volg op airplanes.live ↗", sit_details: "Meer over dit toestel ↗",
     scroll_more: "↓ Scroll voor meer",
     active_conflicts: "Actieve conflicten",
     n_war: (n) => `${n} ${n === 1 ? "oorlog" : "oorlogen"}`, n_conflict: (n) => `${n} gewapende conflict${n === 1 ? "" : "en"}`,
@@ -124,6 +152,34 @@ const I18N = {
     tab_news: "News & conflicts",
     tab_systems: "Weapon systems",
     tab_archive: "Archive",
+    tab_situation: "Situation",
+    sit_title: "Situation picture",
+    sit_intro: "Military aircraft and fires inside each conflict's area, updated every hour. Click an aircraft or fire to see news and field posts from the same area and hours.",
+    sit_all: "All conflicts", sit_layers: "Layers", sit_aircraft: "Aircraft", sit_fires: "Fires", sit_only_key: "Notable only",
+    sit_overview: "Activity per conflict", sit_notable: "Notable", sit_none: "Nothing notable in this area right now.",
+    sit_air_now: (n) => `${n} aircraft`, sit_fire_now: (n) => `${n} fire${n === 1 ? "" : "s"} (24 h)`,
+    sit_norm: (n) => `normal ±${n}`, sit_above: "Above normal", sit_new_fires: (n) => `${n} new fire spot${n === 1 ? "" : "s"}`,
+    sit_baseline: "Baseline still being built", sit_back: "← Back to overview",
+    sit_fires_off: "Fires are off for now: the NASA FIRMS key has not been set yet.",
+    sit_fires_failed: "Fires could not be fetched this hour.",
+    sit_air_failed: "Aircraft data could not be fetched this hour.",
+    sit_limits: "Only aircraft with their transponder on are visible. These are mostly NATO aircraft; Russian, Iranian and Chinese military aircraft rarely show. A fire is a heat source seen from a satellite: it can be a strike, but also a wildfire, farming or industry.",
+    sit_attrib: "Sources", sit_snapshot: "Snapshot",
+    role_tanker: "Tanker", role_awacs: "AWACS / early warning", role_isr: "Reconnaissance (ISR)", role_drone: "Drone", role_bomber: "Bomber",
+    role_fighter: "Fighter", role_helicopter: "Helicopter", role_transport: "Transport", role_other: "Other",
+    sit_fire: "Fire", sit_detections: (n) => `${n} detection${n === 1 ? "" : "s"}`, sit_frp: "Max. radiative power",
+    sit_fire_new: "New: this spot (almost) did not burn in the past 14 days.", sit_fire_recurring: (n) => `Recurring: this spot burned on ${n} of the past 14 days.`,
+    sit_seen: "Seen", sit_alt: "Altitude", sit_speed: "Speed", sit_ground: "on the ground", sit_operator: "Operator", sit_type: "Type", sit_callsign: "Callsign",
+    sit_trail: (h) => `Track: positions over the past ${h} hours`,
+    sit_related: "Possible links", sit_rel_news_near: "News from the same area and hours", sit_rel_news_conf: "Other news on this conflict around that time",
+    sit_rel_field: "Field posts around that time", sit_rel_air: "Aircraft nearby", sit_rel_fires: "New fires nearby",
+    sit_rel_none: "No news or posts found from the same area and time.", sit_km: (n) => `${n} km`,
+    sit_rel_note: "A link is a hint based on place and time, not a confirmation.",
+    sit_link: "Situation (aircraft, fires)",
+    sit_nodata: "No situation picture yet. The first one is made at the next hourly update.",
+    sit_det_label: "Detections", sit_new: "New", sit_pos: "Position",
+    sit_leg_all: "colour = conflict; circled = tanker, AWACS, reconnaissance, drone or bomber", sit_leg_new: "new fire spot", sit_leg_old: "recurring fire",
+    sit_in_conflict: "Conflict", sit_view_track: "Track on airplanes.live ↗", sit_details: "More about this aircraft ↗",
     scroll_more: "↓ Scroll for more",
     active_conflicts: "Active conflicts",
     n_war: (n) => `${n} war${n === 1 ? "" : "s"}`, n_conflict: (n) => `${n} armed conflict${n === 1 ? "" : "s"}`,
@@ -277,7 +333,8 @@ const flag = (iso, label) => `<span class="flag" tabindex="0" data-tip="${esc(la
 function readHash() {
   const h = decodeURIComponent(location.hash.replace(/^#/, ""));
   state.tab = "news"; state.conflict = null; state.system = null; state.sysConflict = null;
-  if (h.startsWith("archief")) { state.tab = "archive"; const m = h.match(/c=([\w-]+)/); state.arch.open = m ? m[1] : state.arch.open; }
+  if (h.startsWith("situatie")) { state.tab = "situation"; const m = h.match(/c=([\w-]+)/); state.sitConflict = m ? m[1] : null; }
+  else if (h.startsWith("archief")) { state.tab = "archive"; const m = h.match(/c=([\w-]+)/); state.arch.open = m ? m[1] : state.arch.open; }
   else if (h.startsWith("systeem/")) { state.tab = "systems"; state.system = h.slice(8); }
   else if (h.startsWith("systemen")) { state.tab = "systems"; const m = h.match(/c=([\w-]+)/); state.sysConflict = m ? m[1] : null; }
   else { const m = h.match(/^c=([\w-]+)/); state.conflict = m ? m[1] : null; }
@@ -289,11 +346,13 @@ function route() {
   $("#view-news").hidden = state.tab !== "news";
   $("#view-systems").hidden = state.tab !== "systems";
   $("#view-archive").hidden = state.tab !== "archive";
+  $("#view-situation").hidden = state.tab !== "situation";
   document.querySelectorAll(".tabs a").forEach((a) => a.classList.toggle("on", a.dataset.tab === state.tab));
   state.confMore = false;
   if (!state.data) return;
   if (state.tab === "news") { renderNewsPage(); setTimeout(() => map && map.invalidateSize(), 50); }
   else if (state.tab === "archive") renderArchive();
+  else if (state.tab === "situation") renderSituation();
   else renderSystemsPage();
   window.scrollTo({ top: 0 });
 }
@@ -307,7 +366,7 @@ function renderStatic() {
   $("#sys-search").placeholder = t("search");
   $("#more").textContent = t("more");
   $("#conf-reset").textContent = t("back_world");
-  if (typeof applyMapTheme === "function" && map) applyMapTheme();
+  if (typeof applyMapTheme === "function") applyMapTheme();
   if (state.data) {
     const when = new Date(state.data.generated).toLocaleString(L10(), { dateStyle: "medium", timeStyle: "short" });
     $("#updated").textContent = `${t("updated")}: ${when}`;
@@ -417,6 +476,7 @@ function renderPanel() {
     <div class="panel-links">
       ${c.liveuamap ? `<a class="btn" href="${esc(safeUrl(c.liveuamap))}" target="_blank" rel="noopener">${t("liveuamap")}</a>` : ""}
       <a class="btn" href="#systemen/c=${esc(c.key)}">${t("systems_in")}</a>
+      <a class="btn" href="#situatie?c=${esc(c.key)}">${t("sit_link")}</a>
     </div>`;
   $("#panel").querySelectorAll("[data-party]").forEach((el) => {
     const pick = () => { state.party = Number(el.dataset.party); renderPanel(); $("#losses-party")?.scrollIntoView({ block: "nearest", behavior: "smooth" }); };
@@ -528,6 +588,10 @@ function initMap() {
     maxZoom: 10,
     attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
   }).addTo(map);
+  addThemeToggle(map);
+  applyMapTheme();
+}
+function addThemeToggle(m) {
   const Toggle = L.Control.extend({
     options: { position: "topright" },
     onAdd() {
@@ -538,14 +602,12 @@ function initMap() {
       return b;
     },
   });
-  new Toggle().addTo(map);
-  applyMapTheme();
+  new Toggle().addTo(m);
 }
 function applyMapTheme() {
   const dark = state.mapTheme === "dark";
-  $("#map").classList.toggle("map-dark", dark);
-  const b = document.querySelector(".map-theme");
-  if (b) { b.textContent = dark ? "☀️" : "🌙"; b.title = dark ? t("theme_light") : t("theme_dark"); b.setAttribute("aria-label", b.title); }
+  document.querySelectorAll("#map, #sit-map").forEach((el) => el.classList.toggle("map-dark", dark));
+  document.querySelectorAll(".map-theme").forEach((b) => { b.textContent = dark ? "☀️" : "🌙"; b.title = dark ? t("theme_light") : t("theme_dark"); b.setAttribute("aria-label", b.title); });
 }
 
 async function renderMap() {

@@ -3,3 +3,5 @@ site/data/news.json
 site/data/systems.json
 site/data/ukraine_territory.geojson
 site/data/timeline/
+site/data/situation.json
+build/

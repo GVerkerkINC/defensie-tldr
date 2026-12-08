@@ -18,6 +18,15 @@ A free, bilingual (Dutch/English) TLDR site for defence news: weapon systems, ra
 - **Gaza:** daily casualties from the Gaza Ministry of Health via Tech for Palestine.
 - Code: `scripts/conflict_data.py`. Each figure on the site shows its source and date.
 
+## Situatiebeeld (situation picture)
+
+- `scripts/situation.py` runs every hour in **Build and deploy** (also in hours without new articles) and writes `site/data/situation.json`.
+- Each conflict has a zone in `data/zones.json` (`[lon, lat]` rings; conflicts without a zone get a 300 km circle). Aircraft and fires inside a zone belong to that conflict; everything else is dropped.
+- **Military aircraft:** [airplanes.live](https://airplanes.live/) `/v2/mil` (no key; adsb.lol and adsb.fi as fallbacks). Roles (tanker, AWACS, reconnaissance, drone, bomber, ...) come from [plane-alert-db](https://github.com/sdr-enthusiasts/plane-alert-db) (ODbL). Only aircraft with their transponder on are visible, so mostly NATO aircraft. Aircraft trails cover the last 6 hourly snapshots.
+- **Fires:** [NASA FIRMS](https://firms.modaps.eosdis.nasa.gov/) VIIRS, only when the repository secret `FIRMS_MAP_KEY` is set (free key: https://firms.modaps.eosdis.nasa.gov/api/map_key/). A fire is marked "new" when its spot (0.2° cell) burned on at most 2 of the previous 14 days, so recurring farm fires and gas flares don't drown out new ones. The first run with a key fetches 5 days to build that baseline.
+- Baselines (aircraft counts per hour, fire history per cell) and the trails are kept in `situation_state.json` on the `state` branch.
+- On the site, clicking an aircraft or fire shows news with a place within 60 km (fires) or 250 km (aircraft) from the same hours, field posts and other news on the same conflict, and nearby aircraft or fires.
+
 ## Weapon systems
 
 - Catalogue: `data/systems.json` (id, category, origin, aliases for matching news, which side uses it in which conflict).
