@@ -1,0 +1,776 @@
+{
+ "groups": {
+  "land": {
+   "en": "Land systems",
+   "nl": "Landsystemen",
+   "subs": {
+    "mbt": {
+     "en": "Main battle tanks",
+     "nl": "Gevechtstanks"
+    },
+    "afv": {
+     "en": "Armoured vehicles",
+     "nl": "Gepantserde voertuigen"
+    },
+    "light": {
+     "en": "Light and tactical vehicles",
+     "nl": "Lichte en tactische voertuigen"
+    },
+    "artillery": {
+     "en": "Artillery",
+     "nl": "Artillerie"
+    },
+    "rocket": {
+     "en": "Rocket artillery",
+     "nl": "Raketartillerie"
+    }
+   }
+  },
+  "airdef": {
+   "en": "Air defence & radar",
+   "nl": "Luchtverdediging & radar",
+   "subs": {
+    "sam": {
+     "en": "Air defence systems",
+     "nl": "Luchtverdedigingssystemen"
+    },
+    "radar_ew": {
+     "en": "Radar and electronic warfare",
+     "nl": "Radar en elektronische oorlogvoering"
+    }
+   }
+  },
+  "air": {
+   "en": "Air systems",
+   "nl": "Luchtsystemen",
+   "subs": {
+    "fighter": {
+     "en": "Combat aircraft",
+     "nl": "Gevechtsvliegtuigen"
+    },
+    "support_aircraft": {
+     "en": "Other aircraft",
+     "nl": "Overige vliegtuigen"
+    },
+    "helicopter": {
+     "en": "Helicopters",
+     "nl": "Helikopters"
+    }
+   }
+  },
+  "unmanned": {
+   "en": "Unmanned systems",
+   "nl": "Onbemande systemen",
+   "subs": {
+    "uav": {
+     "en": "UAVs: reconnaissance and armed",
+     "nl": "UAV's: verkenning en bewapend"
+    },
+    "loitering": {
+     "en": "Kamikaze and FPV drones",
+     "nl": "Kamikaze- en FPV-drones"
+    },
+    "unmanned_other": {
+     "en": "Unmanned boats and ground vehicles",
+     "nl": "Onbemande vaartuigen en grondvoertuigen"
+    }
+   }
+  },
+  "naval": {
+   "en": "Naval",
+   "nl": "Marine",
+   "subs": {
+    "surface": {
+     "en": "Frigates and destroyers",
+     "nl": "Fregatten en torpedobootjagers"
+    },
+    "submarine": {
+     "en": "Submarines",
+     "nl": "Onderzeeërs"
+    },
+    "other_ship": {
+     "en": "Other ships",
+     "nl": "Overige schepen"
+    }
+   }
+  },
+  "missiles": {
+   "en": "Missiles & munitions",
+   "nl": "Raketten & munitie",
+   "subs": {
+    "ballistic": {
+     "en": "Ballistic missiles",
+     "nl": "Ballistische raketten"
+    },
+    "cruise": {
+     "en": "Cruise missiles and glide bombs",
+     "nl": "Kruisraketten en glijbommen"
+    },
+    "antitank": {
+     "en": "Anti-tank weapons",
+     "nl": "Antitankwapens"
+    }
+   }
+  }
+ },
+ "systems": [
+  {
+   "id": "leopard-2",
+   "name": "Leopard 2",
+   "wiki": "Leopard_2",
+   "sub": "mbt",
+   "origin": "de",
+   "aliases": [
+    "leopard 2",
+    "leopard-2",
+    "leopard 2a6",
+    "leopard 2a4",
+    "leopard 2a8"
+   ],
+   "used_in": {
+    "ukraine": [
+     "ua"
+    ]
+   }
+  },
+  {
+   "id": "t-90",
+   "name": "T-90",
+   "wiki": "T-90",
+   "sub": "mbt",
+   "origin": "ru",
+   "aliases": [
+    "t-90",
+    "t-90m",
+    "t90"
+   ],
+   "used_in": {
+    "ukraine": [
+     "ru"
+    ]
+   }
+  },
+  {
+   "id": "t-72",
+   "name": "T-72",
+   "wiki": "T-72",
+   "sub": "mbt",
+   "origin": "ru",
+   "aliases": [
+    "t-72",
+    "t-72b3",
+    "pt-91"
+   ],
+   "used_in": {
+    "ukraine": [
+     "ru",
+     "ua"
+    ]
+   }
+  },
+  {
+   "id": "m1-abrams",
+   "name": "M1 Abrams",
+   "wiki": "M1_Abrams",
+   "sub": "mbt",
+   "origin": "us",
+   "aliases": [
+    "abrams",
+    "m1a1",
+    "m1a2"
+   ],
+   "used_in": {
+    "ukraine": [
+     "ua"
+    ]
+   }
+  },
+  {
+   "id": "cv90",
+   "name": "CV90",
+   "wiki": "CV90",
+   "sub": "afv",
+   "origin": "se",
+   "aliases": [
+    "cv90",
+    "cv9035",
+    "cv9040"
+   ],
+   "used_in": {
+    "ukraine": [
+     "ua"
+    ]
+   }
+  },
+  {
+   "id": "m2-bradley",
+   "name": "M2 Bradley",
+   "wiki": "M2_Bradley",
+   "sub": "afv",
+   "origin": "us",
+   "aliases": [
+    "bradley",
+    "m2a2"
+   ],
+   "used_in": {
+    "ukraine": [
+     "ua"
+    ]
+   }
+  },
+  {
+   "id": "bmp-3",
+   "name": "BMP-3",
+   "wiki": "BMP-3",
+   "sub": "afv",
+   "origin": "ru",
+   "aliases": [
+    "bmp-3",
+    "bmp3"
+   ],
+   "used_in": {
+    "ukraine": [
+     "ru"
+    ]
+   }
+  },
+  {
+   "id": "himars",
+   "name": "M142 HIMARS",
+   "wiki": "M142_HIMARS",
+   "sub": "rocket",
+   "origin": "us",
+   "aliases": [
+    "himars",
+    "m142"
+   ],
+   "used_in": {
+    "ukraine": [
+     "ua"
+    ]
+   }
+  },
+  {
+   "id": "pzh-2000",
+   "name": "PzH 2000",
+   "wiki": "Panzerhaubitze_2000",
+   "sub": "artillery",
+   "origin": "de",
+   "aliases": [
+    "pzh 2000",
+    "pzh2000",
+    "panzerhaubitze 2000",
+    "pantserhouwitser"
+   ],
+   "used_in": {
+    "ukraine": [
+     "ua"
+    ]
+   }
+  },
+  {
+   "id": "caesar",
+   "name": "CAESAR",
+   "wiki": "CAESAR_self-propelled_howitzer",
+   "sub": "artillery",
+   "origin": "fr",
+   "aliases": [
+    "caesar howitzer",
+    "caesar self-propelled",
+    "caesar 155"
+   ],
+   "used_in": {
+    "ukraine": [
+     "ua"
+    ]
+   }
+  },
+  {
+   "id": "2s19",
+   "name": "2S19 Msta-S",
+   "wiki": "2S19_Msta",
+   "sub": "artillery",
+   "origin": "ru",
+   "aliases": [
+    "2s19",
+    "msta-s",
+    "msta"
+   ],
+   "used_in": {
+    "ukraine": [
+     "ru"
+    ]
+   }
+  },
+  {
+   "id": "patriot",
+   "name": "Patriot",
+   "wiki": "MIM-104_Patriot",
+   "sub": "sam",
+   "origin": "us",
+   "aliases": [
+    "patriot",
+    "mim-104",
+    "pac-3",
+    "pac-2"
+   ],
+   "used_in": {
+    "ukraine": [
+     "ua"
+    ]
+   }
+  },
+  {
+   "id": "nasams",
+   "name": "NASAMS",
+   "wiki": "NASAMS",
+   "sub": "sam",
+   "origin": "no",
+   "aliases": [
+    "nasams"
+   ],
+   "used_in": {
+    "ukraine": [
+     "ua"
+    ]
+   }
+  },
+  {
+   "id": "iris-t-slm",
+   "name": "IRIS-T SLM",
+   "wiki": "IRIS-T_SLM",
+   "sub": "sam",
+   "origin": "de",
+   "aliases": [
+    "iris-t"
+   ],
+   "used_in": {
+    "ukraine": [
+     "ua"
+    ]
+   }
+  },
+  {
+   "id": "s-400",
+   "name": "S-400",
+   "wiki": "S-400_missile_system",
+   "sub": "sam",
+   "origin": "ru",
+   "aliases": [
+    "s-400",
+    "s400"
+   ],
+   "used_in": {
+    "ukraine": [
+     "ru"
+    ]
+   }
+  },
+  {
+   "id": "iron-dome",
+   "name": "Iron Dome",
+   "wiki": "Iron_Dome",
+   "sub": "sam",
+   "origin": "il",
+   "aliases": [
+    "iron dome"
+   ],
+   "used_in": {
+    "gaza": [
+     "il"
+    ],
+    "lebanon": [
+     "il"
+    ],
+    "iran": [
+     "il"
+    ]
+   }
+  },
+  {
+   "id": "krasukha",
+   "name": "Krasukha",
+   "wiki": "Krasukha_(electronic_warfare_system)",
+   "sub": "radar_ew",
+   "origin": "ru",
+   "aliases": [
+    "krasukha"
+   ],
+   "used_in": {
+    "ukraine": [
+     "ru"
+    ]
+   }
+  },
+  {
+   "id": "smart-l",
+   "name": "SMART-L",
+   "wiki": "SMART-L",
+   "sub": "radar_ew",
+   "origin": "nl",
+   "aliases": [
+    "smart-l"
+   ],
+   "used_in": {}
+  },
+  {
+   "id": "f-16",
+   "name": "F-16 Fighting Falcon",
+   "wiki": "General_Dynamics_F-16_Fighting_Falcon",
+   "sub": "fighter",
+   "origin": "us",
+   "aliases": [
+    "f-16",
+    "f16"
+   ],
+   "used_in": {
+    "ukraine": [
+     "ua"
+    ],
+    "gaza": [
+     "il"
+    ],
+    "lebanon": [
+     "il"
+    ]
+   }
+  },
+  {
+   "id": "f-35",
+   "name": "F-35 Lightning II",
+   "wiki": "Lockheed_Martin_F-35_Lightning_II",
+   "sub": "fighter",
+   "origin": "us",
+   "aliases": [
+    "f-35",
+    "f35"
+   ],
+   "used_in": {
+    "iran": [
+     "il",
+     "us"
+    ],
+    "gaza": [
+     "il"
+    ]
+   }
+  },
+  {
+   "id": "su-34",
+   "name": "Su-34",
+   "wiki": "Sukhoi_Su-34",
+   "sub": "fighter",
+   "origin": "ru",
+   "aliases": [
+    "su-34"
+   ],
+   "used_in": {
+    "ukraine": [
+     "ru"
+    ]
+   }
+  },
+  {
+   "id": "ka-52",
+   "name": "Ka-52 Alligator",
+   "wiki": "Kamov_Ka-52_Alligator",
+   "sub": "helicopter",
+   "origin": "ru",
+   "aliases": [
+    "ka-52"
+   ],
+   "used_in": {
+    "ukraine": [
+     "ru"
+    ]
+   }
+  },
+  {
+   "id": "ah-64",
+   "name": "AH-64 Apache",
+   "wiki": "Boeing_AH-64_Apache",
+   "sub": "helicopter",
+   "origin": "us",
+   "aliases": [
+    "apache",
+    "ah-64"
+   ],
+   "used_in": {
+    "gaza": [
+     "il"
+    ],
+    "lebanon": [
+     "il"
+    ]
+   }
+  },
+  {
+   "id": "tb2",
+   "name": "Bayraktar TB2",
+   "wiki": "Baykar_Bayraktar_TB2",
+   "sub": "uav",
+   "origin": "tr",
+   "aliases": [
+    "bayraktar",
+    "tb2"
+   ],
+   "used_in": {
+    "ukraine": [
+     "ua"
+    ]
+   }
+  },
+  {
+   "id": "mq-9",
+   "name": "MQ-9 Reaper",
+   "wiki": "General_Atomics_MQ-9_Reaper",
+   "sub": "uav",
+   "origin": "us",
+   "aliases": [
+    "mq-9",
+    "reaper drone"
+   ],
+   "used_in": {
+    "redsea": [
+     "us"
+    ]
+   }
+  },
+  {
+   "id": "shahed-136",
+   "name": "Shahed-136 / Geran-2",
+   "wiki": "HESA_Shahed_136",
+   "sub": "loitering",
+   "origin": "ir",
+   "aliases": [
+    "shahed",
+    "geran-2",
+    "geran"
+   ],
+   "used_in": {
+    "ukraine": [
+     "ru"
+    ],
+    "iran": [
+     "ir"
+    ]
+   }
+  },
+  {
+   "id": "lancet",
+   "name": "ZALA Lancet",
+   "wiki": "ZALA_Lancet",
+   "sub": "loitering",
+   "origin": "ru",
+   "aliases": [
+    "lancet"
+   ],
+   "used_in": {
+    "ukraine": [
+     "ru"
+    ]
+   }
+  },
+  {
+   "id": "magura-v5",
+   "name": "Magura V5",
+   "wiki": "Magura_V5",
+   "sub": "unmanned_other",
+   "origin": "ua",
+   "aliases": [
+    "magura",
+    "sea baby",
+    "naval drone",
+    "sea drone"
+   ],
+   "used_in": {
+    "ukraine": [
+     "ua"
+    ]
+   }
+  },
+  {
+   "id": "arleigh-burke",
+   "name": "Arleigh Burke-class destroyer",
+   "wiki": "Arleigh_Burke-class_destroyer",
+   "sub": "surface",
+   "origin": "us",
+   "aliases": [
+    "arleigh burke",
+    "uss carney",
+    "uss gravely"
+   ],
+   "used_in": {
+    "redsea": [
+     "us"
+    ],
+    "caribbean": [
+     "us"
+    ]
+   }
+  },
+  {
+   "id": "admiral-grigorovich",
+   "name": "Admiral Grigorovich-class frigate",
+   "wiki": "Admiral_Grigorovich-class_frigate",
+   "sub": "surface",
+   "origin": "ru",
+   "aliases": [
+    "admiral grigorovich",
+    "admiral makarov",
+    "admiral essen"
+   ],
+   "used_in": {
+    "ukraine": [
+     "ru"
+    ]
+   }
+  },
+  {
+   "id": "de-zeven-provincien",
+   "name": "De Zeven Provinciën-class frigate",
+   "wiki": "De_Zeven_Provinciën-class_frigate",
+   "sub": "surface",
+   "origin": "nl",
+   "aliases": [
+    "de zeven provinciën",
+    "zr.ms. tromp",
+    "zr.ms. de ruyter",
+    "hnlms tromp",
+    "hnlms de ruyter",
+    "zr.ms. evertsen",
+    "hnlms evertsen"
+   ],
+   "used_in": {}
+  },
+  {
+   "id": "kilo-sub",
+   "name": "Kilo-class submarine",
+   "wiki": "Kilo-class_submarine",
+   "sub": "submarine",
+   "origin": "ru",
+   "aliases": [
+    "kilo-class",
+    "kilo class",
+    "improved kilo"
+   ],
+   "used_in": {
+    "ukraine": [
+     "ru"
+    ]
+   }
+  },
+  {
+   "id": "ropucha",
+   "name": "Ropucha-class landing ship",
+   "wiki": "Ropucha-class_landing_ship",
+   "sub": "other_ship",
+   "origin": "ru",
+   "aliases": [
+    "ropucha"
+   ],
+   "used_in": {
+    "ukraine": [
+     "ru"
+    ]
+   }
+  },
+  {
+   "id": "iskander",
+   "name": "9K720 Iskander",
+   "wiki": "9K720_Iskander",
+   "sub": "ballistic",
+   "origin": "ru",
+   "aliases": [
+    "iskander"
+   ],
+   "used_in": {
+    "ukraine": [
+     "ru"
+    ]
+   }
+  },
+  {
+   "id": "atacms",
+   "name": "ATACMS",
+   "wiki": "MGM-140_ATACMS",
+   "sub": "ballistic",
+   "origin": "us",
+   "aliases": [
+    "atacms"
+   ],
+   "used_in": {
+    "ukraine": [
+     "ua"
+    ]
+   }
+  },
+  {
+   "id": "storm-shadow",
+   "name": "Storm Shadow / SCALP",
+   "wiki": "Storm_Shadow",
+   "sub": "cruise",
+   "origin": "gb",
+   "aliases": [
+    "storm shadow",
+    "scalp"
+   ],
+   "used_in": {
+    "ukraine": [
+     "ua"
+    ]
+   }
+  },
+  {
+   "id": "kalibr",
+   "name": "3M-54 Kalibr",
+   "wiki": "3M-54_Kalibr",
+   "sub": "cruise",
+   "origin": "ru",
+   "aliases": [
+    "kalibr"
+   ],
+   "used_in": {
+    "ukraine": [
+     "ru"
+    ]
+   }
+  },
+  {
+   "id": "umpk",
+   "name": "KAB glide bombs (UMPK)",
+   "wiki": "UMPK",
+   "sub": "cruise",
+   "origin": "ru",
+   "aliases": [
+    "glide bomb",
+    "umpk",
+    "kab-500",
+    "kab-1500",
+    "fab-500",
+    "fab-1500",
+    "glijbom"
+   ],
+   "used_in": {
+    "ukraine": [
+     "ru"
+    ]
+   }
+  },
+  {
+   "id": "javelin",
+   "name": "FGM-148 Javelin",
+   "wiki": "FGM-148_Javelin",
+   "sub": "antitank",
+   "origin": "us",
+   "aliases": [
+    "javelin"
+   ],
+   "used_in": {
+    "ukraine": [
+     "ua"
+    ]
+   }
+  }
+ ]
+}

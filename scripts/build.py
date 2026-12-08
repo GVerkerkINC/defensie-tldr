@@ -27,12 +27,17 @@ from pathlib import Path
 
 import feedparser
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import conflict_data  # noqa: E402
+
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 OUT = ROOT / "site" / "data" / "news.json"
+SYSTEMS_OUT = ROOT / "site" / "data" / "systems.json"
+TERRITORY_OUT = ROOT / "site" / "data" / "ukraine_territory.geojson"
 
-WINDOW_DAYS = int(os.environ.get("WINDOW_DAYS", "5"))
-MAX_ITEMS = 400
+WINDOW_DAYS = int(os.environ.get("WINDOW_DAYS", "14"))
+MAX_ITEMS = 500
 MAX_NEW_SUMMARIES = int(os.environ.get("MAX_NEW_SUMMARIES", "48"))
 BATCH = 8
 # Google Gemini through its OpenAI-compatible endpoint (free tier, key from aistudio.google.com)
@@ -226,28 +231,45 @@ def llm_json(system, user, max_tokens=3000):
 SUMMARY_SYSTEM = (
     "You are an editor for a neutral, factual defence-news digest. For each article you get an id, "
     "title and feed text. Return JSON: {\"items\": [{\"id\": str, \"title_en\": str, \"title_nl\": str, "
-    "\"tldr_en\": str, \"tldr_nl\": str}]}. Titles: concise translation/rewrite of the headline "
+    "\"tldr_en\": str, \"tldr_nl\": str, \"systems\": [str], \"places\": [{\"name\": str, \"lat\": number, "
+    "\"lon\": number, \"type\": \"strike\"|\"fighting\"|\"other\"}]}]}. Titles: concise translation/rewrite of the headline "
     "(max 14 words). TLDR: 1-2 short sentences with the key facts (who, what, where, numbers, systems). "
     "Use only facts in the given text; do not speculate. Dutch must be natural Dutch. Keep names of "
-    "weapon systems as-is."
+    "weapon systems as-is. systems: names of specific military systems mentioned (e.g. 'Patriot', 'Shahed-136', "
+    "'Leopard 2', 'F-16'), [] if none. places: only specific towns/regions where a military event in the "
+    "article happened (strike, fighting), with approximate coordinates; [] if none or unclear."
 )
 
 DIGEST_SYSTEM = (
     "You are an editor for a neutral, factual defence-news digest. You get recent headlines with ids "
     "and a list of conflicts with keys and related headlines. Return JSON: {\"highlights\": [{\"id\": str, "
-    "\"en\": str, \"nl\": str}], \"conflicts\": {\"<key>\": {\"en\": str, \"nl\": str}}}. "
+    "\"en\": str, \"nl\": str, \"more_en\": str, \"more_nl\": str}], \"conflicts\": {\"<key>\": {\"en\": str, \"nl\": str}}}. "
     "highlights: the 6 most significant stories (operations, major weapon or radar systems, big "
-    "procurement, policy), each with a one-sentence explanation of why it matters. Prefer diversity. "
+    "procurement, policy), each with a one-sentence explanation of why it matters (en/nl) and a 3-5 sentence summary "
+    "with context (more_en/more_nl) based only on the given text. Prefer diversity. "
     "conflicts: for each conflict key that has related headlines, one or two sentences on the latest "
     "developments based only on those headlines. Omit conflicts without headlines."
 )
+
+
+def clean_places(places):
+    out = []
+    for p in places or []:
+        try:
+            lat, lon = float(p["lat"]), float(p["lon"])
+        except (KeyError, TypeError, ValueError):
+            continue
+        if -90 <= lat <= 90 and -180 <= lon <= 180 and p.get("name"):
+            out.append({"name": str(p["name"])[:60], "lat": round(lat, 3), "lon": round(lon, 3),
+                        "type": p.get("type") if p.get("type") in ("strike", "fighting") else "other"})
+    return out[:5]
 
 
 def summarize(items, prev):
     for it in items:
         p = prev.get(it["id"])
         if p and p.get("ai"):
-            for k in ("title_en", "title_nl", "tldr_en", "tldr_nl"):
+            for k in ("title_en", "title_nl", "tldr_en", "tldr_nl", "sys_names", "places"):
                 it[k] = p.get(k)
             it["ai"] = True
     todo = [it for it in items if not it.get("ai")][:MAX_NEW_SUMMARIES]
@@ -267,6 +289,8 @@ def summarize(items, prev):
             if r and all(r.get(k) for k in ("title_en", "title_nl", "tldr_en", "tldr_nl")):
                 for k in ("title_en", "title_nl", "tldr_en", "tldr_nl"):
                     it[k] = str(r[k]).strip()
+                it["sys_names"] = [str(x)[:60] for x in (r.get("systems") or []) if isinstance(x, str)][:8]
+                it["places"] = clean_places(r.get("places"))
                 it["ai"] = True
     for it in items:
         if not it.get("ai"):
@@ -278,14 +302,15 @@ def summarize(items, prev):
 
 def digest(items, conflicts, prev_digest):
     recent = items[:80]
-    lines = [f"{it['id']} | {it['source']} | {it['title_en']}" for it in recent]
+    lines = [f"{it['id']} | {it['source']} | {it['title_en']} | {(it.get('desc') or it.get('tldr_en') or '')[:300]}"
+             for it in recent]
     conf_lines = []
     for c in conflicts:
         rel = [it["title_en"] for it in items if c["key"] in it["conflicts"]][:10]
         if rel:
             conf_lines.append(f"[{c['key']}] {c['name']['en']}:\n- " + "\n- ".join(rel))
     user = "HEADLINES:\n" + "\n".join(lines) + "\n\nCONFLICTS:\n" + "\n\n".join(conf_lines)
-    res = llm_json(DIGEST_SYSTEM, user, max_tokens=2500)
+    res = llm_json(DIGEST_SYSTEM, user, max_tokens=4000)
     ids = {it["id"] for it in items}
     if res and isinstance(res.get("highlights"), list):
         hl = [h for h in res["highlights"] if isinstance(h, dict) and h.get("id") in ids and h.get("en")][:6]
@@ -309,6 +334,36 @@ def digest(items, conflicts, prev_digest):
         if len(hl) == 6:
             break
     return {"highlights": hl, "conflict_latest": {}, "ai": False}
+
+
+def tag_systems(items, systems):
+    """Link articles to catalogue systems via aliases in the text and in the model's extracted names."""
+    rx = {s["id"]: re.compile(r"(?<![a-z0-9])(?:" + "|".join(re.escape(a) for a in s["aliases"])
+                              + r")(?:s|es)?(?![a-z0-9])") for s in systems}
+    for it in items:
+        hay = f" {it['title_orig']} {it.get('desc', '')} {' '.join(it.get('sys_names') or [])} ".lower()
+        it["systems"] = [sid for sid, r in rx.items() if r.search(hay)]
+
+
+def write_systems(doc, items):
+    """Combine the catalogue, the generated details and news-based conflict links into site/data/systems.json."""
+    detail_path = DATA / "systems_detail.json"
+    details = json.loads(detail_path.read_text(encoding="utf-8")) if detail_path.exists() else {}
+    out = []
+    for s in doc["systems"]:
+        rel = [it for it in items if s["id"] in it["systems"]]
+        news_conf = {}
+        for it in rel:
+            for c in it["conflicts"]:
+                news_conf.setdefault(c, set()).add(it["source"])
+        conflicts = sorted(set(s["used_in"]) | {c for c, srcs in news_conf.items() if len(srcs) >= 2})
+        out.append({**{k: s[k] for k in ("id", "name", "sub", "origin", "used_in", "wiki")},
+                    "conflicts": conflicts,
+                    "articles": [it["id"] for it in rel][:12],
+                    "detail": details.get(s["id"])})
+    SYSTEMS_OUT.parent.mkdir(parents=True, exist_ok=True)
+    SYSTEMS_OUT.write_text(json.dumps({"groups": doc["groups"], "systems": out}, ensure_ascii=False,
+                                      separators=(",", ":")), encoding="utf-8")
 
 
 def load_previous():
@@ -347,20 +402,48 @@ def main():
         set_output("changed", "false")
         return
 
+    # Keep older articles from the live site that have dropped out of the feeds, so each
+    # conflict has a history of up to WINDOW_DAYS days.
+    cutoff = (NOW - timedelta(days=WINDOW_DAYS)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    current = {it["id"] for it in items}
+    for old in prev_items.values():
+        if old["id"] not in current and old.get("published", "") >= cutoff:
+            items.append({**old, "desc": ""})
+    items.sort(key=lambda x: x["published"], reverse=True)
+    del items[MAX_ITEMS:]
+
     summarize(items, prev_items)
     dig = digest(items, conflicts, (previous or {}).get("digest"))
+
+    systems_doc = load("systems.json")
+    tag_systems(items, systems_doc["systems"])
+    write_systems(systems_doc, items)
 
     conflict_out = []
     for c in conflicts:
         count = sum(1 for it in items if c["key"] in it["conflicts"])
-        conflict_out.append({k: c[k] for k in ("key", "lat", "lon", "level", "name", "region", "background")}
-                            | {"count": count, "latest": dig["conflict_latest"].get(c["key"])})
+        conflict_out.append({k: c[k] for k in ("key", "lat", "lon", "level", "name", "region", "background",
+                                                "start", "sides", "liveuamap") if k in c}
+                            | {"start_label": c.get("start_label"), "count": count,
+                               "latest": dig["conflict_latest"].get(c["key"])})
+
+    stats = {"ukraine": {"losses": conflict_data.ukraine_losses(),
+                         "territory": conflict_data.territory(TERRITORY_OUT)},
+             "gaza": {"casualties": conflict_data.gaza()}}
+    prev_stats = (previous or {}).get("stats") or {}
+    for ck, block in stats.items():  # keep yesterday's figures if a source is down today
+        for k, v in block.items():
+            if v is None:
+                block[k] = (prev_stats.get(ck) or {}).get(k)
+    if stats["ukraine"]["territory"]:
+        stats["ukraine"]["territory"]["has_layer"] = TERRITORY_OUT.exists()
 
     out = {
         "generated": NOW.strftime("%Y-%m-%dT%H:%M:%SZ"),
         "model": MODEL if dig.get("ai") or any(it["ai"] for it in items) else None,
         "categories": {k: {"en": v["en"], "nl": v["nl"]} for k, v in categories.items()},
         "conflicts": conflict_out,
+        "stats": stats,
         "digest": {"highlights": dig["highlights"], "conflict_latest": dig["conflict_latest"], "ai": dig["ai"]},
         "sources": status,
         "items": [{k: v for k, v in it.items() if k != "desc"} for it in items],

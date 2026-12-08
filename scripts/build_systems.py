@@ -1,0 +1,145 @@
+#!/usr/bin/env python3
+"""Generate the weapon-system cards in data/systems_detail.json.
+
+For each system in data/systems.json without a (recent) card, this reads the English
+Wikipedia article, finds its main image on Wikimedia Commons (free licences only), and asks
+Gemini to turn the article into a structured bilingual card. Operators and quantities are
+taken only from the article text. The result is committed to the repository so it can be
+reviewed and corrected by hand; a card with "locked": true is never regenerated.
+"""
+import html
+import json
+import os
+import re
+import sys
+import urllib.parse
+import urllib.request
+from datetime import date, timedelta
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import build  # noqa: E402  (reuses the Gemini helper)
+
+ROOT = Path(__file__).resolve().parent.parent
+DETAIL = ROOT / "data" / "systems_detail.json"
+MAX_PER_RUN = int(os.environ.get("MAX_SYSTEMS", "40"))
+REFRESH_DAYS = 60
+UA = "DefensieTLDR-bot/1.0 (static news digest; low volume)"
+KEEP_SECTIONS = re.compile(r"operator|design|descript|armament|weapon|system|sensor|radar|avionic|protect|armou?r|"
+                           r"propulsion|engine|mobility|specif|service|combat|operational|deploy|history|variant", re.I)
+
+
+def log(*a):
+    print(*a, file=sys.stderr, flush=True)
+
+
+def api(base, **params):
+    url = base + "?" + urllib.parse.urlencode({**params, "format": "json", "formatversion": "2"})
+    req = urllib.request.Request(url, headers={"User-Agent": UA})
+    with urllib.request.urlopen(req, timeout=40) as r:
+        return json.loads(r.read())
+
+
+def wiki_article(title):
+    res = api("https://en.wikipedia.org/w/api.php", action="query", prop="extracts|pageimages|info",
+              explaintext=1, redirects=1, titles=title, piprop="name", inprop="url")
+    page = res["query"]["pages"][0]
+    if page.get("missing"):
+        raise RuntimeError(f"no Wikipedia page for {title}")
+    text = page.get("extract", "")
+    parts = re.split(r"\n(={2,3} [^=\n]+ ={2,3})\n", text)
+    intro, sections = parts[0], list(zip(parts[1::2], parts[2::2]))
+    ops = [f"{h}\n{b}" for h, b in sections if "operator" in h.lower()]
+    rest = [f"{h}\n{b}" for h, b in sections if KEEP_SECTIONS.search(h) and "operator" not in h.lower()]
+    body = "\n\n".join([intro[:3000], *ops])[:9000]
+    for sec in rest:
+        if len(body) > 16000:
+            break
+        body += "\n\n" + sec[:3000]
+    return {"text": body, "url": page.get("fullurl"), "image": page.get("pageimage")}
+
+
+def commons_image(name):
+    if not name:
+        return None
+    res = api("https://commons.wikimedia.org/w/api.php", action="query", titles=f"File:{name}",
+              prop="imageinfo", iiprop="url|extmetadata", iiurlwidth=900)
+    page = res["query"]["pages"][0]
+    info = (page.get("imageinfo") or [None])[0]
+    if not info:
+        return None
+    meta = info.get("extmetadata", {})
+    lic = (meta.get("LicenseShortName") or {}).get("value", "")
+    if not re.search(r"^(cc|public domain|pd)", lic, re.I) and "CC" not in lic:
+        log(f"  image {name}: licence '{lic}' not free, skipped")
+        return None
+    artist = re.sub(r"<[^>]+>", "", html.unescape((meta.get("Artist") or {}).get("value", ""))).strip()
+    return {"thumb": info.get("thumburl") or info.get("url"), "page": info.get("descriptionurl"),
+            "artist": artist[:120] or None, "license": lic,
+            "license_url": (meta.get("LicenseUrl") or {}).get("value")}
+
+
+SYSTEM_PROMPT = (
+    "You write fact cards about military systems for a neutral bilingual (English/Dutch) defence-news site. "
+    "Use ONLY the Wikipedia text you are given. Return JSON with keys: "
+    "type_en, type_nl (short type, e.g. 'Main battle tank' / 'Gevechtstank'); manufacturer; in_service (year or range); "
+    "role_en, role_nl (3-4 sentences: purpose and how it is used today); "
+    "specs: up to 6 {label_en, label_nl, value} with the key specifications for this kind of system; "
+    "subsystems: up to 10 {group, name, desc_en, desc_nl} where group is one of sensors, weapons, protection, "
+    "communications, propulsion, other; "
+    "strengths_en, strengths_nl, weaknesses_en, weaknesses_nl: 3-5 short points each, grounded in the text "
+    "(combat experience, design trade-offs, cost, vulnerabilities); "
+    "operators: [{iso2, country_en, country_nl, quantity, year, status}] for every country the text lists as an "
+    "operator. iso2 = lowercase ISO 3166-1 alpha-2 code. quantity = the number as written in the text (e.g. '40', "
+    "'about 300', 'unknown') or null when the text gives none; never estimate. year = the year that number refers "
+    "to if the text says so, else null. status = 'current' or 'former'. "
+    "Dutch must be natural Dutch. Do not invent facts."
+)
+
+
+def generate(system):
+    art = wiki_article(system["wiki"])
+    img = None
+    try:
+        img = commons_image(art["image"])
+    except Exception as ex:  # noqa: BLE001
+        log(f"  image lookup failed: {ex}")
+    res = build.llm_json(SYSTEM_PROMPT, f"System: {system['name']}\n\nWikipedia article:\n{art['text']}",
+                         max_tokens=7000)
+    if not res or not res.get("role_en"):
+        raise RuntimeError("model returned nothing usable")
+    ops = []
+    for o in res.get("operators") or []:
+        if isinstance(o, dict) and re.fullmatch(r"[a-z]{2}", str(o.get("iso2", "")).lower()):
+            ops.append({"iso2": o["iso2"].lower(), "country_en": o.get("country_en"), "country_nl": o.get("country_nl"),
+                        "quantity": o.get("quantity"), "year": o.get("year"),
+                        "status": "former" if o.get("status") == "former" else "current"})
+    res["operators"] = ops
+    return {**res, "image": img, "wiki_url": art["url"], "generated": date.today().isoformat(),
+            "source": "Wikipedia (CC BY-SA), summarised with Gemini"}
+
+
+def main():
+    systems = json.loads((ROOT / "data" / "systems.json").read_text(encoding="utf-8"))["systems"]
+    details = json.loads(DETAIL.read_text(encoding="utf-8")) if DETAIL.exists() else {}
+    stale = (date.today() - timedelta(days=REFRESH_DAYS)).isoformat()
+    todo = [s for s in systems if not (details.get(s["id"]) or {}).get("locked")
+            and (details.get(s["id"]) or {}).get("generated", "") < stale]
+    log(f"{len(todo)} systems need a card; doing up to {MAX_PER_RUN}")
+    done = 0
+    for s in todo[:MAX_PER_RUN]:
+        log(f"- {s['id']}")
+        try:
+            details[s["id"]] = generate(s)
+            done += 1
+        except Exception as ex:  # noqa: BLE001
+            log(f"  failed: {ex}")
+        if build._llm_disabled:
+            log("model quota reached; stopping")
+            break
+    DETAIL.write_text(json.dumps(details, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    log(f"generated {done} cards")
+
+
+if __name__ == "__main__":
+    main()

@@ -4,21 +4,26 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Defensie TLDR</title>
-  <meta name="description" content="Defensienieuws in het kort: wapensystemen, radar, operaties en conflicten. Defence news in brief.">
+  <meta name="description" content="Defensienieuws in het kort: conflicten, wapensystemen, radar en operaties. Defence news in brief.">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛡️</text></svg>">
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/lipis/flag-icons@7.2.3/css/flag-icons.min.css">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <header class="top">
     <div class="wrap top-inner">
-      <div class="brand">
+      <a class="brand" href="#">
         <span class="logo">🛡️</span>
-        <div>
-          <h1>Defensie TLDR</h1>
-          <p class="tagline" data-i18n="tagline"></p>
-        </div>
-      </div>
+        <span>
+          <span class="brand-name">Defensie TLDR</span>
+          <span class="tagline" data-i18n="tagline"></span>
+        </span>
+      </a>
+      <nav class="tabs" aria-label="Pages">
+        <a href="#" data-tab="news" data-i18n="tab_news"></a>
+        <a href="#systemen" data-tab="systems" data-i18n="tab_systems"></a>
+      </nav>
       <div class="top-right">
         <span class="updated" id="updated"></span>
         <div class="lang" role="group" aria-label="Language">
@@ -29,13 +34,27 @@
     </div>
   </header>
 
-  <main class="wrap">
-    <section id="highlights-section">
-      <h2 data-i18n="highlights"></h2>
-      <div id="highlights" class="highlights"></div>
+  <!-- ============ Page 1: news & conflicts ============ -->
+  <main id="view-news" class="wrap">
+    <div class="conf-title">
+      <h1 id="conf-heading"></h1>
+      <button id="conf-reset" class="link-btn" hidden></button>
+    </div>
+    <section class="conf-top">
+      <div class="col-news">
+        <h2 data-i18n="conflict_news"></h2>
+        <div id="conf-news"></div>
+        <button id="conf-more" class="more" hidden></button>
+        <div id="conf-more-list" hidden></div>
+      </div>
+      <div class="col-map">
+        <div id="map"></div>
+        <div id="map-legend" class="map-legend"></div>
+      </div>
+      <aside id="panel" class="panel"></aside>
     </section>
 
-    <section class="map-section">
+    <section>
       <div class="section-head">
         <h2 data-i18n="conflicts"></h2>
         <div class="legend">
@@ -44,10 +63,12 @@
           <span><i class="dot tension"></i><span data-i18n="lvl_tension"></span></span>
         </div>
       </div>
-      <div class="map-grid">
-        <div id="map"></div>
-        <div id="conflict-list" class="conflict-list"></div>
-      </div>
+      <div id="conflict-list" class="conflict-list"></div>
+    </section>
+
+    <section id="highlights-section">
+      <h2 data-i18n="highlights"></h2>
+      <div id="highlights" class="highlights"></div>
     </section>
 
     <section>
@@ -56,10 +77,23 @@
         <input id="search" type="search" autocomplete="off">
       </div>
       <div id="filters" class="filters"></div>
-      <div id="active-filter" class="active-filter" hidden></div>
       <div id="news" class="news"></div>
       <button id="more" class="more" hidden></button>
     </section>
+  </main>
+
+  <!-- ============ Page 2: weapon systems ============ -->
+  <main id="view-systems" class="wrap" hidden>
+    <div id="sys-list-view">
+      <div class="section-head">
+        <h1 data-i18n="systems_title"></h1>
+        <input id="sys-search" type="search" autocomplete="off">
+      </div>
+      <p class="muted" data-i18n="systems_intro"></p>
+      <div id="sys-conflicts" class="filters"></div>
+      <div id="sys-groups"></div>
+    </div>
+    <div id="sys-detail" hidden></div>
   </main>
 
   <footer class="wrap foot">

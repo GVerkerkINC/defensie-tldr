@@ -1,110 +1,1046 @@
 [
-  {"key": "ukraine", "lat": 48.5, "lon": 35.5, "level": "war",
-   "name": {"en": "Russia–Ukraine war", "nl": "Oorlog Rusland–Oekraïne"},
-   "region": {"en": "Eastern Europe", "nl": "Oost-Europa"},
-   "background": {"en": "Full-scale Russian invasion since February 2022, with fighting along a long front in eastern and southern Ukraine and long-range drone and missile strikes on both sides.",
-                  "nl": "Grootschalige Russische invasie sinds februari 2022, met gevechten langs een lang front in Oost- en Zuid-Oekraïne en drone- en raketaanvallen over grote afstand aan beide kanten."},
-   "kw": ["ukrain", "oekraïn", "oekrain", "kyiv", "kiev", "kharkiv", "donetsk", "donbas", "zaporizh", "kherson", "crimea", "krim", "pokrovsk", "zelensky", "zelenski", "kursk", "odesa"]},
-  {"key": "gaza", "lat": 31.4, "lon": 34.4, "level": "war",
-   "name": {"en": "Israel–Gaza", "nl": "Israël–Gaza"},
-   "region": {"en": "Middle East", "nl": "Midden-Oosten"},
-   "background": {"en": "War that began with the Hamas-led attack on Israel on 7 October 2023, followed by a large Israeli military campaign in Gaza; ceasefire arrangements have been fragile.",
-                  "nl": "Oorlog die begon met de door Hamas geleide aanval op Israël op 7 oktober 2023, gevolgd door een grote Israëlische militaire campagne in Gaza; bestanden zijn fragiel gebleken."},
-   "kw": ["gaza", "hamas", "rafah", "khan younis", "west bank", "westelijke jordaanoever", "idf"]},
-  {"key": "lebanon", "lat": 33.3, "lon": 35.5, "level": "tension",
-   "name": {"en": "Israel–Hezbollah / Lebanon", "nl": "Israël–Hezbollah / Libanon"},
-   "region": {"en": "Middle East", "nl": "Midden-Oosten"},
-   "background": {"en": "Cross-border fighting between Israel and Hezbollah escalated in 2024; a ceasefire followed but strikes and tensions continue.",
-                  "nl": "Grensoverschrijdende gevechten tussen Israël en Hezbollah escaleerden in 2024; daarna volgde een bestand, maar aanvallen en spanningen gaan door."},
-   "kw": ["hezbollah", "hezbollah", "lebanon", "libanon", "beirut", "beiroet", "unifil"]},
-  {"key": "iran", "lat": 32.4, "lon": 53.7, "level": "tension",
-   "name": {"en": "Iran–Israel/US tensions", "nl": "Spanningen Iran–Israël/VS"},
-   "region": {"en": "Middle East", "nl": "Midden-Oosten"},
-   "background": {"en": "Long-running confrontation over Iran's nuclear and missile programmes and its regional proxies, including direct exchanges of strikes with Israel since 2024.",
-                  "nl": "Langlopende confrontatie over het nucleaire en raketprogramma van Iran en zijn regionale bondgenoten, inclusief directe aanvallen over en weer met Israël sinds 2024."},
-   "kw": ["iran", "tehran", "teheran", "irgc", "natanz", "fordow"]},
-  {"key": "redsea", "lat": 15.4, "lon": 44.2, "level": "conflict",
-   "name": {"en": "Yemen & Red Sea", "nl": "Jemen & Rode Zee"},
-   "region": {"en": "Middle East", "nl": "Midden-Oosten"},
-   "background": {"en": "Houthi attacks on shipping and on Israel since late 2023 have drawn Western naval escort missions and air strikes on Yemen.",
-                  "nl": "Houthi-aanvallen op scheepvaart en op Israël sinds eind 2023 leidden tot westerse marine-escortemissies en luchtaanvallen op Jemen."},
-   "kw": ["houthi", "yemen", "jemen", "red sea", "rode zee", "bab el-mandeb", "aspides", "sanaa", "hodeidah"]},
-  {"key": "syria", "lat": 35.0, "lon": 38.5, "level": "conflict",
-   "name": {"en": "Syria", "nl": "Syrië"},
-   "region": {"en": "Middle East", "nl": "Midden-Oosten"},
-   "background": {"en": "After the fall of the Assad government in December 2024, the transition remains unstable, with foreign strikes, ISIS remnants and local clashes.",
-                  "nl": "Na de val van de regering-Assad in december 2024 blijft de overgang instabiel, met buitenlandse aanvallen, IS-restanten en lokale gevechten."},
-   "kw": ["syria", "syrië", "syrie", "damascus", "damascus", "aleppo", "idlib", "isis", "islamic state", "islamitische staat"]},
-  {"key": "sudan", "lat": 13.5, "lon": 30.2, "level": "war",
-   "name": {"en": "Sudan civil war", "nl": "Burgeroorlog Soedan"},
-   "region": {"en": "Africa", "nl": "Afrika"},
-   "background": {"en": "War between the Sudanese Armed Forces and the Rapid Support Forces since April 2023, causing one of the world's largest humanitarian crises.",
-                  "nl": "Oorlog tussen het Soedanese leger en de Rapid Support Forces sinds april 2023, met een van de grootste humanitaire crises ter wereld."},
-   "kw": ["sudan", "soedan", "khartoum", "khartoem", "darfur", "rapid support forces", "rsf", "el fasher"]},
-  {"key": "sahel", "lat": 14.5, "lon": -1.5, "level": "conflict",
-   "name": {"en": "Sahel insurgencies", "nl": "Opstanden in de Sahel"},
-   "region": {"en": "Africa", "nl": "Afrika"},
-   "background": {"en": "Jihadist insurgencies across Mali, Burkina Faso and Niger, whose military governments have turned away from Western partners towards Russia.",
-                  "nl": "Jihadistische opstanden in Mali, Burkina Faso en Niger, waarvan de militaire regeringen zich van westerse partners hebben afgekeerd richting Rusland."},
-   "kw": ["sahel", "mali", "burkina", "niger ", "jnim", "africa corps", "wagner"]},
-  {"key": "drc", "lat": -1.7, "lon": 29.2, "level": "conflict",
-   "name": {"en": "Eastern DR Congo", "nl": "Oost-Congo"},
-   "region": {"en": "Africa", "nl": "Afrika"},
-   "background": {"en": "Fighting involving the M23 rebel group, which took Goma and Bukavu in early 2025, amid accusations of Rwandan support; peace efforts are ongoing.",
-                  "nl": "Gevechten met rebellengroep M23, die begin 2025 Goma en Bukavu innam, met beschuldigingen van Rwandese steun; vredesinspanningen lopen."},
-   "kw": ["congo", "drc", "m23", "goma", "bukavu", "kivu", "rwanda"]},
-  {"key": "somalia", "lat": 2.0, "lon": 45.3, "level": "conflict",
-   "name": {"en": "Somalia", "nl": "Somalië"},
-   "region": {"en": "Africa", "nl": "Afrika"},
-   "background": {"en": "Long-running insurgency by al-Shabaab, with African Union forces and US air strikes supporting the Somali government.",
-                  "nl": "Langlopende opstand van al-Shabaab, waarbij troepen van de Afrikaanse Unie en Amerikaanse luchtaanvallen de Somalische regering steunen."},
-   "kw": ["somalia", "somalië", "al-shabaab", "al shabaab", "mogadishu", "puntland"]},
-  {"key": "myanmar", "lat": 21.9, "lon": 96.0, "level": "war",
-   "name": {"en": "Myanmar civil war", "nl": "Burgeroorlog Myanmar"},
-   "region": {"en": "Asia", "nl": "Azië"},
-   "background": {"en": "Armed resistance against the military junta since the 2021 coup, with ethnic armed groups controlling large parts of the country.",
-                  "nl": "Gewapend verzet tegen de militaire junta sinds de staatsgreep van 2021, waarbij etnische gewapende groepen grote delen van het land controleren."},
-   "kw": ["myanmar", "burma", "birma", "junta", "rakhine", "arakan army"]},
-  {"key": "taiwan", "lat": 24.0, "lon": 120.5, "level": "tension",
-   "name": {"en": "Taiwan Strait", "nl": "Straat Taiwan"},
-   "region": {"en": "Asia", "nl": "Azië"},
-   "background": {"en": "Rising Chinese military pressure on Taiwan, with large-scale exercises and frequent air and naval incursions.",
-                  "nl": "Toenemende Chinese militaire druk op Taiwan, met grootschalige oefeningen en frequente lucht- en marine-incursies."},
-   "kw": ["taiwan", "taipei", "pla ", "people's liberation army", "volksbevrijdingsleger", "taiwan strait"]},
-  {"key": "scs", "lat": 12.0, "lon": 114.0, "level": "tension",
-   "name": {"en": "South China Sea", "nl": "Zuid-Chinese Zee"},
-   "region": {"en": "Asia", "nl": "Azië"},
-   "background": {"en": "Territorial disputes, with repeated confrontations between Chinese and Philippine vessels around contested shoals.",
-                  "nl": "Territoriale geschillen, met herhaalde confrontaties tussen Chinese en Filipijnse schepen rond betwiste riffen."},
-   "kw": ["south china sea", "zuid-chinese zee", "philippine", "filipijn", "scarborough", "second thomas", "spratly"]},
-  {"key": "korea", "lat": 38.3, "lon": 127.0, "level": "tension",
-   "name": {"en": "Korean Peninsula", "nl": "Koreaans schiereiland"},
-   "region": {"en": "Asia", "nl": "Azië"},
-   "background": {"en": "North Korea continues missile testing and nuclear development and has sent troops and munitions to support Russia.",
-                  "nl": "Noord-Korea zet raketproeven en nucleaire ontwikkeling voort en heeft troepen en munitie gestuurd ter ondersteuning van Rusland."},
-   "kw": ["north korea", "noord-korea", "pyongyang", "kim jong", "dprk", "south korea", "zuid-korea"]},
-  {"key": "indopak", "lat": 34.0, "lon": 74.8, "level": "tension",
-   "name": {"en": "India–Pakistan", "nl": "India–Pakistan"},
-   "region": {"en": "Asia", "nl": "Azië"},
-   "background": {"en": "Nuclear-armed rivals over Kashmir; a short but intense exchange of strikes took place in May 2025.",
-                  "nl": "Kernwapenrivalen rond Kasjmir; in mei 2025 vond een korte maar heftige uitwisseling van aanvallen plaats."},
-   "kw": ["kashmir", "kasjmir", "india", "pakistan", "indian air force"]},
-  {"key": "caribbean", "lat": 11.5, "lon": -66.5, "level": "tension",
-   "name": {"en": "US–Venezuela / Caribbean", "nl": "VS–Venezuela / Caribisch gebied"},
-   "region": {"en": "Americas", "nl": "Amerika"},
-   "background": {"en": "Large US military build-up in the Caribbean since 2025, with strikes on alleged drug-smuggling boats and pressure on Venezuela.",
-                  "nl": "Grote Amerikaanse militaire opbouw in het Caribisch gebied sinds 2025, met aanvallen op vermeende drugssmokkelboten en druk op Venezuela."},
-   "kw": ["venezuela", "caribbean", "caribisch", "maduro", "southern command", "southcom", "curaçao", "curacao", "aruba"]},
-  {"key": "haiti", "lat": 18.6, "lon": -72.3, "level": "conflict",
-   "name": {"en": "Haiti", "nl": "Haïti"},
-   "region": {"en": "Americas", "nl": "Amerika"},
-   "background": {"en": "Armed gangs control much of Port-au-Prince; an international security mission supports the Haitian police.",
-                  "nl": "Gewapende bendes beheersen een groot deel van Port-au-Prince; een internationale veiligheidsmissie ondersteunt de Haïtiaanse politie."},
-   "kw": ["haiti", "haïti", "port-au-prince"]},
-  {"key": "baltic", "lat": 57.5, "lon": 20.0, "level": "tension",
-   "name": {"en": "NATO eastern flank & Baltic", "nl": "NAVO-oostflank & Oostzee"},
-   "region": {"en": "Europe", "nl": "Europa"},
-   "background": {"en": "Drone incursions, airspace violations, cable sabotage and shadow-fleet activity have led NATO to reinforce its eastern flank and Baltic Sea patrols.",
-                  "nl": "Drone-incursies, luchtruimschendingen, kabelsabotage en schaduwvlootactiviteit hebben de NAVO ertoe gebracht de oostflank en patrouilles op de Oostzee te versterken."},
-   "kw": ["baltic", "oostzee", "estonia", "estland", "latvia", "letland", "lithuania", "litouwen", "poland", "polen", "eastern flank", "oostflank", "shadow fleet", "schaduwvloot", "baltic sentry", "eastern sentry", "kaliningrad"]}
+ {
+  "key": "ukraine",
+  "lat": 48.5,
+  "lon": 35.5,
+  "level": "war",
+  "name": {
+   "en": "Russia–Ukraine war",
+   "nl": "Oorlog Rusland–Oekraïne"
+  },
+  "region": {
+   "en": "Eastern Europe",
+   "nl": "Oost-Europa"
+  },
+  "background": {
+   "en": "Full-scale Russian invasion since February 2022, with fighting along a long front in eastern and southern Ukraine and long-range drone and missile strikes on both sides.",
+   "nl": "Grootschalige Russische invasie sinds februari 2022, met gevechten langs een lang front in Oost- en Zuid-Oekraïne en drone- en raketaanvallen over grote afstand aan beide kanten."
+  },
+  "kw": [
+   "ukrain",
+   "oekraïn",
+   "oekrain",
+   "kyiv",
+   "kiev",
+   "kharkiv",
+   "donetsk",
+   "donbas",
+   "zaporizh",
+   "kherson",
+   "crimea",
+   "krim",
+   "pokrovsk",
+   "zelensky",
+   "zelenski",
+   "kursk",
+   "odesa"
+  ],
+  "start": "2022-02-24",
+  "start_label": {
+   "en": "Full-scale invasion 24 Feb 2022 (conflict since 2014)",
+   "nl": "Volledige invasie 24 feb 2022 (conflict sinds 2014)"
+  },
+  "sides": [
+   [
+    {
+     "name": {
+      "en": "Russia",
+      "nl": "Rusland"
+     },
+     "flag": "ru"
+    },
+    {
+     "name": {
+      "en": "North Korea",
+      "nl": "Noord-Korea"
+     },
+     "flag": "kp"
+    }
+   ],
+   [
+    {
+     "name": {
+      "en": "Ukraine",
+      "nl": "Oekraïne"
+     },
+     "flag": "ua"
+    }
+   ]
+  ],
+  "liveuamap": "https://liveuamap.com/"
+ },
+ {
+  "key": "gaza",
+  "lat": 31.4,
+  "lon": 34.4,
+  "level": "war",
+  "name": {
+   "en": "Israel–Gaza",
+   "nl": "Israël–Gaza"
+  },
+  "region": {
+   "en": "Middle East",
+   "nl": "Midden-Oosten"
+  },
+  "background": {
+   "en": "War that began with the Hamas-led attack on Israel on 7 October 2023, followed by a large Israeli military campaign in Gaza; ceasefire arrangements have been fragile.",
+   "nl": "Oorlog die begon met de door Hamas geleide aanval op Israël op 7 oktober 2023, gevolgd door een grote Israëlische militaire campagne in Gaza; bestanden zijn fragiel gebleken."
+  },
+  "kw": [
+   "gaza",
+   "hamas",
+   "rafah",
+   "khan younis",
+   "west bank",
+   "westelijke jordaanoever",
+   "idf"
+  ],
+  "start": "2023-10-07",
+  "sides": [
+   [
+    {
+     "name": {
+      "en": "Israel",
+      "nl": "Israël"
+     },
+     "flag": "il"
+    }
+   ],
+   [
+    {
+     "name": {
+      "en": "Hamas and allied groups",
+      "nl": "Hamas en verbonden groepen"
+     },
+     "kind": "group"
+    }
+   ]
+  ],
+  "liveuamap": "https://israelpalestine.liveuamap.com/"
+ },
+ {
+  "key": "lebanon",
+  "lat": 33.3,
+  "lon": 35.5,
+  "level": "tension",
+  "name": {
+   "en": "Israel–Hezbollah / Lebanon",
+   "nl": "Israël–Hezbollah / Libanon"
+  },
+  "region": {
+   "en": "Middle East",
+   "nl": "Midden-Oosten"
+  },
+  "background": {
+   "en": "Cross-border fighting between Israel and Hezbollah escalated in 2024; a ceasefire followed but strikes and tensions continue.",
+   "nl": "Grensoverschrijdende gevechten tussen Israël en Hezbollah escaleerden in 2024; daarna volgde een bestand, maar aanvallen en spanningen gaan door."
+  },
+  "kw": [
+   "hezbollah",
+   "hezbollah",
+   "lebanon",
+   "libanon",
+   "beirut",
+   "beiroet",
+   "unifil"
+  ],
+  "start": "2023-10-08",
+  "sides": [
+   [
+    {
+     "name": {
+      "en": "Israel",
+      "nl": "Israël"
+     },
+     "flag": "il"
+    }
+   ],
+   [
+    {
+     "name": {
+      "en": "Hezbollah",
+      "nl": "Hezbollah"
+     },
+     "kind": "group"
+    }
+   ]
+  ],
+  "liveuamap": "https://israelpalestine.liveuamap.com/"
+ },
+ {
+  "key": "iran",
+  "lat": 32.4,
+  "lon": 53.7,
+  "level": "tension",
+  "name": {
+   "en": "Iran–Israel/US tensions",
+   "nl": "Spanningen Iran–Israël/VS"
+  },
+  "region": {
+   "en": "Middle East",
+   "nl": "Midden-Oosten"
+  },
+  "background": {
+   "en": "Long-running confrontation over Iran's nuclear and missile programmes and its regional proxies, including direct exchanges of strikes with Israel since 2024.",
+   "nl": "Langlopende confrontatie over het nucleaire en raketprogramma van Iran en zijn regionale bondgenoten, inclusief directe aanvallen over en weer met Israël sinds 2024."
+  },
+  "kw": [
+   "iran",
+   "tehran",
+   "teheran",
+   "irgc",
+   "natanz",
+   "fordow"
+  ],
+  "start": "2024-04-13",
+  "start_label": {
+   "en": "Direct strikes since 13 Apr 2024",
+   "nl": "Directe aanvallen sinds 13 apr 2024"
+  },
+  "sides": [
+   [
+    {
+     "name": {
+      "en": "Israel",
+      "nl": "Israël"
+     },
+     "flag": "il"
+    },
+    {
+     "name": {
+      "en": "United States",
+      "nl": "Verenigde Staten"
+     },
+     "flag": "us"
+    }
+   ],
+   [
+    {
+     "name": {
+      "en": "Iran",
+      "nl": "Iran"
+     },
+     "flag": "ir"
+    }
+   ]
+  ],
+  "liveuamap": "https://iran.liveuamap.com/"
+ },
+ {
+  "key": "redsea",
+  "lat": 15.4,
+  "lon": 44.2,
+  "level": "conflict",
+  "name": {
+   "en": "Yemen & Red Sea",
+   "nl": "Jemen & Rode Zee"
+  },
+  "region": {
+   "en": "Middle East",
+   "nl": "Midden-Oosten"
+  },
+  "background": {
+   "en": "Houthi attacks on shipping and on Israel since late 2023 have drawn Western naval escort missions and air strikes on Yemen.",
+   "nl": "Houthi-aanvallen op scheepvaart en op Israël sinds eind 2023 leidden tot westerse marine-escortemissies en luchtaanvallen op Jemen."
+  },
+  "kw": [
+   "houthi",
+   "yemen",
+   "jemen",
+   "red sea",
+   "rode zee",
+   "bab el-mandeb",
+   "aspides",
+   "sanaa",
+   "hodeidah"
+  ],
+  "start": "2023-11-19",
+  "start_label": {
+   "en": "Attacks on shipping since Nov 2023",
+   "nl": "Aanvallen op scheepvaart sinds nov 2023"
+  },
+  "sides": [
+   [
+    {
+     "name": {
+      "en": "Houthis (Ansar Allah)",
+      "nl": "Houthi's (Ansar Allah)"
+     },
+     "kind": "group"
+    }
+   ],
+   [
+    {
+     "name": {
+      "en": "United States",
+      "nl": "Verenigde Staten"
+     },
+     "flag": "us"
+    },
+    {
+     "name": {
+      "en": "United Kingdom",
+      "nl": "Verenigd Koninkrijk"
+     },
+     "flag": "gb"
+    },
+    {
+     "name": {
+      "en": "Israel",
+      "nl": "Israël"
+     },
+     "flag": "il"
+    }
+   ]
+  ],
+  "liveuamap": "https://yemen.liveuamap.com/"
+ },
+ {
+  "key": "syria",
+  "lat": 35.0,
+  "lon": 38.5,
+  "level": "conflict",
+  "name": {
+   "en": "Syria",
+   "nl": "Syrië"
+  },
+  "region": {
+   "en": "Middle East",
+   "nl": "Midden-Oosten"
+  },
+  "background": {
+   "en": "After the fall of the Assad government in December 2024, the transition remains unstable, with foreign strikes, ISIS remnants and local clashes.",
+   "nl": "Na de val van de regering-Assad in december 2024 blijft de overgang instabiel, met buitenlandse aanvallen, IS-restanten en lokale gevechten."
+  },
+  "kw": [
+   "syria",
+   "syrië",
+   "syrie",
+   "damascus",
+   "damascus",
+   "aleppo",
+   "idlib",
+   "isis",
+   "islamic state",
+   "islamitische staat"
+  ],
+  "start": "2024-12-08",
+  "start_label": {
+   "en": "Transition since fall of Assad, 8 Dec 2024 (civil war since 2011)",
+   "nl": "Overgang sinds val van Assad, 8 dec 2024 (burgeroorlog sinds 2011)"
+  },
+  "sides": [
+   [
+    {
+     "name": {
+      "en": "Syria (transitional government)",
+      "nl": "Syrië (overgangsregering)"
+     },
+     "flag": "sy"
+    }
+   ],
+   [
+    {
+     "name": {
+      "en": "IS remnants and local armed groups",
+      "nl": "IS-restanten en lokale gewapende groepen"
+     },
+     "kind": "group"
+    }
+   ]
+  ],
+  "liveuamap": "https://syria.liveuamap.com/"
+ },
+ {
+  "key": "sudan",
+  "lat": 13.5,
+  "lon": 30.2,
+  "level": "war",
+  "name": {
+   "en": "Sudan civil war",
+   "nl": "Burgeroorlog Soedan"
+  },
+  "region": {
+   "en": "Africa",
+   "nl": "Afrika"
+  },
+  "background": {
+   "en": "War between the Sudanese Armed Forces and the Rapid Support Forces since April 2023, causing one of the world's largest humanitarian crises.",
+   "nl": "Oorlog tussen het Soedanese leger en de Rapid Support Forces sinds april 2023, met een van de grootste humanitaire crises ter wereld."
+  },
+  "kw": [
+   "sudan",
+   "soedan",
+   "khartoum",
+   "khartoem",
+   "darfur",
+   "rapid support forces",
+   "rsf",
+   "el fasher"
+  ],
+  "start": "2023-04-15",
+  "sides": [
+   [
+    {
+     "name": {
+      "en": "Sudanese Armed Forces",
+      "nl": "Soedanees leger"
+     },
+     "flag": "sd"
+    }
+   ],
+   [
+    {
+     "name": {
+      "en": "Rapid Support Forces (RSF)",
+      "nl": "Rapid Support Forces (RSF)"
+     },
+     "kind": "group"
+    }
+   ]
+  ],
+  "liveuamap": "https://liveuamap.com/"
+ },
+ {
+  "key": "sahel",
+  "lat": 14.5,
+  "lon": -1.5,
+  "level": "conflict",
+  "name": {
+   "en": "Sahel insurgencies",
+   "nl": "Opstanden in de Sahel"
+  },
+  "region": {
+   "en": "Africa",
+   "nl": "Afrika"
+  },
+  "background": {
+   "en": "Jihadist insurgencies across Mali, Burkina Faso and Niger, whose military governments have turned away from Western partners towards Russia.",
+   "nl": "Jihadistische opstanden in Mali, Burkina Faso en Niger, waarvan de militaire regeringen zich van westerse partners hebben afgekeerd richting Rusland."
+  },
+  "kw": [
+   "sahel",
+   "mali",
+   "burkina",
+   "niger ",
+   "jnim",
+   "africa corps",
+   "wagner"
+  ],
+  "start": "2012-01-17",
+  "start_label": {
+   "en": "Insurgency since 2012",
+   "nl": "Opstand sinds 2012"
+  },
+  "sides": [
+   [
+    {
+     "name": {
+      "en": "Mali",
+      "nl": "Mali"
+     },
+     "flag": "ml"
+    },
+    {
+     "name": {
+      "en": "Burkina Faso",
+      "nl": "Burkina Faso"
+     },
+     "flag": "bf"
+    },
+    {
+     "name": {
+      "en": "Niger",
+      "nl": "Niger"
+     },
+     "flag": "ne"
+    },
+    {
+     "name": {
+      "en": "Russia (Africa Corps)",
+      "nl": "Rusland (Africa Corps)"
+     },
+     "flag": "ru"
+    }
+   ],
+   [
+    {
+     "name": {
+      "en": "JNIM and Islamic State Sahel",
+      "nl": "JNIM en Islamitische Staat Sahel"
+     },
+     "kind": "group"
+    }
+   ]
+  ],
+  "liveuamap": "https://liveuamap.com/"
+ },
+ {
+  "key": "drc",
+  "lat": -1.7,
+  "lon": 29.2,
+  "level": "conflict",
+  "name": {
+   "en": "Eastern DR Congo",
+   "nl": "Oost-Congo"
+  },
+  "region": {
+   "en": "Africa",
+   "nl": "Afrika"
+  },
+  "background": {
+   "en": "Fighting involving the M23 rebel group, which took Goma and Bukavu in early 2025, amid accusations of Rwandan support; peace efforts are ongoing.",
+   "nl": "Gevechten met rebellengroep M23, die begin 2025 Goma en Bukavu innam, met beschuldigingen van Rwandese steun; vredesinspanningen lopen."
+  },
+  "kw": [
+   "congo",
+   "drc",
+   "m23",
+   "goma",
+   "bukavu",
+   "kivu",
+   "rwanda"
+  ],
+  "start": "2021-11-01",
+  "start_label": {
+   "en": "M23 offensive since Nov 2021",
+   "nl": "M23-offensief sinds nov 2021"
+  },
+  "sides": [
+   [
+    {
+     "name": {
+      "en": "DR Congo",
+      "nl": "DR Congo"
+     },
+     "flag": "cd"
+    }
+   ],
+   [
+    {
+     "name": {
+      "en": "M23 / AFC (Rwanda accused of support)",
+      "nl": "M23 / AFC (Rwanda beschuldigd van steun)"
+     },
+     "kind": "group"
+    }
+   ]
+  ],
+  "liveuamap": "https://liveuamap.com/"
+ },
+ {
+  "key": "somalia",
+  "lat": 2.0,
+  "lon": 45.3,
+  "level": "conflict",
+  "name": {
+   "en": "Somalia",
+   "nl": "Somalië"
+  },
+  "region": {
+   "en": "Africa",
+   "nl": "Afrika"
+  },
+  "background": {
+   "en": "Long-running insurgency by al-Shabaab, with African Union forces and US air strikes supporting the Somali government.",
+   "nl": "Langlopende opstand van al-Shabaab, waarbij troepen van de Afrikaanse Unie en Amerikaanse luchtaanvallen de Somalische regering steunen."
+  },
+  "kw": [
+   "somalia",
+   "somalië",
+   "al-shabaab",
+   "al shabaab",
+   "mogadishu",
+   "puntland"
+  ],
+  "start": "2006-01-01",
+  "start_label": {
+   "en": "al-Shabaab insurgency since 2006",
+   "nl": "Opstand al-Shabaab sinds 2006"
+  },
+  "sides": [
+   [
+    {
+     "name": {
+      "en": "Somalia",
+      "nl": "Somalië"
+     },
+     "flag": "so"
+    },
+    {
+     "name": {
+      "en": "United States",
+      "nl": "Verenigde Staten"
+     },
+     "flag": "us"
+    },
+    {
+     "name": {
+      "en": "African Union mission",
+      "nl": "Missie Afrikaanse Unie"
+     },
+     "kind": "org"
+    }
+   ],
+   [
+    {
+     "name": {
+      "en": "al-Shabaab",
+      "nl": "al-Shabaab"
+     },
+     "kind": "group"
+    }
+   ]
+  ],
+  "liveuamap": "https://liveuamap.com/"
+ },
+ {
+  "key": "myanmar",
+  "lat": 21.9,
+  "lon": 96.0,
+  "level": "war",
+  "name": {
+   "en": "Myanmar civil war",
+   "nl": "Burgeroorlog Myanmar"
+  },
+  "region": {
+   "en": "Asia",
+   "nl": "Azië"
+  },
+  "background": {
+   "en": "Armed resistance against the military junta since the 2021 coup, with ethnic armed groups controlling large parts of the country.",
+   "nl": "Gewapend verzet tegen de militaire junta sinds de staatsgreep van 2021, waarbij etnische gewapende groepen grote delen van het land controleren."
+  },
+  "kw": [
+   "myanmar",
+   "burma",
+   "birma",
+   "junta",
+   "rakhine",
+   "arakan army"
+  ],
+  "start": "2021-02-01",
+  "start_label": {
+   "en": "Since the coup of 1 Feb 2021",
+   "nl": "Sinds de staatsgreep van 1 feb 2021"
+  },
+  "sides": [
+   [
+    {
+     "name": {
+      "en": "Military junta",
+      "nl": "Militaire junta"
+     },
+     "flag": "mm"
+    }
+   ],
+   [
+    {
+     "name": {
+      "en": "Resistance forces and ethnic armed groups",
+      "nl": "Verzetsgroepen en etnische gewapende groepen"
+     },
+     "kind": "group"
+    }
+   ]
+  ],
+  "liveuamap": "https://myanmar.liveuamap.com/"
+ },
+ {
+  "key": "taiwan",
+  "lat": 24.0,
+  "lon": 120.5,
+  "level": "tension",
+  "name": {
+   "en": "Taiwan Strait",
+   "nl": "Straat Taiwan"
+  },
+  "region": {
+   "en": "Asia",
+   "nl": "Azië"
+  },
+  "background": {
+   "en": "Rising Chinese military pressure on Taiwan, with large-scale exercises and frequent air and naval incursions.",
+   "nl": "Toenemende Chinese militaire druk op Taiwan, met grootschalige oefeningen en frequente lucht- en marine-incursies."
+  },
+  "kw": [
+   "taiwan",
+   "taipei",
+   "pla ",
+   "people's liberation army",
+   "volksbevrijdingsleger",
+   "taiwan strait"
+  ],
+  "start": "1949-12-07",
+  "start_label": {
+   "en": "Dispute since 1949; pressure rising since 2022",
+   "nl": "Geschil sinds 1949; druk neemt toe sinds 2022"
+  },
+  "sides": [
+   [
+    {
+     "name": {
+      "en": "China",
+      "nl": "China"
+     },
+     "flag": "cn"
+    }
+   ],
+   [
+    {
+     "name": {
+      "en": "Taiwan",
+      "nl": "Taiwan"
+     },
+     "flag": "tw"
+    }
+   ]
+  ],
+  "liveuamap": "https://liveuamap.com/"
+ },
+ {
+  "key": "scs",
+  "lat": 12.0,
+  "lon": 114.0,
+  "level": "tension",
+  "name": {
+   "en": "South China Sea",
+   "nl": "Zuid-Chinese Zee"
+  },
+  "region": {
+   "en": "Asia",
+   "nl": "Azië"
+  },
+  "background": {
+   "en": "Territorial disputes, with repeated confrontations between Chinese and Philippine vessels around contested shoals.",
+   "nl": "Territoriale geschillen, met herhaalde confrontaties tussen Chinese en Filipijnse schepen rond betwiste riffen."
+  },
+  "kw": [
+   "south china sea",
+   "zuid-chinese zee",
+   "philippine",
+   "filipijn",
+   "scarborough",
+   "second thomas",
+   "spratly"
+  ],
+  "start": "2012-04-10",
+  "start_label": {
+   "en": "Recurring confrontations since 2012",
+   "nl": "Terugkerende confrontaties sinds 2012"
+  },
+  "sides": [
+   [
+    {
+     "name": {
+      "en": "China",
+      "nl": "China"
+     },
+     "flag": "cn"
+    }
+   ],
+   [
+    {
+     "name": {
+      "en": "Philippines",
+      "nl": "Filipijnen"
+     },
+     "flag": "ph"
+    },
+    {
+     "name": {
+      "en": "Vietnam",
+      "nl": "Vietnam"
+     },
+     "flag": "vn"
+    }
+   ]
+  ],
+  "liveuamap": "https://liveuamap.com/"
+ },
+ {
+  "key": "korea",
+  "lat": 38.3,
+  "lon": 127.0,
+  "level": "tension",
+  "name": {
+   "en": "Korean Peninsula",
+   "nl": "Koreaans schiereiland"
+  },
+  "region": {
+   "en": "Asia",
+   "nl": "Azië"
+  },
+  "background": {
+   "en": "North Korea continues missile testing and nuclear development and has sent troops and munitions to support Russia.",
+   "nl": "Noord-Korea zet raketproeven en nucleaire ontwikkeling voort en heeft troepen en munitie gestuurd ter ondersteuning van Rusland."
+  },
+  "kw": [
+   "north korea",
+   "noord-korea",
+   "pyongyang",
+   "kim jong",
+   "dprk",
+   "south korea",
+   "zuid-korea"
+  ],
+  "start": "1953-07-27",
+  "start_label": {
+   "en": "Armistice since 1953, no peace treaty",
+   "nl": "Wapenstilstand sinds 1953, geen vredesverdrag"
+  },
+  "sides": [
+   [
+    {
+     "name": {
+      "en": "North Korea",
+      "nl": "Noord-Korea"
+     },
+     "flag": "kp"
+    }
+   ],
+   [
+    {
+     "name": {
+      "en": "South Korea",
+      "nl": "Zuid-Korea"
+     },
+     "flag": "kr"
+    },
+    {
+     "name": {
+      "en": "United States",
+      "nl": "Verenigde Staten"
+     },
+     "flag": "us"
+    }
+   ]
+  ],
+  "liveuamap": "https://liveuamap.com/"
+ },
+ {
+  "key": "indopak",
+  "lat": 34.0,
+  "lon": 74.8,
+  "level": "tension",
+  "name": {
+   "en": "India–Pakistan",
+   "nl": "India–Pakistan"
+  },
+  "region": {
+   "en": "Asia",
+   "nl": "Azië"
+  },
+  "background": {
+   "en": "Nuclear-armed rivals over Kashmir; a short but intense exchange of strikes took place in May 2025.",
+   "nl": "Kernwapenrivalen rond Kasjmir; in mei 2025 vond een korte maar heftige uitwisseling van aanvallen plaats."
+  },
+  "kw": [
+   "kashmir",
+   "kasjmir",
+   "india",
+   "pakistan",
+   "indian air force"
+  ],
+  "start": "2025-05-07",
+  "start_label": {
+   "en": "Latest escalation 7 May 2025 (dispute since 1947)",
+   "nl": "Laatste escalatie 7 mei 2025 (geschil sinds 1947)"
+  },
+  "sides": [
+   [
+    {
+     "name": {
+      "en": "India",
+      "nl": "India"
+     },
+     "flag": "in"
+    }
+   ],
+   [
+    {
+     "name": {
+      "en": "Pakistan",
+      "nl": "Pakistan"
+     },
+     "flag": "pk"
+    }
+   ]
+  ],
+  "liveuamap": "https://liveuamap.com/"
+ },
+ {
+  "key": "caribbean",
+  "lat": 11.5,
+  "lon": -66.5,
+  "level": "tension",
+  "name": {
+   "en": "US–Venezuela / Caribbean",
+   "nl": "VS–Venezuela / Caribisch gebied"
+  },
+  "region": {
+   "en": "Americas",
+   "nl": "Amerika"
+  },
+  "background": {
+   "en": "Large US military build-up in the Caribbean since 2025, with strikes on alleged drug-smuggling boats and pressure on Venezuela.",
+   "nl": "Grote Amerikaanse militaire opbouw in het Caribisch gebied sinds 2025, met aanvallen op vermeende drugssmokkelboten en druk op Venezuela."
+  },
+  "kw": [
+   "venezuela",
+   "caribbean",
+   "caribisch",
+   "maduro",
+   "southern command",
+   "southcom",
+   "curaçao",
+   "curacao",
+   "aruba"
+  ],
+  "start": "2025-09-02",
+  "start_label": {
+   "en": "First US strikes on boats 2 Sep 2025",
+   "nl": "Eerste Amerikaanse aanvallen op boten 2 sep 2025"
+  },
+  "sides": [
+   [
+    {
+     "name": {
+      "en": "United States",
+      "nl": "Verenigde Staten"
+     },
+     "flag": "us"
+    }
+   ],
+   [
+    {
+     "name": {
+      "en": "Venezuela",
+      "nl": "Venezuela"
+     },
+     "flag": "ve"
+    }
+   ]
+  ],
+  "liveuamap": "https://liveuamap.com/"
+ },
+ {
+  "key": "haiti",
+  "lat": 18.6,
+  "lon": -72.3,
+  "level": "conflict",
+  "name": {
+   "en": "Haiti",
+   "nl": "Haïti"
+  },
+  "region": {
+   "en": "Americas",
+   "nl": "Amerika"
+  },
+  "background": {
+   "en": "Armed gangs control much of Port-au-Prince; an international security mission supports the Haitian police.",
+   "nl": "Gewapende bendes beheersen een groot deel van Port-au-Prince; een internationale veiligheidsmissie ondersteunt de Haïtiaanse politie."
+  },
+  "kw": [
+   "haiti",
+   "haïti",
+   "port-au-prince"
+  ],
+  "start": "2021-07-07",
+  "start_label": {
+   "en": "Gang violence escalating since July 2021",
+   "nl": "Bendegeweld escaleert sinds juli 2021"
+  },
+  "sides": [
+   [
+    {
+     "name": {
+      "en": "Haiti",
+      "nl": "Haïti"
+     },
+     "flag": "ht"
+    },
+    {
+     "name": {
+      "en": "International security mission",
+      "nl": "Internationale veiligheidsmissie"
+     },
+     "kind": "org"
+    }
+   ],
+   [
+    {
+     "name": {
+      "en": "Armed gangs (Viv Ansanm)",
+      "nl": "Gewapende bendes (Viv Ansanm)"
+     },
+     "kind": "group"
+    }
+   ]
+  ],
+  "liveuamap": "https://liveuamap.com/"
+ },
+ {
+  "key": "baltic",
+  "lat": 57.5,
+  "lon": 20.0,
+  "level": "tension",
+  "name": {
+   "en": "NATO eastern flank & Baltic",
+   "nl": "NAVO-oostflank & Oostzee"
+  },
+  "region": {
+   "en": "Europe",
+   "nl": "Europa"
+  },
+  "background": {
+   "en": "Drone incursions, airspace violations, cable sabotage and shadow-fleet activity have led NATO to reinforce its eastern flank and Baltic Sea patrols.",
+   "nl": "Drone-incursies, luchtruimschendingen, kabelsabotage en schaduwvlootactiviteit hebben de NAVO ertoe gebracht de oostflank en patrouilles op de Oostzee te versterken."
+  },
+  "kw": [
+   "baltic",
+   "oostzee",
+   "estonia",
+   "estland",
+   "latvia",
+   "letland",
+   "lithuania",
+   "litouwen",
+   "poland",
+   "polen",
+   "eastern flank",
+   "oostflank",
+   "shadow fleet",
+   "schaduwvloot",
+   "baltic sentry",
+   "eastern sentry",
+   "kaliningrad"
+  ],
+  "start": "2022-02-24",
+  "start_label": {
+   "en": "NATO reinforcement since Feb 2022",
+   "nl": "NAVO-versterking sinds feb 2022"
+  },
+  "sides": [
+   [
+    {
+     "name": {
+      "en": "NATO",
+      "nl": "NAVO"
+     },
+     "kind": "org"
+    }
+   ],
+   [
+    {
+     "name": {
+      "en": "Russia",
+      "nl": "Rusland"
+     },
+     "flag": "ru"
+    }
+   ]
+  ],
+  "liveuamap": "https://liveuamap.com/"
+ }
 ]
