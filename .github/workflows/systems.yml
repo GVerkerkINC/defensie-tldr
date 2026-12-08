@@ -3,7 +3,7 @@ name: Update weapon system cards
 on:
   workflow_dispatch:
   schedule:
-    - cron: "30 3 * * 1"   # weekly, Monday 03:30 UTC
+    - cron: "30 3 * * *"   # daily 03:30 UTC, a few cards per day to stay within the free Gemini quota
   push:
     branches: [main]
     paths: ["data/systems.json", "scripts/build_systems.py"]
@@ -33,7 +33,8 @@ jobs:
       - name: Generate missing cards
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          GEMINI_MODELS: ${{ vars.GEMINI_MODELS || 'gemini-flash-latest,gemini-flash-lite-latest' }}
+          MAX_SYSTEMS: "8"
         run: python scripts/build_systems.py
 
       - name: Commit cards and rebuild the site
@@ -47,5 +48,6 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/systems_detail.json
           git commit -m "Update weapon system cards"
+          git pull --rebase origin main
           git push
           gh workflow run build.yml --ref main

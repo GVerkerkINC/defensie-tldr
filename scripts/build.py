@@ -38,11 +38,12 @@ TERRITORY_OUT = ROOT / "site" / "data" / "ukraine_territory.geojson"
 
 WINDOW_DAYS = int(os.environ.get("WINDOW_DAYS", "14"))
 MAX_ITEMS = 500
-MAX_NEW_SUMMARIES = int(os.environ.get("MAX_NEW_SUMMARIES", "48"))
-BATCH = 8
+MAX_NEW_SUMMARIES = int(os.environ.get("MAX_NEW_SUMMARIES", "30"))  # 2 calls per run
+BATCH = 15
 # Google Gemini through its OpenAI-compatible endpoint (free tier, key from aistudio.google.com)
-MODEL = os.environ.get("GEMINI_MODEL") or "gemini-flash-latest"
-FALLBACK_MODELS = ["gemini-flash-lite-latest"]
+# Models are tried in order; a model that answers 429 (quota) is skipped for the rest of the run.
+MODELS = [m.strip() for m in (os.environ.get("GEMINI_MODELS") or "gemini-flash-lite-latest,gemini-flash-latest").split(",") if m.strip()]
+MODEL = MODELS[0]
 MODELS_URL = "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions"
 TOKEN = os.environ.get("GEMINI_API_KEY", "")
 PREVIOUS_URL = os.environ.get("PREVIOUS_URL", "")
@@ -189,6 +190,7 @@ def fetch_items(feeds, categories, conflicts):
 # ---------------------------------------------------------------- LLM helpers
 _llm_disabled = False
 _llm_calls = 0
+_exhausted = set()
 
 
 def llm_json(system, user, max_tokens=3000):
@@ -200,7 +202,7 @@ def llm_json(system, user, max_tokens=3000):
     global _llm_disabled, _llm_calls
     if _llm_disabled or not TOKEN:
         return None
-    for model in [MODEL, *FALLBACK_MODELS]:
+    for model in [m for m in MODELS if m not in _exhausted]:
         for attempt in range(2):
             if _llm_calls:
                 time.sleep(7 + attempt * 20)  # stay under the free tier per-minute limit
@@ -227,14 +229,19 @@ def llm_json(system, user, max_tokens=3000):
                 return json.loads(content)
             except urllib.error.HTTPError as ex:
                 log(f"LLM {model} HTTP {ex.code}: {ex.read()[:200]!r}")
-                if ex.code in (401, 403, 429):
+                if ex.code in (401, 403):
                     _llm_disabled = True
                     return None
+                if ex.code == 429:
+                    _exhausted.add(model)
+                    break
                 if ex.code not in (500, 502, 503, 504):
                     break  # other errors: try the next model
             except Exception as ex:  # noqa: BLE001
                 log(f"LLM {model} error: {ex}; response starts: {raw[:200]!r}")
                 break
+    if len(_exhausted) == len(MODELS):
+        _llm_disabled = True
     return None
 
 
@@ -423,7 +430,12 @@ def main():
     del items[MAX_ITEMS:]
 
     summarize(items, prev_items)
-    dig = digest(items, conflicts, (previous or {}).get("digest"))
+    prev_dig = (previous or {}).get("digest")
+    if FORCE or NOW.hour % 3 == 0 or not (prev_dig or {}).get("ai"):
+        dig = digest(items, conflicts, prev_dig)
+    else:
+        ids = {it["id"] for it in items}
+        dig = {**prev_dig, "highlights": [h for h in prev_dig["highlights"] if h["id"] in ids]}
 
     systems_doc = load("systems.json")
     tag_systems(items, systems_doc["systems"])
@@ -450,7 +462,7 @@ def main():
 
     out = {
         "generated": NOW.strftime("%Y-%m-%dT%H:%M:%SZ"),
-        "model": MODEL if dig.get("ai") or any(it["ai"] for it in items) else None,
+        "model": MODELS if dig.get("ai") or any(it["ai"] for it in items) else None,
         "categories": {k: {"en": v["en"], "nl": v["nl"]} for k, v in categories.items()},
         "conflicts": conflict_out,
         "stats": stats,
