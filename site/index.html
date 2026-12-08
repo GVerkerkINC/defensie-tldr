@@ -23,6 +23,7 @@
       <nav class="tabs" aria-label="Pages">
         <a href="#" data-tab="news" data-i18n="tab_news"></a>
         <a href="#systemen" data-tab="systems" data-i18n="tab_systems"></a>
+        <a href="#archief" data-tab="archive" data-i18n="tab_archive"></a>
       </nav>
       <div class="top-right">
         <span class="updated" id="updated"></span>
@@ -64,11 +65,18 @@
         </div>
       </div>
       <div id="conflict-list" class="conflict-list"></div>
+      <p><a id="archive-link" class="link-btn" href="#archief"></a></p>
     </section>
 
     <section id="highlights-section">
       <h2 data-i18n="highlights"></h2>
       <div id="highlights" class="highlights"></div>
+    </section>
+
+    <section id="field-section" hidden>
+      <h2 data-i18n="field"></h2>
+      <p class="muted small" data-i18n="field_intro"></p>
+      <div id="field" class="field"></div>
     </section>
 
     <section>
@@ -94,6 +102,14 @@
       <div id="sys-groups"></div>
     </div>
     <div id="sys-detail" hidden></div>
+  </main>
+
+  <!-- ============ Page 3: archive ============ -->
+  <main id="view-archive" class="wrap" hidden>
+    <div class="section-head"><h1 data-i18n="archive_title"></h1></div>
+    <p class="muted" data-i18n="archive_intro"></p>
+    <div id="arch-filters" class="arch-filters"></div>
+    <div id="arch-list" class="arch-list"></div>
   </main>
 
   <footer class="wrap foot">

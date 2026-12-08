@@ -1,0 +1,15 @@
+{
+ "_comment": "Social sources for 'From the field'. bluesky: search queries per conflict (min_likes filters noise). telegram: public channels (t.me/s/<channel>); set official: true for government/military channels.",
+ "bluesky": [
+  {"conflict": "ukraine", "query": "ukraine frontline", "min_likes": 20},
+  {"conflict": "ukraine", "query": "geolocated ukraine", "min_likes": 5},
+  {"conflict": "gaza", "query": "gaza strike", "min_likes": 30},
+  {"conflict": "sudan", "query": "sudan RSF", "min_likes": 10},
+  {"conflict": "myanmar", "query": "myanmar junta airstrike", "min_likes": 5},
+  {"conflict": "redsea", "query": "houthi", "min_likes": 10},
+  {"conflict": "drc", "query": "M23 congo", "min_likes": 5}
+ ],
+ "telegram": [
+  {"conflict": "ukraine", "channel": "DeepStateUA"}
+ ]
+}

@@ -65,5 +65,81 @@
     "url": "https://news.google.com/rss/search?q=defensie+OR+krijgsmacht+OR+NAVO+when:3d&hl=nl&gl=NL&ceid=NL:nl",
     "lang": "nl",
     "filter": true
+  },
+  {
+    "name": "The Defense Post",
+    "url": "https://thedefensepost.com/feed/",
+    "lang": "en"
+  },
+  {
+    "name": "Al Jazeera",
+    "url": "https://www.aljazeera.com/xml/rss/all.xml",
+    "lang": "en",
+    "filter": true
+  },
+  {
+    "name": "Times of Israel",
+    "url": "https://www.timesofisrael.com/feed/",
+    "lang": "en",
+    "filter": true
+  },
+  {
+    "name": "RFI Afrique",
+    "url": "https://www.rfi.fr/fr/afrique/rss",
+    "lang": "fr",
+    "filter": true
+  },
+  {
+    "name": "France 24 Afrique",
+    "url": "https://www.france24.com/fr/afrique/rss",
+    "lang": "fr",
+    "filter": true
+  },
+  {
+    "name": "Sudan Tribune",
+    "url": "https://sudantribune.com/feed/",
+    "lang": "en",
+    "filter": true
+  },
+  {
+    "name": "The Irrawaddy",
+    "url": "https://www.irrawaddy.com/feed",
+    "lang": "en",
+    "filter": true
+  },
+  {
+    "name": "Dawn",
+    "url": "https://www.dawn.com/feeds/home",
+    "lang": "en",
+    "filter": true
+  },
+  {
+    "name": "Meduza",
+    "url": "https://meduza.io/rss/en/all",
+    "lang": "en",
+    "filter": true
+  },
+  {
+    "name": "Ukrainska Pravda",
+    "url": "https://www.pravda.com.ua/eng/rss/",
+    "lang": "en",
+    "filter": true
+  },
+  {
+    "name": "TASS",
+    "url": "https://tass.com/rss/v2.xml",
+    "lang": "en",
+    "filter": true
+  },
+  {
+    "name": "Taipei Times",
+    "url": "https://www.taipeitimes.com/xml/index.rss",
+    "lang": "en",
+    "filter": true
+  },
+  {
+    "name": "Yonhap North Korea",
+    "url": "https://en.yna.co.kr/RSS/northkorea.xml",
+    "lang": "en"
   }
 ]

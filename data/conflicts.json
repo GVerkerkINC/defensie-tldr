@@ -67,7 +67,12 @@
     }
    ]
   ],
-  "liveuamap": "https://liveuamap.com/"
+  "liveuamap": "https://liveuamap.com/",
+  "gdelt": "(ukraine OR kyiv OR donetsk OR zaporizhzhia OR kharkiv) (attack OR drone OR missile OR offensive OR shelling)",
+  "countries": [
+   "ua",
+   "ru"
+  ]
  },
  {
   "key": "gaza",
@@ -116,7 +121,12 @@
     }
    ]
   ],
-  "liveuamap": "https://israelpalestine.liveuamap.com/"
+  "liveuamap": "https://israelpalestine.liveuamap.com/",
+  "gdelt": "(gaza OR rafah OR \"khan younis\") (strike OR killed OR attack OR troops)",
+  "countries": [
+   "il",
+   "ps"
+  ]
  },
  {
   "key": "lebanon",
@@ -165,7 +175,12 @@
     }
    ]
   ],
-  "liveuamap": "https://israelpalestine.liveuamap.com/"
+  "liveuamap": "https://israelpalestine.liveuamap.com/",
+  "gdelt": "(hezbollah OR \"south lebanon\") (strike OR attack OR killed)",
+  "countries": [
+   "il",
+   "lb"
+  ]
  },
  {
   "key": "iran",
@@ -224,7 +239,13 @@
     }
    ]
   ],
-  "liveuamap": "https://iran.liveuamap.com/"
+  "liveuamap": "https://iran.liveuamap.com/",
+  "gdelt": "(iran) (israel OR strike OR missile OR attack)",
+  "countries": [
+   "ir",
+   "il",
+   "us"
+  ]
  },
  {
   "key": "redsea",
@@ -293,7 +314,14 @@
     }
    ]
   ],
-  "liveuamap": "https://yemen.liveuamap.com/"
+  "liveuamap": "https://yemen.liveuamap.com/",
+  "gdelt": "(houthi OR houthis OR yemen) (attack OR missile OR strike OR ship)",
+  "countries": [
+   "ye",
+   "us",
+   "gb",
+   "il"
+  ]
  },
  {
   "key": "syria",
@@ -349,7 +377,11 @@
     }
    ]
   ],
-  "liveuamap": "https://syria.liveuamap.com/"
+  "liveuamap": "https://syria.liveuamap.com/",
+  "gdelt": "(syria) (clashes OR attack OR strike OR killed)",
+  "countries": [
+   "sy"
+  ]
  },
  {
   "key": "sudan",
@@ -399,7 +431,11 @@
     }
    ]
   ],
-  "liveuamap": "https://liveuamap.com/"
+  "liveuamap": "https://liveuamap.com/",
+  "gdelt": "(sudan OR darfur OR \"el fasher\" OR kordofan) (\"rapid support forces\" OR rsf OR army OR attack OR killed)",
+  "countries": [
+   "sd"
+  ]
  },
  {
   "key": "sahel",
@@ -473,7 +509,13 @@
     }
    ]
   ],
-  "liveuamap": "https://liveuamap.com/"
+  "liveuamap": "https://liveuamap.com/",
+  "gdelt": "(mali OR \"burkina faso\" OR niger) (jihadists OR attack OR jnim OR army OR killed)",
+  "countries": [
+   "ml",
+   "bf",
+   "ne"
+  ]
  },
  {
   "key": "drc",
@@ -526,7 +568,12 @@
     }
    ]
   ],
-  "liveuamap": "https://liveuamap.com/"
+  "liveuamap": "https://liveuamap.com/",
+  "gdelt": "(congo OR goma OR kivu) (m23 OR rebels OR fighting OR attack)",
+  "countries": [
+   "cd",
+   "rw"
+  ]
  },
  {
   "key": "somalia",
@@ -592,7 +639,11 @@
     }
    ]
   ],
-  "liveuamap": "https://liveuamap.com/"
+  "liveuamap": "https://liveuamap.com/",
+  "gdelt": "(somalia) (shabaab OR attack OR airstrike)",
+  "countries": [
+   "so"
+  ]
  },
  {
   "key": "myanmar",
@@ -644,7 +695,11 @@
     }
    ]
   ],
-  "liveuamap": "https://myanmar.liveuamap.com/"
+  "liveuamap": "https://myanmar.liveuamap.com/",
+  "gdelt": "(myanmar) (junta OR airstrike OR resistance OR fighting)",
+  "countries": [
+   "mm"
+  ]
  },
  {
   "key": "taiwan",
@@ -696,7 +751,12 @@
     }
    ]
   ],
-  "liveuamap": "https://liveuamap.com/"
+  "liveuamap": "https://liveuamap.com/",
+  "gdelt": "(taiwan) (pla OR military OR drills OR incursion)",
+  "countries": [
+   "tw",
+   "cn"
+  ]
  },
  {
   "key": "scs",
@@ -756,7 +816,13 @@
     }
    ]
   ],
-  "liveuamap": "https://liveuamap.com/"
+  "liveuamap": "https://liveuamap.com/",
+  "gdelt": "(\"south china sea\" OR scarborough OR spratly) (coast guard OR navy OR collision OR water cannon)",
+  "countries": [
+   "cn",
+   "ph",
+   "vn"
+  ]
  },
  {
   "key": "korea",
@@ -816,7 +882,12 @@
     }
    ]
   ],
-  "liveuamap": "https://liveuamap.com/"
+  "liveuamap": "https://liveuamap.com/",
+  "gdelt": "(\"north korea\" OR pyongyang) (missile OR launch OR military)",
+  "countries": [
+   "kp",
+   "kr"
+  ]
  },
  {
   "key": "indopak",
@@ -867,7 +938,12 @@
     }
    ]
   ],
-  "liveuamap": "https://liveuamap.com/"
+  "liveuamap": "https://liveuamap.com/",
+  "gdelt": "(kashmir OR \"line of control\") (india OR pakistan) (firing OR attack OR strike)",
+  "countries": [
+   "in",
+   "pk"
+  ]
  },
  {
   "key": "caribbean",
@@ -922,7 +998,12 @@
     }
    ]
   ],
-  "liveuamap": "https://liveuamap.com/"
+  "liveuamap": "https://liveuamap.com/",
+  "gdelt": "(venezuela OR caribbean) (\"us military\" OR strike OR navy OR boat)",
+  "countries": [
+   "us",
+   "ve"
+  ]
  },
  {
   "key": "haiti",
@@ -978,7 +1059,11 @@
     }
    ]
   ],
-  "liveuamap": "https://liveuamap.com/"
+  "liveuamap": "https://liveuamap.com/",
+  "gdelt": "(haiti OR \"port-au-prince\") (gangs OR attack OR killed)",
+  "countries": [
+   "ht"
+  ]
  },
  {
   "key": "baltic",
@@ -1041,6 +1126,14 @@
     }
    ]
   ],
-  "liveuamap": "https://liveuamap.com/"
+  "liveuamap": "https://liveuamap.com/",
+  "gdelt": "(baltic OR estonia OR latvia OR lithuania OR poland) (drone OR airspace OR sabotage OR \"shadow fleet\")",
+  "countries": [
+   "ee",
+   "lv",
+   "lt",
+   "pl",
+   "ru"
+  ]
  }
 ]

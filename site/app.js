@@ -6,6 +6,40 @@ const I18N = {
     tagline: "Defensienieuws in het kort",
     tab_news: "Nieuws & conflicten",
     tab_systems: "Wapensystemen",
+    tab_archive: "Archief",
+    st_active: "Actief", st_ceasefire: "Staakt-het-vuren", st_dormant: "Slapend", st_frozen: "Bevroren", st_ended: "Beëindigd", st_review: "In beoordeling",
+    review_note: "Automatisch gedetecteerd nieuw conflict. Wordt na 7 dagen definitief als het nieuws aanhoudt.",
+    view_archive: "Archief en beëindigde conflicten →",
+    losses_by_party: "Verliezen per partij",
+    unknown: "Onbekend",
+    no_figures: "Er zijn geen betrouwbare cijfers bekend voor deze partij.",
+    kind_official: "Officieel", kind_confirmed: "Bevestigd", kind_estimated: "Schatting", kind_claim: "Claim",
+    kind_tip_official: "Gepubliceerd door de eigen autoriteiten", kind_tip_confirmed: "Visueel bevestigd door onafhankelijke onderzoekers",
+    kind_tip_estimated: "Schatting van een onafhankelijk onderzoeksinstituut", kind_tip_claim: "Claim van een partij of een cijfer uit een nieuwsartikel",
+    according_to: "volgens",
+    conflicting: "Cijfers van verschillende bronnen staan naast elkaar; ze kunnen elkaar tegenspreken.",
+    whole_conflict: "Hele conflict",
+    m_killed: "Doden", m_wounded: "Gewonden", m_casualties: "Doden en gewonden", m_captured: "Gevangen genomen",
+    m_equipment: "Materieel (totaal)", m_tank: "Tanks", m_apc: "Pantservoertuigen", m_artillery: "Artillerie", m_aircraft: "Vliegtuigen",
+    m_helicopter: "Helikopters", m_drone: "Drones", m_ship: "Schepen", m_air_defence: "Luchtverdediging", m_missile: "Raketten",
+    stype_state: "Staatsmedia", "stype_state-funded": "Door de staat gefinancierd", stype_public: "Publieke omroep", stype_official: "Overheid / krijgsmacht",
+    stype_tip_state: "Media onder controle van een staat; claims worden toegeschreven", "stype_tip_state-funded": "Door een overheid gefinancierd",
+    stype_tip_public: "Publieke omroep", stype_tip_official: "Officiële bron van een overheid of krijgsmacht",
+    field: "Uit het veld",
+    field_intro: "Berichten van Bluesky en Telegram, automatisch vergeleken met het nieuws. Dit zijn geen geverifieerde feiten: bekijk altijd het origineel.",
+    v_official: "Officieel bevestigd", v_verified: "Onafhankelijk geverifieerd", v_partial: "Gedeeltelijk geverifieerd", v_unverified: "Onbevestigd", v_disputed: "Betwist of weerlegd",
+    f_old_footage: "Mogelijk oude beelden", f_propaganda: "Mogelijk propaganda", f_duplicate: "Mogelijk dubbel",
+    show_media: "Toon beeld", hide_media: "Verberg beeld", graphic_warn: "Waarschuwing: mogelijk schokkende beelden",
+    view_original: "Bekijk origineel op", orig_text: "Originele tekst", video: "Video",
+    archive_title: "Archief van conflicten",
+    archive_intro: "Alle gevolgde conflicten, ook beëindigde, met status, tijdlijn en geschiedenis. De tijdlijn wordt dagelijks opgebouwd.",
+    f_period: "Periode", f_region: "Regio", f_party: "Partij of land",
+    per_all: "Alles", per_running: "Lopend", per_ended_1y: "Beëindigd, laatste jaar", per_ended: "Beëindigd",
+    all_regions: "Alle regio's", party_ph: "bijv. Rusland, RSF, Israël…",
+    timeline: "Tijdlijn (artikelen per dag)", no_timeline: "Nog geen tijdlijn: die wordt vanaf nu dagelijks opgebouwd.",
+    history: "Statusgeschiedenis", ended_on: "Beëindigd op", outcome: "Uitkomst", agreement: "Akkoord",
+    archive_empty: "Geen conflicten gevonden met deze filters.",
+    open_conflict: "Open conflict →", fighting_week: (n) => `${n} gevechtsmeldingen in 7 dagen`,
     world: "Wereldoverzicht",
     back_world: "← Terug naar wereldoverzicht",
     conflict_news: "Belangrijkste nieuws",
@@ -80,6 +114,40 @@ const I18N = {
     tagline: "Defence news in brief",
     tab_news: "News & conflicts",
     tab_systems: "Weapon systems",
+    tab_archive: "Archive",
+    st_active: "Active", st_ceasefire: "Ceasefire", st_dormant: "Dormant", st_frozen: "Frozen", st_ended: "Ended", st_review: "In review",
+    review_note: "Automatically detected new conflict. Becomes permanent after 7 days if the news continues.",
+    view_archive: "Archive and ended conflicts →",
+    losses_by_party: "Losses per party",
+    unknown: "Unknown",
+    no_figures: "No reliable figures are known for this party.",
+    kind_official: "Official", kind_confirmed: "Confirmed", kind_estimated: "Estimate", kind_claim: "Claim",
+    kind_tip_official: "Published by the own authorities", kind_tip_confirmed: "Visually confirmed by independent researchers",
+    kind_tip_estimated: "Estimate by an independent research institute", kind_tip_claim: "Claim by a party or a figure quoted in a news article",
+    according_to: "according to",
+    conflicting: "Figures from different sources are shown side by side; they may contradict each other.",
+    whole_conflict: "Whole conflict",
+    m_killed: "Killed", m_wounded: "Wounded", m_casualties: "Killed and wounded", m_captured: "Captured",
+    m_equipment: "Equipment (total)", m_tank: "Tanks", m_apc: "Armoured vehicles", m_artillery: "Artillery", m_aircraft: "Aircraft",
+    m_helicopter: "Helicopters", m_drone: "Drones", m_ship: "Ships", m_air_defence: "Air defence", m_missile: "Missiles",
+    stype_state: "State media", "stype_state-funded": "State-funded", stype_public: "Public broadcaster", stype_official: "Government / military",
+    stype_tip_state: "Media controlled by a state; claims are attributed", "stype_tip_state-funded": "Funded by a government",
+    stype_tip_public: "Public broadcaster", stype_tip_official: "Official government or military source",
+    field: "From the field",
+    field_intro: "Posts from Bluesky and Telegram, automatically compared with the news. These are not verified facts: always check the original.",
+    v_official: "Officially confirmed", v_verified: "Independently verified", v_partial: "Partly verified", v_unverified: "Unconfirmed", v_disputed: "Disputed or refuted",
+    f_old_footage: "Possibly old footage", f_propaganda: "Possibly propaganda", f_duplicate: "Possible duplicate",
+    show_media: "Show image", hide_media: "Hide image", graphic_warn: "Warning: possibly graphic images",
+    view_original: "View original on", orig_text: "Original text", video: "Video",
+    archive_title: "Conflict archive",
+    archive_intro: "All tracked conflicts, including ended ones, with status, timeline and history. The timeline is built up daily.",
+    f_period: "Period", f_region: "Region", f_party: "Party or country",
+    per_all: "All", per_running: "Ongoing", per_ended_1y: "Ended, last year", per_ended: "Ended",
+    all_regions: "All regions", party_ph: "e.g. Russia, RSF, Israel…",
+    timeline: "Timeline (articles per day)", no_timeline: "No timeline yet: it is built up daily from now on.",
+    history: "Status history", ended_on: "Ended on", outcome: "Outcome", agreement: "Agreement",
+    archive_empty: "No conflicts match these filters.",
+    open_conflict: "Open conflict →", fighting_week: (n) => `${n} fighting reports in 7 days`,
     world: "World overview",
     back_world: "← Back to world overview",
     conflict_news: "Top news",
@@ -159,7 +227,8 @@ const state = {
   lang: localStorage.getItem("lang") || ((navigator.language || "nl").toLowerCase().startsWith("nl") ? "nl" : "en"),
   data: null, systems: null,
   tab: "news", conflict: null, system: null, sysConflict: null,
-  cat: "all", q: "", sysQ: "", shown: PAGE, confMore: false,
+  cat: "all", q: "", sysQ: "", shown: PAGE, confMore: false, party: 0,
+  arch: { period: "all", region: "", party: "", open: null }, timelines: {},
 };
 
 let map, markers = {}, overlay = null, territoryGeo = null;
@@ -190,7 +259,8 @@ const flag = (iso, label) => `<span class="flag" tabindex="0" data-tip="${esc(la
 function readHash() {
   const h = decodeURIComponent(location.hash.replace(/^#/, ""));
   state.tab = "news"; state.conflict = null; state.system = null; state.sysConflict = null;
-  if (h.startsWith("systeem/")) { state.tab = "systems"; state.system = h.slice(8); }
+  if (h.startsWith("archief")) { state.tab = "archive"; const m = h.match(/c=([\w-]+)/); state.arch.open = m ? m[1] : state.arch.open; }
+  else if (h.startsWith("systeem/")) { state.tab = "systems"; state.system = h.slice(8); }
   else if (h.startsWith("systemen")) { state.tab = "systems"; const m = h.match(/c=([\w-]+)/); state.sysConflict = m ? m[1] : null; }
   else { const m = h.match(/^c=([\w-]+)/); state.conflict = m ? m[1] : null; }
 }
@@ -200,10 +270,12 @@ function route() {
   readHash();
   $("#view-news").hidden = state.tab !== "news";
   $("#view-systems").hidden = state.tab !== "systems";
+  $("#view-archive").hidden = state.tab !== "archive";
   document.querySelectorAll(".tabs a").forEach((a) => a.classList.toggle("on", a.dataset.tab === state.tab));
   state.confMore = false;
   if (!state.data) return;
   if (state.tab === "news") { renderNewsPage(); setTimeout(() => map && map.invalidateSize(), 50); }
+  else if (state.tab === "archive") renderArchive();
   else renderSystemsPage();
   window.scrollTo({ top: 0 });
 }
@@ -232,7 +304,7 @@ function card(it, opts = {}) {
   return `<article class="card ${opts.compact ? "compact" : ""}">
     ${it.image && !opts.noImage ? `<img src="${esc(safeUrl(it.image))}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">` : ""}
     <div class="card-body">
-      <div class="meta"><span>${esc(it.source)}</span><span>${ago(it.published)}</span></div>
+      <div class="meta"><span>${esc(it.source)}${stypeBadge(it)}</span><span>${ago(it.published)}</span></div>
       <h3><a href="${esc(safeUrl(it.link))}" target="_blank" rel="noopener">${esc(title(it))}</a></h3>
       ${tldr(it) ? `<p class="tldr">${esc(tldr(it))}</p>` : ""}
       ${translated ? `<span class="orig">${t("origTitle")}: ${esc(it.title_orig)}</span>` : ""}
@@ -244,16 +316,23 @@ function card(it, opts = {}) {
     </div>
   </article>`;
 }
+function stypeBadge(it) {
+  if (!it.stype || it.stype === "independent") return "";
+  return ` <span class="stype stype-${esc(it.stype)}" tabindex="0" data-tip="${esc(t("stype_tip_" + it.stype))}">${esc(t("stype_" + it.stype))}</span>`;
+}
 function sysName(id) { return state.systems?.systems.find((s) => s.id === id)?.name || id; }
 
 /* ------------------------------------------------------------- news page */
 function renderNewsPage() {
   const c = currentConflict();
-  $("#conf-heading").innerHTML = c ? `<i class="dot ${esc(c.level)}"></i>${esc(c.name[state.lang])}` : esc(t("world"));
+  $("#conf-heading").innerHTML = c ? `<i class="dot ${esc(c.level)}"></i>${esc(c.name[state.lang])} ${badge(c)}` : esc(t("world"));
+  if (c && state.partyFor !== c.key) { state.party = 0; state.partyFor = c.key; }
   $("#conf-reset").hidden = !c;
-  renderConflictNews(); renderPanel(); renderMap(); renderConflictList(); renderHighlights(); renderFilters(); renderNews();
+  renderConflictNews(); renderPanel(); renderMap(); renderConflictList(); renderHighlights(); renderField(); renderFilters(); renderNews();
 }
 const currentConflict = () => state.data.conflicts.find((c) => c.key === state.conflict) || null;
+const stOf = (c) => c.review ? "review" : (c.status?.status || "active");
+const badge = (c) => `<span class="st st-${esc(stOf(c))}" ${c.review ? `data-tip="${esc(t("review_note"))}" tabindex="0"` : ""}>${t("st_" + stOf(c))}</span>`;
 
 function rankedFor(key) {
   const hl = new Set((state.data.digest?.highlights || []).map((h) => h.id));
@@ -301,16 +380,19 @@ function renderPanel() {
   const start = c.start ? new Date(c.start + "T12:00:00Z") : null;
   let dur = "";
   if (start) { const months = Math.max(0, Math.floor((Date.now() - start) / (30.44 * 864e5))); dur = t("duration", Math.floor(months / 12), months % 12); }
-  const side = (list) => (list || []).map((p) => `<li>${p.flag ? flag(p.flag, p.name[state.lang]) : `<span class="grp-icon ${p.kind === "org" ? "org" : ""}" aria-hidden="true"></span>`}<span>${esc(p.name[state.lang])}</span></li>`).join("");
+  const side = (list, i) => `<ul class="party ${state.party === i ? "on" : ""}" data-party="${i}" role="button" tabindex="0">` + (list || []).map((p) => `<li>${p.flag ? flag(p.flag, p.name[state.lang]) : `<span class="grp-icon ${p.kind === "org" ? "org" : ""}" aria-hidden="true"></span>`}<span>${esc(p.name[state.lang])}</span></li>`).join("") + "</ul>";
+  const st = c.status || {};
   $("#panel").innerHTML = `
     <div class="facts">
       <div><span class="k">${t("since")}</span><span class="v">${start ? fmtDate(c.start) : "–"}${dur ? ` <span class="muted">(${dur})</span>` : ""}</span></div>
       ${c.start_label ? `<div class="muted small">${esc(c.start_label[state.lang])}</div>` : ""}
     </div>
+    ${c.review ? `<p class="small review-note">${t("review_note")}</p>` : ""}
+    ${st.status === "ended" && st.end ? `<p class="small"><b>${t("ended_on")}:</b> ${fmtDate(st.end.date)}${st.end["outcome_" + state.lang] ? ` · ${esc(st.end["outcome_" + state.lang])}` : ""}${st.end.agreement ? ` · ${t("agreement")}: ${esc(st.end.agreement)}` : ""}</p>` : ""}
     <div class="sides">
-      <ul>${side(c.sides?.[0])}</ul>
+      ${side(c.sides?.[0], 0)}
       <span class="vs">${t("vs")}</span>
-      <ul>${side(c.sides?.[1])}</ul>
+      ${side(c.sides?.[1], 1)}
     </div>
     ${c.latest ? `<p class="latest"><b>${t("latestLabel")}:</b> ${esc(c.latest[state.lang])}</p>` : ""}
     <p class="muted">${esc(c.background[state.lang])}</p>
@@ -319,6 +401,42 @@ function renderPanel() {
       ${c.liveuamap ? `<a class="btn" href="${esc(safeUrl(c.liveuamap))}" target="_blank" rel="noopener">${t("liveuamap")}</a>` : ""}
       <a class="btn" href="#systemen/c=${esc(c.key)}">${t("systems_in")}</a>
     </div>`;
+  $("#panel").querySelectorAll("[data-party]").forEach((el) => {
+    const pick = () => { state.party = Number(el.dataset.party); renderPanel(); $("#losses-party")?.scrollIntoView({ block: "nearest", behavior: "smooth" }); };
+    el.addEventListener("click", (e) => { if (!e.target.closest("a")) pick(); });
+    el.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); pick(); } });
+  });
+}
+
+/* ------------------------------------------------------ losses per party */
+function figHtml(f) {
+  const by = f.claimed_by ? (f.claimed_by.length === 2 ? countryName(f.claimed_by) : f.claimed_by) : "";
+  return `<div class="fig">
+    <span class="fig-v">${num(f.value)}${f.d24 ? ` <small>+${num(f.d24)}</small>` : ""}</span>
+    <span class="kind kind-${esc(f.kind)}" tabindex="0" data-tip="${esc(t("kind_tip_" + f.kind))}">${t("kind_" + f.kind)}</span>
+    <span class="fig-src">${by ? `${t("according_to")} ${esc(by)} · ` : ""}<a href="${esc(safeUrl(f.url))}" target="_blank" rel="noopener">${esc(f.source)}</a>${f.date ? ` · ${fmtDate(f.date)}` : ""}</span>
+    ${f["scope_" + state.lang] ? `<span class="fig-scope small muted">${esc(f["scope_" + state.lang])}</span>` : ""}
+  </div>`;
+}
+function figTable(figs) {
+  const groups = {};
+  for (const f of figs) (groups[f.metric] ||= []).push(f);
+  const order = ["killed", "wounded", "casualties", "captured", "equipment", "tank", "apc", "artillery", "air_defence", "aircraft", "helicopter", "drone", "ship", "missile"];
+  const keys = Object.keys(groups).sort((a, b) => (order.indexOf(a) + 99) % 99 - (order.indexOf(b) + 99) % 99);
+  return keys.map((m) => `<div class="fig-row"><div class="fig-m">${esc(t("m_" + m))}</div><div class="figs">${groups[m].map(figHtml).join("")}</div></div>`).join("");
+}
+function lossesHtml(c) {
+  const L = state.data.stats?.losses?.[c.key];
+  if (!L) return "";
+  const figs = L.sides?.[state.party] || [];
+  const names = (c.sides?.[state.party] || []).map((p) => p.name[state.lang]).join(", ");
+  const multi = figs.some((f, i) => figs.findIndex((g) => g.metric === f.metric) !== i);
+  return `<div class="stat-block" id="losses-party">
+    <h3>${t("losses_by_party")}: ${esc(names)}</h3>
+    ${figs.length ? figTable(figs) : `<div class="fig-row"><div class="fig-m">${t("m_killed")}</div><div class="figs"><span class="unknown">${t("unknown")}</span></div></div><p class="small muted">${t("no_figures")}</p>`}
+    ${multi ? `<p class="small muted">${t("conflicting")}</p>` : ""}
+    ${L.total?.length ? `<h4>${t("whole_conflict")}</h4>${figTable(L.total)}` : ""}
+  </div>`;
 }
 
 function srcLine(block) {
@@ -337,6 +455,7 @@ function sparkline(series) {
 
 function statsHtml(key) {
   const s = state.data.stats || {};
+  const lp = lossesHtml(currentConflict());
   if (key === "ukraine") {
     const ter = s.ukraine?.territory, los = s.ukraine?.losses;
     let h = "";
@@ -362,17 +481,17 @@ function statsHtml(key) {
         ${srcLine(los)}
       </div>`;
     }
-    return h;
+    return lp + h;
   }
   if (key === "gaza" && s.gaza?.casualties) {
     const g = s.gaza.casualties;
     const row = (k, v, d) => v == null ? "" : `<tr><td>${t(k)}</td><td>${num(v)}</td><td>${d ? "+" + num(d) : "–"}</td></tr>`;
-    return `<div class="stat-block"><h3>${t("gaza_cas")}</h3>
+    return lp + `<div class="stat-block"><h3>${t("gaza_cas")}</h3>
       <table class="stats"><thead><tr><th></th><th>${t("total")}</th><th>${t("day")}</th></tr></thead><tbody>
       ${row("killed", g.killed, g.d24)}${row("injured", g.injured)}${row("children", g.children)}${row("women", g.women)}
       </tbody></table><p class="small muted">${t("gaza_note")}</p>${srcLine(g)}</div>`;
   }
-  return `<p class="small muted">${t("no_stats")}</p>`;
+  return lp || `<p class="small muted">${t("no_stats")}</p>`;
 }
 
 /* ------------------------------------------------------------------- map */
@@ -394,6 +513,7 @@ async function renderMap() {
   if (overlay) { overlay.remove(); overlay = null; }
   for (const c of d.conflicts) {
     const on = c.key === sel;
+    if (stOf(c) === "ended" && !on) continue;
     const m = L.circleMarker([c.lat, c.lon], {
       radius: 7 + Math.min(14, Math.sqrt(c.count) * 2.2),
       color: COLORS[c.level] || "#999", weight: on ? 3 : 2, fillColor: COLORS[c.level] || "#999",
@@ -438,12 +558,13 @@ async function renderMap() {
 
 /* ------------------------------------------------------- conflict list */
 function renderConflictList() {
-  const list = [...state.data.conflicts].sort((a, b) => b.count - a.count);
+  const list = state.data.conflicts.filter((c) => stOf(c) !== "ended").sort((a, b) => b.count - a.count);
+  $("#archive-link").textContent = t("view_archive");
   $("#conflict-list").innerHTML = list.map((c) => `
     <a class="conf ${state.conflict === c.key ? "on" : ""}" href="#c=${esc(c.key)}">
       <div class="conf-head">
         <span class="conf-name"><i class="dot ${esc(c.level)}"></i>${esc(c.name[state.lang])}</span>
-        <span class="conf-count">${t("articles", c.count)}</span>
+        <span class="conf-count">${stOf(c) !== "active" ? badge(c) + " " : ""}${t("articles", c.count)}</span>
       </div>
       <div class="conf-flags">${(c.sides || []).flat().filter((p) => p.flag).map((p) => `<span class="fi fi-${esc(p.flag)}" title="${esc(p.name[state.lang])}"></span>`).join("")}</div>
       ${c.latest ? `<p class="latest">${esc(c.latest[state.lang])}</p>` : `<p>${esc(c.background[state.lang])}</p>`}
@@ -493,6 +614,101 @@ function renderNews() {
   const items = filtered();
   $("#news").innerHTML = items.length ? items.slice(0, state.shown).map((it) => card(it)).join("") : `<p class="empty">${t("empty")}</p>`;
   $("#more").hidden = items.length <= state.shown;
+}
+
+/* -------------------------------------------------------- from the field */
+function renderField() {
+  const posts = (state.data.field || []).filter((p) => !state.conflict || p.conflict === state.conflict).slice(0, 12);
+  $("#field-section").hidden = !posts.length;
+  $("#field").innerHTML = posts.map((p, i) => {
+    const tl = p["tldr_" + state.lang] || "";
+    const st = p.status || "unverified";
+    const reason = p["reason_" + state.lang];
+    const media = (p.images || []).slice(0, 2);
+    return `<article class="post">
+      <div class="meta"><span>${esc(p.platform)} · ${esc(p.author || "")}</span><span>${p.published ? ago(p.published) : ""}</span></div>
+      <div class="post-badges"><span class="ver ver-${esc(st)}" ${reason ? `tabindex="0" data-tip="${esc(reason)}"` : ""}>${t("v_" + st)}</span>
+        ${(p.flags || []).map((f) => `<span class="pflag">${t("f_" + f)}</span>`).join("")}</div>
+      ${tl ? `<p class="tldr">${esc(tl)}</p>` : ""}
+      <details><summary>${t("orig_text")}</summary><p class="small">${esc(p.text)}</p></details>
+      ${media.length ? `<div class="post-media blurred" id="pm-${i}">
+          ${p.graphic ? `<div class="nsfw">${t("graphic_warn")}</div>` : ""}
+          <div class="pm-imgs">${media.map((m) => `<img src="${esc(safeUrl(m))}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">`).join("")}</div>
+          ${p.video ? `<span class="pm-video">▶ ${t("video")}</span>` : ""}
+          <button class="link-btn pm-toggle" data-pm="${i}">${t("show_media")}</button>
+        </div>` : ""}
+      <a class="small" href="${esc(safeUrl(p.url))}" target="_blank" rel="noopener">${t("view_original")} ${esc(p.platform)} ↗</a>
+    </article>`;
+  }).join("");
+}
+
+/* ------------------------------------------------------------- archive */
+function renderArchive() {
+  const d = state.data, A = state.arch, L = state.lang;
+  const regions = [...new Set(d.conflicts.map((c) => c.region?.[L]).filter(Boolean))].sort();
+  const sel = (id, opts, val) => `<select id="${id}">${opts.map(([v, l]) => `<option value="${esc(v)}" ${v === val ? "selected" : ""}>${esc(l)}</option>`).join("")}</select>`;
+  $("#arch-filters").innerHTML = `
+    <label>${t("f_period")} ${sel("af-period", [["all", t("per_all")], ["running", t("per_running")], ["ended_1y", t("per_ended_1y")], ["ended", t("per_ended")]], A.period)}</label>
+    <label>${t("f_region")} ${sel("af-region", [["", t("all_regions")], ...regions.map((r) => [r, r])], A.region)}</label>
+    <label>${t("f_party")} <input id="af-party" type="search" value="${esc(A.party)}" placeholder="${esc(t("party_ph"))}"></label>`;
+  $("#af-period").onchange = (e) => { A.period = e.target.value; renderArchiveList(); };
+  $("#af-region").onchange = (e) => { A.region = e.target.value; renderArchiveList(); };
+  $("#af-party").oninput = (e) => { A.party = e.target.value; renderArchiveList(); };
+  renderArchiveList();
+}
+function partyText(c) {
+  return (c.sides || []).flat().map((p) => [p.name?.en, p.name?.nl, p.flag ? countryName(p.flag) : ""].join(" ")).join(" ") + " " + (c.countries || []).map(countryName).join(" ");
+}
+function renderArchiveList() {
+  const d = state.data, A = state.arch, L = state.lang;
+  const yearAgo = new Date(Date.now() - 365 * 864e5).toISOString().slice(0, 10);
+  const q = A.party.trim().toLowerCase();
+  const list = d.conflicts.filter((c) => {
+    const st = stOf(c), end = c.status?.end?.date || "";
+    if (A.period === "running" && st === "ended") return false;
+    if (A.period === "ended" && st !== "ended") return false;
+    if (A.period === "ended_1y" && !(st === "ended" && end >= yearAgo)) return false;
+    if (A.region && c.region?.[L] !== A.region) return false;
+    if (q && !partyText(c).toLowerCase().includes(q)) return false;
+    return true;
+  }).sort((a, b) => (stOf(a) === "ended") - (stOf(b) === "ended") || (b.start || "").localeCompare(a.start || ""));
+  $("#arch-list").innerHTML = list.length ? list.map((c) => {
+    const st = c.status || {}, open = A.open === c.key;
+    return `<article class="arch ${open ? "open" : ""}">
+      <button class="arch-head" data-arch="${esc(c.key)}" aria-expanded="${open}">
+        <span class="conf-name"><i class="dot ${esc(c.level)}"></i>${esc(c.name[L])}</span>
+        <span class="arch-meta">${badge(c)} <span class="muted small">${c.start ? fmtDate(c.start) : "?"} – ${st.end?.date ? fmtDate(st.end.date) : "…"}</span>
+          <span class="conf-flags">${(c.sides || []).flat().filter((p) => p.flag).map((p) => flag(p.flag, p.name[L])).join("")}</span></span>
+      </button>
+      ${open ? `<div class="arch-body">
+        <p class="muted">${esc(c.region?.[L] || "")} · ${esc(c.background[L])}</p>
+        ${st.end ? `<p><b>${t("ended_on")}:</b> ${fmtDate(st.end.date)}${st.end["outcome_" + L] ? `<br><b>${t("outcome")}:</b> ${esc(st.end["outcome_" + L])}` : ""}${st.end.agreement ? `<br><b>${t("agreement")}:</b> ${esc(st.end.agreement)}` : ""}</p>` : ""}
+        ${st.fighting_7d != null ? `<p class="small muted">${t("fighting_week", st.fighting_7d)}</p>` : ""}
+        <h4>${t("timeline")}</h4><div id="tl-${esc(c.key)}">…</div>
+        ${st.history?.length ? `<h4>${t("history")}</h4><ul class="hist">${st.history.map((h) => `<li>${fmtDate(h.date)}: ${t("st_" + h.from)} → ${t("st_" + h.to)}</li>`).join("")}</ul>` : ""}
+        <a class="btn" href="#c=${esc(c.key)}">${t("open_conflict")}</a>
+      </div>` : ""}
+    </article>`;
+  }).join("") : `<p class="empty">${t("archive_empty")}</p>`;
+  if (A.open && list.some((c) => c.key === A.open)) loadTimeline(A.open);
+}
+async function loadTimeline(key) {
+  const box = () => document.getElementById("tl-" + key);
+  if (!(key in state.timelines)) {
+    try { state.timelines[key] = await (await fetch(`data/timeline/${encodeURIComponent(key)}.json`, { cache: "no-cache" })).json(); }
+    catch { state.timelines[key] = []; }
+  }
+  const tl = state.timelines[key] || [], el = box();
+  if (!el) return;
+  if (!tl.length) { el.innerHTML = `<p class="small muted">${t("no_timeline")}</p>`; return; }
+  const last = tl.slice(-90), max = Math.max(1, ...last.map((e) => e.count));
+  const W = 600, H = 70, bw = W / Math.max(last.length, 30);
+  const bars = last.map((e, i) => `<rect x="${(i * bw).toFixed(1)}" y="${(H - e.count / max * H).toFixed(1)}" width="${Math.max(1, bw - 1).toFixed(1)}" height="${(e.count / max * H).toFixed(1)}" fill="#6fb37a"><title>${fmtDate(e.date)}: ${e.count} (${e.fighting})</title></rect>` +
+    (e.fighting ? `<rect x="${(i * bw).toFixed(1)}" y="${(H - e.fighting / max * H).toFixed(1)}" width="${Math.max(1, bw - 1).toFixed(1)}" height="${(e.fighting / max * H).toFixed(1)}" fill="#e5534b"/>` : "")).join("");
+  const recent = [...tl].reverse().slice(0, 7);
+  el.innerHTML = `<svg class="tl" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none">${bars}</svg>
+    <div class="spark-axis"><span>${fmtDate(last[0].date)}</span><span>${fmtDate(last.at(-1).date)}</span></div>
+    <ul class="tl-days">${recent.map((e) => `<li><b>${fmtDate(e.date)}</b> <span class="muted small">(${e.count})</span>${(e.top || []).slice(0, 3).map((x) => `<br><a href="${esc(safeUrl(x.link))}" target="_blank" rel="noopener">${esc(x["title_" + state.lang])}</a> <span class="muted small">${esc(x.source)}</span>`).join("")}</li>`).join("")}</ul>`;
 }
 
 /* --------------------------------------------------------- systems page */
@@ -599,6 +815,16 @@ $("#more").addEventListener("click", () => { state.shown += PAGE; renderNews(); 
 $("#filters").addEventListener("click", (e) => { const b = e.target.closest("[data-cat]"); if (b) { state.cat = b.dataset.cat; state.shown = PAGE; renderFilters(); renderNews(); } });
 $("#news").addEventListener("click", (e) => { const b = e.target.closest(".tag[data-cat]"); if (b) { state.cat = b.dataset.cat; state.shown = PAGE; renderFilters(); renderNews(); } });
 window.addEventListener("hashchange", route);
+$("#field").addEventListener("click", (e) => {
+  const b = e.target.closest("[data-pm]"); if (!b) return;
+  const box = $(`#pm-${b.dataset.pm}`); box.classList.toggle("blurred");
+  b.textContent = box.classList.contains("blurred") ? t("show_media") : t("hide_media");
+});
+$("#arch-list").addEventListener("click", (e) => {
+  const b = e.target.closest("[data-arch]"); if (!b) return;
+  state.arch.open = state.arch.open === b.dataset.arch ? null : b.dataset.arch;
+  renderArchiveList();
+});
 
 renderStatic();
 initMap();

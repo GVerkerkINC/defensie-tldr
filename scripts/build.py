@@ -21,6 +21,7 @@ import os
 import re
 import sys
 import time
+import urllib.parse
 import urllib.request
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -29,6 +30,10 @@ import feedparser
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import conflict_data  # noqa: E402
+import sources  # noqa: E402
+import field  # noqa: E402
+import lifecycle  # noqa: E402
+import losses  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
@@ -55,6 +60,7 @@ if os.environ.get("PREFER") == "gemini":  # system cards: Gemini first for quali
 MODELS = [p[3] for p in PROVIDERS]
 PREVIOUS_URL = os.environ.get("PREVIOUS_URL", "")
 FORCE = os.environ.get("FORCE", "") == "true"
+DAILY = os.environ.get("DAILY", "") == "true"  # once a day: lifecycle, timelines, detection
 UA = "Mozilla/5.0 (compatible; DefensieTLDR/1.0; +https://github.com/)"
 
 NOW = datetime.now(timezone.utc)
@@ -119,6 +125,33 @@ def match_keywords(text, kws):
     return n
 
 
+LABELS = sources.load_labels()
+
+
+def make_item(link, title, desc, pub, source, lang, image, categories, conflicts, filter_kw):
+    hay = f" {title} {desc} ".lower()
+    confl = [c["key"] for c in conflicts if match_keywords(hay, c["kw"])]
+    if filter_kw is not None and not confl and match_keywords(hay, filter_kw) < 2:
+        return None  # general news feed: keep only defence- or conflict-related items
+    cats = [k for k, c in categories.items() if match_keywords(hay, c["kw"])]
+    if confl and "operations" not in cats:
+        cats.append("operations")
+    domain = urllib.parse.urlparse(link).netloc.lower().removeprefix("www.")
+    return {
+        "id": hashlib.sha1(link.encode()).hexdigest()[:12],
+        "link": link,
+        "source": source,
+        "stype": sources.label_for(LABELS, domain, source) or "independent",
+        "lang": lang,
+        "published": pub.strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "title_orig": title,
+        "desc": desc,
+        "image": image,
+        "cats": cats,
+        "conflicts": confl,
+    }
+
+
 def fetch_items(feeds, categories, conflicts):
     items, status = [], []
     all_kw = {k for c in categories.values() for k in c["kw"]}
@@ -162,30 +195,34 @@ def fetch_items(feeds, categories, conflicts):
                 source = (e.get("source") or {}).get("title") or source
                 title = re.sub(r"\s+-\s+[^-]+$", "", title)
                 desc = ""
-            hay = f" {title} {desc} ".lower()
-            if f.get("filter"):  # general news feed: keep only defence-related items
-                if match_keywords(hay, all_kw) < 2:
-                    continue
-            cats = [k for k, c in categories.items() if match_keywords(hay, c["kw"])]
-            confl = [c["key"] for c in conflicts if match_keywords(hay, c["kw"])]
-            if confl and "operations" not in cats:
-                cats.append("operations")
-            items.append({
-                "id": hashlib.sha1(link.encode()).hexdigest()[:12],
-                "link": link,
-                "source": source,
-                "lang": f["lang"],
-                "published": pub.strftime("%Y-%m-%dT%H:%M:%SZ"),
-                "title_orig": title,
-                "desc": desc,
-                "image": find_image(e),
-                "cats": cats,
-                "conflicts": confl,
-            })
+            it = make_item(link, title, desc, pub, source, f["lang"], find_image(e), categories, conflicts,
+                           all_kw if f.get("filter") else None)
+            if it:
+                items.append(it)
+    # Non-English regional coverage per conflict via GDELT; a third of the conflicts per run
+    gd = 0
+    for i, c in enumerate(conflicts):
+        if i % 3 != NOW.hour % 3 or not c.get("gdelt"):
+            continue
+        for a in sources.gdelt_conflict(c):
+            if a["published"] < cutoff:
+                continue
+            it = make_item(a["link"], clean(a["title"], 300), "", a["published"], a["domain"], a["lang"], a["image"],
+                           categories, conflicts, None)
+            if it:
+                if c["key"] not in it["conflicts"]:
+                    it["conflicts"].append(c["key"])
+                if "operations" not in it["cats"]:
+                    it["cats"].append("operations")
+                it["via"] = "gdelt"
+                items.append(it)
+                gd += 1
+        time.sleep(5)  # GDELT asks for at most one request every 5 seconds
+    status.append({"name": "GDELT", "ok": gd > 0, "count": gd})
     # de-duplicate by id and by near-identical title
     seen_ids, seen_titles, unique = set(), set(), []
     for it in sorted(items, key=lambda x: x["published"], reverse=True):
-        norm = re.sub(r"[^a-z0-9]", "", it["title_orig"].lower())[:80]
+        norm = re.sub(r"[\W_]", "", it["title_orig"].lower())[:80]
         if it["id"] in seen_ids or norm in seen_titles:
             continue
         seen_ids.add(it["id"])
@@ -255,15 +292,22 @@ def llm_json(system, user, max_tokens=3000):
 
 
 SUMMARY_SYSTEM = (
-    "You are an editor for a neutral, factual defence-news digest. For each article you get an id, "
-    "title and feed text. Return JSON: {\"items\": [{\"id\": str, \"title_en\": str, \"title_nl\": str, "
-    "\"tldr_en\": str, \"tldr_nl\": str, \"systems\": [str], \"places\": [{\"name\": str, \"lat\": number, "
-    "\"lon\": number, \"type\": \"strike\"|\"fighting\"|\"other\"}]}]}. Titles: concise translation/rewrite of the headline "
-    "(max 14 words). TLDR: 1-2 short sentences with the key facts (who, what, where, numbers, systems). "
-    "Use only facts in the given text; do not speculate. Dutch must be natural Dutch. Keep names of "
-    "weapon systems as-is. systems: names of specific military systems mentioned (e.g. 'Patriot', 'Shahed-136', "
-    "'Leopard 2', 'F-16'), [] if none. places: only specific towns/regions where a military event in the "
-    "article happened (strike, fighting), with approximate coordinates; [] if none or unclear."
+    "You are an editor for a neutral, factual defence-news digest. Articles can be in any language. For each "
+    "article you get an id, source, source type, language, title and (sometimes) feed text. Return JSON: "
+    "{\"items\": [{\"id\": str, \"title_en\": str, \"title_nl\": str, \"tldr_en\": str, \"tldr_nl\": str, "
+    "\"systems\": [str], \"places\": [{\"name\": str, \"lat\": number, \"lon\": number, "
+    "\"type\": \"strike\"|\"fighting\"|\"other\"}], \"loss_claims\": [{\"party\": str, \"metric\": str, "
+    "\"value\": int, \"claimed_by\": str}]}]}. "
+    "Titles: concise English and Dutch translation of the headline (max 14 words). TLDR: 1-2 short sentences with "
+    "the key facts (who, what, where, numbers, systems); if there is no text, base it on the title only and do not "
+    "add facts. Use only facts in the given text; do not speculate. When the source type is 'state' or "
+    "'state-funded', or the text reports one side's claim, attribute it ('According to TASS, ...' / 'Volgens TASS "
+    "...') instead of stating it as fact. Dutch must be natural Dutch. Keep names of weapon systems as-is. "
+    "systems: names of specific military systems mentioned (e.g. 'Patriot', 'Shahed-136', 'Leopard 2'), [] if none. "
+    "places: only specific towns/regions where a military event in the article happened, with approximate "
+    "coordinates; [] if none or unclear. loss_claims: only explicit numbers of losses stated in the text "
+    "(metric one of killed, wounded, killed_or_wounded, captured, tanks, armoured_vehicles, artillery, aircraft, "
+    "helicopters, drones, ships, air_defence), party = whose losses, claimed_by = who states the number; [] if none."
 )
 
 DIGEST_SYSTEM = (
@@ -291,18 +335,32 @@ def clean_places(places):
     return out[:5]
 
 
+def clean_claims(claims):
+    out = []
+    for c in claims or []:
+        try:
+            v = int(c["value"])
+        except (KeyError, TypeError, ValueError):
+            continue
+        if v > 0 and c.get("party") and c.get("metric"):
+            out.append({"party": str(c["party"])[:60], "metric": str(c["metric"])[:30], "value": v,
+                        "claimed_by": str(c.get("claimed_by") or "")[:60]})
+    return out[:4]
+
+
 def summarize(items, prev):
     for it in items:
         p = prev.get(it["id"])
         if p and p.get("ai"):
-            for k in ("title_en", "title_nl", "tldr_en", "tldr_nl", "sys_names", "places"):
+            for k in ("title_en", "title_nl", "tldr_en", "tldr_nl", "sys_names", "places", "loss_claims"):
                 it[k] = p.get(k)
             it["ai"] = True
     todo = [it for it in items if not it.get("ai")][:MAX_NEW_SUMMARIES]
     for i in range(0, len(todo), BATCH):
         chunk = todo[i:i + BATCH]
         payload = "\n\n".join(
-            f"id: {it['id']}\nlanguage: {it['lang']}\ntitle: {it['title_orig']}\ntext: {it['desc'][:500]}"
+            f"id: {it['id']}\nsource: {it['source']} ({it.get('stype', 'independent')})\nlanguage: {it['lang']}\n"
+            f"title: {it['title_orig']}\ntext: {it['desc'][:500]}"
             for it in chunk)
         res = llm_json(SUMMARY_SYSTEM, payload, max_tokens=6000)
         if not res:
@@ -317,6 +375,7 @@ def summarize(items, prev):
                     it[k] = str(r[k]).strip()
                 it["sys_names"] = [str(x)[:60] for x in (r.get("systems") or []) if isinstance(x, str)][:8]
                 it["places"] = clean_places(r.get("places"))
+                it["loss_claims"] = clean_claims(r.get("loss_claims"))
                 it["ai"] = True
     for it in items:
         if not it.get("ai"):
@@ -395,6 +454,16 @@ def write_systems(doc, items):
                                       separators=(",", ":")), encoding="utf-8")
 
 
+def export_history(conflicts):
+    """Archive data for the site: timelines per conflict (committed daily in data/timeline)."""
+    out = ROOT / "site" / "data" / "timeline"
+    out.mkdir(parents=True, exist_ok=True)
+    for c in conflicts:
+        src = lifecycle.TIMELINE / f"{c['key']}.json"
+        if src.exists():
+            (out / src.name).write_text(src.read_text(encoding="utf-8"), encoding="utf-8")
+
+
 def load_previous():
     if not PREVIOUS_URL:
         return None
@@ -415,8 +484,11 @@ def set_output(name, value):
 
 def main():
     feeds, categories, conflicts = load("feeds.json"), load("categories.json"), load("conflicts.json")
-    items, status = fetch_items(feeds, categories, conflicts)
-    log(f"{len(items)} items from {sum(s['ok'] for s in status)}/{len(feeds)} feeds")
+    # auto-detected conflicts join the list (shown as "in review" for their first 7 days)
+    known = {c["key"] for c in conflicts}
+    conflicts += [c for c in lifecycle.read(lifecycle.AUTO, []) if c["key"] not in known]
+    items, feed_status = fetch_items(feeds, categories, conflicts)
+    log(f"{len(items)} items from {sum(s['ok'] for s in feed_status)}/{len(feeds)} feeds")
     if not items:
         log("no items fetched; keeping the current site")
         set_output("changed", "false")
@@ -449,6 +521,18 @@ def main():
         ids = {it["id"] for it in items}
         dig = {**prev_dig, "highlights": [h for h in prev_dig["highlights"] if h["id"] in ids]}
 
+    status = lifecycle.read(lifecycle.STATUS, {})
+    if DAILY:
+        try:
+            status = lifecycle.run(items, conflicts, llm_json, match_keywords)
+        except Exception as ex:  # noqa: BLE001
+            log(f"lifecycle failed: {ex}")
+    try:
+        field_posts = field.collect((previous or {}).get("field") or [], items, llm_json, DAILY)
+    except Exception as ex:  # noqa: BLE001
+        log(f"field failed: {ex}")
+        field_posts = (previous or {}).get("field") or []
+
     systems_doc = load("systems.json")
     tag_systems(items, systems_doc["systems"])
     write_systems(systems_doc, items)
@@ -457,9 +541,10 @@ def main():
     for c in conflicts:
         count = sum(1 for it in items if c["key"] in it["conflicts"])
         conflict_out.append({k: c[k] for k in ("key", "lat", "lon", "level", "name", "region", "background",
-                                                "start", "sides", "liveuamap") if k in c}
+                                                "start", "sides", "liveuamap", "countries", "auto", "review") if k in c}
                             | {"start_label": c.get("start_label"), "count": count,
-                               "latest": dig["conflict_latest"].get(c["key"])})
+                               "latest": dig["conflict_latest"].get(c["key"]),
+                               "status": {k: v for k, v in (status.get(c["key"]) or {"status": "active"}).items()}})
 
     stats = {"ukraine": {"losses": conflict_data.ukraine_losses(),
                          "territory": conflict_data.territory(TERRITORY_OUT)},
@@ -472,6 +557,13 @@ def main():
     if stats["ukraine"]["territory"]:
         stats["ukraine"]["territory"]["has_layer"] = TERRITORY_OUT.exists()
 
+    try:
+        stats["losses"] = losses.build(conflicts, items, stats)
+    except Exception as ex:  # noqa: BLE001
+        log(f"losses failed: {ex}")
+        stats["losses"] = prev_stats.get("losses")
+    export_history(conflicts)
+
     out = {
         "generated": NOW.strftime("%Y-%m-%dT%H:%M:%SZ"),
         "model": MODELS if dig.get("ai") or any(it["ai"] for it in items) else None,
@@ -479,7 +571,8 @@ def main():
         "conflicts": conflict_out,
         "stats": stats,
         "digest": {"highlights": dig["highlights"], "conflict_latest": dig["conflict_latest"], "ai": dig["ai"]},
-        "sources": status,
+        "sources": feed_status,
+        "field": field_posts,
         "items": [{k: v for k, v in it.items() if k != "desc"} for it in items],
     }
     OUT.parent.mkdir(parents=True, exist_ok=True)

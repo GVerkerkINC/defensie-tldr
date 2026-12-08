@@ -7,9 +7,15 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+    inputs:
+      daily:
+        description: "Run the daily tasks (status, timelines, new-conflict detection)"
+        type: boolean
+        default: false
 
 permissions:
-  contents: read
+  contents: write   # commit conflict history (data/state, data/timeline, data/conflicts_auto.json)
+  issues: write     # notify about newly detected conflicts
   pages: write
   id-token: write
   actions: write
@@ -26,9 +32,9 @@ jobs:
       name: github-pages
       url: ${{ steps.deploy.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
           cache: pip
@@ -43,12 +49,25 @@ jobs:
           GEMINI_MODELS: ${{ vars.GEMINI_MODELS }}
           PREVIOUS_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/data/news.json
           FORCE: ${{ github.event_name != 'schedule' || github.event.schedule == '0 5 * * *' }}
+          DAILY: ${{ github.event.schedule == '0 5 * * *' || inputs.daily == true }}
+          UCDP_TOKEN: ${{ secrets.UCDP_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python scripts/build.py
+
+      - name: Save conflict history
+        if: github.event.schedule == '0 5 * * *' || inputs.daily == true
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for p in data/state data/timeline data/conflicts_auto.json; do if [ -e "$p" ]; then git add "$p"; fi; done
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Daily conflict history"
+          for i in 1 2 3; do git pull --rebase origin main && git push && break; sleep 5; done
 
       - uses: actions/configure-pages@v5
         if: steps.build.outputs.changed == 'true'
 
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v4
         if: steps.build.outputs.changed == 'true'
         with:
           path: site
