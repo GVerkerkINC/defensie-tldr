@@ -191,6 +191,7 @@ table.stats td:not(:first-child) { text-align: right; font-variant-numeric: tabu
 .leaflet-popup-content-wrapper, .leaflet-popup-tip { background: var(--panel); color: var(--text); }
 .leaflet-popup-content { margin: 10px 12px; font-size: .85rem; }
 .leaflet-container a.leaflet-popup-close-button { color: var(--muted); }
+.dark-tiles { filter: invert(1) hue-rotate(180deg) brightness(.95) contrast(.9) saturate(.35); }
 .leaflet-tooltip { background: #000; color: #fff; border: 0; }
 
 @media (max-width: 1150px) {

@@ -379,9 +379,10 @@ function statsHtml(key) {
 function initMap() {
   if (typeof L === "undefined") { $("#map").hidden = true; return; }
   map = L.map("map", { worldCopyJump: true, zoomSnap: 0.5 }).setView([28, 25], 2);
-  L.tileLayer("https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png", {
-    maxZoom: 10, subdomains: "abcd",
-    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> &copy; <a href="https://carto.com/attributions">CARTO</a>',
+  // OpenStreetMap's own tiles: free, no key, attribution required. Darkened with CSS (.dark-tiles).
+  L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+    maxZoom: 10, className: "dark-tiles",
+    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
   }).addTo(map);
 }
 
