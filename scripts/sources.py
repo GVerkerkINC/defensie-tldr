@@ -1,7 +1,6 @@
 """Extra news sources: GDELT (worldwide, any language) and source labels."""
 import json
 import sys
-import time
 import urllib.parse
 import urllib.request
 from datetime import datetime, timezone
@@ -10,6 +9,7 @@ from pathlib import Path
 DATA = Path(__file__).resolve().parent.parent / "data"
 UA = "Mozilla/5.0 (compatible; DefensieTLDR/1.0)"
 GDELT = "https://api.gdeltproject.org/api/v2/doc/doc"
+gdelt_blocked = False  # set after a 429: no more GDELT calls this run
 
 # GDELT language names -> ISO 639-1
 LANGS = {"english": "en", "french": "fr", "arabic": "ar", "russian": "ru", "ukrainian": "uk", "spanish": "es",
@@ -46,17 +46,19 @@ def gdelt_conflict(conflict, max_records=8, timespan="1d"):
     params = {"query": f"{q} -sourcelang:english", "mode": "artlist", "format": "json",
               "maxrecords": str(max_records), "timespan": timespan, "sort": "hybridrel"}
     url = GDELT + "?" + urllib.parse.urlencode(params)
-    for attempt in range(2):
-        try:
-            req = urllib.request.Request(url, headers={"User-Agent": UA})
-            with urllib.request.urlopen(req, timeout=40) as r:
-                body = r.read()
-            data = json.loads(body) if body.strip().startswith(b"{") else {}
-            break
-        except Exception as ex:  # noqa: BLE001
-            log(f"gdelt {conflict['key']} failed: {ex}")
-            data = {}
-            time.sleep(6)
+    global gdelt_blocked
+    data = {}
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": UA})
+        with urllib.request.urlopen(req, timeout=40) as r:
+            body = r.read()
+        data = json.loads(body) if body.strip().startswith(b"{") else {}
+        if not data:
+            log(f"gdelt {conflict['key']}: non-JSON answer {body[:120]!r}")
+    except Exception as ex:  # noqa: BLE001
+        log(f"gdelt {conflict['key']} failed: {ex}")
+        if "429" in str(ex):
+            gdelt_blocked = True
     out = []
     for a in data.get("articles", []):
         try:

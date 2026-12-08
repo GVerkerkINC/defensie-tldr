@@ -104,7 +104,7 @@ def classify(posts, items, llm_json):
         f"id: {p['id']}\nplatform: {p['platform']}\nauthor: {p['author']}{' (official)' if p.get('official') else ''}\n"
         f"conflict: {p['conflict']}\ntext: {p['text'][:400]}\nnews:\n" + "\n".join(heads.get(p["conflict"], [])[:8])
         for p in posts)
-    res = llm_json(CLASSIFY_SYSTEM, user, max_tokens=5000) or {}
+    res = llm_json(CLASSIFY_SYSTEM, user, max_tokens=2500) or {}
     by = {r.get("id"): r for r in res.get("posts", []) if isinstance(r, dict)}
     for p in posts:
         r = by.get(p["id"])
@@ -135,10 +135,12 @@ def collect(prev_posts, items, llm_json, daily):
     for p in new:
         p["status"] = "unverified"
         posts[p["id"]] = p
-    classify(new[:10], items, llm_json)
-    classify(new[10:], items, llm_json)
+    for i in range(0, len(new), 5):  # small batches: the free AI tier has a low tokens-per-minute limit
+        classify(new[i:i + 5], items, llm_json)
     if daily:  # re-check posts that are still unverified against newer news
-        classify([p for p in posts.values() if p.get("status") == "unverified" and p.get("classified")][:10], items, llm_json)
+        recheck = [p for p in posts.values() if p.get("status") == "unverified" and p.get("classified")][:10]
+        for i in range(0, len(recheck), 5):
+            classify(recheck[i:i + 5], items, llm_json)
     log(f"field: {len(fresh)} fetched, {len(new)} new, {len(posts)} kept")
     return sorted([p for p in posts.values() if p.get("relevant", True)],
                   key=lambda p: p.get("published") or "", reverse=True)[:150]

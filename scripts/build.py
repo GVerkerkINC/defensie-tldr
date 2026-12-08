@@ -204,6 +204,8 @@ def fetch_items(feeds, categories, conflicts):
     for i, c in enumerate(conflicts):
         if i % 3 != NOW.hour % 3 or not c.get("gdelt"):
             continue
+        if sources.gdelt_blocked:
+            break
         for a in sources.gdelt_conflict(c):
             if a["published"] < cutoff:
                 continue
@@ -250,10 +252,13 @@ def llm_json(system, user, max_tokens=3000):
             if _llm_calls:
                 time.sleep(5 + attempt * 20)  # stay under per-minute limits
             _llm_calls += 1
+            mt = max_tokens
+            if name == "groq":  # Groq counts input + max_tokens against an ~8K tokens-per-minute limit
+                mt = max(800, min(max_tokens, 7600 - (len(system) + len(user)) // 3))
             payload = {
                 "model": model,
                 "temperature": 0.2,
-                "max_tokens": max_tokens,
+                "max_tokens": mt,
                 "response_format": {"type": "json_object"},
                 "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}],
             }

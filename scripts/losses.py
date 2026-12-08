@@ -61,6 +61,8 @@ def oryx(side):
     try:
         text = re.sub(r"<[^>]+>", " ", get(ORYX[side], 60).decode("utf-8", "replace"))
         m = re.search(r"(Russia|Ukraine)\s*-\s*([\d,\.]+)\s*,\s*of which", text)
+        if not m:
+            log(f"oryx {side}: total not found")
         return int(re.sub(r"\D", "", m.group(2))) if m else None
     except Exception as ex:  # noqa: BLE001
         log(f"oryx {side} failed: {ex}")
@@ -77,7 +79,7 @@ def ukraine(stats_ukr):
             ru.append(fig({"personnel": "casualties"}.get(c["key"], c["key"]), c["total"], "claim",
                           "Generale Staf Oekraïne / General Staff of Ukraine", gs, los.get("date"),
                           "ua", c.get("d24")))
-    for side, out in (("russia", ru), ("ukraine", ua)):
+    for side, out in (("russia", ru),):  # WarSpotting only tracks Russian losses
         total, new = warspotting(side)
         if total:
             out.append(fig("equipment", total, "confirmed", "WarSpotting", "https://ukr.warspotting.net/", None, None, new))
