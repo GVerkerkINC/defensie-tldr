@@ -7,6 +7,7 @@ const I18N = {
     tab_news: "Nieuws & conflicten",
     tab_systems: "Wapensystemen",
     tab_archive: "Archief",
+    scroll_more: "↓ Scroll voor meer",
     active_conflicts: "Actieve conflicten",
     n_war: (n) => `${n} ${n === 1 ? "oorlog" : "oorlogen"}`, n_conflict: (n) => `${n} gewapende conflict${n === 1 ? "" : "en"}`,
     n_tension: (n) => `${n} spanning${n === 1 ? "" : "en"}`, n_review: (n) => `${n} in beoordeling`,
@@ -123,6 +124,7 @@ const I18N = {
     tab_news: "News & conflicts",
     tab_systems: "Weapon systems",
     tab_archive: "Archive",
+    scroll_more: "↓ Scroll for more",
     active_conflicts: "Active conflicts",
     n_war: (n) => `${n} war${n === 1 ? "" : "s"}`, n_conflict: (n) => `${n} armed conflict${n === 1 ? "" : "s"}`,
     n_tension: (n) => `${n} area${n === 1 ? "" : "s"} of tension`, n_review: (n) => `${n} in review`,
@@ -345,7 +347,7 @@ function renderNewsPage() {
   $("#conf-heading").innerHTML = c ? `<i class="dot ${esc(c.level)}"></i>${esc(c.name[state.lang])} ${badge(c)}` : esc(t("world"));
   if (c && state.partyFor !== c.key) { state.party = 0; state.partyFor = c.key; }
   $("#conf-reset").hidden = !c;
-  renderConflictNews(); renderPanel(); renderMap(); renderConflictList(); renderHighlights(); renderField(); renderFilters(); renderNews();
+  renderConflictNews(); renderPanel(); requestAnimationFrame(updateScrollHints); renderMap(); renderConflictList(); renderHighlights(); renderField(); renderFilters(); renderNews();
 }
 const currentConflict = () => state.data.conflicts.find((c) => c.key === state.conflict) || null;
 const stOf = (c) => c.review ? "review" : (c.status?.status || "active");
@@ -878,6 +880,19 @@ $("#cbar-head").addEventListener("click", cbarClick);
 $("#cbar-head").addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); cbarClick(e); } });
 $("#conflict-list").addEventListener("click", (e) => { if (e.target.closest("a.conf")) cbarSet(false); });
 cbarSet(false);
+
+/* scroll hint: a fade + "scroll for more" at the bottom while a column has more content below */
+function updateScrollHints() {
+  document.querySelectorAll(".scroll-box").forEach((box) => {
+    const el = box.firstElementChild;
+    box.classList.toggle("more-below", el.scrollHeight - el.scrollTop - el.clientHeight > 6);
+  });
+}
+document.querySelectorAll(".scroll-box > :first-child").forEach((el) => el.addEventListener("scroll", updateScrollHints, { passive: true }));
+document.querySelectorAll(".scroll-box .scroll-hint").forEach((h) => h.addEventListener("click", () => {
+  const el = h.parentElement.firstElementChild; el.scrollBy({ top: el.clientHeight * 0.8, behavior: "smooth" });
+}));
+window.addEventListener("resize", updateScrollHints);
 $("#field").addEventListener("click", (e) => {
   const b = e.target.closest("[data-pm]"); if (!b) return;
   const box = $(`#pm-${b.dataset.pm}`); box.classList.toggle("blurred");
