@@ -527,7 +527,7 @@ function renderSystemsPage() {
       if (!inS.length) continue;
       html += `<h3 class="sub-h">${esc(sv[state.lang])}</h3><div class="sys-grid">` + inS.map((s) => `
         <a class="sys-tile" href="#systeem/${esc(s.id)}">
-          <div class="sys-img">${s.detail?.image?.thumb ? `<img src="${esc(safeUrl(s.detail.image.thumb))}" alt="" loading="lazy" referrerpolicy="no-referrer">` : placeholder(s)}</div>
+          <div class="sys-img">${s.image?.thumb ? `<img src="${esc(safeUrl(s.image.thumb))}" alt="" loading="lazy" referrerpolicy="no-referrer">` : placeholder(s)}</div>
           <div class="sys-body">
             <div class="sys-name">${flag(s.origin)}<span>${esc(s.name)}</span></div>
             ${s.detail ? `<div class="muted small">${esc(s.detail["type_" + state.lang] || "")}</div>` : ""}
@@ -549,7 +549,7 @@ function renderSystemDetail() {
   const confs = state.data.conflicts.filter((c) => s.conflicts.includes(c.key));
   const ids = byId();
   const arts = s.articles.map((id) => ids[id]).filter(Boolean);
-  const img = D?.image;
+  const img = s.image || D?.image;
   const ops = (D?.operators || []);
   const opHtml = (list) => `<div class="ops">${list.map((o) => `<div class="op">${flag(o.iso2, countryName(o.iso2))}<span class="op-q">${o.quantity ? esc(o.quantity) : "?"}${o.year ? ` <span class="muted">(${esc(o.year)})</span>` : ""}</span></div>`).join("")}</div>`;
   const groups = {};

@@ -22,6 +22,7 @@ import build  # noqa: E402  (reuses the Gemini helper)
 
 ROOT = Path(__file__).resolve().parent.parent
 DETAIL = ROOT / "data" / "systems_detail.json"
+IMAGES = ROOT / "data" / "systems_images.json"
 MAX_PER_RUN = int(os.environ.get("MAX_SYSTEMS", "40"))
 REFRESH_DAYS = 60
 UA = "DefensieTLDR-bot/1.0 (static news digest; low volume)"
@@ -119,8 +120,28 @@ def generate(system):
             "source": "Wikipedia (CC BY-SA), summarised with Gemini"}
 
 
+def update_images(systems):
+    """Fetch a freely licensed Commons photo for every system (no AI needed)."""
+    images = json.loads(IMAGES.read_text(encoding="utf-8")) if IMAGES.exists() else {}
+    for s in systems:
+        if s["id"] in images and images[s["id"]]:
+            continue
+        try:
+            res = api("https://en.wikipedia.org/w/api.php", action="query", prop="pageimages", redirects=1,
+                      titles=s["wiki"], piprop="name")
+            name = res["query"]["pages"][0].get("pageimage")
+            images[s["id"]] = commons_image(name)
+            log(f"image {s['id']}: {name} -> {'ok' if images[s['id']] else 'none'}")
+        except Exception as ex:  # noqa: BLE001
+            log(f"image {s['id']} failed: {ex}")
+    IMAGES.write_text(json.dumps(images, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+
+
 def main():
     systems = json.loads((ROOT / "data" / "systems.json").read_text(encoding="utf-8"))["systems"]
+    update_images(systems)
+    if os.environ.get("IMAGES_ONLY"):
+        return
     details = json.loads(DETAIL.read_text(encoding="utf-8")) if DETAIL.exists() else {}
     stale = (date.today() - timedelta(days=REFRESH_DAYS)).isoformat()
     todo = [s for s in systems if not (details.get(s["id"]) or {}).get("locked")
