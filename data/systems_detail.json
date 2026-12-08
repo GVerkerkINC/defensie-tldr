@@ -762,5 +762,725 @@
   "wiki_url": "https://en.wikipedia.org/wiki/M142_HIMARS",
   "generated": "2026-12-08",
   "source": "Wikipedia (CC BY-SA), summarised with Gemini"
+ },
+ "cv90": {
+  "type_en": "Tracked armored combat vehicle / Infantry fighting vehicle",
+  "type_nl": "Rupsband gepantserd gevechtsvoertuig / Gevechtstank",
+  "manufacturer": "Swedish Defence Materiel Administration (FMV), Hägglund & Söner, Bofors, Alvis Hägglunds, BAE Systems Hägglunds",
+  "in_service": "mid-1990s–present",
+  "role_en": "The Combat Vehicle 90 (CV90) is a family of tracked armored combat vehicles developed to provide high mobility, air defense, anti-tank capability, and high survivability in subarctic climates. It transports and supports fully equipped infantry while offering specialized variants for command and control, forward artillery observation, anti-aircraft, and engineering roles. Today, it operates across numerous armed forces, continuously evolving through technological advances to meet changing battlefield requirements.",
+  "role_nl": "De Combat Vehicle 90 (CV90) is een familie van rupsband gepantserde gevechtsvoertuigen, ontworpen om hoge mobiliteit, luchtverdediging, antitankcapaciteiten en een hoge overlevingskans te bieden in subarctische klimaten. Het vervoert en ondersteunt volledig uitgeruste infanterie en biedt gespecialiseerde varianten voor commando en controle, voorwaartse artillerie-observatie, luchtverdediging en geniediensten. Vandaag de dag is het in dienst bij tal van strijdkrachten en evolueert het voortdurend door technische vooruitgang om te voldoen aan veranderende slagveldeisen.",
+  "specs": [
+   {
+    "label_en": "Combat weight",
+    "label_nl": "Gevechtsgewicht",
+    "value": "23 to 35 tonnes"
+   },
+   {
+    "label_en": "Maximum road speed",
+    "label_nl": "Maximale snelheid op de weg",
+    "value": "70 km/h"
+   },
+   {
+    "label_en": "Maximum road range",
+    "label_nl": "Maximale actieradius op de weg",
+    "value": "320 to 600 km"
+   },
+   {
+    "label_en": "Main armament (Swedish)",
+    "label_nl": "Hoofdbewapening (Zweeds)",
+    "value": "40 mm Bofors autocannon"
+   },
+   {
+    "label_en": "Main armament (Export)",
+    "label_nl": "Hoofdbewapening (Export)",
+    "value": "30 mm Mk44 or 35 mm Bushmaster autocannon"
+   },
+   {
+    "label_en": "Troop capacity",
+    "label_nl": "Troepencapaciteit",
+    "value": "6 to 8 fully equipped soldiers"
+   }
+  ],
+  "subsystems": [
+   {
+    "group": "weapons",
+    "name": "Bofors 40 mm autocannon",
+    "desc_en": "40 mm Bofors autocannon used on Swedish domestic versions.",
+    "desc_nl": "40 mm Bofors snelvuurkanon gebruikt op Zweedse binnenlandse versies."
+   },
+   {
+    "group": "weapons",
+    "name": "Bushmaster Mk44 / Bushmaster III",
+    "desc_en": "30 mm or 35 mm autocannon used on export versions.",
+    "desc_nl": "30 mm of 35 mm snelvuurkanon gebruikt op exportversies."
+   },
+   {
+    "group": "weapons",
+    "name": "Coaxial machine gun",
+    "desc_en": "7.62 mm coaxial machine gun (or PKMT machine gun on specific versions).",
+    "desc_nl": "7,62 mm coaxiaal machinegeweer (of PKMT machinegeweer op specifieke versies)."
+   },
+   {
+    "group": "weapons",
+    "name": "Grenade launchers",
+    "desc_en": "Six 76 mm grenade launchers arranged in two clusters of three.",
+    "desc_nl": "Zes 76 mm granaatwerpers gerangschikt in twee clusters van drie."
+   },
+   {
+    "group": "protection",
+    "name": "MEXAS ceramic applique armor",
+    "desc_en": "Ceramic appliqué armor providing increased protection against IEDs, EFPs, and 30 mm APFSDS.",
+    "desc_nl": "Keramisch aanpantsering die extra bescherming biedt tegen IED's, EFP's en 30 mm APFSDS."
+   },
+   {
+    "group": "protection",
+    "name": "Iron Fist active protection system",
+    "desc_en": "Multi-sensor early warning system using infrared and radar sensors to deploy soft- and hard-kill countermeasures.",
+    "desc_nl": "Multisensor vroeghuarschuwingssysteem met infrarood- en radarsensoren voor soft- en hard-kill tegenmaatregelen."
+   },
+   {
+    "group": "sensors",
+    "name": "PS-95 radar",
+    "desc_en": "Thomson CSF Harfang (Thales Group) radar fitted on anti-aircraft variants.",
+    "desc_nl": "Thomson CSF Harfang (Thales Group) radar gemonteerd op luchtafweervarianten."
+   },
+   {
+    "group": "propulsion",
+    "name": "Scania DSI14 diesel engine",
+    "desc_en": "Diesel engine providing 550 horsepower.",
+    "desc_nl": "Dieselmotor die 550 paardenkracht levert."
+   }
+  ],
+  "strengths_en": [
+   "Very good mobility in snow, wetlands, and rough terrain.",
+   "High level of protection against heavy anti-tank mines, IEDs, and kinetic rounds.",
+   "Advanced digital electronic architecture and automatic defensive aid suites on later variants.",
+   "High commonality across multiple variants and extensive modular upgrade paths."
+  ],
+  "strengths_nl": [
+   "Zeer goede mobiliteit in sneeuw, wetlands en ruw terrein.",
+   "Hoge mate van bescherming tegen zware antitankmijnen, IED's en kinetische munitie.",
+   "Geavanceerde digitale elektronische architectuur en automatische verdedigingshulpsystemen op latere varianten.",
+   "Grote mate van onderlinge compatibiliteit tussen verschillende varianten en uitgebreide modulair op te waarderen paden."
+  ],
+  "weaknesses_en": [
+   "Increased curb weight over successive marks due to heavier armour and payload requirements.",
+   "Substantial modifications and added armor reduce the available troop carrying capacity from eight down to six soldiers."
+  ],
+  "weaknesses_nl": [
+   "Toegenomen leeggewicht over opeenvolgende generaties door zwaardere pantsering en nuttige lading.",
+   "Aanzienlijke aanpassingen en extra pantsering verminderen de troepencapaciteit van acht naar zes militairen."
+  ],
+  "operators": [
+   {
+    "iso2": "dk",
+    "country_en": "Denmark",
+    "country_nl": "Denemarken",
+    "quantity": "45",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "ee",
+    "country_en": "Estonia",
+    "country_nl": "Estland",
+    "quantity": "44",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "fi",
+    "country_en": "Finland",
+    "country_nl": "Finland",
+    "quantity": "102",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "nl",
+    "country_en": "Netherlands",
+    "country_nl": "Nederland",
+    "quantity": "128",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "no",
+    "country_en": "Norway",
+    "country_nl": "Noorwegen",
+    "quantity": "104",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "sk",
+    "country_en": "Slovakia",
+    "country_nl": "Slowakije",
+    "quantity": "152",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "se",
+    "country_en": "Sweden",
+    "country_nl": "Zweden",
+    "quantity": "499",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "ch",
+    "country_en": "Switzerland",
+    "country_nl": "Zwitserland",
+    "quantity": "186",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "ua",
+    "country_en": "Ukraine",
+    "country_nl": "Oekraïne",
+    "quantity": "50",
+    "year": null,
+    "status": "current"
+   }
+  ],
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Stridsfordon_90_Revinge_2012-2.jpg/960px-Stridsfordon_90_Revinge_2012-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Stridsfordon_90_Revinge_2012-2.jpg",
+   "artist": "Jorchr",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "wiki_url": "https://en.wikipedia.org/wiki/Combat_Vehicle_90",
+  "generated": "2026-12-08",
+  "source": "Wikipedia (CC BY-SA), summarised with Gemini"
+ },
+ "m2-bradley": {
+  "type_en": "Infantry fighting vehicle",
+  "type_nl": "Infanteriegevechtsvoertuig",
+  "manufacturer": "BAE Systems Land & Armaments (formerly United Defense)",
+  "in_service": "1981",
+  "role_en": "The M2 Bradley is designed for reconnaissance and to transport a nine-man rifle squad, providing protection from small arms fire. It provides firepower to both suppress and eliminate most threats to friendly infantry while maintaining high maneuverability to keep up with heavy armor during an advance. Today, it serves in mechanized and reconnaissance units, engaging enemy armor, infantry, and fortified positions.",
+  "role_nl": "De M2 Bradley is ontworpen voor verkennen en het vervoeren van een negenkoppige infanteriegroep, waarbij bescherming wordt geboden tegen handvuurwapens. Het voertuig levert vuurkracht om de meeste bedreigingen voor bevriende infanterie te onderdrukken en te elimineren, en is zeer wendbaar om gelijke tred te houden met zware bepantsering tijdens een opmars. Vandaag de dag dient het in gemotoriseerde en verkenningseenheden en bestrijdt het vijandelijke pantservoertuigen, infanterie en versterkte posities.",
+  "specs": [
+   {
+    "label_en": "Main armament",
+    "label_nl": "Hoofdbewapening",
+    "value": "M242 25 mm autocannon"
+   },
+   {
+    "label_en": "Secondary armament",
+    "label_nl": "Secundaire bewapening",
+    "value": "M240C 7.62 mm coaxial machine gun, TOW missile system"
+   },
+   {
+    "label_en": "Crew",
+    "label_nl": "Bemanning",
+    "value": "3 (commander, gunner, driver)"
+   },
+   {
+    "label_en": "Passengers",
+    "label_nl": "Passagiers",
+    "value": "6 fully equipped soldiers"
+   },
+   {
+    "label_en": "Base armor",
+    "label_nl": "Basisbepantsering",
+    "value": "1 inch aluminum hull with steel applique"
+   }
+  ],
+  "subsystems": [
+   {
+    "group": "weapons",
+    "name": "M242 25 mm autocannon",
+    "desc_en": "Single-barrel automatic cannon with integrated dual-feed mechanism.",
+    "desc_nl": "Automatisch kanon met enkele loop en geïntegreerd dubbel toevoermechanisme."
+   },
+   {
+    "group": "weapons",
+    "name": "M240C machine gun",
+    "desc_en": "7.62 mm coaxial machine gun mounted alongside the main cannon.",
+    "desc_nl": "7,62 mm coaxiaal machinegeweer gemonteerd naast het hoofdkanon."
+   },
+   {
+    "group": "weapons",
+    "name": "TOW missile system",
+    "desc_en": "Anti-tank missile system for engaging heavier targets such as tanks.",
+    "desc_nl": "Antitankraketsysteem voor het bestrijden van zwaardere doelen zoals tanks."
+   },
+   {
+    "group": "weapons",
+    "name": "M231 Firing Port Weapon",
+    "desc_en": "Modified M16 assault rifles fitted into firing ports.",
+    "desc_nl": "Gewijzigde M16-aanvalsgeweren gemonteerd in schietgaten."
+   },
+   {
+    "group": "protection",
+    "name": "Aluminum and steel hull",
+    "desc_en": "Base aluminum hull with steel applique plates and spaced laminate armor.",
+    "desc_nl": "Aluminium romp met stalen appliqueplaten en gelamineerde bepantsering met tussenruimte."
+   },
+   {
+    "group": "protection",
+    "name": "Kevlar spall liners",
+    "desc_en": "Added to critical areas inside the vehicle to protect against fragmentation.",
+    "desc_nl": "Toegevoegd aan kritieke gebieden in het voertuig ter bescherming tegen scherven."
+   },
+   {
+    "group": "protection",
+    "name": "Bradley Reactive Armor Tiles (BRAT)",
+    "desc_en": "Reactive armor system used for enhanced protection against anti-tank threats.",
+    "desc_nl": "Reactief pantsersysteem gebruikt voor verbeterde bescherming tegen antitankdreigingen."
+   }
+  ],
+  "strengths_en": [
+   "High tactical mobility and cross-country speed to keep up with M1 Abrams tanks",
+   "Strong firepower including a 25 mm autocannon and TOW anti-tank missiles",
+   "High survivability praised by crews, protecting soldiers from hits that would destroy older APCs",
+   "Ability to recover and repair many combat-damaged vehicles"
+  ],
+  "strengths_nl": [
+   "Hoge tactische mobiliteit en terreinsnelheid om gelijke tred te houden met M1 Abrams-tanks",
+   "Sterke vuurkracht inclusief een 25 mm autocanon en TOW-antitankraketten",
+   "Hoge overleefbaarheid geprezen door bemanningen, waardoor soldaten worden beschermd tegen treffers die oudere APC's zouden vernietigen",
+   "Mogelijkheid om veel door gevechten beschadigde voertuigen te bergen en te repareren"
+  ],
+  "weaknesses_en": [
+   "Vulnerability to improvised explosive devices (IEDs) and rocket-propelled grenades (RPGs) in urban combat",
+   "Initial amphibious flotation capability had to be removed after armor upgrades due to weight",
+   "History of friendly fire incidents during past conflicts requiring additional identification markers",
+   "Prone to being disabled by mines and modern anti-tank guided missiles (ATGMs) in peer conflicts"
+  ],
+  "weaknesses_nl": [
+   "Kwetsbaarheid voor bermbommen (IED's) en raketaangedreven granaten (RPG's) in stedelijke gevechten",
+   "Initiële amfibische drijfvermogen moest na pantserupgrades worden verwijderd vanwege extra gewicht",
+   "Geschiedenis van incidenten met eigen vuur tijdens eerdere conflicten die extra identificatiemarkeringen vereisten",
+   "Gevoelig voor uitschakeling door mijnen en moderne antitankgeleide raketten (ATGMs) in gelijke conflicten"
+  ],
+  "operators": [
+   {
+    "iso2": "hr",
+    "country_en": "Croatia",
+    "country_nl": "Kroatië",
+    "quantity": "89",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "lb",
+    "country_en": "Lebanon",
+    "country_nl": "Libanon",
+    "quantity": "32",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "ru",
+    "country_en": "Russia",
+    "country_nl": "Rusland",
+    "quantity": "12",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "sa",
+    "country_en": "Saudi Arabia",
+    "country_nl": "Saoedi-Arabië",
+    "quantity": "400",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "ua",
+    "country_en": "Ukraine",
+    "country_nl": "Oekraïne",
+    "quantity": "300+",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "us",
+    "country_en": "United States",
+    "country_nl": "Verenigde Staten",
+    "quantity": "4285",
+    "year": 2025,
+    "status": "current"
+   }
+  ],
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/US_M2A1_Bradley_deployed_to_Saudi_Arabia_during_Operation_Desert_Shield.jpg/960px-US_M2A1_Bradley_deployed_to_Saudi_Arabia_during_Operation_Desert_Shield.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:US_M2A1_Bradley_deployed_to_Saudi_Arabia_during_Operation_Desert_Shield.jpg",
+   "artist": "SGT. Brian Cumper",
+   "license": "Public domain",
+   "license_url": null
+  },
+  "wiki_url": "https://en.wikipedia.org/wiki/M2_Bradley",
+  "generated": "2026-12-08",
+  "source": "Wikipedia (CC BY-SA), summarised with Gemini"
+ },
+ "bmp-3": {
+  "type_en": "Infantry fighting vehicle",
+  "type_nl": "Gevechtsvoertuig voor infanterie",
+  "manufacturer": "Kurganmashzavod",
+  "in_service": "1987-present",
+  "role_en": "The BMP-3 is a tracked infantry fighting vehicle designed to transport personnel to the battlefield, provide fire support, and engage enemy armored targets, fortifications, and infantry. It features an unconventional layout with a rear-mounted engine and heavy armament combination, allowing it to operate alongside mechanized forces in various terrains. Today, it remains in service with numerous militaries worldwide and continues to receive modernizations including improved optics, electronic warfare systems, and additional armor.",
+  "role_nl": "De BMP-3 is een rupsband-gevechtsvoertuig voor infanterie dat is ontworpen om personeel naar het slagveld te vervoeren, vuursteun te bieden en vijandelijke gepantserde doelen, vestingwerken en infanterie te bestrijden. Het voertuig heeft een onconventionele indeling met een motor aan de achterzijde en een zware bewapeningscombinatie, waardoor het in diverse terreinen kan opereren naast gemotoriseerde eenheden. Vandaag de dag is het in dienst bij tal van krijgsmachten wereldwijd en wordt het nog steeds gemoderniseerd met onder meer verbeterde optica, elektronische oorlogsvoeringssystemen en extra pantsering.",
+  "specs": [
+   {
+    "label_en": "Main gun",
+    "label_nl": "Hoofdkanon",
+    "value": "2A70 100 mm rifled gun / 2A72 30 mm autocannon"
+   },
+   {
+    "label_en": "Engine power",
+    "label_nl": "Motorvermogen",
+    "value": "500 hp (UTD-29M)"
+   },
+   {
+    "label_en": "Operational range",
+    "label_nl": "Operationeel bereik",
+    "value": "600 km"
+   },
+   {
+    "label_en": "Maximum capacity",
+    "label_nl": "Maximale capaciteit",
+    "value": "Driver, 2 bow infantrymen, 5 rear infantrymen, 2-man turret crew"
+   },
+   {
+    "label_en": "Secondary armament",
+    "label_nl": "Secundaire bewapening",
+    "value": "7.62 mm PKT machine guns"
+   }
+  ],
+  "subsystems": [
+   {
+    "group": "weapons",
+    "name": "2A70 100 mm gun",
+    "desc_en": "Low-velocity 100 mm rifled gun capable of firing conventional shells and 9M117 Bastion ATGMs.",
+    "desc_nl": "Lage-snelheid 100 mm getrokken kanon dat conventionele granaten en 9M117 Bastion antitankraketten kan afvuren."
+   },
+   {
+    "group": "weapons",
+    "name": "2A72 30 mm autocannon",
+    "desc_en": "Dual-feed 30 mm autocannon mounted coaxially in the turret.",
+    "desc_nl": "Dubbel gevoed 30 mm automatische kanon coaxiaal opgesteld in de koepel."
+   },
+   {
+    "group": "weapons",
+    "name": "PKT 7.62 mm machine gun",
+    "desc_en": "Coaxial and bow-mounted 7.62 mm machine guns.",
+    "desc_nl": "Coaxiale en in de neus gemonteerde 7.62 mm machinegeweren."
+   },
+   {
+    "group": "sensors",
+    "name": "Sodema gunner's main sight",
+    "desc_en": "Two-plane stabilized gunner's main sight with integrated laser rangefinder and missile guidance channel plus thermal imaging.",
+    "desc_nl": "In twee vlakken gestabiliseerd hoofdrichtmiddel voor de schutter met geïntegreerde laserafstandsmeter, raketgeleidingskanaal en thermische camera."
+   },
+   {
+    "group": "propulsion",
+    "name": "UTD-29M engine",
+    "desc_en": "500 hp diesel four-stroke, liquid-cooled engine located in the rear.",
+    "desc_nl": "500 pk viertakt dieselmotor met vloeistofkoeling, geplaatst aan de achterzijde."
+   },
+   {
+    "group": "other",
+    "name": "Water-jet propulsion unit",
+    "desc_en": "Single-stage, axial, auger-type water jets for amphibious capability.",
+    "desc_nl": "Enkelstaps, axiale waterjets van het vijzeltype voor amfibische vaardigheden."
+   }
+  ],
+  "strengths_en": [
+   "Exceptionally heavy firepower for an infantry fighting vehicle, combining a 100 mm gun, 30 mm autocannon, and anti-tank guided missiles.",
+   "Capable of firing all weapons accurately while stationary, on the move, and afloat.",
+   "Amphibious capability with integrated water-jet propulsion.",
+   "Long operational range of up to 600 km."
+  ],
+  "strengths_nl": [
+   "Uitzonderlijk zware vuurkracht voor een infanteriegevechtsvoertuig, dankzij de combinatie van een 100 mm kanon, 30 mm snelvuurkanon en antitankraketten.",
+   "In staat om alle wapens nauwkeurig af te vuren vanuit stilstand, tijdens de beweging en al varend.",
+   "Amfibische capaciteit voorzien van geïntegreerde waterjetstuwkracht.",
+   "Groot operationeel bereik tot maximaal 600 km."
+  ],
+  "weaknesses_en": [
+   "Unconventional internal layout places troops near or over the engine and fuel components.",
+   "Heavy combat losses confirmed during recent conflicts such as the Russian invasion of Ukraine.",
+   "Original baseline variants required substantial upgrades in armor, optics, and electronic warfare systems to meet modern threat environments."
+  ],
+  "weaknesses_nl": [
+   "Onconventionele interne indeling plaatst troepen nabij of over de motor- en brandstofcomponenten.",
+   "Zware gevechtsverliezen bevestigd tijdens recente conflicten zoals de Russische invasie van Oekraïne.",
+   "De oorspronkelijke basisvarianten vereisten aanzienlijke upgrades op het gebied van pantsering, optica en elektronische oorlogsvoering om aan moderne dreigingen te voldoen."
+  ],
+  "operators": [
+   {
+    "iso2": "az",
+    "country_en": "Azerbaijan",
+    "country_nl": "Azerbeidzjan",
+    "quantity": "118",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "cy",
+    "country_en": "Cyprus",
+    "country_nl": "Cyprus",
+    "quantity": "43",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "id",
+    "country_en": "Indonesia",
+    "country_nl": "Indonesië",
+    "quantity": "54",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "iq",
+    "country_en": "Iraq",
+    "country_nl": "Irak",
+    "quantity": "300",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "kw",
+    "country_en": "Kuwait",
+    "country_nl": "Koeweit",
+    "quantity": "225",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "ru",
+    "country_en": "Russia",
+    "country_nl": "Rusland",
+    "quantity": "750",
+    "year": "2026",
+    "status": "current"
+   },
+   {
+    "iso2": "kr",
+    "country_en": "South Korea",
+    "country_nl": "Zuid-Korea",
+    "quantity": "40",
+    "year": "2022",
+    "status": "current"
+   },
+   {
+    "iso2": "tm",
+    "country_en": "Turkmenistan",
+    "country_nl": "Turkmenistan",
+    "quantity": "4",
+    "year": "2024",
+    "status": "current"
+   },
+   {
+    "iso2": "ua",
+    "country_en": "Ukraine",
+    "country_nl": "Oekraïne",
+    "quantity": "4",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "ae",
+    "country_en": "United Arab Emirates",
+    "country_nl": "Verenigde Arabische Emiraten",
+    "quantity": "390",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "ve",
+    "country_en": "Venezuela",
+    "country_nl": "Venezuela",
+    "quantity": "123",
+    "year": null,
+    "status": "current"
+   }
+  ],
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Army2016demo-011.jpg/960px-Army2016demo-011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Army2016demo-011.jpg",
+   "artist": "Vitaly V. Kuzmin",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "wiki_url": "https://en.wikipedia.org/wiki/BMP-3",
+  "generated": "2026-12-08",
+  "source": "Wikipedia (CC BY-SA), summarised with Gemini"
+ },
+ "caesar": {
+  "type_en": "Self-propelled gun",
+  "type_nl": "Zelfrijdend kanon",
+  "manufacturer": "GIAT Industries (KNDS France)",
+  "in_service": "2003–present",
+  "role_en": "The CAESAR is a 155 mm self-propelled artillery system designed to provide highly mobile, rapid fire support to ground forces. Integrated onto a truck chassis, it can quickly deploy, fire accurately at targets over long distances, and relocate before enemy counter-battery fire can respond. It is used internationally by various armies and has seen active combat deployments in conflicts across Afghanistan, Mali, Iraq, and Ukraine.",
+  "role_nl": "De CAESAR is een 155 mm zelfrijdend artilleriesysteem dat is ontworpen om grondtroepen te voorzien van uiterst mobiele en snelle vuursteun. Geïntegreerd op een vrachtwagenchassis kan het zich snel verplaatsen, nauwkeurig vuren op doelen over grote afstanden en weer vertrekken voordat vijandelijke antiactie kan reageren. Het wordt internationaal door verschillende legers gebruikt en is ingezet in gevechtsoperaties in onder meer Afghanistan, Mali, Irak en Oekraïne.",
+  "specs": [
+   {
+    "label_en": "Caliber",
+    "label_nl": "Kaliber",
+    "value": "155 mm, 52-caliber"
+   },
+   {
+    "label_en": "Chassis",
+    "label_nl": "Chassis",
+    "value": "6×6 or 8×8 truck chassis"
+   },
+   {
+    "label_en": "Range with ERFB ammunition",
+    "label_nl": "Bereik met ERFB-munitie",
+    "value": "More than 40 kilometres"
+   },
+   {
+    "label_en": "Range with rocket-assisted or smart ammunition",
+    "label_nl": "Bereik met raket-geassisteerde of slimme munitie",
+    "value": "Over 55 km"
+   }
+  ],
+  "subsystems": [
+   {
+    "group": "weapons",
+    "name": "155 mm / 52-caliber gun",
+    "desc_en": "Main 155 mm artillery piece capable of firing NATO-standard shells.",
+    "desc_nl": "Hoofdartilleriekanon van 155 mm dat NAVO-standaardgranaten kan afvuren."
+   },
+   {
+    "group": "sensors",
+    "name": "Inertial navigation system",
+    "desc_en": "Provides autonomous navigation and positioning data for the weapon network.",
+    "desc_nl": "Biedt autonome navigatie- en positioneringsgegevens voor het wapennetwerk."
+   },
+   {
+    "group": "communications",
+    "name": "Ballistic computer",
+    "desc_en": "Autonomous weapon network computer used for rapid and accurate fire calculations.",
+    "desc_nl": "Autonome computer van het wapennetwerk voor snelle en nauwkeurige vuurberekeningen."
+   },
+   {
+    "group": "protection",
+    "name": "Cabin armor add-ons",
+    "desc_en": "Optional armor plates fitted to the crew cabin for enhanced protection during deployments.",
+    "desc_nl": "Optionele pantserplaten aangebracht op de bemanningscabine voor extra bescherming tijdens inzet."
+   },
+   {
+    "group": "propulsion",
+    "name": "Renault Sherpa 5 / Unimog / Tatra chassis",
+    "desc_en": "Truck mobility bases used depending on the variant and customer choice.",
+    "desc_nl": "Vrachtwagenmobiliteitsbases die worden gebruikt afhankelijk van de variant en de keuze van de klant."
+   }
+  ],
+  "strengths_en": [
+   "High strategic and tactical mobility provided by the truck chassis",
+   "Long-range firing capability exceeding 40 km with standard and 55 km with rocket-assisted ammunition",
+   "Autonomous weapon network allowing rapid deployment and displacement (shoot-and-scoot capability)",
+   "Proven combat track record in multiple theatres including Afghanistan, Mali, and Ukraine"
+  ],
+  "strengths_nl": [
+   "Hoge strategische en tactische mobiliteit dankzij het vrachtwagenchassis",
+   "Grote dracht van meer dan 40 km met standaardmunitie en 55 km met raket-geassisteerde munitie",
+   "Autonoom wapennetwerk voor snelle inzet en verplaatsing (shoot-and-scoot-mogelijkheid)",
+   "Bewezen gevechtservaring in meerdere theaterconflicten, waaronder Afghanistan, Mali en Oekraïne"
+  ],
+  "weaknesses_en": [
+   "Limited organic crew protection compared to tracked self-propelled howitzers",
+   "Vulnerability to counter-battery fire if not relocated quickly after firing",
+   "Production backlogs that can affect delivery timelines for export customers"
+  ],
+  "weaknesses_nl": [
+   "Beperkte inherente bemanningsbescherming in vergelijking met rupsband-zelfrijdende howitsers",
+   "Kwetsbaarheid voor tegenbatterijvuur als er na het vuren niet snel wordt verplaatst",
+   "Productieachterstanden die de levertijden voor exportklanten kunnen beïnvloeden"
+  ],
+  "operators": [
+   {
+    "iso2": "am",
+    "country_en": "Armenia",
+    "country_nl": "Armenië",
+    "quantity": "36",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "ee",
+    "country_en": "Estonia",
+    "country_nl": "Estland",
+    "quantity": "24",
+    "year": "2026",
+    "status": "current"
+   },
+   {
+    "iso2": "fr",
+    "country_en": "France",
+    "country_nl": "Frankrijk",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "id",
+    "country_en": "Indonesia",
+    "country_nl": "Indonesië",
+    "quantity": "37",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "ma",
+    "country_en": "Morocco",
+    "country_nl": "Marokko",
+    "quantity": "36",
+    "year": "2022",
+    "status": "current"
+   },
+   {
+    "iso2": "sa",
+    "country_en": "Saudi Arabia",
+    "country_nl": "Saoedi-Arabië",
+    "quantity": "80",
+    "year": "2018",
+    "status": "current"
+   },
+   {
+    "iso2": "th",
+    "country_en": "Thailand",
+    "country_nl": "Thailand",
+    "quantity": "6",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "ua",
+    "country_en": "Ukraine",
+    "country_nl": "Oekraïne",
+    "quantity": "120",
+    "year": "2025",
+    "status": "current"
+   },
+   {
+    "iso2": "dk",
+    "country_en": "Denmark",
+    "country_nl": "Denemarken",
+    "quantity": "19",
+    "year": null,
+    "status": "former"
+   }
+  ],
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/French_Caesar_self-propelled_howitzer_in_Iraq.jpg/960px-French_Caesar_self-propelled_howitzer_in_Iraq.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:French_Caesar_self-propelled_howitzer_in_Iraq.jpg",
+   "artist": "Sgt. 1st Class Mikki Sprenkle",
+   "license": "Public domain",
+   "license_url": null
+  },
+  "wiki_url": "https://en.wikipedia.org/wiki/CAESAR_self-propelled_howitzer",
+  "generated": "2026-12-08",
+  "source": "Wikipedia (CC BY-SA), summarised with Gemini"
  }
 }
