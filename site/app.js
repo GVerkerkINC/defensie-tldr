@@ -7,6 +7,11 @@ const I18N = {
     tab_news: "Nieuws & conflicten",
     tab_systems: "Wapensystemen",
     tab_archive: "Archief",
+    active_conflicts: "Actieve conflicten",
+    n_war: (n) => `${n} ${n === 1 ? "oorlog" : "oorlogen"}`, n_conflict: (n) => `${n} gewapende conflict${n === 1 ? "" : "en"}`,
+    n_tension: (n) => `${n} spanning${n === 1 ? "" : "en"}`, n_review: (n) => `${n} in beoordeling`,
+    pin_on: "Vastgezet: klik om los te maken", pin_off: "Klik om open te houden",
+    theme_light: "Lichte kaart", theme_dark: "Donkere kaart",
     st_active: "Actief", st_ceasefire: "Staakt-het-vuren", st_dormant: "Slapend", st_frozen: "Bevroren", st_ended: "Beëindigd", st_review: "In beoordeling",
     review_note: "Automatisch gedetecteerd nieuw conflict. Wordt na 7 dagen definitief als het nieuws aanhoudt.",
     view_archive: "Archief en beëindigde conflicten →",
@@ -118,6 +123,11 @@ const I18N = {
     tab_news: "News & conflicts",
     tab_systems: "Weapon systems",
     tab_archive: "Archive",
+    active_conflicts: "Active conflicts",
+    n_war: (n) => `${n} war${n === 1 ? "" : "s"}`, n_conflict: (n) => `${n} armed conflict${n === 1 ? "" : "s"}`,
+    n_tension: (n) => `${n} area${n === 1 ? "" : "s"} of tension`, n_review: (n) => `${n} in review`,
+    pin_on: "Pinned: click to unpin", pin_off: "Click to keep open",
+    theme_light: "Light map", theme_dark: "Dark map",
     st_active: "Active", st_ceasefire: "Ceasefire", st_dormant: "Dormant", st_frozen: "Frozen", st_ended: "Ended", st_review: "In review",
     review_note: "Automatically detected new conflict. Becomes permanent after 7 days if the news continues.",
     view_archive: "Archive and ended conflicts →",
@@ -233,7 +243,7 @@ const state = {
   lang: localStorage.getItem("lang") || ((navigator.language || "nl").toLowerCase().startsWith("nl") ? "nl" : "en"),
   data: null, systems: null,
   tab: "news", conflict: null, system: null, sysConflict: null,
-  cat: "all", q: "", sysQ: "", shown: PAGE, confMore: false, party: 0,
+  cat: "all", q: "", sysQ: "", shown: PAGE, confMore: false, party: 0, mapTheme: localStorage.getItem("mapTheme") || "light", cbar: { open: false, pinned: false, level: null },
   arch: { period: "all", region: "", party: "", open: null }, timelines: {},
 };
 
@@ -295,6 +305,7 @@ function renderStatic() {
   $("#sys-search").placeholder = t("search");
   $("#more").textContent = t("more");
   $("#conf-reset").textContent = t("back_world");
+  if (typeof applyMapTheme === "function" && map) applyMapTheme();
   if (state.data) {
     const when = new Date(state.data.generated).toLocaleString(L10(), { dateStyle: "medium", timeStyle: "short" });
     $("#updated").textContent = `${t("updated")}: ${when}`;
@@ -510,11 +521,29 @@ function statsHtml(key) {
 function initMap() {
   if (typeof L === "undefined") { $("#map").hidden = true; return; }
   map = L.map("map", { worldCopyJump: true, zoomSnap: 0.5 }).setView([28, 25], 2);
-  // OpenStreetMap's own tiles: free, no key, attribution required. Darkened with CSS (.dark-tiles).
+  // OpenStreetMap's own tiles: free, no key, attribution required. Light by default; dark = CSS filter.
   L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
-    maxZoom: 10, className: "dark-tiles",
+    maxZoom: 10,
     attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
   }).addTo(map);
+  const Toggle = L.Control.extend({
+    options: { position: "topright" },
+    onAdd() {
+      const b = L.DomUtil.create("button", "map-theme");
+      b.type = "button";
+      L.DomEvent.disableClickPropagation(b);
+      b.addEventListener("click", () => { state.mapTheme = state.mapTheme === "dark" ? "light" : "dark"; localStorage.setItem("mapTheme", state.mapTheme); applyMapTheme(); });
+      return b;
+    },
+  });
+  new Toggle().addTo(map);
+  applyMapTheme();
+}
+function applyMapTheme() {
+  const dark = state.mapTheme === "dark";
+  $("#map").classList.toggle("map-dark", dark);
+  const b = document.querySelector(".map-theme");
+  if (b) { b.textContent = dark ? "☀️" : "🌙"; b.title = dark ? t("theme_light") : t("theme_dark"); b.setAttribute("aria-label", b.title); }
 }
 
 async function renderMap() {
@@ -558,7 +587,7 @@ async function renderMap() {
     for (const p of it.places || []) {
       if (p.type === "other") continue;
       ev++;
-      L.circleMarker([p.lat, p.lon], { radius: 4, color: "#ffb347", weight: 1, fillColor: "#ffb347", fillOpacity: 0.9 })
+      L.circleMarker([p.lat, p.lon], { radius: 4, color: "#9a4f00", weight: 1, fillColor: "#ffb347", fillOpacity: 0.9 })
         .bindPopup(`<b>${esc(p.name)}</b><br><a href="${esc(safeUrl(ids[it.id].link))}" target="_blank" rel="noopener">${esc(title(it))}</a>`)
         .addTo(overlay);
     }
@@ -570,7 +599,13 @@ async function renderMap() {
 
 /* ------------------------------------------------------- conflict list */
 function renderConflictList() {
-  const list = state.data.conflicts.filter((c) => stOf(c) !== "ended").sort((a, b) => b.count - a.count);
+  const live = state.data.conflicts.filter((c) => stOf(c) !== "ended");
+  const lvl = state.cbar.level;
+  const list = live.filter((c) => !lvl || c.level === lvl).sort((a, b) => b.count - a.count);
+  const n = (l) => live.filter((c) => c.level === l).length, nr = live.filter((c) => c.review).length;
+  $("#cbar-counts").innerHTML = ["war", "conflict", "tension"].map((l) =>
+    `<span class="cbar-count ${lvl === l ? "on" : ""}" data-level="${l}" role="button" tabindex="0"><i class="dot ${l}"></i>${t("n_" + l, n(l))}</span>`).join("") +
+    (nr ? `<span class="st st-review">${t("n_review", nr)}</span>` : "");
   $("#archive-link").textContent = t("view_archive");
   $("#conflict-list").innerHTML = list.map((c) => `
     <a class="conf ${state.conflict === c.key ? "on" : ""}" href="#c=${esc(c.key)}">
@@ -827,6 +862,37 @@ $("#more").addEventListener("click", () => { state.shown += PAGE; renderNews(); 
 $("#filters").addEventListener("click", (e) => { const b = e.target.closest("[data-cat]"); if (b) { state.cat = b.dataset.cat; state.shown = PAGE; renderFilters(); renderNews(); } });
 $("#news").addEventListener("click", (e) => { const b = e.target.closest(".tag[data-cat]"); if (b) { state.cat = b.dataset.cat; state.shown = PAGE; renderFilters(); renderNews(); } });
 window.addEventListener("hashchange", route);
+
+/* ---- "Active conflicts" bar: opens on hover, click pins it, tap on touch screens */
+const noHover = window.matchMedia("(hover: none)").matches;
+let cbarTimer = null;
+function cbarSet(open, pinned = state.cbar.pinned) {
+  state.cbar.open = open; state.cbar.pinned = pinned;
+  const bar = $("#cbar");
+  bar.classList.toggle("open", open); bar.classList.toggle("pinned", pinned);
+  $("#cbar-head").setAttribute("aria-expanded", String(open));
+  $("#cbar-pin").title = pinned ? t("pin_on") : t("pin_off");
+}
+$("#cbar").addEventListener("mouseenter", () => { if (noHover) return; clearTimeout(cbarTimer); cbarSet(true); });
+$("#cbar").addEventListener("mouseleave", () => { if (noHover || state.cbar.pinned) return; cbarTimer = setTimeout(() => cbarSet(false), 300); });
+function cbarToggle() {
+  if (noHover || !state.cbar.pinned) cbarSet(noHover ? !state.cbar.open : true, noHover ? !state.cbar.open : true);
+  else cbarSet(true, false);  // unpin; it closes when the mouse leaves
+}
+$("#cbar-head").addEventListener("click", (e) => {
+  const lv = e.target.closest("[data-level]");
+  if (lv) { state.cbar.level = state.cbar.level === lv.dataset.level ? null : lv.dataset.level; renderConflictList(); cbarSet(true); return; }
+  cbarToggle();
+});
+$("#cbar-head").addEventListener("keydown", (e) => {
+  if (e.key !== "Enter" && e.key !== " ") return;
+  e.preventDefault();
+  const lv = e.target.closest("[data-level]");
+  if (lv) { state.cbar.level = state.cbar.level === lv.dataset.level ? null : lv.dataset.level; renderConflictList(); cbarSet(true); return; }
+  if (state.cbar.open && !state.cbar.pinned) cbarSet(false); else cbarToggle();
+});
+$("#conflict-list").addEventListener("click", (e) => { if (e.target.closest("a.conf") && !state.cbar.pinned) cbarSet(false); });
+cbarSet(false);
 $("#field").addEventListener("click", (e) => {
   const b = e.target.closest("[data-pm]"); if (!b) return;
   const box = $(`#pm-${b.dataset.pm}`); box.classList.toggle("blurred");

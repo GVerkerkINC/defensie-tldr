@@ -37,6 +37,19 @@
 
   <!-- ============ Page 1: news & conflicts ============ -->
   <main id="view-news" class="wrap">
+    <div id="cbar" class="cbar">
+      <div id="cbar-head" class="cbar-head" role="button" tabindex="0" aria-expanded="false" aria-controls="cbar-drop">
+        <span class="cbar-arrow" aria-hidden="true">▼</span>
+        <b data-i18n="active_conflicts"></b>
+        <span id="cbar-counts" class="cbar-counts"></span>
+        <span id="cbar-pin" class="cbar-pin" aria-hidden="true">📌</span>
+      </div>
+      <div id="cbar-drop" class="cbar-drop">
+        <div id="conflict-list" class="conflict-list"></div>
+        <p class="cbar-foot"><a id="archive-link" class="link-btn" href="#archief"></a></p>
+      </div>
+    </div>
+
     <div class="conf-title">
       <h1 id="conf-heading"></h1>
       <button id="conf-reset" class="link-btn" hidden></button>
@@ -53,18 +66,6 @@
       <aside id="panel" class="panel"></aside>
     </section>
 
-    <section>
-      <div class="section-head">
-        <h2 data-i18n="conflicts"></h2>
-        <div class="legend">
-          <span><i class="dot war"></i><span data-i18n="lvl_war"></span></span>
-          <span><i class="dot conflict"></i><span data-i18n="lvl_conflict"></span></span>
-          <span><i class="dot tension"></i><span data-i18n="lvl_tension"></span></span>
-        </div>
-      </div>
-      <div id="conflict-list" class="conflict-list"></div>
-      <p><a id="archive-link" class="link-btn" href="#archief"></a></p>
-    </section>
 
     <section id="highlights-section">
       <h2 data-i18n="highlights"></h2>
