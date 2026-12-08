@@ -10,7 +10,7 @@ const I18N = {
     st_active: "Actief", st_ceasefire: "Staakt-het-vuren", st_dormant: "Slapend", st_frozen: "Bevroren", st_ended: "Beëindigd", st_review: "In beoordeling",
     review_note: "Automatisch gedetecteerd nieuw conflict. Wordt na 7 dagen definitief als het nieuws aanhoudt.",
     view_archive: "Archief en beëindigde conflicten →",
-    losses_by_party: "Verliezen per partij",
+    losses_by_party: "Verliezen per partij", losses_of: "Verliezen:",
     unknown: "Onbekend",
     no_figures: "Er zijn geen betrouwbare cijfers bekend voor deze partij.",
     kind_official: "Officieel", kind_confirmed: "Bevestigd", kind_estimated: "Schatting", kind_claim: "Claim",
@@ -118,7 +118,7 @@ const I18N = {
     st_active: "Active", st_ceasefire: "Ceasefire", st_dormant: "Dormant", st_frozen: "Frozen", st_ended: "Ended", st_review: "In review",
     review_note: "Automatically detected new conflict. Becomes permanent after 7 days if the news continues.",
     view_archive: "Archive and ended conflicts →",
-    losses_by_party: "Losses per party",
+    losses_by_party: "Losses per party", losses_of: "Losses:",
     unknown: "Unknown",
     no_figures: "No reliable figures are known for this party.",
     kind_official: "Official", kind_confirmed: "Confirmed", kind_estimated: "Estimate", kind_claim: "Claim",
@@ -409,33 +409,25 @@ function renderPanel() {
 }
 
 /* ------------------------------------------------------ losses per party */
-function figHtml(f) {
-  const by = f.claimed_by ? (f.claimed_by.length === 2 ? countryName(f.claimed_by) : f.claimed_by) : "";
-  return `<div class="fig">
-    <span class="fig-v">${num(f.value)}${f.d24 ? ` <small>+${num(f.d24)}</small>` : ""}</span>
-    <span class="kind kind-${esc(f.kind)}" tabindex="0" data-tip="${esc(t("kind_tip_" + f.kind))}">${t("kind_" + f.kind)}</span>
-    <span class="fig-src">${by ? `${t("according_to")} ${esc(by)} · ` : ""}<a href="${esc(safeUrl(f.url))}" target="_blank" rel="noopener">${esc(f.source)}</a>${f.date ? ` · ${fmtDate(f.date)}` : ""}</span>
-    ${f["scope_" + state.lang] ? `<span class="fig-scope small muted">${esc(f["scope_" + state.lang])}</span>` : ""}
-  </div>`;
-}
-function figTable(figs) {
-  const groups = {};
-  for (const f of figs) (groups[f.metric] ||= []).push(f);
-  const order = ["killed", "wounded", "casualties", "captured", "equipment", "tank", "apc", "artillery", "air_defence", "aircraft", "helicopter", "drone", "ship", "missile"];
-  const keys = Object.keys(groups).sort((a, b) => (order.indexOf(a) + 99) % 99 - (order.indexOf(b) + 99) % 99);
-  return keys.map((m) => `<div class="fig-row"><div class="fig-m">${esc(t("m_" + m))}</div><div class="figs">${groups[m].map(figHtml).join("")}</div></div>`).join("");
+// One plain table per source (like the original layout); no verification badges here.
+function srcTable(figs) {
+  const f0 = figs[0];
+  const by = f0.claimed_by ? (f0.claimed_by.length === 2 ? countryName(f0.claimed_by) : f0.claimed_by) : "";
+  return `<table class="stats"><thead><tr><th></th><th>${t("total")}</th><th>${t("day")}</th></tr></thead><tbody>
+    ${figs.map((f) => `<tr><td>${esc(t("m_" + f.metric))}</td><td>${num(f.value)}</td><td>${f.d24 ? "+" + num(f.d24) : "–"}</td></tr>`).join("")}
+    </tbody></table>
+    <p class="src">${f0.date ? `${t("as_of")}: ${fmtDate(f0.date)} · ` : ""}${t("source")}: <a href="${esc(safeUrl(f0.url))}" target="_blank" rel="noopener">${esc(f0.source)}</a>${by ? ` (${t("according_to")} ${esc(by)})` : ""}</p>`;
 }
 function lossesHtml(c) {
   const L = state.data.stats?.losses?.[c.key];
-  if (!L) return "";
-  const figs = L.sides?.[state.party] || [];
+  if (!c || (c.key === "ukraine" && state.party === 0) || (c.key === "gaza" && state.party === 1)) return "";  // shown in the detailed tables below
+  const figs = L?.sides?.[state.party] || [];
   const names = (c.sides?.[state.party] || []).map((p) => p.name[state.lang]).join(", ");
-  const multi = figs.some((f, i) => figs.findIndex((g) => g.metric === f.metric) !== i);
+  const bySrc = {};
+  for (const f of figs) (bySrc[f.source] ||= []).push(f);
   return `<div class="stat-block" id="losses-party">
-    <h3>${t("losses_by_party")}: ${esc(names)}</h3>
-    ${figs.length ? figTable(figs) : `<div class="fig-row"><div class="fig-m">${t("m_killed")}</div><div class="figs"><span class="unknown">${t("unknown")}</span></div></div><p class="small muted">${t("no_figures")}</p>`}
-    ${multi ? `<p class="small muted">${t("conflicting")}</p>` : ""}
-    ${L.total?.length ? `<h4>${t("whole_conflict")}</h4>${figTable(L.total)}` : ""}
+    <h3>${t("losses_of")} ${esc(names)}</h3>
+    ${figs.length ? Object.values(bySrc).map(srcTable).join("") : `<p><span class="unknown">${t("unknown")}</span> · <span class="small muted">${t("no_figures")}</span></p>`}
   </div>`;
 }
 
@@ -456,6 +448,7 @@ function sparkline(series) {
 function statsHtml(key) {
   const s = state.data.stats || {};
   const lp = lossesHtml(currentConflict());
+  const p0 = state.party === 0;
   if (key === "ukraine") {
     const ter = s.ukraine?.territory, los = s.ukraine?.losses;
     let h = "";
@@ -470,7 +463,7 @@ function statsHtml(key) {
         ${srcLine(ter)}
       </div>`;
     }
-    if (los) {
+    if (los && p0) {
       h += `<div class="stat-block">
         <h3>${t("losses_ru")}</h3>
         <table class="stats"><thead><tr><th></th><th>${t("total")}</th><th>${t("day")}</th></tr></thead><tbody>
@@ -483,7 +476,7 @@ function statsHtml(key) {
     }
     return lp + h;
   }
-  if (key === "gaza" && s.gaza?.casualties) {
+  if (key === "gaza" && s.gaza?.casualties && !p0) {
     const g = s.gaza.casualties;
     const row = (k, v, d) => v == null ? "" : `<tr><td>${t(k)}</td><td>${num(v)}</td><td>${d ? "+" + num(d) : "–"}</td></tr>`;
     return lp + `<div class="stat-block"><h3>${t("gaza_cas")}</h3>
