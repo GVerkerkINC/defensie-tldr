@@ -294,11 +294,8 @@ h1 .st { font-size: .7rem; margin-left: 6px; }
 .cbar-counts { display: flex; gap: 14px; flex-wrap: wrap; font-size: .88rem; color: var(--muted); }
 .cbar-count { display: inline-flex; align-items: center; gap: 2px; padding: 2px 8px; border-radius: 999px; }
 .cbar-count:hover, .cbar-count.on { background: var(--panel-2); color: var(--text); }
-.cbar-pin { margin-left: auto; opacity: .3; filter: grayscale(1); font-size: .9rem; }
-.cbar.pinned .cbar-pin { opacity: 1; filter: none; }
-.cbar-drop { display: none; position: absolute; left: 0; right: 0; top: 100%; background: var(--bg); border: 1px solid var(--accent); border-top: 0; border-radius: 0 0 var(--radius) var(--radius); padding: 12px; max-height: 62vh; overflow-y: auto; box-shadow: 0 14px 30px rgba(0,0,0,.55); }
+.cbar-drop { display: none; background: var(--bg); border: 1px solid var(--accent); border-top: 0; border-radius: 0 0 var(--radius) var(--radius); padding: 12px; }
 .cbar.open .cbar-drop { display: block; }
-.cbar.pinned .cbar-drop { position: static; max-height: none; box-shadow: none; }
 .cbar-foot { margin: 10px 0 0; }
 /* map theme toggle */
 #map:not(.map-dark) { background: #f2efe9; }

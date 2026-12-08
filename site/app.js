@@ -243,7 +243,7 @@ const state = {
   lang: localStorage.getItem("lang") || ((navigator.language || "nl").toLowerCase().startsWith("nl") ? "nl" : "en"),
   data: null, systems: null,
   tab: "news", conflict: null, system: null, sysConflict: null,
-  cat: "all", q: "", sysQ: "", shown: PAGE, confMore: false, party: 0, mapTheme: localStorage.getItem("mapTheme") || "light", cbar: { open: false, pinned: false, level: null },
+  cat: "all", q: "", sysQ: "", shown: PAGE, confMore: false, party: 0, mapTheme: localStorage.getItem("mapTheme") || "light", cbar: { open: false, level: null },
   arch: { period: "all", region: "", party: "", open: null }, timelines: {},
 };
 
@@ -863,35 +863,20 @@ $("#filters").addEventListener("click", (e) => { const b = e.target.closest("[da
 $("#news").addEventListener("click", (e) => { const b = e.target.closest(".tag[data-cat]"); if (b) { state.cat = b.dataset.cat; state.shown = PAGE; renderFilters(); renderNews(); } });
 window.addEventListener("hashchange", route);
 
-/* ---- "Active conflicts" bar: opens on hover, click pins it, tap on touch screens */
-const noHover = window.matchMedia("(hover: none)").matches;
-let cbarTimer = null;
-function cbarSet(open, pinned = state.cbar.pinned) {
-  state.cbar.open = open; state.cbar.pinned = pinned;
-  const bar = $("#cbar");
-  bar.classList.toggle("open", open); bar.classList.toggle("pinned", pinned);
+/* ---- "Active conflicts" bar: click (or tap / Enter) opens and closes it */
+function cbarSet(open) {
+  state.cbar.open = open;
+  $("#cbar").classList.toggle("open", open);
   $("#cbar-head").setAttribute("aria-expanded", String(open));
-  $("#cbar-pin").title = pinned ? t("pin_on") : t("pin_off");
 }
-$("#cbar").addEventListener("mouseenter", () => { if (noHover) return; clearTimeout(cbarTimer); cbarSet(true); });
-$("#cbar").addEventListener("mouseleave", () => { if (noHover || state.cbar.pinned) return; cbarTimer = setTimeout(() => cbarSet(false), 300); });
-function cbarToggle() {
-  if (noHover || !state.cbar.pinned) cbarSet(noHover ? !state.cbar.open : true, noHover ? !state.cbar.open : true);
-  else cbarSet(true, false);  // unpin; it closes when the mouse leaves
-}
-$("#cbar-head").addEventListener("click", (e) => {
+function cbarClick(e) {
   const lv = e.target.closest("[data-level]");
   if (lv) { state.cbar.level = state.cbar.level === lv.dataset.level ? null : lv.dataset.level; renderConflictList(); cbarSet(true); return; }
-  cbarToggle();
-});
-$("#cbar-head").addEventListener("keydown", (e) => {
-  if (e.key !== "Enter" && e.key !== " ") return;
-  e.preventDefault();
-  const lv = e.target.closest("[data-level]");
-  if (lv) { state.cbar.level = state.cbar.level === lv.dataset.level ? null : lv.dataset.level; renderConflictList(); cbarSet(true); return; }
-  if (state.cbar.open && !state.cbar.pinned) cbarSet(false); else cbarToggle();
-});
-$("#conflict-list").addEventListener("click", (e) => { if (e.target.closest("a.conf") && !state.cbar.pinned) cbarSet(false); });
+  cbarSet(!state.cbar.open);
+}
+$("#cbar-head").addEventListener("click", cbarClick);
+$("#cbar-head").addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); cbarClick(e); } });
+$("#conflict-list").addEventListener("click", (e) => { if (e.target.closest("a.conf")) cbarSet(false); });
 cbarSet(false);
 $("#field").addEventListener("click", (e) => {
   const b = e.target.closest("[data-pm]"); if (!b) return;
