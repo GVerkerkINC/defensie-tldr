@@ -9,9 +9,10 @@ Summaries use Google Gemini's free tier when the GEMINI_API_KEY secret is
 set. If it is not set or the quota runs out, the script falls back to a short
 extract of the feed text, so the site always builds.
 
-State between runs is taken from the live site itself (PREVIOUS_URL), so
-summaries are not regenerated and the build can be skipped when no new
-articles have appeared.
+State between runs is the previous news.json, kept on the repository's
+`state` branch (PREVIOUS_FILE; PREVIOUS_URL is a fallback), so summaries are
+not regenerated and the build can be skipped when no new articles have
+appeared. The site itself is private, so it cannot be fetched anonymously.
 """
 import calendar
 import hashlib
@@ -58,6 +59,7 @@ PROVIDERS = ([("groq", GROQ_URL, GROQ_KEY, m.strip()) for m in _groq_models.spli
 if os.environ.get("PREFER") == "gemini":  # system cards: Gemini first for quality
     PROVIDERS.sort(key=lambda p: p[0] != "gemini")
 MODELS = [p[3] for p in PROVIDERS]
+PREVIOUS_FILE = os.environ.get("PREVIOUS_FILE", "")
 PREVIOUS_URL = os.environ.get("PREVIOUS_URL", "")
 FORCE = os.environ.get("FORCE", "") == "true"
 DAILY = os.environ.get("DAILY", "") == "true"  # once a day: lifecycle, timelines, detection
@@ -475,6 +477,13 @@ def export_history(conflicts):
 
 
 def load_previous():
+    if PREVIOUS_FILE:
+        try:
+            prev = json.loads(Path(PREVIOUS_FILE).read_text(encoding="utf-8"))
+            log(f"previous data from {PREVIOUS_FILE} ({prev.get('generated')})")
+            return prev
+        except Exception as ex:  # noqa: BLE001
+            log(f"no previous data in {PREVIOUS_FILE} ({ex})")
     if not PREVIOUS_URL:
         return None
     try:

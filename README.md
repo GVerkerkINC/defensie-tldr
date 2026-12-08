@@ -2,12 +2,13 @@
 
 A free, bilingual (Dutch/English) TLDR site for defence news: weapon systems, radar and air defence, naval and air power, operations, and current conflicts on a map.
 
-**Live site:** https://g-verkerk.github.io/defensie-tldr/
+**Live site (private, members of GVerkerkINC only):** the URL is shown under Settings → Pages of https://github.com/GVerkerkINC/defensie-tldr.
 
 ## How it works
 
 - `scripts/build.py` reads the RSS feeds in `data/feeds.json`, tags each article with categories (`data/categories.json`) and conflicts (`data/conflicts.json`), and writes `site/data/news.json`.
 - Summaries, translations and the highlights come from free AI tiers: **Groq** (secret `GROQ_API_KEY`, models in `GROQ_MODELS`) first, then **Google Gemini** when the repository secret `GEMINI_API_KEY` is set (create a free key at https://aistudio.google.com/apikey, then add it under Settings → Secrets and variables → Actions). Optionally set the repository variable `GEMINI_MODELS` (comma-separated, tried in order; default `gemini-flash-lite-latest,gemini-flash-latest`). The free tier has a small daily quota, so the site makes at most about 3 requests per hourly run and generates 8 system cards per day. Without a key, or when the free quota runs out, the site still builds with the feed's own text.
+- State between runs (the previous `news.json`) is kept on the `state` branch, because the private site can't be fetched without signing in. The build reads it first, so summaries aren't redone and quiet hours skip the deploy.
 - `site/` is a static page (plain HTML/JS, Leaflet map with OpenStreetMap tiles, darkened with CSS).
 - `.github/workflows/build.yml` runs every hour and redeploys only when the feeds contain new articles, plus a full rebuild every day at 05:00 UTC and on every push. Run it by hand under **Actions → Build and deploy → Run workflow**.
 
