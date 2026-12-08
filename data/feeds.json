@@ -51,17 +51,18 @@
   },
   {
     "name": "Defensie.nl",
-    "url": "https://www.defensie.nl/actueel/nieuws/rss",
-    "lang": "nl",
-    "fallback_urls": [
-      "https://www.rijksoverheid.nl/ministeries/ministerie-van-defensie/nieuws/rss",
-      "https://feeds.rijksoverheid.nl/ministeries/ministerie-van-defensie/nieuws.rss",
-      "https://www.defensie.nl/rss/nieuws"
-    ]
+    "url": "https://news.google.com/rss/search?q=site:defensie.nl&hl=nl&gl=NL&ceid=NL:nl",
+    "lang": "nl"
   },
   {
     "name": "NOS Buitenland",
     "url": "https://feeds.nos.nl/nosnieuwsbuitenland",
+    "lang": "nl",
+    "filter": true
+  },
+  {
+    "name": "Google Nieuws: Defensie",
+    "url": "https://news.google.com/rss/search?q=defensie+OR+krijgsmacht+OR+NAVO+when:3d&hl=nl&gl=NL&ceid=NL:nl",
     "lang": "nl",
     "filter": true
   }

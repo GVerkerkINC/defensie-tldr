@@ -12,7 +12,6 @@ permissions:
   contents: read
   pages: write
   id-token: write
-  models: read
   actions: write
 
 concurrency:
@@ -39,7 +38,8 @@ jobs:
       - name: Fetch feeds and build data
         id: build
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
           PREVIOUS_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/data/news.json
           FORCE: ${{ github.event_name != 'schedule' || github.event.schedule == '0 5 * * *' }}
         run: python scripts/build.py

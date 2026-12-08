@@ -5,8 +5,8 @@ Fetches the RSS feeds in data/feeds.json, tags items with categories and
 conflicts, writes bilingual (EN/NL) TLDR summaries, and writes
 site/data/news.json.
 
-Summaries use GitHub Models (free tier, authenticated with the workflow's
-GITHUB_TOKEN). If that is unavailable, the script falls back to a short
+Summaries use Google Gemini's free tier when the GEMINI_API_KEY secret is
+set. If it is not set or the quota runs out, the script falls back to a short
 extract of the feed text, so the site always builds.
 
 State between runs is taken from the live site itself (PREVIOUS_URL), so
@@ -35,9 +35,10 @@ WINDOW_DAYS = int(os.environ.get("WINDOW_DAYS", "5"))
 MAX_ITEMS = 400
 MAX_NEW_SUMMARIES = int(os.environ.get("MAX_NEW_SUMMARIES", "48"))
 BATCH = 8
-MODEL = os.environ.get("MODEL", "openai/gpt-4o-mini")
-MODELS_URL = "https://models.github.ai/inference/chat/completions"
-TOKEN = os.environ.get("GITHUB_TOKEN", "")
+# Google Gemini through its OpenAI-compatible endpoint (free tier, key from aistudio.google.com)
+MODEL = os.environ.get("GEMINI_MODEL") or "gemini-flash-latest"
+MODELS_URL = "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions"
+TOKEN = os.environ.get("GEMINI_API_KEY", "")
 PREVIOUS_URL = os.environ.get("PREVIOUS_URL", "")
 FORCE = os.environ.get("FORCE", "") == "true"
 UA = "Mozilla/5.0 (compatible; DefensieTLDR/1.0; +https://github.com/)"
@@ -138,7 +139,13 @@ def fetch_items(feeds, categories, conflicts):
                 pub = NOW
             if pub < cutoff:
                 continue
+            source = f["name"]
             desc = clean(e.get("summary", "") or e.get("description", ""))
+            if "news.google.com" in f["url"]:
+                # Google News: real publisher is in <source>, and the summary only repeats the title
+                source = (e.get("source") or {}).get("title") or source
+                title = re.sub(r"\s+-\s+[^-]+$", "", title)
+                desc = ""
             hay = f" {title} {desc} ".lower()
             if f.get("filter"):  # general news feed: keep only defence-related items
                 if match_keywords(hay, all_kw) < 2:
@@ -150,7 +157,7 @@ def fetch_items(feeds, categories, conflicts):
             items.append({
                 "id": hashlib.sha1(link.encode()).hexdigest()[:12],
                 "link": link,
-                "source": f["name"],
+                "source": source,
                 "lang": f["lang"],
                 "published": pub.strftime("%Y-%m-%dT%H:%M:%SZ"),
                 "title_orig": title,
@@ -177,12 +184,12 @@ _llm_calls = 0
 
 
 def llm_json(system, user, max_tokens=3000):
-    """Call GitHub Models and return parsed JSON, or None on any failure."""
+    """Call Gemini and return parsed JSON, or None on any failure."""
     global _llm_disabled, _llm_calls
     if _llm_disabled or not TOKEN:
         return None
     if _llm_calls:
-        time.sleep(5)  # free tier allows ~15 requests per minute
+        time.sleep(7)  # stay well under the free tier per-minute limit
     _llm_calls += 1
     body = json.dumps({
         "model": MODEL,
