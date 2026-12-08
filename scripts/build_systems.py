@@ -145,6 +145,8 @@ def generate(system):
         log(f"  image lookup failed: {ex}")
     res = build.llm_json(SYSTEM_PROMPT, f"System: {system['name']}\n\nWikipedia article:\n{art['text']}",
                          max_tokens=7000)
+    if isinstance(res, list):  # some models wrap the card in a list
+        res = next((x for x in res if isinstance(x, dict)), None)
     if not res or not res.get("role_en"):
         raise RuntimeError("model returned nothing usable")
     ops = []
