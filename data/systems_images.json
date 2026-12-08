@@ -55,11 +55,202 @@
   "license": "Public domain",
   "license_url": null
  },
- "pzh-2000": null,
+ "pzh-2000": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Lithuanian_PzH_2000_%282%29.jpg/960px-Lithuanian_PzH_2000_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Lithuanian_PzH_2000_(2).jpg",
+  "artist": "Lithuanian MoD",
+  "license": "GFDL",
+  "license_url": "http://www.gnu.org/copyleft/fdl.html"
+ },
  "caesar": {
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/French_Caesar_self-propelled_howitzer_in_Iraq.jpg/960px-French_Caesar_self-propelled_howitzer_in_Iraq.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "page": "https://commons.wikimedia.org/wiki/File:French_Caesar_self-propelled_howitzer_in_Iraq.jpg",
   "artist": "Sgt. 1st Class Mikki Sprenkle",
+  "license": "Public domain",
+  "license_url": null
+ },
+ "2s19": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/AlabinoTraining0904-34.jpg/960px-AlabinoTraining0904-34.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:AlabinoTraining0904-34.jpg",
+  "artist": "Vitaly V. Kuzmin",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "patriot": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/U-s-service-members-stand-by-a-patriot-missile-battery-in-gaziantep-turkey.jpg/960px-U-s-service-members-stand-by-a-patriot-missile-battery-in-gaziantep-turkey.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:U-s-service-members-stand-by-a-patriot-missile-battery-in-gaziantep-turkey.jpg",
+  "artist": "DoD Photo By Glenn Fawcett",
+  "license": "Public domain",
+  "license_url": null
+ },
+ "nasams": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Norwegian_Advanced_Surface_to_Air_Missile_System.jpg/960px-Norwegian_Advanced_Surface_to_Air_Missile_System.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Norwegian_Advanced_Surface_to_Air_Missile_System.jpg",
+  "artist": "Soldatnytt from Oslo, Norway",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0"
+ },
+ "iris-t-slm": null,
+ "s-400": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/%D0%A1-400_%C2%AB%D0%A2%D1%80%D0%B8%D1%83%D0%BC%D1%84%C2%BB.JPG/960px-%D0%A1-400_%C2%AB%D0%A2%D1%80%D0%B8%D1%83%D0%BC%D1%84%C2%BB.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:%D0%A1-400_%C2%AB%D0%A2%D1%80%D0%B8%D1%83%D0%BC%D1%84%C2%BB.JPG",
+  "artist": "Соколрус",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "iron-dome": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/IDF_Iron_Dome_2021.jpg/960px-IDF_Iron_Dome_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:IDF_Iron_Dome_2021.jpg",
+  "artist": "IDF Spokesperson's Unit photographer",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "krasukha": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/50/Krasukha-2_%28%D0%9A%D1%80%D0%B0%D1%81%D1%83%D1%85%D0%B0-2%29_Unloaded.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "page": "https://commons.wikimedia.org/wiki/File:Krasukha-2_(%D0%9A%D1%80%D0%B0%D1%81%D1%83%D1%85%D0%B0-2)_Unloaded.jpg",
+  "artist": "Vitaly V. Kuzmin",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "smart-l": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/SmartLR.jpg/960px-SmartLR.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:SmartLR.jpg",
+  "artist": "Rebell18190 at English Wikipedia",
+  "license": "Public domain",
+  "license_url": null
+ },
+ "f-16": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/F-16_June_2008.jpg/960px-F-16_June_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:F-16_June_2008.jpg",
+  "artist": "Master Sgt. Andy Dunaway",
+  "license": "Public domain",
+  "license_url": null
+ },
+ "f-35": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/F-35A_flight_%28cropped%29.jpg/960px-F-35A_flight_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:F-35A_flight_(cropped).jpg",
+  "artist": "U.S. Air Force photo by Master Sgt. Donald R. Allen",
+  "license": "Public domain",
+  "license_url": null
+ },
+ "su-34": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/MAKS2015part1-10_%28cropped%29.jpg/960px-MAKS2015part1-10_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:MAKS2015part1-10_(cropped).jpg",
+  "artist": "Vitaly V. Kuzmin",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "ka-52": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Russian_Air_Force_Kamov_Ka-50.jpg/960px-Russian_Air_Force_Kamov_Ka-50.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Russian_Air_Force_Kamov_Ka-50.jpg",
+  "artist": "Dmitriy Pichugin",
+  "license": "GFDL 1.2",
+  "license_url": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html"
+ },
+ "ah-64": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/AH-64D_Apache_Longbow.jpg/960px-AH-64D_Apache_Longbow.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:AH-64D_Apache_Longbow.jpg",
+  "artist": "\"Photo Courtesy of U.S. Army\" - by Tech. Sgt. Andy Dunaway",
+  "license": "Public domain",
+  "license_url": null
+ },
+ "tb2": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Bayraktar_TB2_Runway.jpg/960px-Bayraktar_TB2_Runway.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Bayraktar_TB2_Runway.jpg",
+  "artist": "Bayhaluk",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "mq-9": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/MQ-9_Reaper_UAV_%28cropped%29.jpg/960px-MQ-9_Reaper_UAV_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:MQ-9_Reaper_UAV_(cropped).jpg",
+  "artist": "Lt. Col. Leslie Pratt",
+  "license": "Public domain",
+  "license_url": null
+ },
+ "shahed-136": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/3/37/2023_IRGC_Aerospace_Force_achievements_Exhibition_in_Qom_%2833%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "page": "https://commons.wikimedia.org/wiki/File:2023_IRGC_Aerospace_Force_achievements_Exhibition_in_Qom_(33).jpg",
+  "artist": "Mohammadreza Jabbari",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0"
+ },
+ "lancet": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/ZALA_Lancet_1.jpg/960px-ZALA_Lancet_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:ZALA_Lancet_1.jpg",
+  "artist": "Nickel nitride",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+ },
+ "magura-v5": null,
+ "arleigh-burke": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/US_Navy_080906-N-1082Z-067_The_guided-missile_destroyer_USS_Roosevelt_%28DDG_80%29_transits_the_Atlantic_Ocean.jpg/960px-US_Navy_080906-N-1082Z-067_The_guided-missile_destroyer_USS_Roosevelt_%28DDG_80%29_transits_the_Atlantic_Ocean.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:US_Navy_080906-N-1082Z-067_The_guided-missile_destroyer_USS_Roosevelt_(DDG_80)_transits_the_Atlantic_Ocean.jpg",
+  "artist": "U.S. Navy photo by Mass Communication Specialist 2nd Class Jason R. Zalasky",
+  "license": "Public domain",
+  "license_url": null
+ },
+ "admiral-grigorovich": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/%D0%90%D0%B4%D0%BC%D0%B8%D1%80%D0%B0%D0%BB_%D0%93%D1%80%D0%B8%D0%B3%D0%BE%D1%80%D0%BE%D0%B2%D0%B8%D1%87.jpg/960px-%D0%90%D0%B4%D0%BC%D0%B8%D1%80%D0%B0%D0%BB_%D0%93%D1%80%D0%B8%D0%B3%D0%BE%D1%80%D0%BE%D0%B2%D0%B8%D1%87.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:%D0%90%D0%B4%D0%BC%D0%B8%D1%80%D0%B0%D0%BB_%D0%93%D1%80%D0%B8%D0%B3%D0%BE%D1%80%D0%BE%D0%B2%D0%B8%D1%87.jpg",
+  "artist": "Пресс-служба Западного военного округа",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0"
+ },
+ "de-zeven-provincien": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Hr._Ms._Tromp_%28F803%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "page": "https://commons.wikimedia.org/wiki/File:Hr._Ms._Tromp_(F803).jpg",
+  "artist": "Royal Netherlands Navy / Koninklijke Marine",
+  "license": "Attribution",
+  "license_url": null
+ },
+ "kilo-sub": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/e/e9/%C2%AB%D0%9A%D1%80%D0%B0%D1%81%D0%BD%D0%BE%D0%B4%D0%B0%D1%80%C2%BB.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "page": "https://commons.wikimedia.org/wiki/File:%C2%AB%D0%9A%D1%80%D0%B0%D1%81%D0%BD%D0%BE%D0%B4%D0%B0%D1%80%C2%BB.jpg",
+  "artist": "Ministry of Defence of the Russian Federation",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0"
+ },
+ "ropucha": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Kaliningrad2004Cartagena.jpg/960px-Kaliningrad2004Cartagena.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Kaliningrad2004Cartagena.jpg",
+  "artist": "José María Casanova Colorado, Cartagena from Los Barcos de Eugenio - Eugenio´s Warships",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "iskander": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Army2016demo-075.jpg/960px-Army2016demo-075.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Army2016demo-075.jpg",
+  "artist": "Vitaly V. Kuzmin",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "atacms": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/M57A1_Army_Tactical_Missile_System_missile.jpg/960px-M57A1_Army_Tactical_Missile_System_missile.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:M57A1_Army_Tactical_Missile_System_missile.jpg",
+  "artist": "U.S. Army Acquisition Support Center",
+  "license": "Public domain",
+  "license_url": null
+ },
+ "storm-shadow": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/RAF_Museum%2C_Colindale%2C_London_-_DSC06025.JPG/960px-RAF_Museum%2C_Colindale%2C_London_-_DSC06025.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:RAF_Museum,_Colindale,_London_-_DSC06025.JPG",
+  "artist": "Rept0n1x",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "kalibr": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/3M-54E1.jpg/960px-3M-54E1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:3M-54E1.jpg",
+  "artist": "Allocer",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "umpk": null,
+ "javelin": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/76/Javelin_with_checkout_equipment.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "page": "https://commons.wikimedia.org/wiki/File:Javelin_with_checkout_equipment.jpg",
+  "artist": "U.S. Army Missile Command, Redstone Arsenal",
   "license": "Public domain",
   "license_url": null
  }

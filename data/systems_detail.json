@@ -1,1 +1,806 @@
-{}
+{
+ "leopard-2": {
+  "type_en": "Main battle tank",
+  "type_nl": "Gevechtstank",
+  "manufacturer": "Krauss-Maffei",
+  "in_service": "1979–present",
+  "role_en": "The Leopard 2 is a third-generation main battle tank designed to engage enemy armor, fortifications, and troops with high mobility and firepower. It serves as the backbone of armored forces for Germany and numerous allied nations. Today, it is deployed globally in modern combat operations, peacekeeping, and international defense missions.",
+  "role_nl": "De Leopard 2 is een derde generatie gevechtstank die is ontworpen om vijandige pantsers, versterkingen en troepen te bestrijden met grote mobiliteit en vuurkracht. Het dient als de ruggengraat van gepantserde eenheden voor Duitsland en tal van geallieerde landen. Vandaag de dag wordt hij wereldwijd ingezet bij moderne gevechtsoperaties, vredesmachten en internationale defensiemissies.",
+  "specs": [
+   {
+    "label_en": "Main armament",
+    "label_nl": "Hoofdbewapening",
+    "value": "120 mm smoothbore gun (L/44 or L/55)"
+   },
+   {
+    "label_en": "Engine",
+    "label_nl": "Motor",
+    "value": "MTU MB 873 Ka-501 V12 twin-turbo diesel (1,500 PS)"
+   },
+   {
+    "label_en": "Top speed",
+    "label_nl": "Topsnelheid",
+    "value": "68 km/h"
+   },
+   {
+    "label_en": "Operational range",
+    "label_nl": "Operationeel bereik",
+    "value": "About 500 km"
+   },
+   {
+    "label_en": "Weight",
+    "label_nl": "Gewicht",
+    "value": "Various iterations up to modern heavy variants"
+   }
+  ],
+  "subsystems": [
+   {
+    "group": "weapons",
+    "name": "Rheinmetall 120 mm smoothbore gun",
+    "desc_en": "Primary gun available in L/44 or L/55 variants, capable of firing APFSDS and HEAT rounds.",
+    "desc_nl": "Hoofdkanon beschikbaar in L/44 of L/55 varianten, geschikt voor het afvuren van APFSDS- en HEAT-munitie."
+   },
+   {
+    "group": "weapons",
+    "name": "Machine guns",
+    "desc_en": "Secondary machine guns including co-axial and anti-aircraft mounts (e.g. MG 3, FN MAG).",
+    "desc_nl": "Secundaire machinegeweren waaronder coaxiale en luchtafweeropstellingen (bijv. MG 3, FN MAG)."
+   },
+   {
+    "group": "protection",
+    "name": "Spaced multilayer armour",
+    "desc_en": "Composite armor utilizing steel plates of different hardness, elastic materials, and non-metallic components.",
+    "desc_nl": "Samengesteld pantser met staalplaten van verschillende hardheid, elastische materialen en niet-metalen componenten."
+   },
+   {
+    "group": "protection",
+    "name": "Dräger NBC overpressurization system",
+    "desc_en": "Provides nuclear, biological, and chemical protection with up to 4 hPA over-pressure.",
+    "desc_nl": "Biedt nucleaire, biologische en chemische bescherming met tot 4 hPA overagedruk."
+   },
+   {
+    "group": "protection",
+    "name": "Wegmann smoke mortars",
+    "desc_en": "Groups of smoke grenade launchers mounted on either side of the turret.",
+    "desc_nl": "Groepen rookgranaatwerpers gemonteerd aan weerszijden van de koepel."
+   },
+   {
+    "group": "sensors",
+    "name": "EMES 15 fire control system",
+    "desc_en": "Includes a dual magnification stabilized primary sight and an integrated Nd:YAG laser rangefinder.",
+    "desc_nl": "Omvat een gestabiliseerd primair vizier met dubbele vergroting en een geïntegreerde Nd:YAG laserafstandsmeter."
+   },
+   {
+    "group": "propulsion",
+    "name": "MTU MB 873 Ka-501 engine",
+    "desc_en": "Four-stroke, 47.7 litre, V12 twin-turbocharged liquid-cooled diesel engine coupled to a Renk HSWL 354 transmission.",
+    "desc_nl": "Viertakt, 47,7 liter, V12 biturbo vloeistofgekoelde dieselmotor gekoppeld aan een Renk HSWL 354 transmissie."
+   }
+  ],
+  "strengths_en": [
+   "High mobility and powerful acceleration, making it one of the fastest main battle tanks.",
+   "Advanced spaced multilayer armor providing high protection against kinetic energy and shaped charge threats.",
+   "Accurate and lethal firepower with a fully stabilized 120 mm smoothbore cannon and advanced fire control.",
+   "Quieter engine operation compared to older Soviet-era tanks, offering tactical advantages in ambushes."
+  ],
+  "strengths_nl": [
+   "Hoge mobiliteit en krachtige acceleratie, waardoor het een van de snelste gevechtstanks is.",
+   "Geavanceerd gelaagd pantser dat hoge bescherming biedt tegen kinetische energie en holle-ladingdreigingen.",
+   "Nauwkeurige en dodelijke vuurkracht met een volgestabiliseerd 120 mm gladlooptankkanon en geavanceerde vuurleiding.",
+   "Stillere motorwerking in vergelijking met oudere tanks uit het Sovjet-tijdperk, wat tactische voordelen biedt bij hinterlagen."
+  ],
+  "weaknesses_en": [
+   "Ammunition stored in the forward section of the hull lacks compartmentation protection, risking catastrophic secondary explosions if hit.",
+   "High fuel consumption rate (about 300 L per 100 km on roads and 500 L cross-country).",
+   "Heavy weight limits transportability and rapid deployment across certain infrastructure."
+  ],
+  "weaknesses_nl": [
+   "Munitie opgeslagen in het voorste deel van de romp ontbeert compartimenteringsbescherming, met risico op catastrofale secundaire explosies bij een treffer.",
+   "Hoger brandstofverbruik (ongeveer 300 liter per 100 km op de weg en 500 liter in het terrein).",
+   "Groot gewicht beperkt de transporteerbaarheid en snelle inzetbaarheid over bepaalde infrastructuren."
+  ],
+  "operators": [
+   {
+    "iso2": "de",
+    "country_en": "Germany",
+    "country_nl": "Duitsland",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "ca",
+    "country_en": "Canada",
+    "country_nl": "Canada",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "cl",
+    "country_en": "Chile",
+    "country_nl": "Chili",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "id",
+    "country_en": "Indonesia",
+    "country_nl": "Indonesië",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "sg",
+    "country_en": "Singapore",
+    "country_nl": "Singapore",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "nl",
+    "country_en": "Netherlands",
+    "country_nl": "Nederland",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "dk",
+    "country_en": "Denmark",
+    "country_nl": "Denemarken",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "tr",
+    "country_en": "Turkey",
+    "country_nl": "Turkije",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "ua",
+    "country_en": "Ukraine",
+    "country_nl": "Oekraïne",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "se",
+    "country_en": "Sweden",
+    "country_nl": "Zweden",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "ch",
+    "country_en": "Switzerland",
+    "country_nl": "Zwitserland",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "gr",
+    "country_en": "Greece",
+    "country_nl": "Griekenland",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "es",
+    "country_en": "Spain",
+    "country_nl": "Spanje",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   }
+  ],
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Leopard_2_A7V_313_Bad_Frankenhausen_2024.JPG/960px-Leopard_2_A7V_313_Bad_Frankenhausen_2024.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Leopard_2_A7V_313_Bad_Frankenhausen_2024.JPG",
+   "artist": "Boevaya mashina",
+   "license": "CC BY-SA 3.0 de",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
+  },
+  "wiki_url": "https://en.wikipedia.org/wiki/Leopard_2",
+  "generated": "2026-12-08",
+  "source": "Wikipedia (CC BY-SA), summarised with Gemini"
+ },
+ "t-90": {
+  "type_en": "Main battle tank",
+  "type_nl": "Gevechtstank",
+  "manufacturer": "Uralvagonzavod",
+  "in_service": "1992",
+  "role_en": "The T-90 is a third-generation Russian main battle tank developed to replace the T-72 and standardize armored forces. It provides direct fire support, anti-armor capabilities, and high mobility for ground forces in diverse combat environments. The tank has seen active operational use in various conflicts, including operations in the North Caucasus, Syria, and Ukraine.",
+  "role_nl": "De T-90 is een Russische gevechtstank van de derde generatie die is ontwikkeld ter vervanging van de T-72 en om pantserstrijdkrachten te standaardiseren. De tank biedt directe vuursteun, antitankcapaciteiten en een hoge mobiliteit voor grondtroepen in diverse gevechtsomstandigheden. Het voertuig is actief ingezet in verschillende conflicten, waaronder operaties in de Noordelijke Kaukasus, Syrië en Oekraïne.",
+  "specs": [
+   {
+    "label_en": "Main gun",
+    "label_nl": "Hoofdkanon",
+    "value": "125 mm 2A46 smoothbore"
+   },
+   {
+    "label_en": "Engine power",
+    "label_nl": "Motorvermogen",
+    "value": "840 to 1,130 hp depending on variant"
+   },
+   {
+    "label_en": "Max road speed",
+    "label_nl": "Maximale snelheid op de weg",
+    "value": "60 km/h"
+   },
+   {
+    "label_en": "Weight",
+    "label_nl": "Gewicht",
+    "value": "46-48 tons"
+   },
+   {
+    "label_en": "Crew",
+    "label_nl": "Bemanning",
+    "value": "3"
+   }
+  ],
+  "subsystems": [
+   {
+    "group": "weapons",
+    "name": "2A46M 125mm smoothbore gun",
+    "desc_en": "Main armament capable of firing APFSDS, HEAT-FS, HE-FRAG, and Refleks anti-tank guided missiles.",
+    "desc_nl": "Hoofdbewapening die APFSDS-, HEAT-FS-, HE-FRAG-munitie en Refleks-antitankgeleide raketten kan afvuren."
+   },
+   {
+    "group": "weapons",
+    "name": "NSV / Kord heavy machine gun",
+    "desc_en": "Remotely controlled 12.7mm anti-aircraft heavy machine gun operated by the commander.",
+    "desc_nl": "Op afstand bedienbare 12,7 mm zware luchtafweermachinegeweer bediend door de commandant."
+   },
+   {
+    "group": "weapons",
+    "name": "PKMT coaxial machine gun",
+    "desc_en": "7.62mm coaxial machine gun paired with the main armament.",
+    "desc_nl": "7,62 mm coaxiaal machinegeweer gekoppeld aan de hoofdbewapening."
+   },
+   {
+    "group": "protection",
+    "name": "Kontakt-5 / Relikt ERA",
+    "desc_en": "Explosive reactive armour bricks designed to degrade incoming kinetic-energy and shaped-charge munitions.",
+    "desc_nl": "Explosief reactieve pantserblokken ontworpen om inkomende kinetische energie en holle-ladingmunitie te verminderen."
+   },
+   {
+    "group": "protection",
+    "name": "Shtora-1",
+    "desc_en": "Electro-optical/IR countermeasures suite including laser warning receivers and infrared jammers.",
+    "desc_nl": "Electro-optisch/infrarood tegenmaatregelenpakket inclusief laserwaarschuwingsontvangers en infraroodstoorzenders."
+   },
+   {
+    "group": "sensors",
+    "name": "1A45T Irtysh fire-control system",
+    "desc_en": "Fire-control system including gunner's thermal sights for precision targeting on the move.",
+    "desc_nl": "Vuurleidingssysteem inclusief thermische richtmiddelen voor de schutter voor precisiedoelwitten in beweging."
+   },
+   {
+    "group": "propulsion",
+    "name": "V-84MS / V-92S / V-92S2F engine",
+    "desc_en": "Multi-fuel diesel engines providing power ranging from 840 to 1130 hp.",
+    "desc_nl": "Multi-brandstof dieselmotoren die vermogen leveren variërend van 840 tot 1130 pk."
+   }
+  ],
+  "strengths_en": [
+   {
+    "point": "Advanced fire-control system enabling high hit probability on the move."
+   },
+   {
+    "point": "Comprehensive three-tiered protection combining composite armor, explosive reactive armor, and active/soft-kill countermeasures."
+   },
+   {
+    "point": "Ability to fire anti-tank guided missiles through the main gun barrel."
+   },
+   {
+    "point": "Autoloader system reduces crew size to three and maintains a high rate of fire."
+   }
+  ],
+  "strengths_nl": [
+   {
+    "point": "Geavanceerd vuurleidingssysteem dat een hoge trefkans in beweging mogelijk maakt."
+   },
+   {
+    "point": "Uitgebreide drielaagse bescherming die composietpantser, explosief reactief pantser en actieve/soft-kill tegenmaatregelen combineert."
+   },
+   {
+    "point": "Mogelijkheid om antitankgeleide raketten af te vuren via de loop van het hoofdkanon."
+   },
+   {
+    "point": "Automatische lader reduceert de bemanningsgrootte tot drie en handhaaft een hoge vuursnelheid."
+   }
+  ],
+  "weaknesses_en": [
+   {
+    "point": "Vulnerability to modern top-attack anti-tank missiles like the Javelin and NLAW."
+   },
+   {
+    "point": "Survivability against close-range, repeated RPG-7 attacks can be compromised if ERA is prematurely triggered."
+   },
+   {
+    "point": "Internal ammunition storage in early variants presents a catastrophic explosion risk when penetrated."
+   }
+  ],
+  "weaknesses_nl": [
+   {
+    "point": "Kwetsbaarheid voor moderne top-attack antitankraketten zoals de Javelin en NLAW."
+   },
+   {
+    "point": "Overlevingskansen bij herhaalde RPG-7-aanvallen van dichtbij kunnen in het geding komen als het reactieve pantser te vroeg wordt geactiveerd."
+   },
+   {
+    "point": "Interne munitieopslag in vroege varianten vormt een risico op catastrofale explosies bij penetratie."
+   }
+  ],
+  "operators": [
+   {
+    "iso2": "ru",
+    "country_en": "Russia",
+    "country_nl": "Rusland",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "sy",
+    "country_en": "Syria",
+    "country_nl": "Syrië",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "az",
+    "country_en": "Azerbaijan",
+    "country_nl": "Azerbeidzjan",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   }
+  ],
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/T-90M.jpg/960px-T-90M.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:T-90M.jpg",
+   "artist": "Ministry of Defence of the Russian Federation",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "wiki_url": "https://en.wikipedia.org/wiki/T-90",
+  "generated": "2026-12-08",
+  "source": "Wikipedia (CC BY-SA), summarised with Gemini"
+ },
+ "t-72": {
+  "type_en": "Main battle tank",
+  "type_nl": "Gevechtstank",
+  "manufacturer": "Uralvagonzavod",
+  "in_service": "1973–present",
+  "role_en": "The T-72 is a Soviet main battle tank designed to engage enemy armored forces and support ground operations. It serves as a heavily armored and mobile combat vehicle utilized in numerous global conflicts by dozens of nations. Today, ongoing modernization programs and variants continue to keep the platform relevant in modern mechanized warfare.",
+  "role_nl": "De T-72 is een Sovjet-gevechtstank die is ontworpen om vijandelijke gepantserde eenheden te bevechten en grondoperaties te ondersteunen. Het dient als een zwaar gepantserd en mobiel gevechtsvoertuig dat in tal van wereldwijde conflicten door tientallen naties is gebruikt. Vandaag de dag zorgen lopende moderniseringsprogramma's en varianten ervoor dat het platform relevant blijft in de moderne gemechaniseerde oorlogsvoering.",
+  "specs": [
+   {
+    "label_en": "Entered production",
+    "label_nl": "In productie genomen",
+    "value": "1973"
+   },
+   {
+    "label_en": "Main gun capability",
+    "label_nl": "Hoofdwapen capaciteit",
+    "value": "Can fire guided anti-tank missiles from the barrel"
+   },
+   {
+    "label_en": "Engine (late versions)",
+    "label_nl": "Motor (latere versies)",
+    "value": "840 bhp V-84 engine"
+   },
+   {
+    "label_en": "Rangefinder",
+    "label_nl": "Afstandsmeting",
+    "value": "TPD-K1 laser rangefinder system"
+   }
+  ],
+  "subsystems": [
+   {
+    "group": "protection",
+    "name": "Composite and Reactive Armour",
+    "desc_en": "Features laminated and composite armor arrangements depending on the model, with later variants incorporating explosive reactive armor (ERA) tiles.",
+    "desc_nl": "Beschikt over gelamineerde en composiet pantsersystemen afhankelijk van het model, waarbij latere varianten explosief reactieve pantsertegels (ERA) bevatten."
+   },
+   {
+    "group": "protection",
+    "name": "NBC Protection System",
+    "desc_en": "Includes an interior lining of boron compound fabric, an air filter system, and over-pressure to prevent contamination.",
+    "desc_nl": "Bevat een binnenbekleding van boorverbindingstof, een luchtfiltersysteem en overdrukvorming om besmetting te voorkomen."
+   },
+   {
+    "group": "weapons",
+    "name": "Main Gun with Autoloader",
+    "desc_en": "An upgraded design main gun equipped with an autoloader that allows for efficient forced smoke removal.",
+    "desc_nl": "Een hoofdwapen van een opgewaardeerd ontwerp uitgerust met een automatische lader die zorgt voor efficiënte geforceerde rookafvoer."
+   },
+   {
+    "group": "sensors",
+    "name": "TPD-K1 Laser Rangefinder",
+    "desc_en": "Laser rangefinder system introduced to replace older optical parallax rangefinders.",
+    "desc_nl": "Laserafstandmetingssysteem geïntroduceerd ter vervanging van oudere optische parallax-afstandmeters."
+   }
+  ],
+  "strengths_en": [
+   "Widely exported and operated by over 40 countries, ensuring extensive global logistics and experience.",
+   "Continuous modernization potential, allowing older hulls to receive upgraded engines, reactive armor, and laser rangefinders.",
+   "Incorporation of an autoloader that improves fighting compartment NBC isolation efficiency.",
+   "Equipped with advanced NBC protection including synthetic boron compound lining and over-pressure systems."
+  ],
+  "strengths_nl": [
+   "Wijd verspreid en ingezet door meer dan 40 landen, wat zorgt voor uitgebreide wereldwijde logistiek en ervaring.",
+   "Doorlopend moderniseringspotentieel, waardoor oudere rompen opgewaardeerde motoren, reactief pantser en laserafstandmeters konden krijgen.",
+   "Toepassing van een automatische lader die de efficiëntie van de NBC-isolatie in het gevechtscompartiment verbetert.",
+   "Uitgerust met geavanceerde NBC-bescherming, waaronder een synthetische boorverbindingbekleding en overdruksystemen."
+  ],
+  "weaknesses_en": [
+   "Non-interchangeability of parts and tools between Soviet, Polish, and Czechoslovak versions caused logistics problems.",
+   "Early models featured weaker monolithic cast steel armor and older optical rangefinders unable to be used under 1,000 meters.",
+   "Export versions sent to non-Warsaw Pact countries before 1990 were intentionally downgraded.",
+   "Vulnerability to modern anti-tank weapons demonstrated in numerous conflicts across decades."
+  ],
+  "weaknesses_nl": [
+   "Niet-uitwisselbaarheid van onderdelen en gereedschappen tussen de Sovjet-, Poolse en Tsjechoslowaakse versies veroorzaakte logistieke problemen.",
+   "Vroege modellen waren voorzien van zwakker monolithisch gegoten staalpantser en oudere optische afstandmeters die niet onder de 1.000 meter konden worden gebruikt.",
+   "Exportversies die voor 1990 naar niet-Warschaupactlanden werden gestuurd, waren opzettelijk gedowngraded.",
+   "Kwetsbaarheid voor moderne antitankwapens aangetoond in talloze conflicten gedurende decennia."
+  ],
+  "operators": [
+   {
+    "iso2": "ru",
+    "country_en": "Russian Federation",
+    "country_nl": "Russische Federatie",
+    "quantity": "over 10,000",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "in",
+    "country_en": "India",
+    "country_nl": "India",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "fi",
+    "country_en": "Finland",
+    "country_nl": "Finland",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "ir",
+    "country_en": "Iran",
+    "country_nl": "Iran",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "iq",
+    "country_en": "Iraq",
+    "country_nl": "Irak",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "sy",
+    "country_en": "Syria",
+    "country_nl": "Syrië",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "yu",
+    "country_en": "Yugoslavia",
+    "country_nl": "Joegoslavië",
+    "quantity": null,
+    "year": null,
+    "status": "former"
+   },
+   {
+    "iso2": "pl",
+    "country_en": "Poland",
+    "country_nl": "Polen",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "cz",
+    "country_en": "Czechoslovakia",
+    "country_nl": "Tsjecho-Slowakije",
+    "quantity": null,
+    "year": null,
+    "status": "former"
+   },
+   {
+    "iso2": "ua",
+    "country_en": "Ukraine",
+    "country_nl": "Oekraïne",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "am",
+    "country_en": "Armenia",
+    "country_nl": "Armenië",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "az",
+    "country_en": "Azerbaijan",
+    "country_nl": "Azerbeidzjan",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "ge",
+    "country_en": "Georgia",
+    "country_nl": "Georgië",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "kw",
+    "country_en": "Kuwait",
+    "country_nl": "Koeweit",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "dz",
+    "country_en": "Algeria",
+    "country_nl": "Algerije",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "ug",
+    "country_en": "Uganda",
+    "country_nl": "Oeganda",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "ng",
+    "country_en": "Nigeria",
+    "country_nl": "Nigeria",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "et",
+    "country_en": "Ethiopia",
+    "country_nl": "Ethiopië",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "tj",
+    "country_en": "Tajikistan",
+    "country_nl": "Tadzjikistan",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "sd",
+    "country_en": "Sudan",
+    "country_nl": "Soedan",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   }
+  ],
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Alabino05042017-40.jpg/960px-Alabino05042017-40.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Alabino05042017-40.jpg",
+   "artist": "Vitaly V. Kuzmin",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "wiki_url": "https://en.wikipedia.org/wiki/T-72",
+  "generated": "2026-12-08",
+  "source": "Wikipedia (CC BY-SA), summarised with Gemini"
+ },
+ "himars": {
+  "type_en": "Light multiple rocket launcher",
+  "type_nl": "Lichte meervoudige raketwerper",
+  "manufacturer": "Lockheed Martin's Missiles and Fire Control division",
+  "in_service": "2005-present",
+  "role_en": "The M142 High Mobility Artillery Rocket System serves as a light multiple rocket launcher capable of delivering precision fire against shore defenses, land targets, and tactical positions. Mounted on a standard truck frame, it provides high mobility for artillery units to rapidly deploy, fire, and relocate. The system utilizes interchangeable ammunition pods capable of firing various rockets and tactical missiles to support ground forces. Today, it operates globally in multiple national armies, delivering standoff precision strikes.",
+  "role_nl": "Het M142 High Mobility Artillery Rocket System dient als een lichte meervoudige raketwerper die in staat is nauwkeurig vuur uit te voeren op kustverdediging, doelen op het land en tactische posities. Gemonteerd op een standaard vrachtwagenchassis biedt het een hoge mobiliteit voor artillerie-eenheden om zich snel te verplaatsen, te vuren en te herpositioneren. Het systeem maakt gebruik van uitwisselbare munitiecapsules die verschillende raketten en tactische raketten kunnen afvuren ter ondersteuning van grondtroepen. Vandaag de dag is het wereldwijd in gebruik bij verschillende nationale legers om precieze afstandsschoten te leveren.",
+  "specs": [
+   {
+    "label_en": "Chassis",
+    "label_nl": "Chassis",
+    "value": "Family of Medium Tactical Vehicles (FMTV) M1140 truck frame"
+   },
+   {
+    "label_en": "Pod capacity",
+    "label_nl": "Capaciteit pods",
+    "value": "1 pod"
+   },
+   {
+    "label_en": "Rocket capacity",
+    "label_nl": "Raketcapaciteit",
+    "value": "6 GMLRS rockets"
+   },
+   {
+    "label_en": "Missile capacity",
+    "label_nl": "Raketcapaciteit (missile)",
+    "value": "1 ATACMS missile"
+   }
+  ],
+  "subsystems": [
+   {
+    "group": "weapons",
+    "name": "Launcher pod",
+    "desc_en": "Carries either six GMLRS rockets or one ATACMS missile.",
+    "desc_nl": "Draagt hetzij zes GMLRS-raketten, hetzij één ATACMS-raket."
+   },
+   {
+    "group": "propulsion",
+    "name": "FMTV truck frame",
+    "desc_en": "Standard U.S. Army Family of Medium Tactical Vehicles five-ton truck frame.",
+    "desc_nl": "Standaard vijf-tons vrachtwagenchassis van de Family of Medium Tactical Vehicles van het Amerikaanse leger."
+   },
+   {
+    "group": "protection",
+    "name": "Windows",
+    "desc_en": "Made of sheets of sapphire laminated with glass and polycarbonate.",
+    "desc_nl": "Gemaakt van platen saffier gelamineerd met glas en polycarbonaat."
+   },
+   {
+    "group": "sensors",
+    "name": "Targeting software",
+    "desc_en": "Reworked targeting software to better fire while on a launch platform in motion.",
+    "desc_nl": "Aangepaste richtsoftware om beter te kunnen vuren vanaf een bewegend lanceerplatform."
+   }
+  ],
+  "strengths_en": [
+   "High mobility provided by a standard wheeled truck frame",
+   "Air-transportable by C-17, C-5, and C-130 aircraft",
+   "Ammunition pods are interchangeable with the M270 MLRS",
+   "Capable of operating from ship decks to deliver precision fire from a standoff range"
+  ],
+  "strengths_nl": [
+   "Hoge mobiliteit dankzij een standaard vrachtwagenchassis met wielen",
+   "Per vliegtuig te vervoeren met C-17-, C-5- en C-130-vliegtuigen",
+   "Munitiecapsules zijn uitwisselbaar met de M270 MLRS",
+   "In staat om vanaf scheepsdekken te opereren om precieze schoten te leveren vanaf een veilige afstand"
+  ],
+  "weaknesses_en": [
+   "Carries only a single pod, as opposed to two for the M270",
+   "Limitations in building new industrial capacity affect production ramp-up speed",
+   "Some units reported destroyed in conflict"
+  ],
+  "weaknesses_nl": [
+   "Draagt slechts één pod, in tegenstelling tot twee bij de M270",
+   "Beperkingen in het opbouwen van nieuwe industriële capaciteit beïnvloeden de opschalingssnelheid van de productie",
+   "Sommige eenheden zijn vernietigd in het conflict"
+  ],
+  "operators": [
+   {
+    "iso2": "au",
+    "country_en": "Australia",
+    "country_nl": "Australië",
+    "quantity": "8",
+    "year": "2025",
+    "status": "current"
+   },
+   {
+    "iso2": "ee",
+    "country_en": "Estonia",
+    "country_nl": "Estland",
+    "quantity": "6",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "jo",
+    "country_en": "Jordan",
+    "country_nl": "Jordanië",
+    "quantity": "12",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "pl",
+    "country_en": "Poland",
+    "country_nl": "Polen",
+    "quantity": "20",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "ro",
+    "country_en": "Romania",
+    "country_nl": "Roemenië",
+    "quantity": "54",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "sg",
+    "country_en": "Singapore",
+    "country_nl": "Singapore",
+    "quantity": "24",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "tw",
+    "country_en": "Taiwan",
+    "country_nl": "Taiwan",
+    "quantity": "11",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "ua",
+    "country_en": "Ukraine",
+    "country_nl": "Oekraïne",
+    "quantity": "36",
+    "year": "2025",
+    "status": "current"
+   },
+   {
+    "iso2": "ae",
+    "country_en": "United Arab Emirates",
+    "country_nl": "Verenigde Arabische Emiraten",
+    "quantity": "32",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "us",
+    "country_en": "United States",
+    "country_nl": "Verenigde Staten",
+    "quantity": "368",
+    "year": "2025",
+    "status": "current"
+   }
+  ],
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/HIMARS_-_missile_launched.jpg/960px-HIMARS_-_missile_launched.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:HIMARS_-_missile_launched.jpg",
+   "artist": "U.S. Army photo",
+   "license": "Public domain",
+   "license_url": null
+  },
+  "wiki_url": "https://en.wikipedia.org/wiki/M142_HIMARS",
+  "generated": "2026-12-08",
+  "source": "Wikipedia (CC BY-SA), summarised with Gemini"
+ }
+}
