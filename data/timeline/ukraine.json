@@ -1,9 +1,15 @@
 [
  {
   "date": "2026-12-08",
-  "count": 87,
-  "fighting": 87,
+  "count": 89,
+  "fighting": 89,
   "top": [
+   {
+    "title_en": "'You're not attacking anyone' – Zelensky urges partners to shoot down Russian missiles over Ukraine",
+    "title_nl": "'Je valt niemand aan' – Zelensky roept partners op Russische raketten boven Oekraïne neer te schieten",
+    "link": "https://kyivindependent.com/youre-not-attacking-anyone-zelensky-urges-partners-to-shoot-down-russian-missiles-over-ukraine/",
+    "source": "Kyiv Independent"
+   },
    {
     "title_en": "Battlegroup North destroys over 30 Ukrainian military delivery groups at Kharkov",
     "title_nl": "Battlegroep Noord vernietigt meer dan 30 Oekraïense militaire leveringsgroepen bij Charkov",
@@ -17,22 +23,16 @@
     "source": "Ukrainska Pravda"
    },
    {
+    "title_en": "EU to demand Ukraine's adherence to media freedom as condition for further aid",
+    "title_nl": "EU eist mediavrijheid van Oekraïne als voorwaarde voor extra steun",
+    "link": "https://www.pravda.com.ua/eng/news/2026/12/08/8066638/",
+    "source": "Ukrainska Pravda"
+   },
+   {
     "title_en": "Russian attacks kill 7, injure 49 across Ukraine over past day, damage over 200 apartments in Poltava Oblast",
     "title_nl": "Russische aanvallen doden 7 en verwonden 49 in Oekraïne",
     "link": "https://kyivindependent.com/russian-attacks-kill-7-injure-49-across-ukraine-over-past-day-damage-over-200-apartments-in-poltava-oblast/",
     "source": "Kyiv Independent"
-   },
-   {
-    "title_en": "Ukraine expects over €100m in funding for shelters following summit in Finland",
-    "title_nl": "Oekraïne verwacht meer dan €100 miljoen voor schuilplaatsen",
-    "link": "https://www.pravda.com.ua/eng/news/2026/12/08/8066634/",
-    "source": "Ukrainska Pravda"
-   },
-   {
-    "title_en": "Finnish PM announces expansion of Shelter Coalition for Ukraine",
-    "title_nl": "Finse premier breidt Shelter Coalition voor Oekraïne uit",
-    "link": "https://www.pravda.com.ua/eng/news/2026/12/08/8066632/",
-    "source": "Ukrainska Pravda"
    }
   ]
  }

@@ -1,9 +1,15 @@
 [
  {
   "date": "2026-12-08",
-  "count": 3,
-  "fighting": 3,
+  "count": 4,
+  "fighting": 4,
   "top": [
+   {
+    "title_en": "Doctors Without Borders: Food crisis in Sudan worsens, 'nothing to eat'",
+    "title_nl": "Artsen zonder Grenzen: voedselcrisis in Sudan verslechtert, 'niets te eten'",
+    "link": "https://nos.nl/l/2642856",
+    "source": "NOS Buitenland"
+   },
    {
     "title_en": "UAE trained Colombian mercenaries, RSF: HRW",
     "title_nl": "VAE trainde Colombiaanse huurlingen, RSF: HRW",

@@ -3,7 +3,7 @@
   "status": "active",
   "since": "2022-02-24",
   "history": [],
-  "fighting_7d": 93
+  "fighting_7d": 95
  },
  "gaza": {
   "status": "active",
@@ -39,7 +39,7 @@
   "status": "active",
   "since": "2023-04-15",
   "history": [],
-  "fighting_7d": 3
+  "fighting_7d": 4
  },
  "sahel": {
   "status": "active",
@@ -105,6 +105,6 @@
   "status": "active",
   "since": "2022-02-24",
   "history": [],
-  "fighting_7d": 15
+  "fighting_7d": 17
  }
 }

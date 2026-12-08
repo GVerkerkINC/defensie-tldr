@@ -1,9 +1,21 @@
 [
  {
   "date": "2026-12-08",
-  "count": 11,
-  "fighting": 11,
+  "count": 13,
+  "fighting": 13,
   "top": [
+   {
+    "title_en": "'You're not attacking anyone' – Zelensky urges partners to shoot down Russian missiles over Ukraine",
+    "title_nl": "'Je valt niemand aan' – Zelensky roept partners op Russische raketten boven Oekraïne neer te schieten",
+    "link": "https://kyivindependent.com/youre-not-attacking-anyone-zelensky-urges-partners-to-shoot-down-russian-missiles-over-ukraine/",
+    "source": "Kyiv Independent"
+   },
+   {
+    "title_en": "Sweden takes over air defence task in Poland",
+    "title_nl": "Zweden neemt luchtverdedigingstaak in Polen over",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQ2xnZTRfblBCT0djSlQ0U3Z6QmtkYWJXRnBJejNLZjhROXIzdlBLeTdmRVZjVnRURDQydDhwMjVScDlablpwREdHVXZjTFdZdk9DY0JMX2U2U2JZQVpTWjNFQW9QRkxSdHpudm5lZWZTOW9xcDVLU0x4WVR2UDREU3lRX3VWZ1gtOWlTVnlrSF9Edw?oc=5",
+    "source": "Defensie"
+   },
    {
     "title_en": "UK will not reveal shadow fleet tanker numbers in Channel",
     "title_nl": "VK weigert cijfers over schaduwvloot-tankers in Het Kanaal te onthullen",
@@ -21,18 +33,6 @@
     "title_nl": "Estland deporteert Russische national voor het eerst sinds grenssluiting",
     "link": "https://meduza.io/en/news/2026/12/08/estonia-deports-russian-national-for-first-time-since-border-closure",
     "source": "Meduza"
-   },
-   {
-    "title_en": "Zelenskyy says allies face low risk intercepting Russian missiles",
-    "title_nl": "Zelenskyj: bondgenoten lopen weinig risico bij onderschepping van Russische raketten",
-    "link": "https://www.pravda.com.ua/eng/news/2026/12/08/8066617/",
-    "source": "Ukrainska Pravda"
-   },
-   {
-    "title_en": "US cannot afford to withdraw troops from Europe, Poland’s defense chief argues",
-    "title_nl": "VS kunnen zich geen terugtrekking van troepen uit Europa veroorloven, stelt Poolse defensiechef",
-    "link": "https://tass.com/world/2231063",
-    "source": "TASS"
    }
   ]
  }
