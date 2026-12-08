@@ -109,9 +109,19 @@ def fetch_items(feeds, categories, conflicts):
     all_kw = {k for c in categories.values() for k in c["kw"]}
     cutoff = NOW - timedelta(days=WINDOW_DAYS)
     for f in feeds:
+        parsed, last_err = None, None
+        for url in [f["url"], *f.get("fallback_urls", [])]:
+            try:
+                parsed = feedparser.parse(http_get(url))
+                if parsed.entries:
+                    break
+            except Exception as ex:  # noqa: BLE001
+                last_err = ex
         try:
-            parsed = feedparser.parse(http_get(f["url"]))
+            if parsed is None:
+                raise last_err or RuntimeError("no data")
             entries = parsed.entries
+            log(f"{f['name']}: {len(entries)} entries")
             status.append({"name": f["name"], "ok": bool(entries), "count": len(entries)})
         except Exception as ex:  # noqa: BLE001
             log(f"feed failed: {f['name']}: {ex}")
@@ -187,17 +197,20 @@ def llm_json(system, user, max_tokens=3000):
         "Accept": "application/json",
         "User-Agent": UA,
     })
+    raw = b""
     try:
         with urllib.request.urlopen(req, timeout=90) as r:
-            data = json.loads(r.read())
-        return json.loads(data["choices"][0]["message"]["content"])
+            raw = r.read()
+        content = json.loads(raw)["choices"][0]["message"]["content"]
+        content = re.sub(r"^```(?:json)?\s*|\s*```$", "", content.strip())
+        return json.loads(content)
     except urllib.error.HTTPError as ex:
         log(f"LLM HTTP {ex.code}: {ex.read()[:300]!r}")
         if ex.code in (401, 403, 429):
             _llm_disabled = True  # out of quota or no access: stop trying this run
         return None
     except Exception as ex:  # noqa: BLE001
-        log(f"LLM error: {ex}")
+        log(f"LLM error: {ex}; response starts: {raw[:300]!r}")
         return None
 
 

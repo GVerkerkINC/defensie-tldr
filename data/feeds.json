@@ -1,14 +1,68 @@
 [
-  {"name": "Defense News", "url": "https://www.defensenews.com/arc/outboundfeeds/rss/", "lang": "en"},
-  {"name": "Breaking Defense", "url": "https://breakingdefense.com/feed/", "lang": "en"},
-  {"name": "The War Zone", "url": "https://www.twz.com/feed", "lang": "en"},
-  {"name": "Naval News", "url": "https://www.navalnews.com/feed/", "lang": "en"},
-  {"name": "Defense One", "url": "https://www.defenseone.com/rss/all/", "lang": "en"},
-  {"name": "DefenseScoop", "url": "https://defensescoop.com/feed/", "lang": "en"},
-  {"name": "UK Defence Journal", "url": "https://ukdefencejournal.org.uk/feed/", "lang": "en"},
-  {"name": "The Aviationist", "url": "https://theaviationist.com/feed/", "lang": "en"},
-  {"name": "Army Technology", "url": "https://www.army-technology.com/feed/", "lang": "en"},
-  {"name": "Kyiv Independent", "url": "https://kyivindependent.com/news-archive/rss/", "lang": "en"},
-  {"name": "Defensie.nl", "url": "https://feeds.rijksoverheid.nl/ministeries/ministerie-van-defensie/nieuws.rss", "lang": "nl"},
-  {"name": "NOS Buitenland", "url": "https://feeds.nos.nl/nosnieuwsbuitenland", "lang": "nl", "filter": true}
+  {
+    "name": "Defense News",
+    "url": "https://www.defensenews.com/arc/outboundfeeds/rss/",
+    "lang": "en"
+  },
+  {
+    "name": "Breaking Defense",
+    "url": "https://breakingdefense.com/feed/",
+    "lang": "en"
+  },
+  {
+    "name": "The War Zone",
+    "url": "https://www.twz.com/feed",
+    "lang": "en"
+  },
+  {
+    "name": "Naval News",
+    "url": "https://www.navalnews.com/feed/",
+    "lang": "en"
+  },
+  {
+    "name": "Defense One",
+    "url": "https://www.defenseone.com/rss/all/",
+    "lang": "en"
+  },
+  {
+    "name": "DefenseScoop",
+    "url": "https://defensescoop.com/feed/",
+    "lang": "en"
+  },
+  {
+    "name": "UK Defence Journal",
+    "url": "https://ukdefencejournal.org.uk/feed/",
+    "lang": "en"
+  },
+  {
+    "name": "The Aviationist",
+    "url": "https://theaviationist.com/feed/",
+    "lang": "en"
+  },
+  {
+    "name": "Army Technology",
+    "url": "https://www.army-technology.com/feed/",
+    "lang": "en"
+  },
+  {
+    "name": "Kyiv Independent",
+    "url": "https://kyivindependent.com/news-archive/rss/",
+    "lang": "en"
+  },
+  {
+    "name": "Defensie.nl",
+    "url": "https://www.defensie.nl/actueel/nieuws/rss",
+    "lang": "nl",
+    "fallback_urls": [
+      "https://www.rijksoverheid.nl/ministeries/ministerie-van-defensie/nieuws/rss",
+      "https://feeds.rijksoverheid.nl/ministeries/ministerie-van-defensie/nieuws.rss",
+      "https://www.defensie.nl/rss/nieuws"
+    ]
+  },
+  {
+    "name": "NOS Buitenland",
+    "url": "https://feeds.nos.nl/nosnieuwsbuitenland",
+    "lang": "nl",
+    "filter": true
+  }
 ]
