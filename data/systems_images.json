@@ -1,0 +1,66 @@
+{
+ "leopard-2": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Leopard_2_A7V_313_Bad_Frankenhausen_2024.JPG/960px-Leopard_2_A7V_313_Bad_Frankenhausen_2024.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Leopard_2_A7V_313_Bad_Frankenhausen_2024.JPG",
+  "artist": "Boevaya mashina",
+  "license": "CC BY-SA 3.0 de",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
+ },
+ "t-90": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/T-90M.jpg/960px-T-90M.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:T-90M.jpg",
+  "artist": "Ministry of Defence of the Russian Federation",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0"
+ },
+ "t-72": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Alabino05042017-40.jpg/960px-Alabino05042017-40.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Alabino05042017-40.jpg",
+  "artist": "Vitaly V. Kuzmin",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "m1-abrams": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/M1A2_SEP_v3.jpg/960px-M1A2_SEP_v3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:M1A2_SEP_v3.jpg",
+  "artist": "Spc. Kali Ecton",
+  "license": "Public domain",
+  "license_url": null
+ },
+ "cv90": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Stridsfordon_90_Revinge_2012-2.jpg/960px-Stridsfordon_90_Revinge_2012-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Stridsfordon_90_Revinge_2012-2.jpg",
+  "artist": "Jorchr",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "m2-bradley": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/US_M2A1_Bradley_deployed_to_Saudi_Arabia_during_Operation_Desert_Shield.jpg/960px-US_M2A1_Bradley_deployed_to_Saudi_Arabia_during_Operation_Desert_Shield.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:US_M2A1_Bradley_deployed_to_Saudi_Arabia_during_Operation_Desert_Shield.jpg",
+  "artist": "SGT. Brian Cumper",
+  "license": "Public domain",
+  "license_url": null
+ },
+ "bmp-3": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Army2016demo-011.jpg/960px-Army2016demo-011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Army2016demo-011.jpg",
+  "artist": "Vitaly V. Kuzmin",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "himars": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/HIMARS_-_missile_launched.jpg/960px-HIMARS_-_missile_launched.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:HIMARS_-_missile_launched.jpg",
+  "artist": "U.S. Army photo",
+  "license": "Public domain",
+  "license_url": null
+ },
+ "pzh-2000": null,
+ "caesar": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/French_Caesar_self-propelled_howitzer_in_Iraq.jpg/960px-French_Caesar_self-propelled_howitzer_in_Iraq.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:French_Caesar_self-propelled_howitzer_in_Iraq.jpg",
+  "artist": "Sgt. 1st Class Mikki Sprenkle",
+  "license": "Public domain",
+  "license_url": null
+ }
+}
