@@ -1,0 +1,18 @@
+{
+  "weapons": {"en": "Weapon systems", "nl": "Wapensystemen",
+    "kw": ["missile", "rocket", "artillery", "howitzer", "himars", "tank", "leopard", "abrams", "ifv", "cv90", "drone", "uav", "loitering", "munition", "torpedo", "warhead", "hypersonic", "cruise missile", "ballistic", "patriot", "storm shadow", "taurus", "atacms", "f-35", "f-16", "gripen", "rafale", "eurofighter", "rifle", "ammunition", "155mm", "raket", "wapen", "munitie", "tank", "pantserhouwitser", "lasers", "directed energy", "counter-drone", "kamikaze"]},
+  "radar": {"en": "Radar & air defence", "nl": "Radar & luchtverdediging",
+    "kw": ["radar", "air defense", "air defence", "air and missile defense", "iris-t", "nasams", "patriot", "samp/t", "thaad", "aegis", "iron dome", "david's sling", "arrow 3", "s-400", "s-300", "early warning", "awacs", "e-7", "sensor", "interceptor", "luchtverdediging", "smart-l", "thales", "electronic warfare", "jamming", "sonar"]},
+  "naval": {"en": "Naval", "nl": "Marine",
+    "kw": ["navy", "naval", "frigate", "destroyer", "submarine", "warship", "carrier", "corvette", "fleet", "marine", "fregat", "onderzeeboot", "shipyard", "amphibious", "red sea", "strait"]},
+  "air": {"en": "Air power", "nl": "Luchtmacht",
+    "kw": ["air force", "fighter", "jet", "bomber", "b-21", "helicopter", "apache", "chinook", "tanker", "kc-46", "c-130", "a400m", "luchtmacht", "f-35", "f-16", "sixth-generation", "fcas", "gcap", "ngad", "airspace"]},
+  "operations": {"en": "Operations & conflicts", "nl": "Operaties & conflicten",
+    "kw": ["strike", "attack", "offensive", "front line", "frontline", "troops", "operation", "deployed", "deployment", "killed", "shelling", "airstrike", "air strike", "ceasefire", "invasion", "battle", "clashes", "aanval", "missie", "operatie", "uitgezonden", "militairen", "bestand", "gevechten"]},
+  "cyber_space": {"en": "Cyber & space", "nl": "Cyber & ruimte",
+    "kw": ["cyber", "hack", "satellite", "space force", "space", "orbit", "launch", "gps", "ai ", "artificial intelligence", "satelliet", "ruimte"]},
+  "industry": {"en": "Industry & budgets", "nl": "Industrie & budgetten",
+    "kw": ["contract", "budget", "procurement", "acquisition", "order", "billion", "million", "lockheed", "raytheon", "rtx", "northrop", "boeing", "bae systems", "rheinmetall", "saab", "kongsberg", "damen", "thales", "leonardo", "airbus", "hanwha", "spending", "nato target", "aanschaf", "begroting", "miljard", "industrie"]},
+  "netherlands": {"en": "Netherlands", "nl": "Nederland",
+    "kw": ["netherlands", "dutch", "nederland", "nederlandse", "defensie", "koninklijke", "marechaussee", "den helder", "volkel", "leeuwarden"]}
+}

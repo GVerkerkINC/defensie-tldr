@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Defensie TLDR</title>
+  <meta name="description" content="Defensienieuws in het kort: wapensystemen, radar, operaties en conflicten. Defence news in brief.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛡️</text></svg>">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap top-inner">
+      <div class="brand">
+        <span class="logo">🛡️</span>
+        <div>
+          <h1>Defensie TLDR</h1>
+          <p class="tagline" data-i18n="tagline"></p>
+        </div>
+      </div>
+      <div class="top-right">
+        <span class="updated" id="updated"></span>
+        <div class="lang" role="group" aria-label="Language">
+          <button data-lang="nl">NL</button>
+          <button data-lang="en">EN</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section id="highlights-section">
+      <h2 data-i18n="highlights"></h2>
+      <div id="highlights" class="highlights"></div>
+    </section>
+
+    <section class="map-section">
+      <div class="section-head">
+        <h2 data-i18n="conflicts"></h2>
+        <div class="legend">
+          <span><i class="dot war"></i><span data-i18n="lvl_war"></span></span>
+          <span><i class="dot conflict"></i><span data-i18n="lvl_conflict"></span></span>
+          <span><i class="dot tension"></i><span data-i18n="lvl_tension"></span></span>
+        </div>
+      </div>
+      <div class="map-grid">
+        <div id="map"></div>
+        <div id="conflict-list" class="conflict-list"></div>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-head">
+        <h2 data-i18n="latest"></h2>
+        <input id="search" type="search" autocomplete="off">
+      </div>
+      <div id="filters" class="filters"></div>
+      <div id="active-filter" class="active-filter" hidden></div>
+      <div id="news" class="news"></div>
+      <button id="more" class="more" hidden></button>
+    </section>
+  </main>
+
+  <footer class="wrap foot">
+    <p data-i18n="disclaimer"></p>
+    <p><span data-i18n="sources"></span>: <span id="sources"></span></p>
+    <p><a href="https://github.com/G-Verkerk/defensie-tldr" data-i18n="github"></a></p>
+  </footer>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+  <script src="app.js"></script>
+</body>
+</html>

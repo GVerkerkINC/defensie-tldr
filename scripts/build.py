@@ -1,0 +1,353 @@
+#!/usr/bin/env python3
+"""Build the Defensie TLDR data file.
+
+Fetches the RSS feeds in data/feeds.json, tags items with categories and
+conflicts, writes bilingual (EN/NL) TLDR summaries, and writes
+site/data/news.json.
+
+Summaries use GitHub Models (free tier, authenticated with the workflow's
+GITHUB_TOKEN). If that is unavailable, the script falls back to a short
+extract of the feed text, so the site always builds.
+
+State between runs is taken from the live site itself (PREVIOUS_URL), so
+summaries are not regenerated and the build can be skipped when no new
+articles have appeared.
+"""
+import calendar
+import hashlib
+import html
+import json
+import os
+import re
+import sys
+import time
+import urllib.request
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+
+import feedparser
+
+ROOT = Path(__file__).resolve().parent.parent
+DATA = ROOT / "data"
+OUT = ROOT / "site" / "data" / "news.json"
+
+WINDOW_DAYS = int(os.environ.get("WINDOW_DAYS", "5"))
+MAX_ITEMS = 400
+MAX_NEW_SUMMARIES = int(os.environ.get("MAX_NEW_SUMMARIES", "48"))
+BATCH = 8
+MODEL = os.environ.get("MODEL", "openai/gpt-4o-mini")
+MODELS_URL = "https://models.github.ai/inference/chat/completions"
+TOKEN = os.environ.get("GITHUB_TOKEN", "")
+PREVIOUS_URL = os.environ.get("PREVIOUS_URL", "")
+FORCE = os.environ.get("FORCE", "") == "true"
+UA = "Mozilla/5.0 (compatible; DefensieTLDR/1.0; +https://github.com/)"
+
+NOW = datetime.now(timezone.utc)
+
+
+def log(*a):
+    print(*a, file=sys.stderr, flush=True)
+
+
+def load(name):
+    return json.loads((DATA / name).read_text(encoding="utf-8"))
+
+
+def http_get(url, timeout=25):
+    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "*/*"})
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+        return r.read()
+
+
+def clean(text, limit=600):
+    text = re.sub(r"<[^>]+>", " ", text or "")
+    text = html.unescape(text)
+    text = re.sub(r"\s+", " ", text).strip()
+    # Drop common feed boilerplate
+    text = re.sub(r"The post .*? appeared first on .*?\.?$", "", text).strip()
+    text = re.sub(r"\[…\]|\[\.\.\.\]|Continue reading.*$", "", text).strip()
+    return text[:limit]
+
+
+def first_sentences(text, n=2, limit=280):
+    parts = re.split(r"(?<=[.!?])\s+", text)
+    out = " ".join(parts[:n]).strip()
+    return out if len(out) <= limit else out[: limit - 1].rsplit(" ", 1)[0] + "…"
+
+
+def find_image(e):
+    for key in ("media_content", "media_thumbnail"):
+        for m in e.get(key, []) or []:
+            if m.get("url"):
+                return m["url"]
+    for l in e.get("links", []) or []:
+        if l.get("rel") == "enclosure" and str(l.get("type", "")).startswith("image"):
+            return l.get("href")
+    m = re.search(r'<img[^>]+src="([^"]+)"', e.get("summary", "") or "")
+    return m.group(1) if m else None
+
+
+_kw_cache = {}
+
+
+def match_keywords(text, kws):
+    """Count keywords that occur at the start of a word (so 'mali' does not match 'somalia')."""
+    n = 0
+    for k in kws:
+        rx = _kw_cache.get(k)
+        if rx is None:
+            rx = _kw_cache[k] = re.compile(
+                r"(?<![a-z0-9\u00e0-\u00ff])" + re.escape(k.strip())
+                + (r"(?![a-z0-9\u00e0-\u00ff])" if k.endswith(" ") else ""))
+        if rx.search(text):
+            n += 1
+    return n
+
+
+def fetch_items(feeds, categories, conflicts):
+    items, status = [], []
+    all_kw = {k for c in categories.values() for k in c["kw"]}
+    cutoff = NOW - timedelta(days=WINDOW_DAYS)
+    for f in feeds:
+        try:
+            parsed = feedparser.parse(http_get(f["url"]))
+            entries = parsed.entries
+            status.append({"name": f["name"], "ok": bool(entries), "count": len(entries)})
+        except Exception as ex:  # noqa: BLE001
+            log(f"feed failed: {f['name']}: {ex}")
+            status.append({"name": f["name"], "ok": False, "count": 0})
+            continue
+        for e in entries:
+            link = e.get("link")
+            title = clean(e.get("title", ""), 300)
+            if not link or not title:
+                continue
+            t = e.get("published_parsed") or e.get("updated_parsed")
+            pub = datetime.fromtimestamp(calendar.timegm(t), timezone.utc) if t else NOW
+            if pub > NOW + timedelta(hours=2):
+                pub = NOW
+            if pub < cutoff:
+                continue
+            desc = clean(e.get("summary", "") or e.get("description", ""))
+            hay = f" {title} {desc} ".lower()
+            if f.get("filter"):  # general news feed: keep only defence-related items
+                if match_keywords(hay, all_kw) < 2:
+                    continue
+            cats = [k for k, c in categories.items() if match_keywords(hay, c["kw"])]
+            confl = [c["key"] for c in conflicts if match_keywords(hay, c["kw"])]
+            if confl and "operations" not in cats:
+                cats.append("operations")
+            items.append({
+                "id": hashlib.sha1(link.encode()).hexdigest()[:12],
+                "link": link,
+                "source": f["name"],
+                "lang": f["lang"],
+                "published": pub.strftime("%Y-%m-%dT%H:%M:%SZ"),
+                "title_orig": title,
+                "desc": desc,
+                "image": find_image(e),
+                "cats": cats,
+                "conflicts": confl,
+            })
+    # de-duplicate by id and by near-identical title
+    seen_ids, seen_titles, unique = set(), set(), []
+    for it in sorted(items, key=lambda x: x["published"], reverse=True):
+        norm = re.sub(r"[^a-z0-9]", "", it["title_orig"].lower())[:80]
+        if it["id"] in seen_ids or norm in seen_titles:
+            continue
+        seen_ids.add(it["id"])
+        seen_titles.add(norm)
+        unique.append(it)
+    return unique[:MAX_ITEMS], status
+
+
+# ---------------------------------------------------------------- LLM helpers
+_llm_disabled = False
+_llm_calls = 0
+
+
+def llm_json(system, user, max_tokens=3000):
+    """Call GitHub Models and return parsed JSON, or None on any failure."""
+    global _llm_disabled, _llm_calls
+    if _llm_disabled or not TOKEN:
+        return None
+    if _llm_calls:
+        time.sleep(5)  # free tier allows ~15 requests per minute
+    _llm_calls += 1
+    body = json.dumps({
+        "model": MODEL,
+        "temperature": 0.2,
+        "max_tokens": max_tokens,
+        "response_format": {"type": "json_object"},
+        "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}],
+    }).encode()
+    req = urllib.request.Request(MODELS_URL, data=body, method="POST", headers={
+        "Authorization": f"Bearer {TOKEN}",
+        "Content-Type": "application/json",
+        "Accept": "application/json",
+        "User-Agent": UA,
+    })
+    try:
+        with urllib.request.urlopen(req, timeout=90) as r:
+            data = json.loads(r.read())
+        return json.loads(data["choices"][0]["message"]["content"])
+    except urllib.error.HTTPError as ex:
+        log(f"LLM HTTP {ex.code}: {ex.read()[:300]!r}")
+        if ex.code in (401, 403, 429):
+            _llm_disabled = True  # out of quota or no access: stop trying this run
+        return None
+    except Exception as ex:  # noqa: BLE001
+        log(f"LLM error: {ex}")
+        return None
+
+
+SUMMARY_SYSTEM = (
+    "You are an editor for a neutral, factual defence-news digest. For each article you get an id, "
+    "title and feed text. Return JSON: {\"items\": [{\"id\": str, \"title_en\": str, \"title_nl\": str, "
+    "\"tldr_en\": str, \"tldr_nl\": str}]}. Titles: concise translation/rewrite of the headline "
+    "(max 14 words). TLDR: 1-2 short sentences with the key facts (who, what, where, numbers, systems). "
+    "Use only facts in the given text; do not speculate. Dutch must be natural Dutch. Keep names of "
+    "weapon systems as-is."
+)
+
+DIGEST_SYSTEM = (
+    "You are an editor for a neutral, factual defence-news digest. You get recent headlines with ids "
+    "and a list of conflicts with keys and related headlines. Return JSON: {\"highlights\": [{\"id\": str, "
+    "\"en\": str, \"nl\": str}], \"conflicts\": {\"<key>\": {\"en\": str, \"nl\": str}}}. "
+    "highlights: the 6 most significant stories (operations, major weapon or radar systems, big "
+    "procurement, policy), each with a one-sentence explanation of why it matters. Prefer diversity. "
+    "conflicts: for each conflict key that has related headlines, one or two sentences on the latest "
+    "developments based only on those headlines. Omit conflicts without headlines."
+)
+
+
+def summarize(items, prev):
+    for it in items:
+        p = prev.get(it["id"])
+        if p and p.get("ai"):
+            for k in ("title_en", "title_nl", "tldr_en", "tldr_nl"):
+                it[k] = p.get(k)
+            it["ai"] = True
+    todo = [it for it in items if not it.get("ai")][:MAX_NEW_SUMMARIES]
+    for i in range(0, len(todo), BATCH):
+        chunk = todo[i:i + BATCH]
+        payload = "\n\n".join(
+            f"id: {it['id']}\nlanguage: {it['lang']}\ntitle: {it['title_orig']}\ntext: {it['desc'][:500]}"
+            for it in chunk)
+        res = llm_json(SUMMARY_SYSTEM, payload)
+        if not res:
+            if _llm_disabled:
+                break
+            continue
+        by_id = {r.get("id"): r for r in res.get("items", []) if isinstance(r, dict)}
+        for it in chunk:
+            r = by_id.get(it["id"])
+            if r and all(r.get(k) for k in ("title_en", "title_nl", "tldr_en", "tldr_nl")):
+                for k in ("title_en", "title_nl", "tldr_en", "tldr_nl"):
+                    it[k] = str(r[k]).strip()
+                it["ai"] = True
+    for it in items:
+        if not it.get("ai"):
+            fallback = first_sentences(it["desc"]) if it["desc"] else ""
+            it["ai"] = False
+            it["title_en"] = it["title_nl"] = it["title_orig"]
+            it["tldr_en"] = it["tldr_nl"] = fallback
+
+
+def digest(items, conflicts, prev_digest):
+    recent = items[:80]
+    lines = [f"{it['id']} | {it['source']} | {it['title_en']}" for it in recent]
+    conf_lines = []
+    for c in conflicts:
+        rel = [it["title_en"] for it in items if c["key"] in it["conflicts"]][:10]
+        if rel:
+            conf_lines.append(f"[{c['key']}] {c['name']['en']}:\n- " + "\n- ".join(rel))
+    user = "HEADLINES:\n" + "\n".join(lines) + "\n\nCONFLICTS:\n" + "\n\n".join(conf_lines)
+    res = llm_json(DIGEST_SYSTEM, user, max_tokens=2500)
+    ids = {it["id"] for it in items}
+    if res and isinstance(res.get("highlights"), list):
+        hl = [h for h in res["highlights"] if isinstance(h, dict) and h.get("id") in ids and h.get("en")][:6]
+        latest = {k: v for k, v in (res.get("conflicts") or {}).items()
+                  if isinstance(v, dict) and v.get("en") and v.get("nl")}
+        if hl:
+            return {"highlights": hl, "conflict_latest": latest, "ai": True}
+    # Fallback: keep previous AI digest if its stories are still on the page,
+    # otherwise pick stories that touch the most categories/conflicts.
+    if prev_digest and prev_digest.get("ai"):
+        hl = [h for h in prev_digest.get("highlights", []) if h.get("id") in ids]
+        if len(hl) >= 3:
+            return {**prev_digest, "highlights": hl}
+    scored = sorted(items[:60], key=lambda it: (len(it["conflicts"]) * 2 + len(it["cats"])), reverse=True)
+    used, hl = set(), []
+    for it in scored:
+        if it["source"] in used:
+            continue
+        used.add(it["source"])
+        hl.append({"id": it["id"], "en": "", "nl": ""})
+        if len(hl) == 6:
+            break
+    return {"highlights": hl, "conflict_latest": {}, "ai": False}
+
+
+def load_previous():
+    if not PREVIOUS_URL:
+        return None
+    try:
+        return json.loads(http_get(PREVIOUS_URL, timeout=20))
+    except Exception as ex:  # noqa: BLE001
+        log(f"no previous data ({ex})")
+        return None
+
+
+def set_output(name, value):
+    gh = os.environ.get("GITHUB_OUTPUT")
+    if gh:
+        with open(gh, "a", encoding="utf-8") as fh:
+            fh.write(f"{name}={value}\n")
+    log(f"{name}={value}")
+
+
+def main():
+    feeds, categories, conflicts = load("feeds.json"), load("categories.json"), load("conflicts.json")
+    items, status = fetch_items(feeds, categories, conflicts)
+    log(f"{len(items)} items from {sum(s['ok'] for s in status)}/{len(feeds)} feeds")
+    if not items:
+        log("no items fetched; keeping the current site")
+        set_output("changed", "false")
+        return
+
+    previous = load_previous()
+    prev_items = {it["id"]: it for it in (previous or {}).get("items", [])}
+    new_ids = [it["id"] for it in items if it["id"] not in prev_items]
+    pending = [it["id"] for it in items if not prev_items.get(it["id"], {}).get("ai")]
+    log(f"{len(new_ids)} new items, {len(pending)} without AI summary")
+    if previous and not new_ids and not FORCE:
+        set_output("changed", "false")
+        return
+
+    summarize(items, prev_items)
+    dig = digest(items, conflicts, (previous or {}).get("digest"))
+
+    conflict_out = []
+    for c in conflicts:
+        count = sum(1 for it in items if c["key"] in it["conflicts"])
+        conflict_out.append({k: c[k] for k in ("key", "lat", "lon", "level", "name", "region", "background")}
+                            | {"count": count, "latest": dig["conflict_latest"].get(c["key"])})
+
+    out = {
+        "generated": NOW.strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "model": MODEL if dig.get("ai") or any(it["ai"] for it in items) else None,
+        "categories": {k: {"en": v["en"], "nl": v["nl"]} for k, v in categories.items()},
+        "conflicts": conflict_out,
+        "digest": {"highlights": dig["highlights"], "conflict_latest": dig["conflict_latest"], "ai": dig["ai"]},
+        "sources": status,
+        "items": [{k: v for k, v in it.items() if k != "desc"} for it in items],
+    }
+    OUT.parent.mkdir(parents=True, exist_ok=True)
+    OUT.write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    log(f"wrote {OUT} ({OUT.stat().st_size // 1024} KB), {_llm_calls} model calls")
+    set_output("changed", "true")
+
+
+if __name__ == "__main__":
+    main()
