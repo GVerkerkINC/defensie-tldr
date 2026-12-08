@@ -326,9 +326,6 @@ h1 .st { font-size: .7rem; margin-left: 6px; }
 
 @media (max-width: 1150px) { .conf-scroll, .panel-box .panel { overflow: visible; } }
 
-/* compact news cards with a thumbnail on the left */
-.card.compact { display: flex; flex-direction: row; }
-.card.compact > img { width: 104px; min-height: 100%; height: auto; max-height: none; object-fit: cover; flex: none; aspect-ratio: auto; }
 /* subsystems with details */
 .sub-items { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 8px; }
 .sub-item { background: var(--panel-2); border-radius: 8px; padding: 8px 10px; font-size: .86rem; }

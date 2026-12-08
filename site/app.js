@@ -375,7 +375,7 @@ function renderConflictNews() {
   }
   const box = $("#conf-news");
   box.innerHTML = top.length ? top.map((it) => card(it)).join("") +
-    rest.map((it) => card(it, { compact: true })).join("") +
+    rest.map((it) => card(it)).join("") +
     (related.length ? `<h3 class="sub-h">${t("related")}</h3>` + related.map((it) => card(it, { compact: true, noImage: true })).join("") : "")
     : `<p class="empty">${t("empty")}</p>`;
   box.scrollTop = 0;
