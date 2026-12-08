@@ -295,54 +295,26 @@
    }
   ],
   "strengths_en": [
-   {
-    "point": "Advanced fire-control system enabling high hit probability on the move."
-   },
-   {
-    "point": "Comprehensive three-tiered protection combining composite armor, explosive reactive armor, and active/soft-kill countermeasures."
-   },
-   {
-    "point": "Ability to fire anti-tank guided missiles through the main gun barrel."
-   },
-   {
-    "point": "Autoloader system reduces crew size to three and maintains a high rate of fire."
-   }
+   "Advanced fire-control system enabling high hit probability on the move.",
+   "Comprehensive three-tiered protection combining composite armor, explosive reactive armor, and active/soft-kill countermeasures.",
+   "Ability to fire anti-tank guided missiles through the main gun barrel.",
+   "Autoloader system reduces crew size to three and maintains a high rate of fire."
   ],
   "strengths_nl": [
-   {
-    "point": "Geavanceerd vuurleidingssysteem dat een hoge trefkans in beweging mogelijk maakt."
-   },
-   {
-    "point": "Uitgebreide drielaagse bescherming die composietpantser, explosief reactief pantser en actieve/soft-kill tegenmaatregelen combineert."
-   },
-   {
-    "point": "Mogelijkheid om antitankgeleide raketten af te vuren via de loop van het hoofdkanon."
-   },
-   {
-    "point": "Automatische lader reduceert de bemanningsgrootte tot drie en handhaaft een hoge vuursnelheid."
-   }
+   "Geavanceerd vuurleidingssysteem dat een hoge trefkans in beweging mogelijk maakt.",
+   "Uitgebreide drielaagse bescherming die composietpantser, explosief reactief pantser en actieve/soft-kill tegenmaatregelen combineert.",
+   "Mogelijkheid om antitankgeleide raketten af te vuren via de loop van het hoofdkanon.",
+   "Automatische lader reduceert de bemanningsgrootte tot drie en handhaaft een hoge vuursnelheid."
   ],
   "weaknesses_en": [
-   {
-    "point": "Vulnerability to modern top-attack anti-tank missiles like the Javelin and NLAW."
-   },
-   {
-    "point": "Survivability against close-range, repeated RPG-7 attacks can be compromised if ERA is prematurely triggered."
-   },
-   {
-    "point": "Internal ammunition storage in early variants presents a catastrophic explosion risk when penetrated."
-   }
+   "Vulnerability to modern top-attack anti-tank missiles like the Javelin and NLAW.",
+   "Survivability against close-range, repeated RPG-7 attacks can be compromised if ERA is prematurely triggered.",
+   "Internal ammunition storage in early variants presents a catastrophic explosion risk when penetrated."
   ],
   "weaknesses_nl": [
-   {
-    "point": "Kwetsbaarheid voor moderne top-attack antitankraketten zoals de Javelin en NLAW."
-   },
-   {
-    "point": "Overlevingskansen bij herhaalde RPG-7-aanvallen van dichtbij kunnen in het geding komen als het reactieve pantser te vroeg wordt geactiveerd."
-   },
-   {
-    "point": "Interne munitieopslag in vroege varianten vormt een risico op catastrofale explosies bij penetratie."
-   }
+   "Kwetsbaarheid voor moderne top-attack antitankraketten zoals de Javelin en NLAW.",
+   "Overlevingskansen bij herhaalde RPG-7-aanvallen van dichtbij kunnen in het geding komen als het reactieve pantser te vroeg wordt geactiveerd.",
+   "Interne munitieopslag in vroege varianten vormt een risico op catastrofale explosies bij penetratie."
   ],
   "operators": [
    {
@@ -674,18 +646,6 @@
     "name": "FMTV truck frame",
     "desc_en": "Standard U.S. Army Family of Medium Tactical Vehicles five-ton truck frame.",
     "desc_nl": "Standaard vijf-tons vrachtwagenchassis van de Family of Medium Tactical Vehicles van het Amerikaanse leger."
-   },
-   {
-    "group": "protection",
-    "name": "Windows",
-    "desc_en": "Made of sheets of sapphire laminated with glass and polycarbonate.",
-    "desc_nl": "Gemaakt van platen saffier gelamineerd met glas en polycarbonaat."
-   },
-   {
-    "group": "sensors",
-    "name": "Targeting software",
-    "desc_en": "Reworked targeting software to better fire while on a launch platform in motion.",
-    "desc_nl": "Aangepaste richtsoftware om beter te kunnen vuren vanaf een bewegend lanceerplatform."
    }
   ],
   "strengths_en": [

@@ -99,7 +99,8 @@ SYSTEM_PROMPT = (
     "role_en, role_nl (3-4 sentences: purpose and how it is used today); "
     "specs: up to 6 {label_en, label_nl, value} with the key specifications for this kind of system; "
     "subsystems: up to 10 {group, name, desc_en, desc_nl} where group is one of sensors, weapons, protection, "
-    "communications, propulsion, other; "
+    "communications, propulsion, other (real hardware such as radars, guns, missiles, armour, engines; "
+    "not software or minor parts); "
     "strengths_en, strengths_nl, weaknesses_en, weaknesses_nl: 3-5 short points each, grounded in the text "
     "(combat experience, design trade-offs, cost, vulnerabilities); "
     "operators: [{iso2, country_en, country_nl, quantity, year, status}] for every country the text lists as an "
@@ -108,6 +109,17 @@ SYSTEM_PROMPT = (
     "to if the text says so, else null. status = 'current' or 'former'. "
     "Dutch must be natural Dutch. Do not invent facts."
 )
+
+
+def flat_points(items):
+    """The model sometimes returns [{"point": "..."}] instead of ["..."]."""
+    out = []
+    for x in items or []:
+        if isinstance(x, dict):
+            x = next((v for v in x.values() if isinstance(v, str)), None)
+        if isinstance(x, str) and x.strip():
+            out.append(x.strip())
+    return out
 
 
 def generate(system):
@@ -128,6 +140,8 @@ def generate(system):
                         "quantity": o.get("quantity"), "year": o.get("year"),
                         "status": "former" if o.get("status") == "former" else "current"})
     res["operators"] = ops
+    for k in ("strengths_en", "strengths_nl", "weaknesses_en", "weaknesses_nl"):
+        res[k] = flat_points(res.get(k))
     return {**res, "image": img, "wiki_url": art["url"], "generated": date.today().isoformat(),
             "source": "Wikipedia (CC BY-SA), summarised with Gemini"}
 
