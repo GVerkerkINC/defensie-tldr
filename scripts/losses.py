@@ -40,9 +40,10 @@ def get(url, timeout=40):
         return r.read()
 
 
-def fig(metric, value, kind, source, url, date=None, claimed_by=None, d24=None):
+def fig(metric, value, kind, source, url, date=None, claimed_by=None, d24=None, since=None):
+    """since = start of the period the figure covers (cumulative since that date)."""
     return {"metric": metric, "value": value, "kind": kind, "source": source, "url": url,
-            "date": date, "claimed_by": claimed_by, "d24": d24}
+            "date": date, "claimed_by": claimed_by, "d24": d24, "since": since}
 
 
 def warspotting(side):
@@ -78,15 +79,15 @@ def ukraine(stats_ukr):
         if c["key"] in ("personnel", "tank", "artillery", "aircraft", "helicopter", "ship", "drone"):
             ru.append(fig({"personnel": "casualties"}.get(c["key"], c["key"]), c["total"], "claim",
                           "Generale Staf Oekraïne / General Staff of Ukraine", gs, los.get("date"),
-                          "ua", c.get("d24")))
+                          "ua", c.get("d24"), "2022-02-24"))
     for side, out in (("russia", ru),):  # WarSpotting only tracks Russian losses
         total, new = warspotting(side)
         if total:
-            out.append(fig("equipment", total, "confirmed", "WarSpotting", "https://ukr.warspotting.net/", None, None, new))
+            out.append(fig("equipment", total, "confirmed", "WarSpotting", "https://ukr.warspotting.net/", None, None, new, "2022-02-24"))
     for side, out in (("ru", ru), ("ua", ua)):
         total = oryx(side)
         if total:
-            out.append(fig("equipment", total, "confirmed", "Oryx", ORYX[side]))
+            out.append(fig("equipment", total, "confirmed", "Oryx", ORYX[side], since="2022-02-24"))
     return [ru, ua]
 
 
@@ -95,9 +96,9 @@ def gaza(stats_gaza):
     if not g.get("killed"):
         return []
     src, url = "Ministerie van Volksgezondheid Gaza / Gaza Ministry of Health", "https://data.techforpalestine.org/docs/casualties-daily/"
-    out = [fig("killed", g["killed"], "official", src, url, g.get("date"), None, g.get("d24"))]
+    out = [fig("killed", g["killed"], "official", src, url, g.get("date"), None, g.get("d24"), "2023-10-07")]
     if g.get("injured"):
-        out.append(fig("wounded", g["injured"], "official", src, url, g.get("date")))
+        out.append(fig("wounded", g["injured"], "official", src, url, g.get("date"), since="2023-10-07"))
     for f in out:  # MoH counts all Palestinians in Gaza (civilians and fighters), not one party
         f["scope_en"], f["scope_nl"] = "All Palestinians in Gaza, civilians included", "Alle Palestijnen in Gaza, inclusief burgers"
     return out
@@ -134,22 +135,26 @@ def side_of(party, conflict):
 
 
 def claims(items, conflict):
-    """Latest figure per (party, metric) quoted in articles, with link; also figures from different sources
-    for the same metric, so conflicting numbers can be shown side by side."""
-    out = [{}, {}]
-    for it in sorted(items, key=lambda x: x["published"]):  # newer overwrites older per source
+    """Figures quoted in articles. Cumulative totals (scope 'total') go into the tables, newest per
+    (metric, source); single incidents go into a separate list of recent reports, never into totals."""
+    totals, incidents = [{}, {}], [[], []]
+    for it in sorted(items, key=lambda x: x["published"]):
         if conflict["key"] not in it["conflicts"]:
             continue
         for c in it.get("loss_claims") or []:
             i = side_of(c["party"], conflict)
-            if i is None:
+            metric = METRICS.get(re.sub(r"\s+", "_", c["metric"].lower()))
+            if i is None or not metric:
                 continue
-            metric = METRICS.get(re.sub(r"\s+", "_", c["metric"].lower()), None)
-            if not metric:
-                continue
-            out[i][(metric, it["source"])] = fig(metric, c["value"], "claim", it["source"], it["link"],
-                                                  it["published"][:10], c.get("claimed_by") or None)
-    return [sorted(o.values(), key=lambda f: f["date"] or "", reverse=True)[:8] for o in out]
+            f = fig(metric, c["value"], "claim", it["source"], it["link"], it["published"][:10],
+                    c.get("claimed_by") or None, since=c.get("since") or conflict.get("start"))
+            if c.get("scope") == "total":
+                totals[i][(metric, it["source"])] = f
+            else:
+                f["title_en"], f["title_nl"] = it.get("title_en") or it["title_orig"], it.get("title_nl") or it["title_orig"]
+                incidents[i].append(f)
+    return ([sorted(o.values(), key=lambda f: f["date"] or "", reverse=True)[:8] for o in totals],
+            [sorted(o, key=lambda f: f["date"] or "", reverse=True)[:6] for o in incidents])
 
 
 def build(conflicts, items, stats):
@@ -160,11 +165,12 @@ def build(conflicts, items, stats):
             sides = ukraine(stats.get("ukraine"))
         elif c["key"] == "gaza":
             total = gaza(stats.get("gaza"))
-        for i, extra in enumerate(claims(items, c)):
+        tot, inc = claims(items, c)
+        for i, extra in enumerate(tot):
             sides[i] += extra
         est = ucdp(c)  # UCDP counts all fatalities of the conflict, not per side
         if est:
             est["scope_en"], est["scope_nl"] = "All parties and civilians", "Alle partijen en burgers"
             total.append(est)
-        result[c["key"]] = {"sides": sides, "total": total}
+        result[c["key"]] = {"sides": sides, "total": total, "incidents": inc}
     return result

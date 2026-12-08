@@ -11,6 +11,9 @@ const I18N = {
     review_note: "Automatisch gedetecteerd nieuw conflict. Wordt na 7 dagen definitief als het nieuws aanhoudt.",
     view_archive: "Archief en beëindigde conflicten →",
     losses_by_party: "Verliezen per partij", losses_of: "Verliezen:",
+    period_since: (a, b) => `Periode: ${a} t/m ${b || "nu"} (opgeteld sinds het begin)`, period_on: (a) => `Stand op ${a}`,
+    period_day: (a, b) => `+24 u = toename van ${a} op ${b}`,
+    incidents: "Recente meldingen (losse incidenten)", incidents_note: "Aantallen per gebeurtenis uit nieuwsartikelen. Dit zijn geen totalen.",
     unknown: "Onbekend",
     no_figures: "Er zijn geen betrouwbare cijfers bekend voor deze partij.",
     kind_official: "Officieel", kind_confirmed: "Bevestigd", kind_estimated: "Schatting", kind_claim: "Claim",
@@ -119,6 +122,9 @@ const I18N = {
     review_note: "Automatically detected new conflict. Becomes permanent after 7 days if the news continues.",
     view_archive: "Archive and ended conflicts →",
     losses_by_party: "Losses per party", losses_of: "Losses:",
+    period_since: (a, b) => `Period: ${a} to ${b || "now"} (cumulative since the start)`, period_on: (a) => `As of ${a}`,
+    period_day: (a, b) => `+24 h = increase from ${a} to ${b}`,
+    incidents: "Recent reports (single incidents)", incidents_note: "Numbers per event from news articles. These are not totals.",
     unknown: "Unknown",
     no_figures: "No reliable figures are known for this party.",
     kind_official: "Official", kind_confirmed: "Confirmed", kind_estimated: "Estimate", kind_claim: "Claim",
@@ -343,25 +349,23 @@ function rankedFor(key) {
 }
 
 function renderConflictNews() {
+  // One scrollable column: the 2 most important articles as full cards, then the rest newest first,
+  // then related articles (systems used in this conflict).
   const key = state.conflict;
   const ranked = rankedFor(key);
   const top = ranked.slice(0, 2);
-  $("#conf-news").innerHTML = top.length ? top.map((it) => card(it)).join("") : `<p class="empty">${t("empty")}</p>`;
   const rest = ranked.slice(2).sort((a, b) => b.published.localeCompare(a.published));
   let related = [];
   if (key && state.systems) {
     const sysIds = new Set(state.systems.systems.filter((s) => s.conflicts.includes(key)).map((s) => s.id));
     related = state.data.items.filter((it) => !it.conflicts.includes(key) && (it.systems || []).some((s) => sysIds.has(s))).slice(0, 8);
   }
-  const n = rest.length + related.length;
-  const btn = $("#conf-more");
-  btn.hidden = !n;
-  btn.textContent = state.confMore ? t("show_less") : t("show_more", n);
-  btn.onclick = () => { state.confMore = !state.confMore; renderConflictNews(); };
-  const list = $("#conf-more-list");
-  list.hidden = !state.confMore;
-  list.innerHTML = state.confMore ? rest.map((it) => card(it, { compact: true, noImage: true })).join("") +
-    (related.length ? `<h3 class="sub-h">${t("related")}</h3>` + related.map((it) => card(it, { compact: true, noImage: true })).join("") : "") : "";
+  const box = $("#conf-news");
+  box.innerHTML = top.length ? top.map((it) => card(it)).join("") +
+    rest.map((it) => card(it, { compact: true, noImage: true })).join("") +
+    (related.length ? `<h3 class="sub-h">${t("related")}</h3>` + related.map((it) => card(it, { compact: true, noImage: true })).join("") : "")
+    : `<p class="empty">${t("empty")}</p>`;
+  box.scrollTop = 0;
 }
 
 function renderPanel() {
@@ -410,17 +414,31 @@ function renderPanel() {
 
 /* ------------------------------------------------------ losses per party */
 // One plain table per source (like the original layout); no verification badges here.
+function periodLine(since, date, hasDay) {
+  if (!since && !date) return "";
+  const prev = date ? new Date(new Date(date + "T12:00:00Z") - 864e5).toISOString().slice(0, 10) : null;
+  return `<p class="period">${since ? t("period_since", fmtDate(since), date ? fmtDate(date) : "") : t("period_on", fmtDate(date))}` +
+    (hasDay && date ? `<br>${t("period_day", fmtDate(prev), fmtDate(date))}` : "") + `</p>`;
+}
 function srcTable(figs) {
   const f0 = figs[0];
   const by = f0.claimed_by ? (f0.claimed_by.length === 2 ? countryName(f0.claimed_by) : f0.claimed_by) : "";
-  return `<table class="stats"><thead><tr><th></th><th>${t("total")}</th><th>${t("day")}</th></tr></thead><tbody>
+  return periodLine(f0.since, f0.date, figs.some((f) => f.d24)) + `<table class="stats"><thead><tr><th></th><th>${t("total")}</th><th>${t("day")}</th></tr></thead><tbody>
     ${figs.map((f) => `<tr><td>${esc(t("m_" + f.metric))}</td><td>${num(f.value)}</td><td>${f.d24 ? "+" + num(f.d24) : "–"}</td></tr>`).join("")}
     </tbody></table>
     <p class="src">${f0.date ? `${t("as_of")}: ${fmtDate(f0.date)} · ` : ""}${t("source")}: <a href="${esc(safeUrl(f0.url))}" target="_blank" rel="noopener">${esc(f0.source)}</a>${by ? ` (${t("according_to")} ${esc(by)})` : ""}</p>`;
 }
+function incidentsHtml(list) {
+  if (!list?.length) return "";
+  return `<div class="stat-block"><h4>${t("incidents")}</h4><p class="small muted">${t("incidents_note")}</p><ul class="incidents">
+    ${list.map((f) => `<li><span class="muted small">${fmtDate(f.date)}</span> ${esc(t("m_" + f.metric))}: <b>${num(f.value)}</b>${f.claimed_by ? ` <span class="muted small">(${t("according_to")} ${esc(f.claimed_by)})</span>` : ""}<br>
+      <a class="small" href="${esc(safeUrl(f.url))}" target="_blank" rel="noopener">${esc(f["title_" + state.lang] || f.source)}</a> <span class="muted small">${esc(f.source)}</span></li>`).join("")}
+  </ul></div>`;
+}
 function lossesHtml(c) {
+  if (!c) return "";
   const L = state.data.stats?.losses?.[c.key];
-  if (!c || (c.key === "ukraine" && state.party === 0) || (c.key === "gaza" && state.party === 1)) return "";  // shown in the detailed tables below
+  if ((c.key === "ukraine" && state.party === 0) || (c.key === "gaza" && state.party === 1)) return incidentsHtml(L?.incidents?.[state.party]);  // shown in the detailed tables below
   const figs = L?.sides?.[state.party] || [];
   const names = (c.sides?.[state.party] || []).map((p) => p.name[state.lang]).join(", ");
   const bySrc = {};
@@ -428,7 +446,7 @@ function lossesHtml(c) {
   return `<div class="stat-block" id="losses-party">
     <h3>${t("losses_of")} ${esc(names)}</h3>
     ${figs.length ? Object.values(bySrc).map(srcTable).join("") : `<p><span class="unknown">${t("unknown")}</span> · <span class="small muted">${t("no_figures")}</span></p>`}
-  </div>`;
+  </div>` + incidentsHtml(L?.incidents?.[state.party]);
 }
 
 function srcLine(block) {
@@ -466,11 +484,12 @@ function statsHtml(key) {
     if (los && p0) {
       h += `<div class="stat-block">
         <h3>${t("losses_ru")}</h3>
+        ${periodLine("2022-02-24", los.date, true)}
         <table class="stats"><thead><tr><th></th><th>${t("total")}</th><th>${t("day")}</th></tr></thead><tbody>
         ${los.categories.map((c) => `<tr><td>${esc(t("cat_" + c.key))}</td><td>${num(c.total)}</td><td>${c.d24 ? "+" + num(c.d24) : "–"}</td></tr>`).join("")}
         </tbody></table>
         <p class="small muted">${t("losses_note")}</p>
-        ${los.confirmed ? `<h4>${t("confirmed")}</h4><table class="stats"><tbody>${los.confirmed.map((c) => `<tr><td>${esc(c.type)}</td><td>${num(c.total)}</td><td>${c.d24 ? "+" + num(c.d24) : "–"}</td></tr>`).join("")}</tbody></table>` : ""}
+        ${los.confirmed ? `<h4>${t("confirmed")}</h4>${periodLine("2022-02-24", null, false)}<table class="stats"><tbody>${los.confirmed.map((c) => `<tr><td>${esc(c.type)}</td><td>${num(c.total)}</td><td>${c.d24 ? "+" + num(c.d24) : "–"}</td></tr>`).join("")}</tbody></table>` : ""}
         ${srcLine(los)}
       </div>`;
     }
@@ -479,7 +498,7 @@ function statsHtml(key) {
   if (key === "gaza" && s.gaza?.casualties && !p0) {
     const g = s.gaza.casualties;
     const row = (k, v, d) => v == null ? "" : `<tr><td>${t(k)}</td><td>${num(v)}</td><td>${d ? "+" + num(d) : "–"}</td></tr>`;
-    return lp + `<div class="stat-block"><h3>${t("gaza_cas")}</h3>
+    return lp + `<div class="stat-block"><h3>${t("gaza_cas")}</h3>${periodLine("2023-10-07", g.date, true)}
       <table class="stats"><thead><tr><th></th><th>${t("total")}</th><th>${t("day")}</th></tr></thead><tbody>
       ${row("killed", g.killed, g.d24)}${row("injured", g.injured)}${row("children", g.children)}${row("women", g.women)}
       </tbody></table><p class="small muted">${t("gaza_note")}</p>${srcLine(g)}</div>`;

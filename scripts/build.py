@@ -302,7 +302,7 @@ SUMMARY_SYSTEM = (
     "{\"items\": [{\"id\": str, \"title_en\": str, \"title_nl\": str, \"tldr_en\": str, \"tldr_nl\": str, "
     "\"systems\": [str], \"places\": [{\"name\": str, \"lat\": number, \"lon\": number, "
     "\"type\": \"strike\"|\"fighting\"|\"other\"}], \"loss_claims\": [{\"party\": str, \"metric\": str, "
-    "\"value\": int, \"claimed_by\": str}]}]}. "
+    "\"value\": int, \"claimed_by\": str, \"scope\": \"total\"|\"incident\", \"since\": \"YYYY-MM-DD\"|null}]}]}. "
     "Titles: concise English and Dutch translation of the headline (max 14 words). TLDR: 1-2 short sentences with "
     "the key facts (who, what, where, numbers, systems); if there is no text, base it on the title only and do not "
     "add facts. Use only facts in the given text; do not speculate. When the source type is 'state' or "
@@ -312,7 +312,9 @@ SUMMARY_SYSTEM = (
     "places: only specific towns/regions where a military event in the article happened, with approximate "
     "coordinates; [] if none or unclear. loss_claims: only explicit numbers of losses stated in the text "
     "(metric one of killed, wounded, killed_or_wounded, captured, tanks, armoured_vehicles, artillery, aircraft, "
-    "helicopters, drones, ships, air_defence), party = whose losses, claimed_by = who states the number; [] if none."
+    "helicopters, drones, ships, air_defence), party = whose losses, claimed_by = who states the number, scope = 'total' only for a cumulative figure for the "
+    "whole conflict or a stated long period (then since = its start date if stated), otherwise 'incident' (one attack, "
+    "one day or one battle); [] if none."
 )
 
 DIGEST_SYSTEM = (
@@ -348,8 +350,11 @@ def clean_claims(claims):
         except (KeyError, TypeError, ValueError):
             continue
         if v > 0 and c.get("party") and c.get("metric"):
+            since = str(c.get("since") or "")
             out.append({"party": str(c["party"])[:60], "metric": str(c["metric"])[:30], "value": v,
-                        "claimed_by": str(c.get("claimed_by") or "")[:60]})
+                        "claimed_by": str(c.get("claimed_by") or "")[:60],
+                        "scope": "total" if c.get("scope") == "total" else "incident",
+                        "since": since if re.fullmatch(r"\d{4}-\d{2}-\d{2}", since) else None})
     return out[:4]
 
 
