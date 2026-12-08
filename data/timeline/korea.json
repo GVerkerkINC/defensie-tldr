@@ -1,8 +1,8 @@
 [
  {
   "date": "2026-12-08",
-  "count": 6,
-  "fighting": 6,
+  "count": 3,
+  "fighting": 3,
   "top": [
    {
     "title_en": "Zelenskyy warns partners of expanding Russian aggression",
@@ -18,21 +18,9 @@
    },
    {
     "title_en": "Ukraine, Japan, South Korea to get no US funding if government shuts down — Trump",
-    "title_nl": "Oekraïne, Japan, Zuid‑Korea krijgen geen Amerikaanse financiering bij een shutdown — Trump",
+    "title_nl": "Ukraina, Japan, Zuid‑Korea krijgen geen Amerikaanse financiering bij shutdown — Trump",
     "link": "https://tass.com/world/2231001",
     "source": "TASS"
-   },
-   {
-    "title_en": "В КНДР собирают с граждан деньги на военные корабли через приложение",
-    "title_nl": "В КНДР собирают с граждан деньги на военные корабли через приложение",
-    "link": "https://news.israelinfo.co.il/150675",
-    "source": "news.israelinfo.co.il"
-   },
-   {
-    "title_en": "세계의 안보지형 … 대파란 예고",
-    "title_nl": "세계의 안보지형 … 대파란 예고",
-    "link": "https://www.koreatimes.com/article/11634220",
-    "source": "koreatimes.com"
    }
   ]
  }
