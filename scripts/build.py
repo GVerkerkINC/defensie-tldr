@@ -42,6 +42,7 @@ MAX_NEW_SUMMARIES = int(os.environ.get("MAX_NEW_SUMMARIES", "48"))
 BATCH = 8
 # Google Gemini through its OpenAI-compatible endpoint (free tier, key from aistudio.google.com)
 MODEL = os.environ.get("GEMINI_MODEL") or "gemini-flash-latest"
+FALLBACK_MODELS = ["gemini-flash-lite-latest"]
 MODELS_URL = "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions"
 TOKEN = os.environ.get("GEMINI_API_KEY", "")
 PREVIOUS_URL = os.environ.get("PREVIOUS_URL", "")
@@ -191,41 +192,50 @@ _llm_calls = 0
 
 
 def llm_json(system, user, max_tokens=3000):
-    """Call Gemini and return parsed JSON, or None on any failure."""
+    """Call Gemini and return parsed JSON, or None on any failure.
+
+    Retries once on overload (503) and then tries the fallback model. Stops all model
+    calls for this run on 401/403/429 (no access or out of quota).
+    """
     global _llm_disabled, _llm_calls
     if _llm_disabled or not TOKEN:
         return None
-    if _llm_calls:
-        time.sleep(7)  # stay well under the free tier per-minute limit
-    _llm_calls += 1
-    body = json.dumps({
-        "model": MODEL,
-        "temperature": 0.2,
-        "max_tokens": max_tokens,
-        "response_format": {"type": "json_object"},
-        "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}],
-    }).encode()
-    req = urllib.request.Request(MODELS_URL, data=body, method="POST", headers={
-        "Authorization": f"Bearer {TOKEN}",
-        "Content-Type": "application/json",
-        "Accept": "application/json",
-        "User-Agent": UA,
-    })
-    raw = b""
-    try:
-        with urllib.request.urlopen(req, timeout=90) as r:
-            raw = r.read()
-        content = json.loads(raw)["choices"][0]["message"]["content"]
-        content = re.sub(r"^```(?:json)?\s*|\s*```$", "", content.strip())
-        return json.loads(content)
-    except urllib.error.HTTPError as ex:
-        log(f"LLM HTTP {ex.code}: {ex.read()[:300]!r}")
-        if ex.code in (401, 403, 429):
-            _llm_disabled = True  # out of quota or no access: stop trying this run
-        return None
-    except Exception as ex:  # noqa: BLE001
-        log(f"LLM error: {ex}; response starts: {raw[:300]!r}")
-        return None
+    for model in [MODEL, *FALLBACK_MODELS]:
+        for attempt in range(2):
+            if _llm_calls:
+                time.sleep(7 + attempt * 20)  # stay under the free tier per-minute limit
+            _llm_calls += 1
+            body = json.dumps({
+                "model": model,
+                "temperature": 0.2,
+                "max_tokens": max_tokens,
+                "response_format": {"type": "json_object"},
+                "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}],
+            }).encode()
+            req = urllib.request.Request(MODELS_URL, data=body, method="POST", headers={
+                "Authorization": f"Bearer {TOKEN}",
+                "Content-Type": "application/json",
+                "Accept": "application/json",
+                "User-Agent": UA,
+            })
+            raw = b""
+            try:
+                with urllib.request.urlopen(req, timeout=180) as r:
+                    raw = r.read()
+                content = json.loads(raw)["choices"][0]["message"]["content"]
+                content = re.sub(r"^```(?:json)?\s*|\s*```$", "", content.strip())
+                return json.loads(content)
+            except urllib.error.HTTPError as ex:
+                log(f"LLM {model} HTTP {ex.code}: {ex.read()[:200]!r}")
+                if ex.code in (401, 403, 429):
+                    _llm_disabled = True
+                    return None
+                if ex.code not in (500, 502, 503, 504):
+                    break  # other errors: try the next model
+            except Exception as ex:  # noqa: BLE001
+                log(f"LLM {model} error: {ex}; response starts: {raw[:200]!r}")
+                break
+    return None
 
 
 SUMMARY_SYSTEM = (

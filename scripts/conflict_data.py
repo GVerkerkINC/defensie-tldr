@@ -72,27 +72,22 @@ def warspotting():
     except Exception as ex:  # noqa: BLE001
         log(f"warspotting failed: {ex}")
         return None
-    log("warspotting shape:", json.dumps(raw)[:400])
-    rows = None
-    stack = [raw]
-    while stack and rows is None:  # find the first list of objects
-        x = stack.pop(0)
-        if isinstance(x, list) and x and all(isinstance(i, dict) for i in x):
-            rows = x
-        elif isinstance(x, dict):
-            stack.extend(x.values())
-    if not rows:
+    rows = raw.get("counts_by_type") if isinstance(raw, dict) else None
+    if not isinstance(rows, list):
+        log("warspotting: unexpected shape", json.dumps(raw)[:300])
         return None
+
+    def as_int(v):
+        try:
+            return int(v)
+        except (TypeError, ValueError):
+            return None
     out = []
     for r in rows:
-        name = next((v for k, v in r.items() if isinstance(v, str) and k.lower() in ("type", "name", "type_name", "category")), None)
-        if name is None:
-            name = next((v for v in r.values() if isinstance(v, str)), None)
-        nums = {k.lower(): v for k, v in r.items() if isinstance(v, int)}
-        total = nums.get("count", nums.get("total", nums.get("losses", next(iter(nums.values()), None))))
-        d24 = next((v for k, v in nums.items() if "24" in k or "last" in k or "new" in k), None)
-        if name and total is not None:
-            out.append({"type": name, "total": total, "d24": d24})
+        counts = r.get("counts") or {}
+        total = as_int(counts.get("losses"))
+        if r.get("type_name") and total is not None:
+            out.append({"type": r["type_name"], "total": total, "d24": as_int(counts.get("losses_new"))})
     out.sort(key=lambda r: -r["total"])
     return out[:14] or None
 
