@@ -112,6 +112,8 @@ def fetch_items(feeds, categories, conflicts):
     for f in feeds:
         parsed, last_err = None, None
         for url in [f["url"], *f.get("fallback_urls", [])]:
+            if "news.google.com" in url:
+                time.sleep(3)  # Google News rate-limits quick successive requests
             try:
                 parsed = feedparser.parse(http_get(url))
                 if parsed.entries:
