@@ -295,7 +295,7 @@ def summarize(items, prev):
         payload = "\n\n".join(
             f"id: {it['id']}\nlanguage: {it['lang']}\ntitle: {it['title_orig']}\ntext: {it['desc'][:500]}"
             for it in chunk)
-        res = llm_json(SUMMARY_SYSTEM, payload)
+        res = llm_json(SUMMARY_SYSTEM, payload, max_tokens=8000)
         if not res:
             if _llm_disabled:
                 break
