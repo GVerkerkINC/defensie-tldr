@@ -38,14 +38,21 @@ TERRITORY_OUT = ROOT / "site" / "data" / "ukraine_territory.geojson"
 
 WINDOW_DAYS = int(os.environ.get("WINDOW_DAYS", "14"))
 MAX_ITEMS = 500
-MAX_NEW_SUMMARIES = int(os.environ.get("MAX_NEW_SUMMARIES", "30"))  # 2 calls per run
-BATCH = 15
-# Google Gemini through its OpenAI-compatible endpoint (free tier, key from aistudio.google.com)
-# Models are tried in order; a model that answers 429 (quota) is skipped for the rest of the run.
-MODELS = [m.strip() for m in (os.environ.get("GEMINI_MODELS") or "gemini-flash-lite-latest,gemini-flash-latest").split(",") if m.strip()]
-MODEL = MODELS[0]
-MODELS_URL = "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions"
-TOKEN = os.environ.get("GEMINI_API_KEY", "")
+MAX_NEW_SUMMARIES = int(os.environ.get("MAX_NEW_SUMMARIES", "40"))
+BATCH = 10
+# AI providers (OpenAI-compatible chat endpoints), tried in order. A model that answers 429
+# (quota) is skipped for the rest of the run, so the free quotas of several providers add up.
+GROQ_KEY = os.environ.get("GROQ_API_KEY", "")
+GEMINI_KEY = os.environ.get("GEMINI_API_KEY", "")
+GROQ_URL = "https://api.groq.com/openai/v1/chat/completions"
+GEMINI_URL = "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions"
+_groq_models = os.environ.get("GROQ_MODELS") or "openai/gpt-oss-120b,qwen/qwen3.8-27b,openai/gpt-oss-20b"
+_gemini_models = os.environ.get("GEMINI_MODELS") or "gemini-flash-lite-latest,gemini-flash-latest"
+PROVIDERS = ([("groq", GROQ_URL, GROQ_KEY, m.strip()) for m in _groq_models.split(",") if m.strip()] if GROQ_KEY else []) + \
+            ([("gemini", GEMINI_URL, GEMINI_KEY, m.strip()) for m in _gemini_models.split(",") if m.strip()] if GEMINI_KEY else [])
+if os.environ.get("PREFER") == "gemini":  # system cards: Gemini first for quality
+    PROVIDERS.sort(key=lambda p: p[0] != "gemini")
+MODELS = [p[3] for p in PROVIDERS]
 PREVIOUS_URL = os.environ.get("PREVIOUS_URL", "")
 FORCE = os.environ.get("FORCE", "") == "true"
 UA = "Mozilla/5.0 (compatible; DefensieTLDR/1.0; +https://github.com/)"
@@ -194,28 +201,29 @@ _exhausted = set()
 
 
 def llm_json(system, user, max_tokens=3000):
-    """Call Gemini and return parsed JSON, or None on any failure.
+    """Call the first available AI model and return parsed JSON, or None on any failure.
 
-    Retries once on overload (503) and then tries the fallback model. Stops all model
-    calls for this run on 401/403/429 (no access or out of quota).
+    Overload (5xx) is retried once; quota errors (429) move on to the next model.
     """
     global _llm_disabled, _llm_calls
-    if _llm_disabled or not TOKEN:
+    if _llm_disabled or not PROVIDERS:
         return None
-    for model in [m for m in MODELS if m not in _exhausted]:
+    for name, url, key, model in [p for p in PROVIDERS if p[3] not in _exhausted]:
         for attempt in range(2):
             if _llm_calls:
-                time.sleep(7 + attempt * 20)  # stay under the free tier per-minute limit
+                time.sleep(5 + attempt * 20)  # stay under per-minute limits
             _llm_calls += 1
-            body = json.dumps({
+            payload = {
                 "model": model,
                 "temperature": 0.2,
                 "max_tokens": max_tokens,
                 "response_format": {"type": "json_object"},
                 "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}],
-            }).encode()
-            req = urllib.request.Request(MODELS_URL, data=body, method="POST", headers={
-                "Authorization": f"Bearer {TOKEN}",
+            }
+            if "gpt-oss" in model:
+                payload["reasoning_effort"] = "low"
+            req = urllib.request.Request(url, data=json.dumps(payload).encode(), method="POST", headers={
+                "Authorization": f"Bearer {key}",
                 "Content-Type": "application/json",
                 "Accept": "application/json",
                 "User-Agent": UA,
@@ -228,19 +236,20 @@ def llm_json(system, user, max_tokens=3000):
                 content = re.sub(r"^```(?:json)?\s*|\s*```$", "", content.strip())
                 return json.loads(content)
             except urllib.error.HTTPError as ex:
-                log(f"LLM {model} HTTP {ex.code}: {ex.read()[:200]!r}")
-                if ex.code in (401, 403):
-                    _llm_disabled = True
-                    return None
-                if ex.code == 429:
-                    _exhausted.add(model)
+                log(f"LLM {name}/{model} HTTP {ex.code}: {ex.read()[:200]!r}")
+                retry_after = ex.headers.get("Retry-After") if ex.headers else None
+                if ex.code == 429 and attempt == 0 and retry_after and float(retry_after) <= 65:
+                    time.sleep(float(retry_after) + 1)  # per-minute limit: wait and retry this model
+                    continue
+                if ex.code in (401, 403, 404, 429):
+                    _exhausted.add(model)  # no access, unknown model or out of quota
                     break
                 if ex.code not in (500, 502, 503, 504):
-                    break  # other errors: try the next model
+                    break
             except Exception as ex:  # noqa: BLE001
-                log(f"LLM {model} error: {ex}; response starts: {raw[:200]!r}")
+                log(f"LLM {name}/{model} error: {ex}; response starts: {raw[:200]!r}")
                 break
-    if len(_exhausted) == len(MODELS):
+    if len(_exhausted) >= len(PROVIDERS):
         _llm_disabled = True
     return None
 
@@ -295,7 +304,7 @@ def summarize(items, prev):
         payload = "\n\n".join(
             f"id: {it['id']}\nlanguage: {it['lang']}\ntitle: {it['title_orig']}\ntext: {it['desc'][:500]}"
             for it in chunk)
-        res = llm_json(SUMMARY_SYSTEM, payload, max_tokens=8000)
+        res = llm_json(SUMMARY_SYSTEM, payload, max_tokens=6000)
         if not res:
             if _llm_disabled:
                 break

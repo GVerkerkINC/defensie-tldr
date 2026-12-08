@@ -38,8 +38,10 @@ jobs:
       - name: Generate missing cards
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           GEMINI_MODELS: ${{ vars.GEMINI_MODELS || 'gemini-flash-latest,gemini-flash-lite-latest' }}
           MAX_SYSTEMS: "8"
+          PREFER: gemini
           IMAGES_ONLY: ${{ inputs.images_only && '1' || '' }}
         run: python scripts/build_systems.py
 
