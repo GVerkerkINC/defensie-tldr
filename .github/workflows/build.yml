@@ -41,13 +41,25 @@ jobs:
 
       - run: pip install -r requirements.txt
 
+      # State between runs (the previous news.json) lives on the `state` branch,
+      # because the private Pages site cannot be fetched without signing in.
+      - name: Load previous state
+        run: |
+          if git fetch --depth=1 origin state 2>/dev/null; then
+            git show FETCH_HEAD:news.json > "$RUNNER_TEMP/previous.json" || true
+          else
+            echo "no state branch yet"
+          fi
+
       - name: Fetch feeds and build data
         id: build
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           GEMINI_MODELS: ${{ vars.GEMINI_MODELS }}
-          PREVIOUS_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/data/news.json
+          PREVIOUS_FILE: ${{ runner.temp }}/previous.json
+          # one-time fallback for the first run: the old public site (before the move to the org)
+          PREVIOUS_URL: https://g-verkerk.github.io/defensie-tldr/data/news.json
           FORCE: ${{ github.event_name != 'schedule' || github.event.schedule == '0 5 * * *' }}
           DAILY: ${{ github.event.schedule == '0 5 * * *' || inputs.daily == true }}
           UCDP_TOKEN: ${{ secrets.UCDP_TOKEN }}
@@ -88,6 +100,16 @@ jobs:
       - id: deploy_retry
         uses: actions/deploy-pages@v4
         if: steps.build.outputs.changed == 'true' && steps.deploy.outcome == 'failure'
+
+      - name: Save state
+        if: steps.build.outputs.changed == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          blob=$(git hash-object -w site/data/news.json)
+          tree=$(printf '100644 blob %s\tnews.json\n' "$blob" | git mktree)
+          commit=$(git commit-tree "$tree" -m "State $(date -u +%FT%TZ)")
+          for i in 1 2 3; do git push -f origin "$commit:refs/heads/state" && break; sleep 5; done
 
       # GitHub pauses scheduled workflows after 60 days without repository
       # activity. Re-enabling the workflow once a day keeps it running.
