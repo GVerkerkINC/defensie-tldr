@@ -27,6 +27,7 @@ DETAIL = ROOT / "data" / "systems_detail.json"
 IMAGES = ROOT / "data" / "systems_images.json"
 MAX_PER_RUN = int(os.environ.get("MAX_SYSTEMS", "40"))
 REFRESH_DAYS = 60
+CARD_VERSION = 2  # 2 = subsystems with details; older cards are regenerated
 UA = "DefensieTLDR-bot/1.0 (static news digest; low volume)"
 KEEP_SECTIONS = re.compile(r"operator|design|descript|armament|weapon|system|sensor|radar|avionic|protect|armou?r|"
                            r"propulsion|engine|mobility|specif|service|combat|operational|deploy|history|variant", re.I)
@@ -64,11 +65,14 @@ def wiki_article(title):
     intro, sections = parts[0], list(zip(parts[1::2], parts[2::2]))
     ops = [f"{h}\n{b}" for h, b in sections if "operator" in h.lower()]
     rest = [f"{h}\n{b}" for h, b in sections if KEEP_SECTIONS.search(h) and "operator" not in h.lower()]
-    body = "\n\n".join([intro[:3000], *ops])[:9000]
+    # design/armament/sensor/protection sections first: they hold the subsystem details
+    pri = re.compile(r"design|armament|weapon|sensor|radar|avionic|protect|armou?r|fire control|propulsion|engine|specif", re.I)
+    rest.sort(key=lambda sec: 0 if pri.search(sec.split("\n", 1)[0]) else 1)
+    body = "\n\n".join([intro[:2500], *ops])[:5000]
     for sec in rest:
-        if len(body) > 16000:
+        if len(body) > 11000:  # fits the free Groq tokens-per-minute limit together with the answer
             break
-        body += "\n\n" + sec[:3000]
+        body += "\n\n" + sec[:2500]
     return {"text": body, "url": page.get("fullurl"), "image": page.get("pageimage")}
 
 
@@ -98,9 +102,13 @@ SYSTEM_PROMPT = (
     "type_en, type_nl (short type, e.g. 'Main battle tank' / 'Gevechtstank'); manufacturer; in_service (year or range); "
     "role_en, role_nl (3-4 sentences: purpose and how it is used today); "
     "specs: up to 6 {label_en, label_nl, value} with the key specifications for this kind of system; "
-    "subsystems: up to 10 {group, name, desc_en, desc_nl} where group is one of sensors, weapons, protection, "
-    "communications, propulsion, other (real hardware such as radars, guns, missiles, armour, engines; "
-    "not software or minor parts); "
+    "subsystems: up to 14 {group, name, desc_en, desc_nl, details: [{label_en, label_nl, value}]} where group is one "
+    "of sensors, weapons, protection, communications, propulsion, other. Cover the real hardware: radars and other "
+    "sensors (type, band, range, targets tracked), fire control and optics, weapons and munitions (calibre, range, "
+    "ammunition), armour and protection (type, composition, add-on armour, active protection, NBC), engine and "
+    "mobility (power, speed, range), communications and data links. desc = 1-2 sentences on what it does; details = "
+    "up to 4 key facts with values exactly as stated in the text (omit what the text does not give). Not software or "
+    "minor parts; "
     "strengths_en, strengths_nl, weaknesses_en, weaknesses_nl: 3-5 short points each, grounded in the text "
     "(combat experience, design trade-offs, cost, vulnerabilities); "
     "operators: [{iso2, country_en, country_nl, quantity, year, status}] for every country the text lists as an "
@@ -142,8 +150,49 @@ def generate(system):
     res["operators"] = ops
     for k in ("strengths_en", "strengths_nl", "weaknesses_en", "weaknesses_nl"):
         res[k] = flat_points(res.get(k))
+    subs = []
+    for x in res.get("subsystems") or []:
+        if not isinstance(x, dict) or not x.get("name"):
+            continue
+        x["group"] = x.get("group") if x.get("group") in ("sensors", "weapons", "protection", "communications", "propulsion", "other") else "other"
+        x["details"] = [d for d in x.get("details") or [] if isinstance(d, dict) and d.get("value") and (d.get("label_en") or d.get("label_nl"))][:4]
+        subs.append(x)
+    res["subsystems"] = subs
+    if not img:
+        img = find_image(system, art)
     return {**res, "image": img, "wiki_url": art["url"], "generated": date.today().isoformat(),
-            "source": "Wikipedia (CC BY-SA), summarised with Gemini"}
+            "source": "Wikipedia (CC BY-SA), summarised with AI", "v": CARD_VERSION}
+
+
+SKIP_IMG = re.compile(r"flag|logo|emblem|insignia|roundel|map|icon|seal|coat|commons-logo|\.svg$", re.I)
+
+
+def find_image(system, art=None):
+    """Fallback when the article has no lead photo: a free photo used in the article, else a Commons search."""
+    names = []
+    try:
+        res = api("https://en.wikipedia.org/w/api.php", action="query", prop="images", titles=system["wiki"],
+                  redirects=1, imlimit="50")
+        names = [i["title"].split(":", 1)[1] for p in res["query"]["pages"] for i in p.get("images", [])]
+    except Exception as ex:  # noqa: BLE001
+        log(f"  article images failed: {ex}")
+    names = [n for n in names if re.search(r"\.(jpe?g|png)$", n, re.I) and not SKIP_IMG.search(n)]
+    if len(names) < 3:
+        try:
+            res = api("https://commons.wikimedia.org/w/api.php", action="query", list="search", srnamespace="6",
+                      srsearch=f'"{system["name"]}" filetype:bitmap', srlimit="10")
+            names += [r["title"].split(":", 1)[1] for r in res["query"]["search"] if not SKIP_IMG.search(r["title"])]
+        except Exception as ex:  # noqa: BLE001
+            log(f"  commons search failed: {ex}")
+    for n in names[:8]:
+        try:
+            img = commons_image(n)
+        except Exception:  # noqa: BLE001
+            img = None
+        if img:
+            log(f"  fallback image: {n}")
+            return img
+    return None
 
 
 def update_images(systems):
@@ -173,7 +222,7 @@ def update_images(systems):
     for s in todo:
         name = page_img.get(final(s["wiki"].replace("_", " "))) or page_img.get(final(s["wiki"]))
         try:
-            images[s["id"]] = commons_image(name)
+            images[s["id"]] = commons_image(name) or find_image(s)
         except Exception as ex:  # noqa: BLE001
             log(f"image {s['id']} failed: {ex}")
             continue
@@ -189,7 +238,9 @@ def main():
     details = json.loads(DETAIL.read_text(encoding="utf-8")) if DETAIL.exists() else {}
     stale = (date.today() - timedelta(days=REFRESH_DAYS)).isoformat()
     todo = [s for s in systems if not (details.get(s["id"]) or {}).get("locked")
-            and (details.get(s["id"]) or {}).get("generated", "") < stale]
+            and ((details.get(s["id"]) or {}).get("generated", "") < stale
+                 or (details.get(s["id"]) or {}).get("v", 1) < CARD_VERSION)]
+    todo.sort(key=lambda s: s["id"] in details)  # systems without any card first
     log(f"{len(todo)} systems need a card; doing up to {MAX_PER_RUN}")
     done = 0
     for s in todo[:MAX_PER_RUN]:
@@ -197,6 +248,7 @@ def main():
         try:
             details[s["id"]] = generate(s)
             done += 1
+            DETAIL.write_text(json.dumps(details, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
         except Exception as ex:  # noqa: BLE001
             log(f"  failed: {ex}")
         if build._llm_disabled:

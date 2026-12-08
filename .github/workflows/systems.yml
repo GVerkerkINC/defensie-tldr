@@ -7,6 +7,10 @@ on:
         description: "Only fetch images (no AI cards)"
         type: boolean
         default: false
+      max_systems:
+        description: "How many cards to (re)generate in this run"
+        type: string
+        default: "8"
   schedule:
     - cron: "30 3 * * *"   # daily 03:30 UTC, a few cards per day to stay within the free Gemini quota
   push:
@@ -24,11 +28,11 @@ concurrency:
 jobs:
   cards:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 150
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
           cache: pip
@@ -40,7 +44,7 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           GEMINI_MODELS: ${{ vars.GEMINI_MODELS || 'gemini-flash-latest,gemini-flash-lite-latest' }}
-          MAX_SYSTEMS: "8"
+          MAX_SYSTEMS: ${{ inputs.max_systems || '8' }}
           PREFER: gemini
           IMAGES_ONLY: ${{ inputs.images_only && '1' || '' }}
         run: python scripts/build_systems.py

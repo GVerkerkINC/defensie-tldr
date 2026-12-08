@@ -375,7 +375,7 @@ function renderConflictNews() {
   }
   const box = $("#conf-news");
   box.innerHTML = top.length ? top.map((it) => card(it)).join("") +
-    rest.map((it) => card(it, { compact: true, noImage: true })).join("") +
+    rest.map((it) => card(it, { compact: true })).join("") +
     (related.length ? `<h3 class="sub-h">${t("related")}</h3>` + related.map((it) => card(it, { compact: true, noImage: true })).join("") : "")
     : `<p class="empty">${t("empty")}</p>`;
   box.scrollTop = 0;
@@ -837,7 +837,11 @@ function renderSystemDetail() {
         ${D ? `
           <p class="muted">${esc(D["type_" + L] || "")}</p>
           <h3>${t("role")}</h3><p>${esc(D["role_" + L])}</p>
-          ${Object.keys(groups).length ? `<h3>${t("subsystems")}</h3><div class="subs">${Object.entries(groups).map(([g, xs]) => `<div class="sub-grp"><h4>${t("grp_" + g)}</h4><ul>${xs.map((x) => `<li><b>${esc(x.name)}</b> ${esc(x["desc_" + L] || "")}</li>`).join("")}</ul></div>`).join("")}</div>` : ""}
+          ${Object.keys(groups).length ? `<h3>${t("subsystems")}</h3><div class="subs">${Object.entries(groups).map(([g, xs]) => `<div class="sub-grp"><h4>${t("grp_" + g)}</h4><div class="sub-items">${xs.map((x) => `<div class="sub-item">
+            <b>${esc(x.name)}</b>
+            ${x["desc_" + L] ? `<p>${esc(x["desc_" + L])}</p>` : ""}
+            ${(x.details || []).length ? `<dl>${x.details.map((d) => `<dt>${esc(d["label_" + L] || d.label_en)}</dt><dd>${esc(d.value)}</dd>`).join("")}</dl>` : ""}
+          </div>`).join("")}</div></div>`).join("")}</div>` : ""}
           <div class="sw-cols">
             <div><h3 class="good">${t("strengths")}</h3><ul>${(D["strengths_" + L] || []).map((x) => `<li>${esc(x)}</li>`).join("")}</ul></div>
             <div><h3 class="bad">${t("weaknesses")}</h3><ul>${(D["weaknesses_" + L] || []).map((x) => `<li>${esc(x)}</li>`).join("")}</ul></div>

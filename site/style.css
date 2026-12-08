@@ -174,7 +174,7 @@ table.stats td:not(:first-child) { text-align: right; font-variant-numeric: tabu
 .facts-row { display: flex; flex-wrap: wrap; gap: 8px 22px; font-size: .9rem; align-items: center; }
 .facts-row > span { display: inline-flex; align-items: center; gap: 6px; }
 .facts-row .k { color: var(--muted); font-size: .8rem; }
-.subs { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 10px; }
+.subs { display: flex; flex-direction: column; gap: 10px; }
 .sub-grp { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 8px 12px; }
 .sub-grp h4 { margin: 2px 0 4px; color: var(--accent); }
 .sub-grp ul, .sw-cols ul, .art-list { margin: 0; padding-left: 18px; font-size: .88rem; }
@@ -325,3 +325,14 @@ h1 .st { font-size: .7rem; margin-left: 6px; }
 .map-legend { min-height: 20px; }
 
 @media (max-width: 1150px) { .conf-scroll, .panel-box .panel { overflow: visible; } }
+
+/* compact news cards with a thumbnail on the left */
+.card.compact { display: flex; flex-direction: row; }
+.card.compact > img { width: 104px; min-height: 100%; height: auto; max-height: none; object-fit: cover; flex: none; aspect-ratio: auto; }
+/* subsystems with details */
+.sub-items { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 8px; }
+.sub-item { background: var(--panel-2); border-radius: 8px; padding: 8px 10px; font-size: .86rem; }
+.sub-item p { margin: 4px 0; color: var(--muted); }
+.sub-item dl { display: grid; grid-template-columns: auto 1fr; gap: 2px 10px; margin: 6px 0 0; font-size: .8rem; }
+.sub-item dt { color: var(--muted); }
+.sub-item dd { margin: 0; font-weight: 600; }
