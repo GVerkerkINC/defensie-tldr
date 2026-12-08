@@ -60,6 +60,6 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "Update weapon system cards"
-          git pull --rebase origin main
+          git pull --rebase -X theirs origin main  # on a clash keep this run's cards (they are newest)
           git push
           gh workflow run build.yml --ref main

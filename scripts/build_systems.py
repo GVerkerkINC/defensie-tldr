@@ -54,11 +54,17 @@ def api(base, **params):
             time.sleep(min(wait, 60))
 
 
-def wiki_article(title):
+def wiki_article(title, _retry=True):
     res = api("https://en.wikipedia.org/w/api.php", action="query", prop="extracts|pageimages|info",
               explaintext=1, redirects=1, titles=title, piprop="name", inprop="url")
     page = res["query"]["pages"][0]
     if page.get("missing"):
+        if _retry:  # title changed or slightly different: take the best search hit
+            hits = api("https://en.wikipedia.org/w/api.php", action="query", list="search",
+                       srsearch=title.replace("_", " "), srlimit="1")["query"]["search"]
+            if hits:
+                log(f"  {title} not found, using '{hits[0]['title']}'")
+                return wiki_article(hits[0]["title"], _retry=False)
         raise RuntimeError(f"no Wikipedia page for {title}")
     text = page.get("extract", "")
     parts = re.split(r"\n(={2,3} [^=\n]+ ={2,3})\n", text)
