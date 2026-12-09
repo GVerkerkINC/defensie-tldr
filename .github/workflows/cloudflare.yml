@@ -1,0 +1,68 @@
+name: Set up Cloudflare
+
+# Creates the Cloudflare Pages project (if missing), deploys the scheduler Worker with its GitHub
+# token, and starts a full build so the site appears on Cloudflare right away.
+# Needs the repository secrets CLOUDFLARE_API_TOKEN, CLOUDFLARE_ACCOUNT_ID and DISPATCH_TOKEN.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["cloudflare/**", ".github/workflows/cloudflare.yml"]
+
+permissions:
+  contents: read
+  actions: write
+
+concurrency:
+  group: cloudflare
+  cancel-in-progress: false
+
+jobs:
+  setup:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      DISPATCH_TOKEN: ${{ secrets.DISPATCH_TOKEN }}
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Check secrets
+        id: secrets
+        run: |
+          missing=""
+          for v in CLOUDFLARE_API_TOKEN CLOUDFLARE_ACCOUNT_ID DISPATCH_TOKEN; do
+            if [ -z "${!v}" ]; then missing="$missing $v"; fi
+          done
+          if [ -n "$missing" ]; then
+            echo "::warning::Cloudflare is not set up yet; missing secrets:$missing"
+            echo "ready=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "ready=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Create the Pages project
+        if: steps.secrets.outputs.ready == 'true'
+        run: |
+          # Fails harmlessly when the project already exists; a real problem shows up in the build's deploy.
+          npx --yes wrangler@4 pages project create defensie-tldr --production-branch=main || echo "project not created (probably exists already)"
+
+      - name: Deploy the scheduler Worker
+        if: steps.secrets.outputs.ready == 'true'
+        working-directory: cloudflare/scheduler
+        run: |
+          npx --yes wrangler@4 deploy
+          printf '%s' "$DISPATCH_TOKEN" | npx --yes wrangler@4 secret put GITHUB_TOKEN
+
+      - name: Check the token can start workflows
+        if: steps.secrets.outputs.ready == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.DISPATCH_TOKEN }}
+        run: gh api "repos/${{ github.repository }}/actions/workflows/build.yml" --jq .name
+
+      - name: Build and deploy the site
+        if: steps.secrets.outputs.ready == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh workflow run build.yml --ref main -f daily=true

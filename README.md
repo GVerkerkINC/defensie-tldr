@@ -14,13 +14,23 @@ A free, bilingual (Dutch/English) TLDR site for defence news: weapon systems, ra
 - `.github/workflows/build.yml` runs every hour and redeploys only when the feeds contain new articles, plus a full rebuild every day at 05:00 UTC and on every push. Run it by hand under **Actions → Build and deploy → Run workflow**.
 - **News check** (`.github/workflows/check.yml`, `scripts/check_news.py`) runs every 15 minutes (minutes 2, 32 and 47; GitHub may start scheduled runs a few minutes late). It only fetches the RSS feeds and compares them with the articles seen in earlier checks (kept in the Actions cache). When there are new articles it starts **Build and deploy** with `news_only`: that run fetches the feeds, writes summaries for the new articles only, updates article counts and weapon-system links, and redeploys. Highlights, GDELT coverage, field posts, statistics and the situation picture keep their values from the hourly run. When a build is already queued or running, the check waits for the next round.
 
-## Schedules and an outside trigger
+## Hosting on Cloudflare
 
-GitHub starts scheduled workflows on a best-effort basis, and in this repository the schedules barely fire (2 scheduled runs between 8 and 9 December instead of ~30). Without runs the site stays on its last deploy. To keep the site current, have an outside cron service (for example cron-job.org) start the workflows:
+GitHub starts scheduled workflows on a best-effort basis, and in this repository they barely fire (2 scheduled runs between 8 and 9 December instead of ~30). So the site moves to Cloudflare:
 
-1. Create a fine-grained personal access token (GitHub → Settings → Developer settings → Fine-grained tokens) for resource owner GVerkerkINC, only this repository, permission **Actions: Read and write**.
-2. In the cron service, add a job every 15 minutes: `POST https://api.github.com/repos/GVerkerkINC/defensie-tldr/actions/workflows/check.yml/dispatches` with headers `Authorization: Bearer <token>`, `Accept: application/vnd.github+json` and body `{"ref":"main"}`.
-3. Add a second job every hour (minute 17) with the same request for `build.yml`.
+- **Scheduler:** a Cloudflare Worker (`cloudflare/scheduler/`) with a cron trigger every 15 minutes starts the GitHub workflows through the API: the news check every 15 minutes, the hourly build at :15 (`scheduled` mode, so it only rebuilds what changed), the daily build at 05:15 UTC, the system cards at 03:30 UTC and the reference data on Mondays at 04:30 UTC. Its token is the Worker secret `GITHUB_TOKEN`. The GitHub schedules stay as a backup.
+- **Site:** every build that deploys also uploads `site/` to the Cloudflare Pages project `defensie-tldr` (https://defensie-tldr.pages.dev), as long as the secret `CLOUDFLARE_API_TOKEN` is set. GitHub Pages keeps working alongside it until it is switched off.
+- **Live refresh:** the open page checks for new data every 2 minutes (`site/live.js`).
+- **Private:** Cloudflare Access (Zero Trust, free up to 50 users) puts a login (one-time code by email) in front of the site.
+
+Setup, once:
+
+1. Cloudflare account (free). Note the **Account ID** (Workers & Pages overview, right-hand column).
+2. Cloudflare API token (My Profile → API Tokens → Create token → Custom token) with **Account → Cloudflare Pages → Edit** and **Account → Workers Scripts → Edit**.
+3. GitHub fine-grained token (Settings → Developer settings → Fine-grained tokens), resource owner GVerkerkINC, only this repository, permission **Actions: Read and write**.
+4. Repository secrets: `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID`, `DISPATCH_TOKEN` (the GitHub token).
+5. Run **Actions → Set up Cloudflare → Run workflow**. It creates the Pages project, deploys the scheduler and starts a full build.
+6. Cloudflare dashboard → Zero Trust → Access → Applications → Add → Self-hosted, domain `defensie-tldr.pages.dev` (and `*.defensie-tldr.pages.dev`), policy Allow with the e-mail addresses that may read the site.
 
 ## Data per conflict
 
