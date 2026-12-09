@@ -38,14 +38,20 @@
  },
  {
   "date": "2026-12-09",
-  "count": 27,
-  "fighting": 27,
+  "count": 28,
+  "fighting": 28,
   "top": [
    {
     "title_en": "Minister urges Lithuania to keep representative office name",
     "title_nl": "Minister dringt er bij Litouwen op aan de naam van het vertegenwoordigingskantoor te behouden",
     "link": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/10/2003869207",
     "source": "Taipei Times"
+   },
+   {
+    "title_en": "US, allies discuss European security, support for Kiev — envoy",
+    "title_nl": "VS en bondgenoten bespreken Europese veiligheid, steun aan Kiev — gezant",
+    "link": "https://tass.com/world/2232175",
+    "source": "TASS"
    },
    {
     "title_en": "Poland will not intercept Russian missiles without NATO agreement",
@@ -64,12 +70,6 @@
     "title_nl": "Estlandse defensieminister waarschuwt dat geen Europees land meer dan een week Russische drone- en raketaanvallen kan weerstaan",
     "link": "https://meduza.io/en/feature/2026/12/09/estonian-defense-minister-warns-no-european-country-could-withstand-russian-drone-and-missile-strikes-for-more-than-a-week",
     "source": "Meduza"
-   },
-   {
-    "title_en": "Poland is the most recent NATO member state to join efforts to create a logistical support centre for Ukraine",
-    "title_nl": "Polen is de meest recente NAVO-lidstaat die zich heeft aangesloten bij de inspanningen om een ​​logistiek ondersteuningscentrum voor Oekraïne te realiseren",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQmNKRnpJS3R6Zjl4WkJBUHdMWnRZNnpQZHdaN2xNX0YtbWJyM2JKZlhEVThkUDJkRzBxMG1sRERWakQ1V2tyNk1PMDNEV0E3MVE3RHJ0MnRlUnJQX3JRb3NFX1JBM2FiS2N5cjFKS20wbVFXa1h4ZjBodFI4UkhaUEFHc19Qb1ZlOWJpblI4OFZaYWUxWlVEWkZkc3pNdVJEQkVUVDc2eXZTWGxwZHdBeg?oc=5",
-    "source": "Vietnam.vn"
    }
   ]
  }
