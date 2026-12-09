@@ -518,7 +518,8 @@ def main():
     new_ids = [it["id"] for it in items if it["id"] not in prev_items]
     pending = [it["id"] for it in items if not prev_items.get(it["id"], {}).get("ai")]
     log(f"{len(new_ids)} new items, {len(pending)} without AI summary")
-    if previous and not new_ids and not FORCE:
+    # Quiet hours still run when articles lack an AI summary, so a backlog gets filled in.
+    if previous and not new_ids and not pending and not FORCE:
         set_output("changed", "false")
         return
 
