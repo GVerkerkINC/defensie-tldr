@@ -1,0 +1,15 @@
+/* Dagbriefing (briefing.js) */
+.briefing { background: var(--panel); border: 1px solid var(--line); border-left: 3px solid var(--accent); border-radius: var(--radius); padding: 4px 16px 10px; margin: 14px 0; }
+.brief-head { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+.brief-head h2 { margin: 12px 0 6px; color: var(--text); }
+.brief-toggle { margin-left: auto; font-size: .88rem; }
+.brief-points { margin: 4px 0 0; padding-left: 22px; display: grid; gap: 10px; }
+.brief-points li::marker { color: var(--accent); font-weight: 700; }
+.brief-title { font-weight: 650; display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.brief-what, .brief-why, .brief-src { margin: 2px 0; font-size: .92rem; }
+.brief-why { color: var(--muted); }
+.brief-why b { color: var(--text); font-weight: 600; }
+.brief-src { font-size: .8rem; color: var(--muted); }
+.brief-src a { color: var(--muted); }
+.brief-points.collapsed .brief-what, .brief-points.collapsed .brief-why, .brief-points.collapsed .brief-src { display: none; }
+.brief-points.collapsed { gap: 4px; }

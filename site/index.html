@@ -9,6 +9,7 @@
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/lipis/flag-icons@7.2.3/css/flag-icons.min.css">
   <link rel="stylesheet" href="style.css?v=dev">
+  <link rel="stylesheet" href="briefing.css?v=dev">
 </head>
 <body>
   <header class="top">
@@ -39,6 +40,8 @@
 
   <!-- ============ Page 1: news & conflicts ============ -->
   <main id="view-news" class="wrap">
+    <section id="briefing" class="briefing" hidden></section>
+
     <div id="cbar" class="cbar">
       <div id="cbar-head" class="cbar-head" role="button" tabindex="0" aria-expanded="false" aria-controls="cbar-drop">
         <span class="cbar-arrow" aria-hidden="true">▼</span>
@@ -69,7 +72,7 @@
 
 
     <section id="highlights-section">
-      <h2 data-i18n="highlights"></h2>
+      <h2 id="highlights-title"></h2>
       <div id="highlights" class="highlights"></div>
     </section>
 
@@ -164,5 +167,6 @@
   <script src="app.js?v=dev"></script>
   <script src="situation.js?v=dev"></script>
   <script src="countries.js?v=dev"></script>
+  <script src="briefing.js?v=dev"></script>
 </body>
 </html>
