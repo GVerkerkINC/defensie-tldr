@@ -402,7 +402,7 @@ h1 .st { font-size: .7rem; margin-left: 6px; }
 .live-toast.on { opacity: 1; transform: translate(-50%, 0); }
 
 /* Zeestraten en waarschuwingen on the situation map */
-.sit-warn span { display: flex; align-items: center; justify-content: center; border: 2px solid; border-radius: 50%; font-size: 13px; line-height: 1; box-shadow: 0 1px 3px rgba(0,0,0,.4); box-sizing: border-box; }
+.sit-warn span { display: flex; color: #fff; filter: saturate(1.1); align-items: center; justify-content: center; border: 2px solid; border-radius: 50%; font-size: 13px; line-height: 1; box-shadow: 0 1px 3px rgba(0,0,0,.4); box-sizing: border-box; }
 .cp-chart { width: 100%; height: auto; display: block; margin-top: 8px; background: rgba(127,127,127,.06); border-radius: 6px; }
 .cp-chart text { font-size: 10px; fill: var(--muted); }
 .cp-axis { display: flex; justify-content: space-between; }

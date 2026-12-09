@@ -56,7 +56,7 @@ const W_I18N = {
 };
 const wt = (k, ...a) => { const v = W_I18N[state.lang][k]; return typeof v === "function" ? v(...a) : v; };
 const CP_COLORS = { drop: "#e5534b", rise: "#4fa3ff", normal: "#8b98a6" };
-const pct = (x) => (x == null ? "–" : `${x > 0 ? "+" : x < 0 ? "−" : ""}${Math.abs(Math.round(x * 100))}%`);
+const pct = (x) => (x == null ? "–" : `${x > 0 ? "+" : x < 0 ? "−" : ""}${Math.round(Math.abs(x) * 100)}%`);
 const wName = (o) => o.name?.[state.lang] || o.name?.en || "";
 function cpChange(cp) {
   return cp.change_ly != null ? wt("vs_ly", pct(cp.change_ly)) : cp.change_prev != null ? wt("vs_prev", pct(cp.change_prev)) : "";
@@ -165,7 +165,7 @@ function planeIcon(p, color) {
 function warnIcon(glyph, color, on) {
   const s = on ? 30 : 24;
   return L.divIcon({ className: "sit-warn", iconSize: [s, s], iconAnchor: [s / 2, s / 2],
-    html: `<span style="width:${s}px;height:${s}px;border-color:${on ? "#fff" : color};background:${color}33">${glyph}</span>` });
+    html: `<span style="width:${s}px;height:${s}px;border-color:${on ? "#fff" : color};background:${color}">${glyph}</span>` });
 }
 
 function renderSitMap(fit) {
@@ -222,7 +222,10 @@ function renderSitMap(fit) {
   renderSitLegend();
   if (fit) {
     const rings = sel ? [D.zones[sel]] : Object.values(D.zones || {});
-    if (rings.length) m.fitBounds(L.latLngBounds(rings.flatMap(ringLL)), { padding: [16, 16], maxZoom: 7 });
+    // chokepoints just outside the zone (Bosporus) are included; far-away ones (Cape of Good Hope) are not
+    const zb = sel && rings.length ? L.latLngBounds(rings.flatMap(ringLL)).pad(0.3) : null;
+    const extra = zb && SIT.show.ships ? sitChokepoints().map((c) => [c.lat, c.lon]).filter((ll) => zb.contains(ll)) : [];
+    if (rings.length) m.fitBounds(L.latLngBounds(rings.flatMap(ringLL).concat(extra)), { padding: [24, 24], maxZoom: 7 });
   }
 }
 
