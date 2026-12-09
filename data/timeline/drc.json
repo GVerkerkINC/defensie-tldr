@@ -35,5 +35,42 @@
     "source": "TASS"
    }
   ]
+ },
+ {
+  "date": "2026-12-09",
+  "count": 5,
+  "fighting": 5,
+  "top": [
+   {
+    "title_en": "DRC defends progress in neutralising FDLR rebels",
+    "title_nl": "DRC verdedigt voortgang bij neutralisatie van FDLR-rebellen",
+    "link": "https://www.rfi.fr/fr/afrique/20261209-la-rdc-d%C3%A9fend-l-avancement-du-processus-de-neutralisation-des-fdlr",
+    "source": "RFI Afrique"
+   },
+   {
+    "title_en": "Ebola outbreak set to worsen in DRC amid ongoing clashes, WHO warns",
+    "title_nl": "Ebola outbreak set to worsen in DRC amid ongoing clashes, WHO warns",
+    "link": "https://www.aljazeera.com/news/2026/12/8/ebola-outbreak-set-to-worsen-in-drc-amid-ongoing-clashes-who-warns?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Est de la RDC: à Bukavu, une manifestation pour un couloir humanitaire et la cessation des hostilités",
+    "title_nl": "Est de la RDC: à Bukavu, une manifestation pour un couloir humanitaire et la cessation des hostilités",
+    "link": "https://www.rfi.fr/fr/afrique/20261208-est-de-la-rdc-%C3%A0-bukavu-une-manifestation-pour-un-couloir-humanitaire-et-la-cessation-des-hostilit%C3%A9s",
+    "source": "RFI Afrique"
+   },
+   {
+    "title_en": "Chypre veut rejoindre le projet de «hub de retour» pour migrants au Rwanda porté par cinq pays européens",
+    "title_nl": "Chypre veut rejoindre le projet de «hub de retour» pour migrants au Rwanda porté par cinq pays européens",
+    "link": "https://www.rfi.fr/fr/europe/20261208-chypre-veut-rejoindre-le-projet-de-hub-de-retour-pour-migrants-au-rwanda-port%C3%A9-par-cinq-pays-europ%C3%A9ens",
+    "source": "RFI Afrique"
+   },
+   {
+    "title_en": "Ebola en RDC: malgré sa progression, l'épidémie maîtrisée dans certaines localités",
+    "title_nl": "Ebola en RDC: malgré sa progression, l'épidémie maîtrisée dans certaines localités",
+    "link": "https://www.rfi.fr/fr/afrique/20261208-ebola-en-rdc-malgr%C3%A9-sa-progression-l-%C3%A9pid%C3%A9mie-ma%C3%AEtris%C3%A9e-dans-certaines-localit%C3%A9s",
+    "source": "RFI Afrique"
+   }
+  ]
  }
 ]

@@ -17,5 +17,42 @@
     "source": "France 24 Afrique"
    }
   ]
+ },
+ {
+  "date": "2026-12-09",
+  "count": 6,
+  "fighting": 6,
+  "top": [
+   {
+    "title_en": "No, a French drone was not shot down in Mali’s airspace",
+    "title_nl": "Nee, een Frans drone is niet neergeschoten in het luchtruim van Mali",
+    "link": "https://www.france24.com/fr/afrique/20261209-non-drone-fran%C3%A7ais-n-a-pas-%C3%A9t%C3%A9-abattu-dans-espace-a%C3%A9rien-mali-intox",
+    "source": "France 24 Afrique"
+   },
+   {
+    "title_en": "UN: drug smuggling in West Africa threatens peace and stability in the region",
+    "title_nl": "VN: drugssmokkel in West‑Afrika vormt bedreiging voor vrede en stabiliteit in de regio",
+    "link": "https://nos.nl/l/2643020",
+    "source": "NOS Buitenland"
+   },
+   {
+    "title_en": "Mali: public doctors soon banned from private practice, improvement under conditions",
+    "title_nl": "Mali: openbare artsen binnenkort verboden in de privésector, verbetering onder voorwaarden",
+    "link": "https://www.rfi.fr/fr/afrique/20261209-mali-les-m%C3%A9decins-du-public-bient%C3%B4t-interdits-d-exercer-dans-le-priv%C3%A9-une-am%C3%A9lioration-%C3%A0-certaines-conditions",
+    "source": "RFI Afrique"
+   },
+   {
+    "title_en": "En Côte d'Ivoire, la cheffe de la diplomatie européenne défend des relations «sur mesure» avec les pays de l'AES",
+    "title_nl": "In Ivoorkust verdedigt Europese diplomatieke chef op maat gemaakte relaties met AES‑landen",
+    "link": "https://www.rfi.fr/fr/afrique/20261208-en-c%C3%B4te-d-ivoire-la-cheffe-de-la-diplomatie-europ%C3%A9enne-d%C3%A9fend-des-relations-sur-mesure-avec-les-pays-de-l-aes",
+    "source": "RFI Afrique"
+   },
+   {
+    "title_en": "Mali: truck hits explosive device, ten people killed near Sévaré",
+    "title_nl": "Mali: vrachtwagen raakt explosief, tien mensen gedood bij Sévaré",
+    "link": "https://www.rfi.fr/fr/afrique/20261208-mali-un-camion-saute-sur-un-engin-explosif-dix-personnes-tu%C3%A9es-pr%C3%A8s-de-s%C3%A9var%C3%A9",
+    "source": "RFI Afrique"
+   }
+  ]
  }
 ]

@@ -11,5 +11,42 @@
     "source": "TASS"
    }
   ]
+ },
+ {
+  "date": "2026-12-09",
+  "count": 7,
+  "fighting": 7,
+  "top": [
+   {
+    "title_en": "Hezbollah and Amal divided on antigovernment protests, but alliance remains",
+    "title_nl": "Hezbollah en Amal verdeeld over anti‑regeringsprotesten, maar alliantie blijft bestaan",
+    "link": "https://www.aljazeera.com/features/2026/12/9/hezbollah-and-amal-divided-on-anti-government-protests-but-alliance-remains?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Hezbollah v the Lebanese state: Key flashpoints since 2008",
+    "title_nl": "Hezbollah vs de Libanese staat: belangrijke brandpunten sinds 2008",
+    "link": "https://www.aljazeera.com/news/2026/12/9/hezbollah-v-the-lebanese-state-key-flashpoints-since-2008?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Beirut roads reopen after ninth and largest day of Hezbollah protests",
+    "title_nl": "Wegen in Beiroet heropend na grootste dag van Hezbollah-protesten",
+    "link": "https://www.aljazeera.com/news/2026/12/9/beirut-roads-reopen-after-ninth-and-largest-day-of-hezbollah-protests?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Lebanon in crisis: Do escalating protests mark a point of no return?",
+    "title_nl": "Libanon in crisis: Markeren escalerende protesten een punt van geen terugkeer?",
+    "link": "https://www.aljazeera.com/features/2026/12/9/lebanon-in-crisis-do-escalating-protests-mark-a-point-of-no-return?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Protesten Hezbollah-aanhangers veroorzaken dagenlange chaos in Libanon",
+    "title_nl": "Protesten Hezbollah-aanhangers veroorzaken dagenlange chaos in Libanon",
+    "link": "https://nos.nl/l/2643004",
+    "source": "NOS Buitenland"
+   }
+  ]
  }
 ]

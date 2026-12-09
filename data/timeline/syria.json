@@ -4,5 +4,42 @@
   "count": 0,
   "fighting": 0,
   "top": []
+ },
+ {
+  "date": "2026-12-09",
+  "count": 5,
+  "fighting": 5,
+  "top": [
+   {
+    "title_en": "Skyscraper in Riyadh hit again by Houthi attack, 13 wounded",
+    "title_nl": "Wolkenkrabber in Riyad opnieuw doelwit van Houthi-aanval, 13 gewonden",
+    "link": "https://nos.nl/l/2642962",
+    "source": "NOS Buitenland"
+   },
+   {
+    "title_en": "Strike on Riyadh’s Kingdom Centre skyscraper injures 13",
+    "title_nl": "Aanval op Kingdom Centre in Riyadh verwondt 13",
+    "link": "https://tass.com/emergencies/2231585",
+    "source": "TASS"
+   },
+   {
+    "title_en": "Syria lights night sky with joy two years after Assad overthrow",
+    "title_nl": "Syrië verlicht nachtelijke hemel met vreugde twee jaar na afzetting Assad",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/9/syria-lights-night-sky-with-joy-two-years-after-assad-overthrow?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Syrians celebrate two years since ouster of Assad dynasty",
+    "title_nl": "Syriërs vieren twee jaar sinds verdrijving van het Assad‑dynastiek",
+    "link": "https://www.aljazeera.com/news/2026/12/8/syrians-celebrate-two-years-since-ouster-of-assad-dynasty?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Twee jaar na de val van Assad weer hoop in Syrië, maar armoede is groot",
+    "title_nl": "Twee jaar na de val van Assad weer hoop in Syrië, maar armoede is groot",
+    "link": "https://nos.nl/l/2642858",
+    "source": "NOS Buitenland"
+   }
+  ]
  }
 ]

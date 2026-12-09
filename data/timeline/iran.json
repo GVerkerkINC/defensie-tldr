@@ -35,5 +35,42 @@
     "source": "TASS"
    }
   ]
+ },
+ {
+  "date": "2026-12-09",
+  "count": 24,
+  "fighting": 24,
+  "top": [
+   {
+    "title_en": "Qatar Blames Iran for Attack on LNG Tanker in Gulf",
+    "title_nl": "Qatar beschuldigt Iran van aanval op LNG-tanker in Golf",
+    "link": "https://thedefensepost.com/2026/12/09/qatar-blames-iran-attack-tanker/",
+    "source": "The Defense Post"
+   },
+   {
+    "title_en": "Iran orders one-day shutdown to curb flu surge and fuel shortages",
+    "title_nl": "Iran beveelt één‑dagse sluiting om griepsprong en brandstoftekorten te beperken",
+    "link": "https://www.aljazeera.com/economy/2026/12/9/iran-orders-one-day-shutdown-to-curb-flu-surge-and-fuel-shortages?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Iran FM Araghchi’s Iraq visit to discuss borders, oil and Kurdish groups",
+    "title_nl": "Iranse FM Araghchi bezoekt Irak om grenzen, olie en Koerdische groepen te bespreken",
+    "link": "https://www.aljazeera.com/news/2026/12/9/iran-fm-araghchis-iraq-visit-to-discuss-borders-oil-and-kurdish-groups?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "New US sanctions on Iran’s oil trade: What are they, whom do they target?",
+    "title_nl": "Nieuwe Amerikaanse sancties tegen Iraanse oliemarkt: wat zijn ze en op wie richten ze zich?",
+    "link": "https://www.aljazeera.com/news/2026/12/9/new-us-sanctions-on-irans-oil-trade-what-are-they-whom-do-they-target?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Iran’s Araghchi visits Iraq amid US war: Why it matters",
+    "title_nl": "Iranse Araghchi bezoekt Irak te midden van Amerikaanse oorlog: waarom het belangrijk is",
+    "link": "https://www.aljazeera.com/news/2026/12/9/irans-araghchi-visits-iraq-amid-us-war-why-it-matters?traffic_source=rss",
+    "source": "Al Jazeera"
+   }
+  ]
  }
 ]
