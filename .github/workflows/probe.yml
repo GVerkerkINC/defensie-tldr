@@ -11,18 +11,17 @@ jobs:
     timeout-minutes: 10
     steps:
       - run: |
+          mkdir out; cd out
           UA="DefensieTLDR/1.0 (+https://github.com/GVerkerkINC/defensie-tldr)"
-          echo "== FAA"; curl -sS -m 60 -A "$UA" -L -o f.html -w "%{http_code} %{size_download}\n" "https://www.faa.gov/air_traffic/publications/us_restrictions/"
-          python3 - <<'PY'
-          import re,html
-          s=open('f.html',encoding='utf-8',errors='replace').read()
-          i=s.find('<main'); s2=s[i:] if i>0 else s
-          t=re.sub(r'<script.*?</script>|<style.*?</style>','',s2,flags=re.S)
-          links=re.findall(r'<a[^>]+href="([^"]+)"[^>]*>(.*?)</a>',t,flags=re.S)
-          for h,x in links[:120]:
-              x=re.sub('<[^>]+>','',x).strip()
-              if x: print(h,'|',x[:100])
-          PY
-          echo "== UKMTO"; curl -sS -m 60 -A "$UA" -L -o u.html -w "%{http_code} %{size_download}\n" "https://www.ukmto.org/Indian-Ocean/Recent-Incidents"
-          grep -o 'api[^"'"'"' ]*' u.html | sort -u | head -20
-          sed -e 's/<script.*//' -e 's/<[^>]*>//g' u.html | tr -s ' \n' | grep -v '^\s*$' | head -60 | cut -c1-200
+          curl -sSL -m 60 -A "$UA" -o faa.html "https://www.faa.gov/air_traffic/publications/us_restrictions/"
+          curl -sSL -m 60 -A "$UA" -o ukmto.html "https://www.ukmto.org/recent-incidents"
+          for s in $(grep -o 'src="[^"]*\.js[^"]*"' ukmto.html | cut -d'"' -f2 | grep -v googletag | head -8); do
+            case "$s" in http*) u="$s";; *) u="https://www.ukmto.org$s";; esac
+            curl -sSL -m 60 -A "$UA" -o "js_$(basename "${s%%\?*}")" "$u" || true
+          done
+          B=https://services9.arcgis.com/weJ1QsnbMYJlCHdG/ArcGIS/rest/services
+          curl -sS -m 60 -o pw.json "$B/Daily_Chokepoints_Data/FeatureServer/0/query?where=portid%3D%27chokepoint4%27&outFields=date,n_total,n_tanker,n_container&orderByFields=date%20DESC&resultRecordCount=800&returnGeometry=false&f=json"
+          curl -sS -m 60 -o pwdb.json "$B/PortWatch_chokepoints_database/FeatureServer/0/query?where=1%3D1&outFields=portid,portname,lat,lon,vessel_count_total,vessel_count_tanker&returnGeometry=false&f=json"
+          ls -la
+      - uses: actions/upload-artifact@v4
+        with: { name: probe, path: out, retention-days: 1 }
