@@ -394,3 +394,9 @@ h1 .st { font-size: .7rem; margin-left: 6px; }
 .cty-kiel { max-width: 360px; }
 #cty-sources { margin-top: 16px; }
 @media (max-width: 760px) { .cty-cols, .cty-arms { grid-template-columns: 1fr; } }
+
+/* live refresh notice */
+.live-toast { position: fixed; left: 50%; bottom: 20px; transform: translate(-50%, 20px); opacity: 0; pointer-events: none;
+  background: var(--panel-2); color: var(--text); border: 1px solid var(--accent); border-radius: 8px; padding: 8px 14px; font-size: 14px;
+  box-shadow: 0 4px 16px rgba(0,0,0,.4); transition: opacity .25s, transform .25s; z-index: 2000; }
+.live-toast.on { opacity: 1; transform: translate(-50%, 0); }
