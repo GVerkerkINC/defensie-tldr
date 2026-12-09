@@ -1,1 +1,1162 @@
-{}
+{
+ "leopard-2": {
+  "qid": "Q151968",
+  "operators": [
+   {
+    "iso2": "at",
+    "former": false
+   },
+   {
+    "iso2": "ch",
+    "former": false
+   },
+   {
+    "iso2": "cl",
+    "former": false
+   },
+   {
+    "iso2": "cz",
+    "former": false
+   },
+   {
+    "iso2": "de",
+    "former": false
+   },
+   {
+    "iso2": "dk",
+    "former": false
+   },
+   {
+    "iso2": "es",
+    "former": false
+   },
+   {
+    "iso2": "fi",
+    "former": false
+   },
+   {
+    "iso2": "gr",
+    "former": false
+   },
+   {
+    "iso2": "id",
+    "former": false
+   },
+   {
+    "iso2": "no",
+    "former": false
+   },
+   {
+    "iso2": "pl",
+    "former": false
+   },
+   {
+    "iso2": "pt",
+    "former": false
+   },
+   {
+    "iso2": "se",
+    "former": false
+   },
+   {
+    "iso2": "sg",
+    "former": false
+   },
+   {
+    "iso2": "tr",
+    "former": false
+   }
+  ],
+  "manufacturer": [
+   "Krauss-Maffei Wegmann",
+   "Maschinenbau Kiel"
+  ],
+  "origin": [
+   "de"
+  ],
+  "service_entry": "1979",
+  "produced": "3,480",
+  "mass": "62.3 t",
+  "length": "7,700 mm"
+ },
+ "t-90": {
+  "qid": "Q192757",
+  "manufacturer": [
+   "Uralvagonzavod"
+  ],
+  "origin": [
+   "ru",
+   "su"
+  ],
+  "service_entry": "1991",
+  "produced": "2,100",
+  "mass": "46.5 t",
+  "length": "9.5 m"
+ },
+ "t-72": {
+  "qid": "Q155658",
+  "manufacturer": [
+   "Uralvagonzavod"
+  ],
+  "origin": [
+   "su"
+  ],
+  "service_entry": "1973",
+  "produced": "25,000",
+  "length": "6,670 mm"
+ },
+ "m1-abrams": {
+  "qid": "Q173684",
+  "operators": [
+   {
+    "iso2": "au",
+    "former": false
+   },
+   {
+    "iso2": "eg",
+    "former": false
+   },
+   {
+    "iso2": "iq",
+    "former": false
+   },
+   {
+    "iso2": "kw",
+    "former": false
+   },
+   {
+    "iso2": "ma",
+    "former": false
+   },
+   {
+    "iso2": "sa",
+    "former": false
+   },
+   {
+    "iso2": "us",
+    "former": false
+   }
+  ],
+  "manufacturer": [
+   "Joint Systems Manufacturing Center",
+   "Detroit Arsenal Tank Plant",
+   "General Dynamics"
+  ],
+  "origin": [
+   "us"
+  ],
+  "service_entry": "1980",
+  "produced": "10,288",
+  "mass": "54 t",
+  "length": "32 ft",
+  "range": "426 km"
+ },
+ "cv90": {
+  "qid": "Q659630",
+  "operators": [
+   {
+    "iso2": "ch",
+    "former": false
+   },
+   {
+    "iso2": "dk",
+    "former": false
+   },
+   {
+    "iso2": "ee",
+    "former": false
+   },
+   {
+    "iso2": "fi",
+    "former": false
+   },
+   {
+    "iso2": "no",
+    "former": false
+   },
+   {
+    "iso2": "se",
+    "former": false
+   },
+   {
+    "iso2": "sk",
+    "former": false
+   },
+   {
+    "iso2": "ua",
+    "former": false
+   }
+  ],
+  "manufacturer": [
+   "BAE Systems AB"
+  ],
+  "origin": [
+   "se"
+  ],
+  "service_entry": "1993",
+  "produced": "1,400",
+  "length": "6,550 mm"
+ },
+ "m2-bradley": {
+  "qid": "Q473430",
+  "manufacturer": [
+   "BAE Systems"
+  ],
+  "origin": [
+   "us"
+  ],
+  "service_entry": "1981",
+  "mass": "30.4 t",
+  "length": "6.5 m",
+  "speed": "66 km/h"
+ },
+ "bmp-3": {
+  "qid": "Q796368",
+  "manufacturer": [
+   "Kurganmashzavod"
+  ],
+  "origin": [
+   "ru",
+   "su"
+  ],
+  "service_entry": "1987",
+  "mass": "18.7 t",
+  "length": "7.1 m"
+ },
+ "himars": {
+  "qid": "Q2495802",
+  "manufacturer": [
+   "Lockheed Martin Missiles and Fire Control",
+   "Lockheed Martin",
+   "BAE Systems"
+  ],
+  "origin": [
+   "us"
+  ],
+  "produced": "540",
+  "mass": "11 t",
+  "length": "7,000 mm",
+  "speed": "85 km/h"
+ },
+ "pzh-2000": {
+  "qid": "Q156968",
+  "manufacturer": [
+   "Krauss-Maffei Wegmann"
+  ],
+  "origin": [
+   "de"
+  ]
+ },
+ "caesar": {
+  "qid": "Q262670",
+  "operators": [
+   {
+    "iso2": "be",
+    "former": false
+   },
+   {
+    "iso2": "cz",
+    "former": false
+   },
+   {
+    "iso2": "dk",
+    "former": false
+   },
+   {
+    "iso2": "fr",
+    "former": false
+   },
+   {
+    "iso2": "id",
+    "former": false
+   },
+   {
+    "iso2": "ma",
+    "former": false
+   },
+   {
+    "iso2": "sa",
+    "former": false
+   },
+   {
+    "iso2": "th",
+    "former": false
+   },
+   {
+    "iso2": "ua",
+    "former": false
+   }
+  ],
+  "manufacturer": [
+   "KNDS France"
+  ],
+  "origin": [
+   "fr"
+  ],
+  "service_entry": "2008",
+  "produced": "270",
+  "length": "10.5 m",
+  "range": "600 km"
+ },
+ "2s19": {
+  "qid": "Q222793",
+  "manufacturer": [
+   "Omsktransmash"
+  ],
+  "origin": [
+   "ru",
+   "su"
+  ],
+  "service_entry": "1989"
+ },
+ "patriot": {
+  "qid": "Q339025",
+  "manufacturer": [
+   "Raytheon"
+  ],
+  "origin": [
+   "us"
+  ],
+  "service_entry": "1981",
+  "produced": "1,106",
+  "mass": "444 kg",
+  "length": "5.3 m"
+ },
+ "nasams": {
+  "qid": "Q2590112",
+  "operators": [
+   {
+    "iso2": "au",
+    "former": false
+   },
+   {
+    "iso2": "cl",
+    "former": false
+   },
+   {
+    "iso2": "es",
+    "former": false
+   },
+   {
+    "iso2": "fi",
+    "former": false
+   },
+   {
+    "iso2": "id",
+    "former": false
+   },
+   {
+    "iso2": "lt",
+    "former": false
+   },
+   {
+    "iso2": "ua",
+    "former": false
+   },
+   {
+    "iso2": "us",
+    "former": false
+   }
+  ],
+  "manufacturer": [
+   "Kongsberg Defence & Aerospace",
+   "Raytheon Missiles & Defense"
+  ],
+  "origin": [
+   "no",
+   "us"
+  ],
+  "service_entry": "1998",
+  "range": "50 km"
+ },
+ "iris-t-slm": {
+  "qid": "Q18412559",
+  "manufacturer": [
+   "Diehl Defence"
+  ],
+  "origin": [
+   "de"
+  ]
+ },
+ "s-400": {
+  "qid": "Q861006",
+  "operators": [
+   {
+    "iso2": "ru",
+    "former": false
+   },
+   {
+    "iso2": "tr",
+    "former": false
+   }
+  ],
+  "manufacturer": [
+   "Almaz-Antey"
+  ],
+  "origin": [
+   "ru",
+   "su"
+  ],
+  "service_entry": "2007"
+ },
+ "iron-dome": {
+  "qid": "Q81231",
+  "operators": [
+   {
+    "iso2": "az",
+    "former": false
+   },
+   {
+    "iso2": "il",
+    "former": false
+   },
+   {
+    "iso2": "us",
+    "former": false
+   }
+  ],
+  "manufacturer": [
+   "Rafael Advanced Defense Systems",
+   "Israel Aerospace Industries Ltd"
+  ],
+  "origin": [
+   "il"
+  ],
+  "service_entry": "2005",
+  "produced": "2",
+  "mass": "90 kg",
+  "length": "3 m"
+ },
+ "krasukha": {
+  "qid": "Q20118705",
+  "manufacturer": [
+   "KRET"
+  ],
+  "origin": [
+   "ru"
+  ]
+ },
+ "smart-l": {
+  "qid": "Q1076323"
+ },
+ "f-16": {
+  "qid": "Q100026",
+  "operators": [
+   {
+    "iso2": "ae",
+    "former": false
+   },
+   {
+    "iso2": "be",
+    "former": false
+   },
+   {
+    "iso2": "bh",
+    "former": false
+   },
+   {
+    "iso2": "cl",
+    "former": false
+   },
+   {
+    "iso2": "co",
+    "former": false
+   },
+   {
+    "iso2": "de",
+    "former": false
+   },
+   {
+    "iso2": "eg",
+    "former": false
+   },
+   {
+    "iso2": "gr",
+    "former": false
+   },
+   {
+    "iso2": "id",
+    "former": false
+   },
+   {
+    "iso2": "il",
+    "former": false
+   },
+   {
+    "iso2": "iq",
+    "former": false
+   },
+   {
+    "iso2": "it",
+    "former": true
+   },
+   {
+    "iso2": "jo",
+    "former": false
+   },
+   {
+    "iso2": "kr",
+    "former": false
+   },
+   {
+    "iso2": "ma",
+    "former": false
+   },
+   {
+    "iso2": "no",
+    "former": false
+   },
+   {
+    "iso2": "om",
+    "former": false
+   },
+   {
+    "iso2": "pk",
+    "former": false
+   },
+   {
+    "iso2": "pl",
+    "former": false
+   },
+   {
+    "iso2": "pt",
+    "former": false
+   },
+   {
+    "iso2": "sg",
+    "former": false
+   },
+   {
+    "iso2": "th",
+    "former": false
+   },
+   {
+    "iso2": "tr",
+    "former": false
+   },
+   {
+    "iso2": "tw",
+    "former": false
+   },
+   {
+    "iso2": "us",
+    "former": false
+   },
+   {
+    "iso2": "ve",
+    "former": false
+   }
+  ],
+  "manufacturer": [
+   "General Dynamics",
+   "Lockheed Martin",
+   "Fokker",
+   "Turkish Aerospace Industries"
+  ],
+  "origin": [
+   "us"
+  ],
+  "service_entry": "1979",
+  "produced": "4,573",
+  "length": "15.1 m",
+  "wingspan": "10 m"
+ },
+ "f-35": {
+  "qid": "Q29261",
+  "operators": [
+   {
+    "iso2": "au",
+    "former": false
+   },
+   {
+    "iso2": "gb",
+    "former": false
+   },
+   {
+    "iso2": "il",
+    "former": false
+   },
+   {
+    "iso2": "it",
+    "former": false
+   },
+   {
+    "iso2": "jp",
+    "former": false
+   },
+   {
+    "iso2": "kr",
+    "former": false
+   },
+   {
+    "iso2": "no",
+    "former": false
+   },
+   {
+    "iso2": "pl",
+    "former": false
+   },
+   {
+    "iso2": "us",
+    "former": false
+   }
+  ],
+  "manufacturer": [
+   "Lockheed Martin Aeronautics",
+   "Lockheed Martin"
+  ],
+  "origin": [
+   "us"
+  ],
+  "service_entry": "2015",
+  "produced": "610",
+  "length": "51 ft",
+  "wingspan": "35 ft",
+  "speed": "1,200 mph"
+ },
+ "su-34": {
+  "qid": "Q309177",
+  "operators": [
+   {
+    "iso2": "ru",
+    "former": false
+   }
+  ],
+  "manufacturer": [
+   "Sukhoi",
+   "Novosibirsk Aircraft Production Association"
+  ],
+  "origin": [
+   "ru"
+  ],
+  "service_entry": "2014",
+  "produced": "143",
+  "length": "23.3 m",
+  "wingspan": "14.7 m"
+ },
+ "ka-52": {
+  "qid": "Q269250",
+  "operators": [
+   {
+    "iso2": "ru",
+    "former": false
+   }
+  ],
+  "manufacturer": [
+   "Kamov"
+  ],
+  "origin": [
+   "su"
+  ],
+  "service_entry": "1995",
+  "produced": "16",
+  "length": "16 m",
+  "range": "1,160 km"
+ },
+ "ah-64": {
+  "qid": "Q171468",
+  "operators": [
+   {
+    "iso2": "ee",
+    "former": false
+   },
+   {
+    "iso2": "eg",
+    "former": false
+   },
+   {
+    "iso2": "il",
+    "former": false
+   },
+   {
+    "iso2": "jp",
+    "former": false
+   },
+   {
+    "iso2": "kr",
+    "former": false
+   },
+   {
+    "iso2": "us",
+    "former": false
+   }
+  ],
+  "manufacturer": [
+   "Hughes Helicopters",
+   "McDonnell Douglas",
+   "Boeing Defense, Space & Security",
+   "AgustaWestland"
+  ],
+  "origin": [
+   "us"
+  ],
+  "service_entry": "1984",
+  "produced": "2,000",
+  "length": "14.7 m",
+  "range": "257 nmi"
+ },
+ "tb2": {
+  "qid": "Q17501733",
+  "operators": [
+   {
+    "iso2": "az",
+    "former": false
+   },
+   {
+    "iso2": "kg",
+    "former": false
+   },
+   {
+    "iso2": "qa",
+    "former": false
+   },
+   {
+    "iso2": "tr",
+    "former": false
+   },
+   {
+    "iso2": "ua",
+    "former": false
+   }
+  ],
+  "origin": [
+   "tr"
+  ],
+  "service_entry": "2014",
+  "length": "6.5 m",
+  "wingspan": "12 m",
+  "speed": "70 kn"
+ },
+ "mq-9": {
+  "qid": "Q816695",
+  "operators": [
+   {
+    "iso2": "be",
+    "former": false
+   },
+   {
+    "iso2": "es",
+    "former": false
+   },
+   {
+    "iso2": "fr",
+    "former": false
+   },
+   {
+    "iso2": "gb",
+    "former": false
+   },
+   {
+    "iso2": "it",
+    "former": false
+   },
+   {
+    "iso2": "jp",
+    "former": false
+   },
+   {
+    "iso2": "mx",
+    "former": false
+   },
+   {
+    "iso2": "pl",
+    "former": false
+   },
+   {
+    "iso2": "qa",
+    "former": false
+   },
+   {
+    "iso2": "tr",
+    "former": false
+   },
+   {
+    "iso2": "tw",
+    "former": false
+   },
+   {
+    "iso2": "us",
+    "former": false
+   }
+  ],
+  "manufacturer": [
+   "General Atomics Aeronautical Systems"
+  ],
+  "origin": [
+   "us"
+  ],
+  "service_entry": "2007",
+  "length": "11 m",
+  "wingspan": "20.1 m",
+  "range": "1,000 nmi"
+ },
+ "shahed-136": {
+  "qid": "Q109044360",
+  "operators": [
+   {
+    "iso2": "ir",
+    "former": false
+   },
+   {
+    "iso2": "ru",
+    "former": false
+   },
+   {
+    "iso2": "ye",
+    "former": false
+   }
+  ],
+  "manufacturer": [
+   "Iran Aircraft Manufacturing Industrial Company",
+   "Yelabuga drone factory"
+  ],
+  "origin": [
+   "ir"
+  ],
+  "produced": "26,000",
+  "length": "3.5 m",
+  "wingspan": "2.5 m"
+ },
+ "lancet": {
+  "qid": "Q113841561",
+  "operators": [
+   {
+    "iso2": "ru",
+    "former": false
+   }
+  ],
+  "manufacturer": [
+   "ZALA Aero"
+  ],
+  "origin": [
+   "ru"
+  ],
+  "service_entry": "2019"
+ },
+ "arleigh-burke": {
+  "qid": "Q674909",
+  "operators": [
+   {
+    "iso2": "fr",
+    "former": false
+   },
+   {
+    "iso2": "us",
+    "former": false
+   }
+  ],
+  "manufacturer": [
+   "Ingalls Shipbuilding",
+   "Huntington Ingalls Industries",
+   "Bath Iron Works"
+  ],
+  "origin": [
+   "us"
+  ],
+  "produced": "66",
+  "speed": "31 kn"
+ },
+ "admiral-grigorovich": {
+  "qid": "Q3791893",
+  "operators": [
+   {
+    "iso2": "ru",
+    "former": false
+   }
+  ],
+  "manufacturer": [
+   "Yantar Shipyard"
+  ],
+  "origin": [
+   "ru"
+  ],
+  "produced": "4"
+ },
+ "de-zeven-provincien": {
+  "qid": "Q1179475",
+  "manufacturer": [
+   "Damen Schelde Naval Shipbuilding"
+  ],
+  "origin": [
+   "nl"
+  ],
+  "produced": "4",
+  "speed": "29 kn"
+ },
+ "kilo-sub": {
+  "qid": "Q55520",
+  "operators": [
+   {
+    "iso2": "ir",
+    "former": false
+   },
+   {
+    "iso2": "pl",
+    "former": false
+   },
+   {
+    "iso2": "ro",
+    "former": false
+   },
+   {
+    "iso2": "ru",
+    "former": false
+   },
+   {
+    "iso2": "su",
+    "former": false
+   }
+  ],
+  "manufacturer": [
+   "Rubin Design Bureau"
+  ],
+  "origin": [
+   "su"
+  ],
+  "produced": "57",
+  "length": "72.6 m"
+ },
+ "ropucha": {
+  "qid": "Q932860",
+  "operators": [
+   {
+    "iso2": "ru",
+    "former": false
+   },
+   {
+    "iso2": "su",
+    "former": false
+   },
+   {
+    "iso2": "ua",
+    "former": false
+   },
+   {
+    "iso2": "ye",
+    "former": false
+   }
+  ],
+  "manufacturer": [
+   "Remontowa Shipbuilding"
+  ],
+  "origin": [
+   "su"
+  ],
+  "produced": "28",
+  "length": "112 m"
+ },
+ "iskander": {
+  "qid": "Q483042",
+  "operators": [
+   {
+    "iso2": "ru",
+    "former": false
+   }
+  ],
+  "manufacturer": [
+   "Votkinsk Machine Building Plant"
+  ],
+  "origin": [
+   "ru"
+  ],
+  "service_entry": "2006"
+ },
+ "atacms": {
+  "qid": "Q298732",
+  "manufacturer": [
+   "Lockheed Martin"
+  ],
+  "origin": [
+   "us"
+  ],
+  "service_entry": "1990"
+ },
+ "storm-shadow": {
+  "qid": "Q1200222",
+  "operators": [
+   {
+    "iso2": "ae",
+    "former": false
+   },
+   {
+    "iso2": "eg",
+    "former": false
+   },
+   {
+    "iso2": "fr",
+    "former": false
+   },
+   {
+    "iso2": "gb",
+    "former": false
+   },
+   {
+    "iso2": "gr",
+    "former": false
+   },
+   {
+    "iso2": "in",
+    "former": false
+   },
+   {
+    "iso2": "it",
+    "former": false
+   },
+   {
+    "iso2": "qa",
+    "former": false
+   },
+   {
+    "iso2": "sa",
+    "former": false
+   }
+  ],
+  "manufacturer": [
+   "MBDA"
+  ],
+  "origin": [
+   "fr",
+   "gb"
+  ],
+  "service_entry": "2002",
+  "mass": "1,300 kg",
+  "length": "5.1 m"
+ },
+ "kalibr": {
+  "qid": "Q1333260",
+  "operators": [
+   {
+    "iso2": "dz",
+    "former": false
+   },
+   {
+    "iso2": "in",
+    "former": false
+   },
+   {
+    "iso2": "ir",
+    "former": false
+   },
+   {
+    "iso2": "ru",
+    "former": false
+   }
+  ],
+  "manufacturer": [
+   "NPO Novator"
+  ],
+  "origin": [
+   "ru"
+  ]
+ },
+ "umpk": {
+  "qid": "Q118489467",
+  "origin": [
+   "ru"
+  ]
+ },
+ "javelin": {
+  "qid": "Q634188",
+  "operators": [
+   {
+    "iso2": "ae",
+    "former": false
+   },
+   {
+    "iso2": "au",
+    "former": false
+   },
+   {
+    "iso2": "bh",
+    "former": false
+   },
+   {
+    "iso2": "cz",
+    "former": false
+   },
+   {
+    "iso2": "ee",
+    "former": false
+   },
+   {
+    "iso2": "fr",
+    "former": false
+   },
+   {
+    "iso2": "gb",
+    "former": false
+   },
+   {
+    "iso2": "ge",
+    "former": false
+   },
+   {
+    "iso2": "id",
+    "former": false
+   },
+   {
+    "iso2": "ie",
+    "former": false
+   },
+   {
+    "iso2": "jo",
+    "former": false
+   },
+   {
+    "iso2": "lt",
+    "former": false
+   },
+   {
+    "iso2": "ly",
+    "former": false
+   },
+   {
+    "iso2": "no",
+    "former": false
+   },
+   {
+    "iso2": "nz",
+    "former": false
+   },
+   {
+    "iso2": "om",
+    "former": false
+   },
+   {
+    "iso2": "pl",
+    "former": false
+   },
+   {
+    "iso2": "qa",
+    "former": false
+   },
+   {
+    "iso2": "sa",
+    "former": false
+   },
+   {
+    "iso2": "tw",
+    "former": false
+   },
+   {
+    "iso2": "ua",
+    "former": false
+   },
+   {
+    "iso2": "us",
+    "former": false
+   }
+  ],
+  "manufacturer": [
+   "Raytheon",
+   "Lockheed Martin"
+  ],
+  "origin": [
+   "us"
+  ],
+  "service_entry": "1996",
+  "produced": "50,000",
+  "mass": "49.5 lb",
+  "length": "1,100 mm"
+ }
+}
