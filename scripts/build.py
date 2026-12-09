@@ -286,7 +286,10 @@ def llm_json(system, user, max_tokens=3000):
                 content = re.sub(r"^```(?:json)?\s*|\s*```$", "", content.strip())
                 return json.loads(content)
             except urllib.error.HTTPError as ex:
-                log(f"LLM {name}/{model} HTTP {ex.code}: {ex.read()[:200]!r}")
+                body = ex.read()
+                log(f"LLM {name}/{model} HTTP {ex.code}: {body[:200]!r}")
+                if ex.code == 429 and b"Request too large" in body:
+                    break  # this request is too big for the model's per-minute limit; smaller ones still fit
                 retry_after = ex.headers.get("Retry-After") if ex.headers else None
                 if ex.code == 429 and attempt == 0 and retry_after and float(retry_after) <= 65:
                     time.sleep(float(retry_after) + 1)  # per-minute limit: wait and retry this model
