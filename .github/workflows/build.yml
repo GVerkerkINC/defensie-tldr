@@ -65,7 +65,7 @@ jobs:
           if git fetch --depth=1 origin state 2>/dev/null; then
             git archive FETCH_HEAD | tar -x -C "$RUNNER_TEMP/state" || true
             cp "$RUNNER_TEMP/state/news.json" "$RUNNER_TEMP/previous.json" || true
-            for f in news.json systems.json ukraine_territory.geojson situation.json signals.json events.json; do
+            for f in news.json systems.json ukraine_territory.geojson situation.json signals.json events.json watch.json; do
               if [ -f "$RUNNER_TEMP/state/$f" ]; then cp "$RUNNER_TEMP/state/$f" site/data/; fi
             done
           else
@@ -101,6 +101,14 @@ jobs:
           SITUATION_STATE: ${{ runner.temp }}/state/situation_state.json
         run: python scripts/situation.py
 
+      # Zeestraten en waarschuwingen: ship transits per chokepoint (IMF PortWatch), airspace
+      # prohibitions and advisories (FAA) and military navigational warnings (NGA). No keys needed.
+      - name: Chokepoints and warnings
+        id: watch
+        if: inputs.news_only != true
+        continue-on-error: true
+        run: python scripts/watch.py
+
       # Trendsignalen: sudden increases in news, fires or aircraft per conflict and area against a
       # 7-day baseline. No network needed, so it also runs on the 15-minute news updates.
       - name: Trend signals
@@ -126,7 +134,7 @@ jobs:
       - name: Decide on deploy
         id: deploy_check
         run: |
-          if [ -f site/data/news.json ] && { [ "${{ steps.build.outputs.changed }}" = "true" ] || [ "${{ steps.situation.outputs.changed }}" = "true" ]; }; then
+          if [ -f site/data/news.json ] && { [ "${{ steps.build.outputs.changed }}" = "true" ] || [ "${{ steps.situation.outputs.changed }}" = "true" ] || [ "${{ steps.watch.outputs.changed }}" = "true" ]; }; then
             echo "deploy=true" >> "$GITHUB_OUTPUT"
           else
             echo "deploy=false" >> "$GITHUB_OUTPUT"
@@ -179,7 +187,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           entries=""
           add() { if [ -f "$1" ]; then entries="$entries$(printf '100644 blob %s\t%s' "$(git hash-object -w "$1")" "$2")\n"; fi; }
-          for f in news.json systems.json ukraine_territory.geojson situation.json signals.json events.json; do add "site/data/$f" "$f"; done
+          for f in news.json systems.json ukraine_territory.geojson situation.json signals.json events.json watch.json; do add "site/data/$f" "$f"; done
           add "$RUNNER_TEMP/state/situation_state.json" situation_state.json
           add "$RUNNER_TEMP/state/signals_state.json" signals_state.json
           tree=$(printf "$entries" | git mktree)

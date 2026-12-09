@@ -2,7 +2,7 @@ name: Probe sources (temporary)
 on:
   push:
     branches: [claude/project-thread-zgnhao]
-    paths: [.github/workflows/probe.yml]
+    paths: [.github/workflows/probe.yml, scripts/watch.py]
 permissions:
   contents: read
 jobs:
@@ -10,29 +10,17 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: { python-version: "3.12" }
+      - run: python scripts/watch.py
       - run: |
-          UA="DefensieTLDR/1.0 (+https://github.com/GVerkerkINC/defensie-tldr)"
-          curl -sSL -m 60 -A "$UA" -o faa.html "https://www.faa.gov/air_traffic/publications/us_restrictions/"
           python3 - <<'PY'
-          import re, html
-          s=open('faa.html',encoding='utf-8',errors='replace').read()
-          for m in re.finditer(r'<h2 id="(restrict[^"]*)">(.*?)</h2>(.*?)(?=<h2 |<!--/PAGEWATCH)', s, flags=re.S):
-              name=re.sub('<[^>]+>','',m.group(2)).replace('&nbsp;',' ').strip()
-              print('##', m.group(1), name)
-              for h,x in re.findall(r'<a href="([^"]+)"[^>]*>(.*?)</a>', m.group(3), flags=re.S):
-                  x=html.unescape(re.sub('<[^>]+>','',x)).strip()
-                  if x and 'Back to top' not in x: print('   ', x[:170], '|', h[-60:])
+          import json
+          d=json.load(open('site/data/watch.json'))
+          print(json.dumps(d['sources']))
+          for c in d['chokepoints']: print({k:v for k,v in c.items() if k!='series'})
+          for a in d['airspace']: print(a['id'], a['level'], a['conflict'], a['newest'], [x['kind'] for x in a['docs']])
+          print('nav', len(d['navwarnings']))
           PY
-          curl -sSL -m 60 -A "$UA" -o ukmto.html "https://www.ukmto.org/recent-incidents"
-          python3 - <<'PY'
-          import re, json
-          s=open('ukmto.html',encoding='utf-8').read()
-          m=re.search(r'<script id="__NEXT_DATA__" type="application/json">(.*?)</script>', s, flags=re.S)
-          d=json.loads(m.group(1))
-          txt=json.dumps(d)
-          print(len(txt))
-          for k in re.findall(r'"([A-Za-z]*[Ii]ncident[A-Za-z]*)"', txt)[:30]: print('key', k)
-          i=txt.lower().find('incident'); 
-          for mm in list(re.finditer('incident', txt.lower()))[:6]: print(txt[max(0,mm.start()-200):mm.start()+300].replace('\\n',' '))
-          print(re.findall(r'https?://[^"\\ ]*(?:api|graphql|incident)[^"\\ ]*', txt)[:20])
-          PY
+          echo "B64START"; gzip -c site/data/watch.json | base64 -w0; echo; echo "B64END"

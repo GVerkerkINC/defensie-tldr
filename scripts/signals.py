@@ -13,6 +13,8 @@ Signals
 - fires:   fires in the conflict zone in the last 24 hours against the median of the previous days,
            or several fire clusters on spots that normally do not burn.
 - air:     more military aircraft (or more tankers, AWACS, drones) than normal in the zone.
+- ships:   ship transits through a chokepoint (7-day average) far below or above the same week last
+           year (or the 4 weeks before), from site/data/watch.json.
 - link:    connections: fires on spots that normally do not burn near a place in the news, and
            conflicts where two kinds of signals rise at the same time.
 
@@ -239,6 +241,20 @@ def main():
                             "norm": norm, "ratio": round(ratio, 1), "key": keyed,
                             "roles": {r: n for r, n in (air.get("roles") or {}).items() if r != "other"}})
 
+    # --- shipping through chokepoints (IMF PortWatch, daily data a few days old)
+    watch = read(SITE / "watch.json", {}) or {}
+    for cp in watch.get("chokepoints") or []:
+        if not cp.get("flag") or not cp.get("conflict") or cp["conflict"] not in conflicts:
+            continue
+        base = "ly" if cp.get("change_ly") is not None else "prev"
+        ch = cp["change_ly"] if base == "ly" else cp["change_prev"]
+        drop = -ch
+        level = (3 if drop >= 0.75 else 2 if drop >= 0.5 else 1) if ch < 0 else (2 if ch >= 1 else 1)
+        signals.append({"conflict": cp["conflict"], "kind": "ships", "level": level, "place": cp["name"]["en"],
+                        "name": cp["name"], "lat": cp["lat"], "lon": cp["lon"], "now": cp["now7"],
+                        "norm": cp["ly7"] if base == "ly" else cp["prev28"], "base": base,
+                        "change": ch, "latest": cp["latest"], "ids": []})
+
     # --- connections: new fires near places in the news (last 48 hours)
     places48 = []
     for it in items:
@@ -285,7 +301,7 @@ def main():
                             "kinds": sorted(kinds),
                             "ids": next((s["ids"] for s in signals if s.get("conflict") == k and s["kind"] == "news"), [])})
 
-    order = {"link": 0, "place": 1, "news": 2, "fires": 3, "air": 4, "quiet": 5}
+    order = {"link": 0, "place": 1, "news": 2, "fires": 3, "air": 4, "ships": 5, "quiet": 6}
     signals.sort(key=lambda s: (-s["level"], order.get(s["kind"], 9)))
     for s in signals:
         s["id"] = "-".join(str(x) for x in (s.get("conflict") or "x", s["kind"], s.get("sub") or "", s.get("place") or "")).strip("-")
@@ -309,7 +325,7 @@ def main():
 
 def add_to_timeline(signals, by_id):
     """Strong signals become timeline entries (one per conflict, kind and day; the latest values win)."""
-    strong = [s for s in signals if s["level"] >= 2 and s.get("conflict") and s["kind"] != "quiet"]
+    strong = [s for s in signals if s["level"] >= 2 and s.get("conflict") and s["kind"] not in ("quiet", "ships")]  # ships: slow, would repeat daily
     if not strong:
         return
     doc = events.load()
