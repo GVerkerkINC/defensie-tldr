@@ -53,6 +53,7 @@ async function liveCheck() {
         }
       }
     }
+    if (typeof refreshTrends === "function") await refreshTrends();  // trend signals and timeline
   } finally { LIVE.busy = false; }
 }
 

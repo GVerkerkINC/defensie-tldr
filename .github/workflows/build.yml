@@ -65,12 +65,14 @@ jobs:
           if git fetch --depth=1 origin state 2>/dev/null; then
             git archive FETCH_HEAD | tar -x -C "$RUNNER_TEMP/state" || true
             cp "$RUNNER_TEMP/state/news.json" "$RUNNER_TEMP/previous.json" || true
-            for f in news.json systems.json ukraine_territory.geojson situation.json; do
+            for f in news.json systems.json ukraine_territory.geojson situation.json signals.json events.json; do
               if [ -f "$RUNNER_TEMP/state/$f" ]; then cp "$RUNNER_TEMP/state/$f" site/data/; fi
             done
           else
             echo "no state branch yet"
           fi
+          # the timeline's daily copy in the repository, in case the state branch lost it
+          if [ ! -f site/data/events.json ] && [ -f data/state/events.json ]; then cp data/state/events.json site/data/; fi
 
       - name: Fetch feeds and build data
         id: build
@@ -99,9 +101,19 @@ jobs:
           SITUATION_STATE: ${{ runner.temp }}/state/situation_state.json
         run: python scripts/situation.py
 
+      # Trendsignalen: sudden increases in news, fires or aircraft per conflict and area against a
+      # 7-day baseline. No network needed, so it also runs on the 15-minute news updates.
+      - name: Trend signals
+        continue-on-error: true
+        env:
+          SITUATION_STATE: ${{ runner.temp }}/state/situation_state.json
+          SIGNALS_STATE: ${{ runner.temp }}/state/signals_state.json
+        run: python scripts/signals.py
+
       - name: Save conflict history
         if: github.event.schedule == '5 5 * * *' || inputs.daily == true
         run: |
+          if [ -f site/data/events.json ]; then mkdir -p data/state && cp site/data/events.json data/state/events.json; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           for p in data/state data/timeline data/conflicts_auto.json; do if [ -e "$p" ]; then git add "$p"; fi; done
@@ -167,8 +179,9 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           entries=""
           add() { if [ -f "$1" ]; then entries="$entries$(printf '100644 blob %s\t%s' "$(git hash-object -w "$1")" "$2")\n"; fi; }
-          for f in news.json systems.json ukraine_territory.geojson situation.json; do add "site/data/$f" "$f"; done
+          for f in news.json systems.json ukraine_territory.geojson situation.json signals.json events.json; do add "site/data/$f" "$f"; done
           add "$RUNNER_TEMP/state/situation_state.json" situation_state.json
+          add "$RUNNER_TEMP/state/signals_state.json" signals_state.json
           tree=$(printf "$entries" | git mktree)
           commit=$(git commit-tree "$tree" -m "State $(date -u +%FT%TZ)")
           for i in 1 2 3; do git push -f origin "$commit:refs/heads/state" && break; sleep 5; done

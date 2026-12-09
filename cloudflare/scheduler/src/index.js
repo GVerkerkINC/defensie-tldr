@@ -1,7 +1,7 @@
 // Every 15 minutes (UTC):
 //   always            news check (check.yml), which starts a news-only build when the feeds have new articles
 //   :15 every hour    hourly build (build.yml, scheduled mode: only rebuilds what changed)
-//   05:15             daily build instead (status, timelines, briefing)
+//   05:15             daily build instead (status, timelines, timeline events)
 //   03:30             weapon-system cards (systems.yml)
 //   Monday 04:30      reference data for the Landen tab (reference.yml)
 export function plan(date) {

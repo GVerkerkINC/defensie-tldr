@@ -35,7 +35,8 @@ import sources  # noqa: E402
 import field  # noqa: E402
 import lifecycle  # noqa: E402
 import losses  # noqa: E402
-import briefing  # noqa: E402
+import briefing  # noqa: E402  (parked: see BRIEFING below)
+import events  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
@@ -68,6 +69,9 @@ DAILY = os.environ.get("DAILY", "") == "true"  # once a day: lifecycle, timeline
 # articles and article-derived data. Highlights, GDELT, field posts and statistics keep their
 # values from the last hourly run.
 NEWS_ONLY = os.environ.get("NEWS_ONLY", "") == "true"
+# The daily briefing is parked (not shown on the site; it will come back as an e-mail). Set BRIEFING=true
+# to make it again; the code in scripts/briefing.py and site/briefing.js is kept for that.
+BRIEFING = os.environ.get("BRIEFING", "") == "true"
 UA = "Mozilla/5.0 (compatible; DefensieTLDR/1.0; +https://github.com/)"
 
 NOW = datetime.now(timezone.utc)
@@ -627,6 +631,11 @@ def main():
             log(f"losses failed: {ex}")
             stats["losses"] = prev_stats.get("losses")
     export_history(conflicts)
+    if not NEWS_ONLY:  # Tijdlijn: important events per conflict (an AI pass every 6 hours)
+        try:
+            events.update(items, conflicts, llm_json, NOW, force=DAILY, log=log)
+        except Exception as ex:  # noqa: BLE001
+            log(f"events failed: {ex}")
 
     out = {
         "generated": NOW.strftime("%Y-%m-%dT%H:%M:%SZ"),
@@ -638,7 +647,7 @@ def main():
         "sources": feed_status,
         "field": field_posts,
         "briefing": briefing.build(items, conflicts, (previous or {}).get("briefing"), llm_json, NOW, DAILY, log,
-                                   dig["highlights"]),
+                                   dig["highlights"]) if BRIEFING else None,
         "items": [{k: v for k, v in it.items() if k != "desc"} for it in items],
     }
     OUT.parent.mkdir(parents=True, exist_ok=True)
