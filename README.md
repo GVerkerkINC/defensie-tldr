@@ -7,11 +7,19 @@ A free, bilingual (Dutch/English) TLDR site for defence news: weapon systems, ra
 ## How it works
 
 - `scripts/build.py` reads the RSS feeds in `data/feeds.json`, tags each article with categories (`data/categories.json`) and conflicts (`data/conflicts.json`), and writes `site/data/news.json`.
-- Summaries, translations and the highlights come from free AI tiers: **Groq** (secret `GROQ_API_KEY`, models in `GROQ_MODELS`) first, then **Google Gemini** when the repository secret `GEMINI_API_KEY` is set (create a free key at https://aistudio.google.com/apikey, then add it under Settings → Secrets and variables → Actions). Optionally set the repository variable `GEMINI_MODELS` (comma-separated, tried in order; default `gemini-flash-lite-latest,gemini-flash-latest`). The free tier has a small daily quota, so the site makes at most about 3 requests per hourly run and generates 8 system cards per day. Without a key, or when the free quota runs out, the site still builds with the feed's own text.
+- Summaries, translations, the highlights and the one-line latest update per conflict (a separate, smaller request, so it fits the free per-minute limits; when it fails the previous line is kept) come from free AI tiers: **Groq** (secret `GROQ_API_KEY`, models in `GROQ_MODELS`) first, then **Google Gemini** when the repository secret `GEMINI_API_KEY` is set (create a free key at https://aistudio.google.com/apikey, then add it under Settings → Secrets and variables → Actions). Optionally set the repository variable `GEMINI_MODELS` (comma-separated, tried in order; default `gemini-flash-lite-latest,gemini-flash-latest`). The free tier has a small daily quota, so the site makes at most about 3 requests per hourly run and generates 8 system cards per day. Without a key, or when the free quota runs out, the site still builds with the feed's own text.
 - State between runs (the previous `news.json`) is kept on the `state` branch, because the private site can't be fetched without signing in. The build reads it first, so summaries aren't redone and quiet hours skip the deploy.
 - `site/` is a static page (plain HTML/JS, Leaflet map with OpenStreetMap tiles, darkened with CSS).
 - `.github/workflows/build.yml` runs every hour and redeploys only when the feeds contain new articles, plus a full rebuild every day at 05:00 UTC and on every push. Run it by hand under **Actions → Build and deploy → Run workflow**.
 - **News check** (`.github/workflows/check.yml`, `scripts/check_news.py`) runs every 15 minutes (minutes 2, 32 and 47; GitHub may start scheduled runs a few minutes late). It only fetches the RSS feeds and compares them with the articles seen in earlier checks (kept in the Actions cache). When there are new articles it starts **Build and deploy** with `news_only`: that run fetches the feeds, writes summaries for the new articles only, updates article counts and weapon-system links, and redeploys. Highlights, GDELT coverage, field posts, statistics and the situation picture keep their values from the hourly run. When a build is already queued or running, the check waits for the next round.
+
+## Schedules and an outside trigger
+
+GitHub starts scheduled workflows on a best-effort basis, and in this repository the schedules barely fire (2 scheduled runs between 8 and 9 December instead of ~30). Without runs the site stays on its last deploy. To keep the site current, have an outside cron service (for example cron-job.org) start the workflows:
+
+1. Create a fine-grained personal access token (GitHub → Settings → Developer settings → Fine-grained tokens) for resource owner GVerkerkINC, only this repository, permission **Actions: Read and write**.
+2. In the cron service, add a job every 15 minutes: `POST https://api.github.com/repos/GVerkerkINC/defensie-tldr/actions/workflows/check.yml/dispatches` with headers `Authorization: Bearer <token>`, `Accept: application/vnd.github+json` and body `{"ref":"main"}`.
+3. Add a second job every hour (minute 17) with the same request for `build.yml`.
 
 ## Data per conflict
 

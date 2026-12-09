@@ -325,15 +325,19 @@ SUMMARY_SYSTEM = (
     "one day or one battle); [] if none."
 )
 
-DIGEST_SYSTEM = (
-    "You are an editor for a neutral, factual defence-news digest. You get recent headlines with ids "
-    "and a list of conflicts with keys and related headlines. Return JSON: {\"highlights\": [{\"id\": str, "
-    "\"en\": str, \"nl\": str, \"more_en\": str, \"more_nl\": str}], \"conflicts\": {\"<key>\": {\"en\": str, \"nl\": str}}}. "
+HIGHLIGHTS_SYSTEM = (
+    "You are an editor for a neutral, factual defence-news digest. You get recent headlines with ids. Return JSON: "
+    "{\"highlights\": [{\"id\": str, \"en\": str, \"nl\": str, \"more_en\": str, \"more_nl\": str}]}. "
     "highlights: the 6 most significant stories (operations, major weapon or radar systems, big "
     "procurement, policy), each with a one-sentence explanation of why it matters (en/nl) and a 3-5 sentence summary "
-    "with context (more_en/more_nl) based only on the given text. Prefer diversity. "
-    "conflicts: for each conflict key that has related headlines, one or two sentences on the latest "
-    "developments based only on those headlines. Omit conflicts without headlines."
+    "with context (more_en/more_nl) based only on the given text. Prefer diversity."
+)
+
+CONFLICTS_SYSTEM = (
+    "You are an editor for a neutral, factual defence-news digest. You get a list of conflicts with keys and their "
+    "most recent headlines (newest first). Return JSON: {\"conflicts\": {\"<key>\": {\"en\": str, \"nl\": str}}}. "
+    "For every conflict key in the input, one or two sentences on the latest developments, based only on those "
+    "headlines. Attribute one side's claims. Dutch must be natural Dutch."
 )
 
 
@@ -403,22 +407,37 @@ def summarize(items, prev):
             it["tldr_en"] = it["tldr_nl"] = fallback
 
 
-def digest(items, conflicts, prev_digest):
-    recent = items[:80]
-    lines = [f"{it['id']} | {it['source']} | {it['title_en']} | {(it.get('desc') or it.get('tldr_en') or '')[:300]}"
-             for it in recent]
+def conflict_updates(items, conflicts, prev_latest):
+    """One or two sentences per conflict on the latest developments (the 'Laatste' line on the map and cards)."""
     conf_lines = []
     for c in conflicts:
-        rel = [it["title_en"] for it in items if c["key"] in it["conflicts"]][:10]
+        rel = [f"{it['title_en']} ({it['source']})" for it in items if c["key"] in it["conflicts"]][:8]
         if rel:
-            conf_lines.append(f"[{c['key']}] {c['name']['en']}:\n- " + "\n- ".join(rel))
-    user = "HEADLINES:\n" + "\n".join(lines) + "\n\nCONFLICTS:\n" + "\n\n".join(conf_lines)
-    res = llm_json(DIGEST_SYSTEM, user, max_tokens=4000)
+            conf_lines.append(f"[{c['key']}] {c['name']['en']}:\n- " + "\n- ".join(t[:160] for t in rel))
+    latest = dict(prev_latest or {})
+    # Two halves keep each request well within the free tiers' per-minute token limits.
+    half = (len(conf_lines) + 1) // 2
+    for part in (conf_lines[:half], conf_lines[half:]):
+        if not part:
+            continue
+        res = llm_json(CONFLICTS_SYSTEM, "CONFLICTS:\n" + "\n\n".join(part), max_tokens=3000)
+        for k, v in ((res or {}).get("conflicts") or {}).items():
+            if isinstance(v, dict) and v.get("en") and v.get("nl"):
+                latest[k] = {"en": str(v["en"]).strip(), "nl": str(v["nl"]).strip()}
+    keys = {c["key"] for c in conflicts}
+    return {k: v for k, v in latest.items() if k in keys}
+
+
+def digest(items, conflicts, prev_digest):
+    prev_digest = prev_digest or {}
+    recent = items[:45]
+    lines = [f"{it['id']} | {it['source']} | {it['title_en']} | {(it.get('tldr_en') or it.get('desc') or '')[:160]}"
+             for it in recent]
+    res = llm_json(HIGHLIGHTS_SYSTEM, "HEADLINES:\n" + "\n".join(lines), max_tokens=4000)
+    latest = conflict_updates(items, conflicts, prev_digest.get("conflict_latest"))
     ids = {it["id"] for it in items}
     if res and isinstance(res.get("highlights"), list):
         hl = [h for h in res["highlights"] if isinstance(h, dict) and h.get("id") in ids and h.get("en")][:6]
-        latest = {k: v for k, v in (res.get("conflicts") or {}).items()
-                  if isinstance(v, dict) and v.get("en") and v.get("nl")}
         if hl:
             return {"highlights": hl, "conflict_latest": latest, "ai": True}
     # Fallback: keep previous AI digest if its stories are still on the page,
@@ -426,7 +445,7 @@ def digest(items, conflicts, prev_digest):
     if prev_digest and prev_digest.get("ai"):
         hl = [h for h in prev_digest.get("highlights", []) if h.get("id") in ids]
         if len(hl) >= 3:
-            return {**prev_digest, "highlights": hl}
+            return {**prev_digest, "highlights": hl, "conflict_latest": latest}
     scored = sorted(items[:60], key=lambda it: (len(it["conflicts"]) * 2 + len(it["cats"])), reverse=True)
     used, hl = set(), []
     for it in scored:
@@ -436,7 +455,7 @@ def digest(items, conflicts, prev_digest):
         hl.append({"id": it["id"], "en": "", "nl": ""})
         if len(hl) == 6:
             break
-    return {"highlights": hl, "conflict_latest": {}, "ai": False}
+    return {"highlights": hl, "conflict_latest": latest, "ai": False}
 
 
 def tag_systems(items, systems):
