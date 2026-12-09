@@ -18,6 +18,12 @@ A free, bilingual (Dutch/English) TLDR site for defence news: weapon systems, ra
 - **Gaza:** daily casualties from the Gaza Ministry of Health via Tech for Palestine.
 - Code: `scripts/conflict_data.py`. Each figure on the site shows its source and date.
 
+## Dagbriefing (daily briefing)
+
+- `scripts/briefing.py` writes five points on what changed in the last 24 hours and why it matters (NL/EN), each linked to its articles and conflict. It runs once a day in the daily build (06:05 Dutch winter time); if that run fails, the next hourly run makes it. Other runs keep the previous briefing.
+- Input: up to 45 summarised articles of the last 24 hours (the highlights first, at most 12 per conflict) plus yesterday's briefing, so the model reports what is new.
+- Shown at the top of the news page (`site/briefing.js`, `site/briefing.css`); with a conflict selected, only its points. Each day's briefing, with article titles and links, is archived in `data/state/briefings/`.
+
 ## Situatiebeeld (situation picture)
 
 - `scripts/situation.py` runs every hour in **Build and deploy** (also in hours without new articles) and writes `site/data/situation.json`.

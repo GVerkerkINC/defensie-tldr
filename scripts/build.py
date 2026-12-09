@@ -35,6 +35,7 @@ import sources  # noqa: E402
 import field  # noqa: E402
 import lifecycle  # noqa: E402
 import losses  # noqa: E402
+import briefing  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
@@ -593,6 +594,8 @@ def main():
         "digest": {"highlights": dig["highlights"], "conflict_latest": dig["conflict_latest"], "ai": dig["ai"]},
         "sources": feed_status,
         "field": field_posts,
+        "briefing": briefing.build(items, conflicts, (previous or {}).get("briefing"), llm_json, NOW, DAILY, log,
+                                   dig["highlights"]),
         "items": [{k: v for k, v in it.items() if k != "desc"} for it in items],
     }
     OUT.parent.mkdir(parents=True, exist_ok=True)
