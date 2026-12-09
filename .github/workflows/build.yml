@@ -88,6 +88,9 @@ jobs:
           DAILY: ${{ github.event.schedule == '5 5 * * *' || inputs.daily == true }}
           UCDP_TOKEN: ${{ secrets.UCDP_TOKEN }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          # optional: a Reddit "script" app, only needed when Reddit blocks the anonymous calls
+          REDDIT_CLIENT_ID: ${{ secrets.REDDIT_CLIENT_ID }}
+          REDDIT_CLIENT_SECRET: ${{ secrets.REDDIT_CLIENT_SECRET }}
         run: python scripts/build.py
 
       # Situatiebeeld: military aircraft (airplanes.live) and fires (NASA FIRMS, only with the

@@ -1,10 +1,12 @@
-"""'From the field': public posts from Bluesky and Telegram channels, with an automatic verification status.
+"""'From the field': public posts from Bluesky, Telegram channels and Reddit, with an automatic verification status.
 
 Posts are linked and their images shown blurred via the platform's own URLs; nothing is copied.
 """
+import base64
 import hashlib
 import html
 import json
+import os
 import re
 import sys
 import urllib.parse
@@ -16,6 +18,8 @@ DATA = Path(__file__).resolve().parent.parent / "data"
 UA = "Mozilla/5.0 (compatible; DefensieTLDR/1.0)"
 KEEP_DAYS = 3
 MAX_NEW = 20
+MAX_NEW_REDDIT = 10  # Reddit scores are far higher than Bluesky likes, so Reddit gets its own quota
+REDDIT_UA = "linux:defensie-tldr:1.0 (news aggregator)"
 
 
 def log(*a):
@@ -78,13 +82,121 @@ def telegram(channel, conflict, official=False):
     return out
 
 
+_reddit_token = None
+
+
+def reddit_token():
+    """App-only OAuth token, only when REDDIT_CLIENT_ID/REDDIT_CLIENT_SECRET are set (Reddit often blocks anonymous datacenter calls)."""
+    global _reddit_token
+    cid, secret = os.environ.get("REDDIT_CLIENT_ID"), os.environ.get("REDDIT_CLIENT_SECRET")
+    if _reddit_token is None and cid and secret:
+        _reddit_token = ""
+        try:
+            req = urllib.request.Request("https://www.reddit.com/api/v1/access_token", data=b"grant_type=client_credentials",
+                                         headers={"User-Agent": REDDIT_UA, "Authorization": "Basic " + base64.b64encode(f"{cid}:{secret}".encode()).decode()})
+            with urllib.request.urlopen(req, timeout=20) as r:
+                _reddit_token = json.loads(r.read()).get("access_token") or ""
+        except Exception as ex:  # noqa: BLE001
+            log(f"reddit oauth failed: {ex}")
+    return _reddit_token or None
+
+
+def reddit_listing(sub, limit):
+    """Top posts of the last day as JSON: OAuth when configured, otherwise the public .json endpoints."""
+    path = f"/r/{urllib.parse.quote(sub)}/top?t=day&limit={limit}&raw_json=1"
+    tok = reddit_token()
+    tries = [("https://oauth.reddit.com" + path, {"Authorization": f"bearer {tok}"})] if tok else []
+    tries += [(f"https://{host}{path.replace('/top?', '/top.json?')}", {}) for host in ("www.reddit.com", "old.reddit.com")]
+    last = None
+    for url, extra in tries:
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": REDDIT_UA, **extra}), timeout=20) as r:
+                return [c.get("data") or {} for c in json.loads(r.read()).get("data", {}).get("children", [])]
+        except Exception as ex:  # noqa: BLE001
+            last = ex
+    raise last or RuntimeError("no endpoint")
+
+
+def reddit_rss(sub, limit):
+    """Fallback without scores or NSFW flags: the top-of-day RSS feed, so only the first few entries are used."""
+    page = get(f"https://www.reddit.com/r/{urllib.parse.quote(sub)}/top/.rss?t=day&limit={limit}").decode("utf-8", "replace")
+    out = []
+    for e in re.findall(r"<entry>(.*?)</entry>", page, re.S):
+        link = re.search(r'<link href="([^"]+)"', e)
+        title = re.search(r"<title>(.*?)</title>", e, re.S)
+        when = re.search(r"<updated>([^<]+)</updated>", e) or re.search(r"<published>([^<]+)</published>", e)
+        author = re.search(r"<name>/?u/([^<]+)</name>", e)
+        thumb = re.search(r'<media:thumbnail url="([^"]+)"', e)
+        if link and title:
+            out.append({"permalink": urllib.parse.urlparse(html.unescape(link.group(1))).path, "title": html.unescape(title.group(1)),
+                        "created_utc": None, "_published": when.group(1) if when else None, "author": author.group(1) if author else "",
+                        "_thumb": html.unescape(thumb.group(1)) if thumb else None, "_rss": True})
+    return out
+
+
+def reddit(sub, conflict, min_score, conflicts=None, matcher=None, graphic_sub=False, limit=25):
+    """Top posts of a subreddit. conflict None: map each post to a conflict by keywords (general subreddits)."""
+    try:
+        rows = reddit_listing(sub, limit)
+    except Exception as ex:  # noqa: BLE001
+        if graphic_sub:  # the RSS feed has no NSFW flag, so footage subreddits are skipped then
+            log(f"reddit r/{sub} failed: {ex}")
+            return []
+        try:
+            rows = reddit_rss(sub, limit)[:5]
+            log(f"reddit r/{sub}: json blocked ({ex}), using rss")
+        except Exception as ex2:  # noqa: BLE001
+            log(f"reddit r/{sub} failed: {ex2}")
+            return []
+    out = []
+    for d in rows:
+        rss = d.get("_rss")
+        if not rss and ((d.get("score") or 0) < min_score or d.get("over_18") or d.get("spoiler") or d.get("stickied")
+                        or d.get("removed_by_category") or d.get("distinguished")):
+            continue
+        flair = (d.get("link_flair_text") or "").lower()
+        title = d.get("title") or ""
+        if any(w in flair or w in title.lower() for w in ("nsfw", "nsfl", "graphic", "gore", "megathread", "daily thread")):
+            continue
+        body = (d.get("selftext") or "").strip()
+        conf = conflict
+        if conf is None:
+            if not conflicts or not matcher:
+                continue
+            hay = f" {title} {body[:500]} {flair} ".lower()
+            hits = sorted(((matcher(hay, c["kw"]), c["key"]) for c in conflicts), reverse=True)
+            if not hits or hits[0][0] == 0:
+                continue
+            conf = hits[0][1]
+        imgs = []
+        for im in ((d.get("preview") or {}).get("images") or [])[:1]:
+            res = [r for r in im.get("resolutions") or [] if r.get("width", 0) <= 640]
+            src = (res[-1] if res else im.get("source") or {}).get("url")
+            if src:
+                imgs.append(src)
+        if not imgs:
+            th = d.get("_thumb") or d.get("thumbnail")
+            if th and th.startswith("https://"):
+                imgs.append(th)
+        published = d.get("_published") or (datetime.fromtimestamp(d["created_utc"], timezone.utc).isoformat() if d.get("created_utc") else None)
+        link = d.get("url_overridden_by_dest") or ""
+        text = title + (f"\n\n{body}" if body else "") + (f"\n\n{link}" if link and "reddit.com" not in link and "redd.it" not in link else "")
+        out.append({"id": pid("reddit", d.get("permalink")), "platform": "Reddit", "conflict": conf,
+                    "author": f"r/{sub}", "handle": d.get("author") or "",
+                    "url": "https://www.reddit.com" + (d.get("permalink") or ""),
+                    "text": text[:600], "published": published, "images": imgs,
+                    "video": bool(d.get("is_video") or "v.redd.it" in link or "youtu" in link),
+                    "likes": d.get("score", 0), "comments": d.get("num_comments", 0)})
+    return out
+
+
 CLASSIFY_SYSTEM = (
     "You assess social-media posts about armed conflicts for a neutral news site. For each post you get id, platform, "
     "author, conflict, text, and recent news headlines about that conflict from established media. Return JSON "
     "{\"posts\": [{\"id\", \"relevant\": bool, \"tldr_en\", \"tldr_nl\" (1 sentence each, attribute claims: 'Account X "
     "says ...'), \"status\": \"official\"|\"verified\"|\"partial\"|\"unverified\"|\"disputed\", \"reason_en\", "
     "\"reason_nl\" (short), \"graphic\": bool, \"flags\": [\"old_footage\"|\"propaganda\"|\"duplicate\"]}]}. "
-    "relevant = about military events in the conflict (not opinion, memes or fundraising). status: official = the "
+    "relevant = about military events in the conflict (not opinion, memes or fundraising; for Reddit posts, substantive analysis of the conflict also counts). status: official = the "
     "post is from an official government/military account confirming it; verified = the same event is reported by "
     "at least two of the news headlines or geolocated by a known OSINT account; partial = place or time matches news "
     "but not the claim itself; disputed = contradicted by the headlines or by the other side; otherwise unverified. "
@@ -119,7 +231,7 @@ def classify(posts, items, llm_json):
         p["flags"] = [f for f in r.get("flags") or [] if f in ("old_footage", "propaganda", "duplicate")]
 
 
-def collect(prev_posts, items, llm_json, daily):
+def collect(prev_posts, items, llm_json, daily, conflicts=None, matcher=None):
     cfg = json.loads((DATA / "field_sources.json").read_text(encoding="utf-8"))
     now = datetime.now(timezone.utc)
     cutoff = (now - timedelta(days=KEEP_DAYS)).isoformat()
@@ -129,9 +241,20 @@ def collect(prev_posts, items, llm_json, daily):
         fresh += bluesky(q["query"], q["conflict"], q.get("min_likes", 10))
     for ch in cfg.get("telegram", []):
         fresh += telegram(ch["channel"], ch["conflict"], ch.get("official", False))
-    new = [p for p in fresh if p["id"] not in posts and (p.get("published") or "") >= cutoff and p["text"]]
-    new.sort(key=lambda p: p.get("likes", 0), reverse=True)
-    new = new[:MAX_NEW]
+    rd = []
+    for r in cfg.get("reddit", []):
+        rd += reddit(r["sub"], r.get("conflict"), r.get("min_score", 100), conflicts, matcher, r.get("graphic", False))
+    log(f"field: reddit {len(rd)} posts passed the filters")
+
+    def fresh_new(lst, cap):
+        seen, out = set(posts), []
+        for p in sorted(lst, key=lambda p: p.get("likes", 0), reverse=True):
+            if p["id"] not in seen and (p.get("published") or "") >= cutoff and p["text"]:
+                seen.add(p["id"])
+                out.append(p)
+        return out[:cap]
+    new = fresh_new(fresh, MAX_NEW) + fresh_new(rd, MAX_NEW_REDDIT)
+    fresh += rd
     for p in new:
         p["status"] = "unverified"
         posts[p["id"]] = p

@@ -1,0 +1,22 @@
+name: reddit probe (temporary)
+on:
+  push:
+    branches: [claude/project-thread-qhu9p9]
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: |
+          python - <<'PY'
+          import sys, json, re; sys.path.insert(0, "scripts")
+          import field
+          conf = json.load(open("data/conflicts.json"))
+          mk = lambda t, kws: sum(1 for k in kws if re.search(r"(?<![a-z0-9])" + re.escape(k.strip()), t))
+          cfg = json.load(open("data/field_sources.json"))
+          for r in cfg["reddit"]:
+              ps = field.reddit(r["sub"], r.get("conflict"), r.get("min_score", 100), conf, mk, r.get("graphic", False))
+              print(r["sub"], len(ps), [(p["conflict"], p["likes"], p["text"][:60]) for p in ps[:3]])
+          PY

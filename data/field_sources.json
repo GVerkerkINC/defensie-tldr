@@ -11,5 +11,17 @@
  ],
  "telegram": [
   {"conflict": "ukraine", "channel": "DeepStateUA"}
+ ],
+ "_reddit": "Reddit: top posts of the last day. conflict null = map each post to a conflict by the conflict keywords. graphic: true = footage subreddit, only used when Reddit's own NSFW flag is available (JSON/OAuth), never via the RSS fallback. NSFW, spoiler and gore-flaired posts are always skipped.",
+ "reddit": [
+  {"sub": "UkraineWarVideoReport", "conflict": "ukraine", "min_score": 1500, "graphic": true},
+  {"sub": "UkrainianConflict", "conflict": "ukraine", "min_score": 300},
+  {"sub": "CredibleDefense", "conflict": null, "min_score": 100},
+  {"sub": "geopolitics", "conflict": null, "min_score": 150},
+  {"sub": "CombatFootage", "conflict": null, "min_score": 1000, "graphic": true},
+  {"sub": "IsraelPalestine", "conflict": "gaza", "min_score": 150},
+  {"sub": "Sudan", "conflict": "sudan", "min_score": 30},
+  {"sub": "Myanmar", "conflict": "myanmar", "min_score": 50},
+  {"sub": "OSINT", "conflict": null, "min_score": 100}
  ]
 }
