@@ -7,8 +7,15 @@
  },
  {
   "date": "2026-12-09",
-  "count": 0,
-  "fighting": 0,
-  "top": []
+  "count": 1,
+  "fighting": 1,
+  "top": [
+   {
+    "title_en": "What a US soldier’s Maduro betting trial could mean for prediction markets",
+    "title_nl": "Wat de proces van een Amerikaanse soldaat over Maduro-weddenschappen kan betekenen voor voorspellingsmarkten",
+    "link": "https://www.aljazeera.com/news/2026/12/9/what-a-us-soldiers-maduro-betting-trial-could-mean-for-prediction-markets?traffic_source=rss",
+    "source": "Al Jazeera"
+   }
+  ]
  }
 ]

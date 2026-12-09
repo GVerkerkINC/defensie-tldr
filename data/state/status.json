@@ -3,7 +3,7 @@
   "status": "active",
   "since": "2022-02-24",
   "history": [],
-  "fighting_7d": 177
+  "fighting_7d": 179
  },
  "gaza": {
   "status": "active",
@@ -87,13 +87,13 @@
   "status": "active",
   "since": "2025-05-07",
   "history": [],
-  "fighting_7d": 37
+  "fighting_7d": 36
  },
  "caribbean": {
   "status": "active",
   "since": "2025-09-02",
   "history": [],
-  "fighting_7d": 0
+  "fighting_7d": 1
  },
  "haiti": {
   "status": "active",
@@ -105,6 +105,6 @@
   "status": "active",
   "since": "2022-02-24",
   "history": [],
-  "fighting_7d": 28
+  "fighting_7d": 27
  }
 }

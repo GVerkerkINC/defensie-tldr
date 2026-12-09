@@ -1,112 +1,105 @@
 {
  "date": "2026-12-09",
- "generated": "2026-12-09T20:16:30Z",
- "articles": 370,
+ "generated": "2026-12-09T21:00:51Z",
+ "articles": 379,
  "points": [
   {
-   "title_en": "Houthis hit Riyadh tower, 13 injured",
-   "title_nl": "Houthis raken toren in Riyadh, 13 gewond",
-   "what_en": "Houthis launched an attack on a telecommunications tower in Riyadh, Saudi Arabia, injuring 13 people.",
-   "what_nl": "Houthis richtten op een communicatietoren in Riyadh, Saoedi-Arabië, waardoor 13 mensen gewond raakten.",
-   "why_en": "The strike demonstrates the Houthis’ ability to target high‑profile infrastructure in Saudi Arabia, escalating tensions in the Red Sea region.",
-   "why_nl": "De aanval toont de capaciteiten van de Houthis om belangrijke infrastructuur in Saoedi-Arabië te treffen, waardoor de spanningen in de Rode Zee toenemen.",
-   "conflict": "redsea",
+   "title_en": "US senators push for Taiwan security fund progress",
+   "title_nl": "US-senatoren dringen aan op voortgang van Taiwan-veiligheidsfonds",
+   "what_en": "US senators urged the Treasury to advance the Taiwan Security Fund, a mechanism to provide financial and security assistance to Taiwan.",
+   "what_nl": "US-senatoren dringen aan op de Treasury om het Taiwan Security Fund te versnellen, een instrument om financiële en veiligheidsbijstand aan Taiwan te verlenen.",
+   "why_en": "It signals growing US commitment to Taiwan’s defense amid rising Chinese pressure, potentially affecting regional security dynamics.",
+   "why_nl": "Het toont de toenemende US-ondersteuning voor de verdediging van Taiwan, wat de regionale veiligheidsdynamiek kan beïnvloeden.",
+   "conflict": "taiwan",
    "ids": [
-    "e7617e0b9379"
+    "5d08d3f730af"
    ],
    "sources": [
     {
-     "id": "e7617e0b9379",
-     "title": "Houthis strike tower in Riyadh; 13 people hurt",
+     "id": "5d08d3f730af",
+     "title": "US senators urge progress on Taiwan security fund",
      "source": "Taipei Times",
-     "link": "https://www.taipeitimes.com/News/front/archives/2026/12/10/2003869199"
+     "link": "https://www.taipeitimes.com/News/front/archives/2026/12/10/2003869197"
     }
    ]
   },
   {
-   "title_en": "Saudi‑led coalition strikes Houthi bases after Riyadh attack",
-   "title_nl": "Saoedische coalitie valt Houthi‑basis aan na Riyadh‑aanval",
-   "what_en": "Following the Riyadh tower strike, Saudi‑led coalition and Yemeni forces carried out air strikes on Houthi positions in Sanaa, Taiz and Saada.",
-   "what_nl": "Na de aanval op de toren in Riyadh voerden de Saoedische coalitie en de Jemenitische troepen luchtaanvallen uit op Houthi‑posities in Sanaa, Taiz en Saada.",
-   "why_en": "The retaliatory strikes signal a rapid escalation in the Yemen conflict, potentially drawing in more regional actors.",
-   "why_nl": "De terugslagaanvallen tonen een snelle escalatie in het Jemenconflict, wat kan leiden tot meer regionale betrokkenheid.",
-   "conflict": "redsea",
+   "title_en": "US Navy waives post‑shakedown availability for Virginia‑class subs",
+   "title_nl": "US Marinewaakhond schrikt post‑shakedown beschikbaarheid voor Virginia‑class onderzeeërs af",
+   "what_en": "The US Navy will eliminate most post‑shakedown availability periods for Virginia‑class submarines, allowing them to enter service sooner.",
+   "what_nl": "De US Marinewaakhond zal de meeste post‑shakedown beschikbaarheidsperiodes voor Virginia‑class onderzeeërs schrappen, waardoor ze sneller in dienst kunnen treden.",
+   "why_en": "It accelerates the deployment of a key component of US naval deterrence, impacting NATO’s maritime posture in the Atlantic.",
+   "why_nl": "Het versnelt de inzet van een cruciaal onderdeel van de US-mariniële afschrikking, wat invloed heeft op de maritieme posture van NATO in de Atlantische Oceaan.",
+   "conflict": null,
    "ids": [
-    "91675547cbaf"
+    "3b842e4e3863"
    ],
    "sources": [
     {
-     "id": "91675547cbaf",
-     "title": "Saudi‑led coalition and Yemeni government strike Houthis after Riyadh attack",
-     "source": "Al Jazeera",
-     "link": "https://www.aljazeera.com/news/2026/12/9/saudi-led-coalition-yemeni-government-attack-houthis-after-riyadh-strike?traffic_source=rss"
+     "id": "3b842e4e3863",
+     "title": "US Navy to eliminate ‘most’ post‑shakedown availability for Virginia‑class subs",
+     "source": "Defense News",
+     "link": "https://www.defensenews.com/naval/2026/12/09/us-navy-to-eliminate-most-post-shakedown-availability-for-virginia-class-subs/"
     }
    ]
   },
   {
-   "title_en": "Russia pushes for final Syrian base deals",
-   "title_nl": "Rusland dringt aan op afronding Syrië‑basisovereenkomsten",
-   "what_en": "Russian diplomat Georgy Borisenko said work is underway to conclude agreements on the deployment of Russian bases in Syria by year‑end.",
-   "what_nl": "Russische diplomaat Georgy Borisenko verklaarde dat er gewerkt wordt aan het afronden van afspraken over de inzet van Russische basissen in Syrië tegen het einde van het jaar.",
-   "why_en": "Securing permanent Russian bases would strengthen Moscow’s strategic foothold in Syria and influence the broader Middle East security environment.",
-   "why_nl": "Het veiligstellen van permanente Russische basissen zou de strategische positie van Moskou in Syrië versterken en invloed uitoefenen op de bredere veiligheidsomgeving in het Midden-Oosten.",
-   "conflict": "syria",
+   "title_en": "UK to decide number of new attack subs by 2028",
+   "title_nl": "VK beslist aantal nieuwe aanvalsonderzeeërs tegen 2028",
+   "what_en": "The UK Ministry of Defence announced it will decide how many SSN‑AUKUS attack submarines to purchase by 2028, rejecting speculation about the exact number.",
+   "what_nl": "Het Britse ministerie van Defensie kondigde aan dat het tegen 2028 beslist hoeveel SSN‑AUKUS aanvalsonderzeeërs het zal kopen, en verwerpt speculatie over het exacte aantal.",
+   "why_en": "The decision will shape the UK’s future naval capabilities and its contribution to NATO’s deterrence strategy.",
+   "why_nl": "De beslissing zal de toekomstige maritieme capaciteiten van het VK en zijn bijdrage aan de afschrikkingstrategie van NATO bepalen.",
+   "conflict": null,
    "ids": [
-    "d848d2a53f5c"
+    "f7d064b0ef66"
    ],
    "sources": [
     {
-     "id": "d848d2a53f5c",
-     "title": "Russia hopes to finalize Syrian base deployment deals by year‑end",
+     "id": "f7d064b0ef66",
+     "title": "Britain to decide number of new attack submarines by 2028",
+     "source": "UK Defence Journal",
+     "link": "https://ukdefencejournal.org.uk/britain-to-decide-number-of-new-attack-submarines-by-2028/"
+    }
+   ]
+  },
+  {
+   "title_en": "France considers conventional medium‑range ballistic missile system",
+   "title_nl": "Frankrijk overweegt conventioneel middellangeafstandsbalistische raket",
+   "what_en": "France is evaluating re‑entering the tactical ballistic missile market with a conventional medium‑range system capable of striking deep targets.",
+   "what_nl": "Frankrijk overweegt opnieuw in te stappen in de tactische balistische raketmarkt met een conventioneel middellangeafstandssysteem dat diepe doelen kan raken.",
+   "why_en": "It could alter the balance of power in Europe and prompt neighboring countries to reassess their own missile deterrence.",
+   "why_nl": "Het kan de machtsbalans in Europa veranderen en buurlanden dwingen hun eigen raketafschrikking te heroverwegen.",
+   "conflict": null,
+   "ids": [
+    "c75d416a2a8d"
+   ],
+   "sources": [
+    {
+     "id": "c75d416a2a8d",
+     "title": "France Eyes Conventional Medium-Range Ballistic Missile Capability",
+     "source": "The War Zone",
+     "link": "https://www.twz.com/land/france-eyes-conventional-medium-range-ballistic-missile-capability"
+    }
+   ]
+  },
+  {
+   "title_en": "US lacks spare interceptors for Ukraine’s needs",
+   "title_nl": "US mist reserve-interceptoren voor de behoeften van Oekraïne",
+   "what_en": "According to TASS, US Secretary of State Marco Rubio said the United States has no spare interceptor missiles to meet Ukraine’s request for air‑defence protection.",
+   "what_nl": "Volgens TASS zei US-Secretaris van Buitenlandse Zaken Marco Rubio dat de Verenigde Staten geen reserve-interceptoren hebben om aan de luchtverdedigingsbehoeften van Oekraïne te voldoen.",
+   "why_en": "It limits the US’s ability to bolster Ukraine’s air defence, affecting the broader conflict and NATO’s support posture.",
+   "why_nl": "Het beperkt de mogelijkheid van de VS om de luchtverdediging van Oekraïne te versterken, wat gevolgen heeft voor het bredere conflict en de NATO-ondersteuning.",
+   "conflict": "ukraine",
+   "ids": [
+    "185f820fbe5c"
+   ],
+   "sources": [
+    {
+     "id": "185f820fbe5c",
+     "title": "US has no spare interceptors to meet Ukraine’s needs — top diplomat",
      "source": "TASS",
-     "link": "https://tass.com/politics/2232121"
-    }
-   ]
-  },
-  {
-   "title_en": "Poland will not intercept Russian missiles without NATO agreement",
-   "title_nl": "Polen weigert Russische raketten te onderscheppen zonder NAVO‑overeenkomst",
-   "what_en": "Poland stated it will not intercept Russian missiles unless a NATO agreement is in place, following the discovery of drone wreckage on its coast.",
-   "what_nl": "Polen verklaarde dat het Russische raketten niet zal onderscheppen tenzij er een NAVO‑overeenkomst is, na het vinden van drone‑wrakstukken op zijn kust.",
-   "why_en": "The stance underscores Poland’s commitment to NATO coordination and highlights tensions over missile defence responsibilities in the Baltic region.",
-   "why_nl": "De positie onderstreept de toewijding van Polen aan NAVO‑coördinatie en benadrukt spanningen over raketverdedigingsverantwoordelijkheden in de Baltische regio.",
-   "conflict": "baltic",
-   "ids": [
-    "629b7be4d6f0",
-    "79273d688f7c"
-   ],
-   "sources": [
-    {
-     "id": "629b7be4d6f0",
-     "title": "Poland will not intercept Russian missiles without NATO agreement",
-     "source": "Newsmonkey -",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRk5nLVpUX2o3WHlUZ3l4ZjAwWU9xUlhuUHA2N0thZzRHNmpoalhMWTUyNU9JTkVNVjR1T2xLTzY4X1pqSVFnaHctOXluY08xMmlpM2JMOEZWNXdOcHFXRTYwU1JmQUVsSHV1VktWSkQzOFFxZ0FrYXVRcjRGUnJnQWtnMW1IdEgwR1hGWGozQVpxVW1YT0E?oc=5"
-    },
-    {
-     "id": "79273d688f7c",
-     "title": "Drone wreckage found on Polish beach",
-     "source": "Ukrainska Pravda",
-     "link": "https://www.pravda.com.ua/eng/news/2026/12/09/8066948/"
-    }
-   ]
-  },
-  {
-   "title_en": "US House passes stopgap funding bill amid Iran tensions",
-   "title_nl": "VS‑Kamer goedkeurt noodfinancieringswet ondanks Iraanse spanningen",
-   "what_en": "The US House approved a stopgap funding bill that does not address limits on Iran war funding, while the Senate’s fate remains uncertain.",
-   "what_nl": "De Amerikaanse Kamer goedkeurde een noodfinancieringswet die geen beperkingen op Iraanse oorlogsfondsen regelt, terwijl het lot van de Senaat onzeker blijft.",
-   "why_en": "The bill’s passage keeps the US government funded but leaves unresolved the debate over Iran’s military financing, affecting US‑Iran relations and regional security.",
-   "why_nl": "De goedkeuring houdt de Amerikaanse regering gefinancierd, maar laat de discussie over Iraanse militaire financiering onopgelost, wat invloed heeft op de VS‑Iran‑relaties en de regionale veiligheid.",
-   "conflict": "iran",
-   "ids": [
-    "dfa32f502039"
-   ],
-   "sources": [
-    {
-     "id": "dfa32f502039",
-     "title": "US House passes stopgap funding bill as government shutdown looms",
-     "source": "Al Jazeera",
-     "link": "https://www.aljazeera.com/news/2026/12/9/us-house-passes-stopgap-funding-bill-as-government-shutdown-looms?traffic_source=rss"
+     "link": "https://tass.com/world/2232171"
     }
    ]
   }
