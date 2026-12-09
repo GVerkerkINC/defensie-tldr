@@ -38,11 +38,25 @@ Setup, once:
 - **Gaza:** daily casualties from the Gaza Ministry of Health via Tech for Palestine.
 - Code: `scripts/conflict_data.py`. Each figure on the site shows its source and date.
 
-## Dagbriefing (daily briefing)
+## Trendsignalen (trend signals)
 
-- `scripts/briefing.py` writes five points on what changed in the last 24 hours and why it matters (NL/EN), each linked to its articles and conflict. It runs once a day in the daily build (06:05 Dutch winter time); if that run fails, the next hourly run makes it. Other runs keep the previous briefing.
-- Input: up to 45 summarised articles of the last 24 hours (the highlights first, at most 12 per conflict) plus yesterday's briefing, so the model reports what is new.
-- Shown at the top of the news page (`site/briefing.js`, `site/briefing.css`); with a conflict selected, only its points. Each day's briefing, with article titles and links, is archived in `data/state/briefings/`.
+- `scripts/signals.py` runs after every build (also the 15-minute news updates; it needs no network) and writes `site/data/signals.json`. Shown at the top of the news page (`site/signals.js`), filtered on the selected conflict.
+- It compares the last 24 hours with the median of the 7 days before (at least 3 days of history needed): articles per conflict, articles per area (0.5° cell, from the places the model extracts), fires per conflict zone (from the situation picture) and military aircraft.
+- **Connections:** fires on spots that normally don't burn within 60 km of a place in the news (last 48 hours), and conflicts where two kinds of signals rise at the same time.
+- Zones with more than 300 fires a day (mostly farmland and bush burning) only give weak fire signals.
+- Article counts per conflict per hour are kept in `signals_state.json` on the `state` branch, because news.json only holds the last ~500 articles. Strong signals (level 2 and 3) also go on the timeline.
+
+## Tijdlijn (timeline)
+
+- `scripts/events.py` (from `build.py`, every 6 hours and in the daily run): the model reads the summarised articles of the last 24 hours (at most 6 per conflict, 42 in total) and names the important events (major attack, front-line change, escalation, ceasefire or talks, big weapons delivery), with date, importance, place and the articles' titles and links.
+- Stored in `site/data/events.json` (kept on the `state` branch, a daily copy in `data/state/events.json`), for 400 days. Status changes (ceasefire, dormant, ended) come from news.json.
+- Shown on the news page under the map (`site/timeline.js`): a time axis per conflict (7 days, 30 days or everything) and the list of events; with a conflict selected, only that conflict.
+
+## Dagbriefing (parked)
+
+- The daily briefing is off for now: it is not shown on the site and not made in the daily run. It will come back later as an e-mail.
+- The code is kept: `scripts/briefing.py`, `site/briefing.js` and `site/briefing.css`. To bring it back, set `BRIEFING: "true"` in the build step's env in `build.yml` and add the `#briefing` section, `briefing.css` and `briefing.js` to `site/index.html` again.
+- Older briefings are archived in `data/state/briefings/`.
 
 ## Situatiebeeld (situation picture)
 
