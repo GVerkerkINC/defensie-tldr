@@ -38,37 +38,37 @@
  },
  {
   "date": "2026-12-09",
-  "count": 5,
-  "fighting": 5,
+  "count": 7,
+  "fighting": 7,
   "top": [
    {
-    "title_en": "DRC defends progress in neutralising FDLR rebels",
-    "title_nl": "DRC verdedigt voortgang bij neutralisatie van FDLR-rebellen",
-    "link": "https://www.rfi.fr/fr/afrique/20261209-la-rdc-d%C3%A9fend-l-avancement-du-processus-de-neutralisation-des-fdlr",
-    "source": "RFI Afrique"
-   },
-   {
-    "title_en": "Ebola outbreak set to worsen in DRC amid ongoing clashes, WHO warns",
-    "title_nl": "Ebola outbreak set to worsen in DRC amid ongoing clashes, WHO warns",
-    "link": "https://www.aljazeera.com/news/2026/12/8/ebola-outbreak-set-to-worsen-in-drc-amid-ongoing-clashes-who-warns?traffic_source=rss",
+    "title_en": "Civilians wounded in strikes on eastern DRC",
+    "title_nl": "Civiele slachtoffers bij aanvallen in oostelijk DRC",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/9/civilians-wounded-in-strikes-on-eastern-drc?traffic_source=rss",
     "source": "Al Jazeera"
    },
    {
-    "title_en": "Est de la RDC: à Bukavu, une manifestation pour un couloir humanitaire et la cessation des hostilités",
-    "title_nl": "Est de la RDC: à Bukavu, une manifestation pour un couloir humanitaire et la cessation des hostilités",
-    "link": "https://www.rfi.fr/fr/afrique/20261208-est-de-la-rdc-%C3%A0-bukavu-une-manifestation-pour-un-couloir-humanitaire-et-la-cessation-des-hostilit%C3%A9s",
+    "title_en": "Congo Plans to Add 160,000 Soldiers in Four-Year Military Buildup: Report",
+    "title_nl": "Congo wil in vier jaar 160.000 soldaten toevoegen: rapport",
+    "link": "https://thedefensepost.com/2026/12/09/congo-military-buildup/",
+    "source": "The Defense Post"
+   },
+   {
+    "title_en": "Fight against Ebola epidemic continues in DR Congo",
+    "title_nl": "Strijd tegen ebola‑epidemie gaat door in DR Congo",
+    "link": "https://www.france24.com/fr/vid%C3%A9o/20261209-la-lutte-contre-l-%C3%A9pid%C3%A9mie-d-ebola-se-poursuit-en-rd-congo",
+    "source": "France 24 Afrique"
+   },
+   {
+    "title_en": "In DRC, a third Ebola vaccine candidate enters testing phase in Ituri",
+    "title_nl": "In de DRC start derde Ebola‑vaccin in Ituri met testen",
+    "link": "https://www.rfi.fr/fr/afrique/20261209-en-rdc-un-troisi%C3%A8me-candidat-vaccin-contre-ebola-entre-en-phase-de-test-en-ituri",
     "source": "RFI Afrique"
    },
    {
-    "title_en": "Chypre veut rejoindre le projet de «hub de retour» pour migrants au Rwanda porté par cinq pays européens",
-    "title_nl": "Chypre veut rejoindre le projet de «hub de retour» pour migrants au Rwanda porté par cinq pays européens",
-    "link": "https://www.rfi.fr/fr/europe/20261208-chypre-veut-rejoindre-le-projet-de-hub-de-retour-pour-migrants-au-rwanda-port%C3%A9-par-cinq-pays-europ%C3%A9ens",
-    "source": "RFI Afrique"
-   },
-   {
-    "title_en": "Ebola en RDC: malgré sa progression, l'épidémie maîtrisée dans certaines localités",
-    "title_nl": "Ebola en RDC: malgré sa progression, l'épidémie maîtrisée dans certaines localités",
-    "link": "https://www.rfi.fr/fr/afrique/20261208-ebola-en-rdc-malgr%C3%A9-sa-progression-l-%C3%A9pid%C3%A9mie-ma%C3%AEtris%C3%A9e-dans-certaines-localit%C3%A9s",
+    "title_en": "DRC: a second footballer dies during match within a week",
+    "title_nl": "DRC: tweede voetballer sterft tijdens wedstrijd binnen een week",
+    "link": "https://www.rfi.fr/fr/afrique-foot/20261209-rdc-un-deuxi%C3%A8me-footballeur-meurt-en-plein-match-en-moins-d-une-semaine",
     "source": "RFI Afrique"
    }
   ]

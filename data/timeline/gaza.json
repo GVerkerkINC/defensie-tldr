@@ -38,9 +38,27 @@
  },
  {
   "date": "2026-12-09",
-  "count": 6,
-  "fighting": 6,
+  "count": 9,
+  "fighting": 9,
   "top": [
+   {
+    "title_en": "Israel may strip Smotrich’s West Bank settlement powers; what’s next?",
+    "title_nl": "Israël kan Smotrich’s vestigingsbevoegdheden in de Westelijke Jordaanoever wegnemen; wat volgt?",
+    "link": "https://www.aljazeera.com/news/2026/12/9/israel-may-strip-smotrichs-west-bank-settlement-powers-whats-next?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Nobel laureate ‘almost’ certain Israeli leaders will face trial over Gaza",
+    "title_nl": "Nobelprijswinnaar ‘bijna’ zeker dat Israëlische leiders voor Gaza terechtkomen",
+    "link": "https://www.aljazeera.com/news/2026/12/9/nobel-laureate-almost-certain-israeli-leaders-will-face-trial-over-gaza?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Child among three killed in Israeli attacks on Gaza",
+    "title_nl": "Kind onder drie doden bij Israëlische aanvallen op Gaza",
+    "link": "https://www.aljazeera.com/news/2026/12/9/israeli-drone-attack-kills-two-in-gaza-as-storm-floods-displacement-camps?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
    {
     "title_en": "Rights Groups Seek Dutch Probe Into Microsoft’s Role in Israeli Surveillance of Palestinians",
     "title_nl": "Rechtengroepen vragen Nederlands onderzoek naar Microsoft’s rol in Israëlische surveillance van Palestijnen",
@@ -52,24 +70,6 @@
     "title_nl": "RSF waarschuwt dat 20-jarig laagste aantal journalistensterfgevallen verborgen risico's verbergt",
     "link": "https://www.aljazeera.com/news/2026/12/9/number-of-journalists-killed-worldwide-falls-but-progress-deceptive-rsf?traffic_source=rss",
     "source": "Al Jazeera"
-   },
-   {
-    "title_en": "Worldwide journalist deaths at lowest level in years",
-    "title_nl": "Wereldwijd minder journalisten gedood dan in voorgaande jaren",
-    "link": "https://nos.nl/l/2643010",
-    "source": "NOS Buitenland"
-   },
-   {
-    "title_en": "Amnesty honours Gaza war critics with conscience award",
-    "title_nl": "Amnesty honours Gaza war critics with conscience award",
-    "link": "https://www.dawn.com/news/2050012/amnesty-honours-gaza-war-critics-with-conscience-award",
-    "source": "Dawn"
-   },
-   {
-    "title_en": "Nine people die, over 500,000 refugees affected by bad weather in Gaza",
-    "title_nl": "Nine people die, over 500,000 refugees affected by bad weather in Gaza",
-    "link": "https://tass.com/emergencies/2231503",
-    "source": "TASS"
    }
   ]
  }

@@ -1,0 +1,114 @@
+{
+ "date": "2026-12-09",
+ "generated": "2026-12-09T20:16:30Z",
+ "articles": 370,
+ "points": [
+  {
+   "title_en": "Houthis hit Riyadh tower, 13 injured",
+   "title_nl": "Houthis raken toren in Riyadh, 13 gewond",
+   "what_en": "Houthis launched an attack on a telecommunications tower in Riyadh, Saudi Arabia, injuring 13 people.",
+   "what_nl": "Houthis richtten op een communicatietoren in Riyadh, Saoedi-Arabië, waardoor 13 mensen gewond raakten.",
+   "why_en": "The strike demonstrates the Houthis’ ability to target high‑profile infrastructure in Saudi Arabia, escalating tensions in the Red Sea region.",
+   "why_nl": "De aanval toont de capaciteiten van de Houthis om belangrijke infrastructuur in Saoedi-Arabië te treffen, waardoor de spanningen in de Rode Zee toenemen.",
+   "conflict": "redsea",
+   "ids": [
+    "e7617e0b9379"
+   ],
+   "sources": [
+    {
+     "id": "e7617e0b9379",
+     "title": "Houthis strike tower in Riyadh; 13 people hurt",
+     "source": "Taipei Times",
+     "link": "https://www.taipeitimes.com/News/front/archives/2026/12/10/2003869199"
+    }
+   ]
+  },
+  {
+   "title_en": "Saudi‑led coalition strikes Houthi bases after Riyadh attack",
+   "title_nl": "Saoedische coalitie valt Houthi‑basis aan na Riyadh‑aanval",
+   "what_en": "Following the Riyadh tower strike, Saudi‑led coalition and Yemeni forces carried out air strikes on Houthi positions in Sanaa, Taiz and Saada.",
+   "what_nl": "Na de aanval op de toren in Riyadh voerden de Saoedische coalitie en de Jemenitische troepen luchtaanvallen uit op Houthi‑posities in Sanaa, Taiz en Saada.",
+   "why_en": "The retaliatory strikes signal a rapid escalation in the Yemen conflict, potentially drawing in more regional actors.",
+   "why_nl": "De terugslagaanvallen tonen een snelle escalatie in het Jemenconflict, wat kan leiden tot meer regionale betrokkenheid.",
+   "conflict": "redsea",
+   "ids": [
+    "91675547cbaf"
+   ],
+   "sources": [
+    {
+     "id": "91675547cbaf",
+     "title": "Saudi‑led coalition and Yemeni government strike Houthis after Riyadh attack",
+     "source": "Al Jazeera",
+     "link": "https://www.aljazeera.com/news/2026/12/9/saudi-led-coalition-yemeni-government-attack-houthis-after-riyadh-strike?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "title_en": "Russia pushes for final Syrian base deals",
+   "title_nl": "Rusland dringt aan op afronding Syrië‑basisovereenkomsten",
+   "what_en": "Russian diplomat Georgy Borisenko said work is underway to conclude agreements on the deployment of Russian bases in Syria by year‑end.",
+   "what_nl": "Russische diplomaat Georgy Borisenko verklaarde dat er gewerkt wordt aan het afronden van afspraken over de inzet van Russische basissen in Syrië tegen het einde van het jaar.",
+   "why_en": "Securing permanent Russian bases would strengthen Moscow’s strategic foothold in Syria and influence the broader Middle East security environment.",
+   "why_nl": "Het veiligstellen van permanente Russische basissen zou de strategische positie van Moskou in Syrië versterken en invloed uitoefenen op de bredere veiligheidsomgeving in het Midden-Oosten.",
+   "conflict": "syria",
+   "ids": [
+    "d848d2a53f5c"
+   ],
+   "sources": [
+    {
+     "id": "d848d2a53f5c",
+     "title": "Russia hopes to finalize Syrian base deployment deals by year‑end",
+     "source": "TASS",
+     "link": "https://tass.com/politics/2232121"
+    }
+   ]
+  },
+  {
+   "title_en": "Poland will not intercept Russian missiles without NATO agreement",
+   "title_nl": "Polen weigert Russische raketten te onderscheppen zonder NAVO‑overeenkomst",
+   "what_en": "Poland stated it will not intercept Russian missiles unless a NATO agreement is in place, following the discovery of drone wreckage on its coast.",
+   "what_nl": "Polen verklaarde dat het Russische raketten niet zal onderscheppen tenzij er een NAVO‑overeenkomst is, na het vinden van drone‑wrakstukken op zijn kust.",
+   "why_en": "The stance underscores Poland’s commitment to NATO coordination and highlights tensions over missile defence responsibilities in the Baltic region.",
+   "why_nl": "De positie onderstreept de toewijding van Polen aan NAVO‑coördinatie en benadrukt spanningen over raketverdedigingsverantwoordelijkheden in de Baltische regio.",
+   "conflict": "baltic",
+   "ids": [
+    "629b7be4d6f0",
+    "79273d688f7c"
+   ],
+   "sources": [
+    {
+     "id": "629b7be4d6f0",
+     "title": "Poland will not intercept Russian missiles without NATO agreement",
+     "source": "Newsmonkey -",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRk5nLVpUX2o3WHlUZ3l4ZjAwWU9xUlhuUHA2N0thZzRHNmpoalhMWTUyNU9JTkVNVjR1T2xLTzY4X1pqSVFnaHctOXluY08xMmlpM2JMOEZWNXdOcHFXRTYwU1JmQUVsSHV1VktWSkQzOFFxZ0FrYXVRcjRGUnJnQWtnMW1IdEgwR1hGWGozQVpxVW1YT0E?oc=5"
+    },
+    {
+     "id": "79273d688f7c",
+     "title": "Drone wreckage found on Polish beach",
+     "source": "Ukrainska Pravda",
+     "link": "https://www.pravda.com.ua/eng/news/2026/12/09/8066948/"
+    }
+   ]
+  },
+  {
+   "title_en": "US House passes stopgap funding bill amid Iran tensions",
+   "title_nl": "VS‑Kamer goedkeurt noodfinancieringswet ondanks Iraanse spanningen",
+   "what_en": "The US House approved a stopgap funding bill that does not address limits on Iran war funding, while the Senate’s fate remains uncertain.",
+   "what_nl": "De Amerikaanse Kamer goedkeurde een noodfinancieringswet die geen beperkingen op Iraanse oorlogsfondsen regelt, terwijl het lot van de Senaat onzeker blijft.",
+   "why_en": "The bill’s passage keeps the US government funded but leaves unresolved the debate over Iran’s military financing, affecting US‑Iran relations and regional security.",
+   "why_nl": "De goedkeuring houdt de Amerikaanse regering gefinancierd, maar laat de discussie over Iraanse militaire financiering onopgelost, wat invloed heeft op de VS‑Iran‑relaties en de regionale veiligheid.",
+   "conflict": "iran",
+   "ids": [
+    "dfa32f502039"
+   ],
+   "sources": [
+    {
+     "id": "dfa32f502039",
+     "title": "US House passes stopgap funding bill as government shutdown looms",
+     "source": "Al Jazeera",
+     "link": "https://www.aljazeera.com/news/2026/12/9/us-house-passes-stopgap-funding-bill-as-government-shutdown-looms?traffic_source=rss"
+    }
+   ]
+  }
+ ]
+}

@@ -7,9 +7,21 @@
  },
  {
   "date": "2026-12-09",
-  "count": 5,
-  "fighting": 5,
+  "count": 6,
+  "fighting": 6,
   "top": [
+   {
+    "title_en": "Russia hopes to finalize Syrian base deployment deals by year‑end",
+    "title_nl": "Rusland hoopt tegen einde jaar deals over Syrische bases te sluiten",
+    "link": "https://tass.com/politics/2232121",
+    "source": "TASS"
+   },
+   {
+    "title_en": "US Removes Syria From Arms Embargo Export Control List",
+    "title_nl": "VS haalt Syrië van exportcontrolelijst voor wapenembargo",
+    "link": "https://thedefensepost.com/2026/12/09/us-removes-syria-from-arms-embargo-export-control-list/",
+    "source": "The Defense Post"
+   },
    {
     "title_en": "Skyscraper in Riyadh hit again by Houthi attack, 13 wounded",
     "title_nl": "Wolkenkrabber in Riyad opnieuw doelwit van Houthi-aanval, 13 gewonden",
@@ -27,18 +39,6 @@
     "title_nl": "Syrië verlicht nachtelijke hemel met vreugde twee jaar na afzetting Assad",
     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/9/syria-lights-night-sky-with-joy-two-years-after-assad-overthrow?traffic_source=rss",
     "source": "Al Jazeera"
-   },
-   {
-    "title_en": "Syrians celebrate two years since ouster of Assad dynasty",
-    "title_nl": "Syriërs vieren twee jaar sinds verdrijving van het Assad‑dynastiek",
-    "link": "https://www.aljazeera.com/news/2026/12/8/syrians-celebrate-two-years-since-ouster-of-assad-dynasty?traffic_source=rss",
-    "source": "Al Jazeera"
-   },
-   {
-    "title_en": "Twee jaar na de val van Assad weer hoop in Syrië, maar armoede is groot",
-    "title_nl": "Twee jaar na de val van Assad weer hoop in Syrië, maar armoede is groot",
-    "link": "https://nos.nl/l/2642858",
-    "source": "NOS Buitenland"
    }
   ]
  }

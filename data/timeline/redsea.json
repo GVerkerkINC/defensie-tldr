@@ -14,38 +14,38 @@
  },
  {
   "date": "2026-12-09",
-  "count": 10,
-  "fighting": 10,
+  "count": 13,
+  "fighting": 13,
   "top": [
+   {
+    "title_en": "Houthis strike tower in Riyadh; 13 people hurt",
+    "title_nl": "Houthis raken toren in Riyad; 13 mensen gewond",
+    "link": "https://www.taipeitimes.com/News/front/archives/2026/12/10/2003869199",
+    "source": "Taipei Times"
+   },
+   {
+    "title_en": "Saudi‑led coalition and Yemeni government strike Houthis after Riyadh attack",
+    "title_nl": "Saudische coalitie en Jemenitische regering slaan op Houthi’s na aanval op Riyadh",
+    "link": "https://www.aljazeera.com/news/2026/12/9/saudi-led-coalition-yemeni-government-attack-houthis-after-riyadh-strike?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Houthis launch attacks on targets in Riyadh, Jeddah, other cities in Saudi Arabia",
+    "title_nl": "Houthi's lanceren aanvallen op doelen in Riyad, Jeddah en andere Saoedische steden",
+    "link": "https://tass.com/world/2232063",
+    "source": "TASS"
+   },
+   {
+    "title_en": "Saudi Arabia Says Houthi Strike on Riyadh’s Kingdom Tower Injured 13",
+    "title_nl": "Saoedi-Arabië meldt Houthi‑aanval op Kingdom Tower in Riyadh verwondde 13",
+    "link": "https://thedefensepost.com/2026/12/09/saudi-arabia-houthi-strike/",
+    "source": "The Defense Post"
+   },
    {
     "title_en": "Fact check: Viral video of Houthi missile strike on Riyadh's Kingdom Tower is AI‑generated",
     "title_nl": "Feitencheck: Virale video van Houthi‑raketaanval op Riyadh’s Kingdom Tower is AI‑gegenereerd",
     "link": "https://www.dawn.com/news/2050100/fact-check-viral-video-of-houthi-missile-strike-on-riyadhs-kingdom-tower-is-ai-generated",
     "source": "Dawn"
-   },
-   {
-    "title_en": "Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on Riyadh landmark",
-    "title_nl": "Saudi Kingdom Tower beschadigd, 13 gewonden bij nieuwste Houthi-aanval op Riyadh-icoon",
-    "link": "https://www.dawn.com/news/2050062/saudi-kingdom-tower-damaged-13-injured-in-latest-houthi-attack-on-riyadh-landmark",
-    "source": "Dawn"
-   },
-   {
-    "title_en": "Damage seen at Saudi Arabia’s Kingdom Tower after Houthi attack",
-    "title_nl": "Schade gezien aan Saudi-Arabië’s Kingdom Tower na Houthi-aanval",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/9/damage-seen-at-saudi-arabias-kingdom-tower-after-houthi-attack?traffic_source=rss",
-    "source": "Al Jazeera"
-   },
-   {
-    "title_en": "Skyscraper in Riyadh hit again by Houthi attack, 13 wounded",
-    "title_nl": "Wolkenkrabber in Riyad opnieuw doelwit van Houthi-aanval, 13 gewonden",
-    "link": "https://nos.nl/l/2642962",
-    "source": "NOS Buitenland"
-   },
-   {
-    "title_en": "Strike on Riyadh’s Kingdom Centre skyscraper injures 13",
-    "title_nl": "Aanval op Kingdom Centre in Riyadh verwondt 13",
-    "link": "https://tass.com/emergencies/2231585",
-    "source": "TASS"
    }
   ]
  }
