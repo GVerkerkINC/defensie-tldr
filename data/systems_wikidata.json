@@ -43,10 +43,6 @@
     "former": false
    },
    {
-    "iso2": "id",
-    "former": false
-   },
-   {
     "iso2": "no",
     "former": false
    },
@@ -267,10 +263,6 @@
     "former": false
    },
    {
-    "iso2": "id",
-    "former": false
-   },
-   {
     "iso2": "ma",
     "former": false
    },
@@ -335,10 +327,6 @@
    },
    {
     "iso2": "fi",
-    "former": false
-   },
-   {
-    "iso2": "id",
     "former": false
    },
    {
@@ -472,10 +460,6 @@
    },
    {
     "iso2": "gr",
-    "former": false
-   },
-   {
-    "iso2": "id",
     "former": false
    },
    {
@@ -1091,10 +1075,6 @@
     "former": false
    },
    {
-    "iso2": "id",
-    "former": false
-   },
-   {
     "iso2": "ie",
     "former": false
    },
@@ -1112,6 +1092,10 @@
    },
    {
     "iso2": "no",
+    "former": false
+   },
+   {
+    "iso2": "nz",
     "former": false
    },
    {
