@@ -11,6 +11,7 @@ A free, bilingual (Dutch/English) TLDR site for defence news: weapon systems, ra
 - State between runs (the previous `news.json`) is kept on the `state` branch, because the private site can't be fetched without signing in. The build reads it first, so summaries aren't redone and quiet hours skip the deploy.
 - `site/` is a static page (plain HTML/JS, Leaflet map with OpenStreetMap tiles, darkened with CSS).
 - `.github/workflows/build.yml` runs every hour and redeploys only when the feeds contain new articles, plus a full rebuild every day at 05:00 UTC and on every push. Run it by hand under **Actions → Build and deploy → Run workflow**.
+- **News check** (`.github/workflows/check.yml`, `scripts/check_news.py`) runs every 15 minutes (minutes 2, 32 and 47; GitHub may start scheduled runs a few minutes late). It only fetches the RSS feeds and compares them with the articles seen in earlier checks (kept in the Actions cache). When there are new articles it starts **Build and deploy** with `news_only`: that run fetches the feeds, writes summaries for the new articles only, updates article counts and weapon-system links, and redeploys. Highlights, GDELT coverage, field posts, statistics and the situation picture keep their values from the hourly run. When a build is already queued or running, the check waits for the next round.
 
 ## Data per conflict
 

@@ -63,6 +63,10 @@ PREVIOUS_FILE = os.environ.get("PREVIOUS_FILE", "")
 PREVIOUS_URL = os.environ.get("PREVIOUS_URL", "")
 FORCE = os.environ.get("FORCE", "") == "true"
 DAILY = os.environ.get("DAILY", "") == "true"  # once a day: lifecycle, timelines, detection
+# News-only update (started by the frequent news check): only the RSS feeds, summaries for new
+# articles and article-derived data. Highlights, GDELT, field posts and statistics keep their
+# values from the last hourly run.
+NEWS_ONLY = os.environ.get("NEWS_ONLY", "") == "true"
 UA = "Mozilla/5.0 (compatible; DefensieTLDR/1.0; +https://github.com/)"
 
 NOW = datetime.now(timezone.utc)
@@ -154,7 +158,7 @@ def make_item(link, title, desc, pub, source, lang, image, categories, conflicts
     }
 
 
-def fetch_items(feeds, categories, conflicts):
+def fetch_items(feeds, categories, conflicts, gdelt=True):
     items, status = [], []
     all_kw = {k for c in categories.values() for k in c["kw"]}
     cutoff = NOW - timedelta(days=WINDOW_DAYS)
@@ -204,7 +208,7 @@ def fetch_items(feeds, categories, conflicts):
     # Non-English regional coverage per conflict via GDELT; a third of the conflicts per run
     gd = 0
     for i, c in enumerate(conflicts):
-        if i % 3 != NOW.hour % 3 or not c.get("gdelt"):
+        if not gdelt or i % 3 != NOW.hour % 3 or not c.get("gdelt"):
             continue
         if sources.gdelt_blocked:
             break
@@ -222,7 +226,8 @@ def fetch_items(feeds, categories, conflicts):
                 items.append(it)
                 gd += 1
         time.sleep(5)  # GDELT asks for at most one request every 5 seconds
-    status.append({"name": "GDELT", "ok": gd > 0, "count": gd})
+    if gdelt:
+        status.append({"name": "GDELT", "ok": gd > 0, "count": gd})
     # de-duplicate by id and by near-identical title
     seen_ids, seen_titles, unique = set(), set(), []
     for it in sorted(items, key=lambda x: x["published"], reverse=True):
@@ -506,7 +511,7 @@ def main():
     # auto-detected conflicts join the list (shown as "in review" for their first 7 days)
     known = {c["key"] for c in conflicts}
     conflicts += [c for c in lifecycle.read(lifecycle.AUTO, []) if c["key"] not in known]
-    items, feed_status = fetch_items(feeds, categories, conflicts)
+    items, feed_status = fetch_items(feeds, categories, conflicts, gdelt=not NEWS_ONLY)
     log(f"{len(items)} items from {sum(s['ok'] for s in feed_status)}/{len(feeds)} feeds")
     if not items:
         log("no items fetched; keeping the current site")
@@ -514,6 +519,12 @@ def main():
         return
 
     previous = load_previous()
+    if NEWS_ONLY and not previous:
+        log("news-only update needs the previous data; keeping the current site")
+        set_output("changed", "false")
+        return
+    if NEWS_ONLY:  # keep the GDELT status line from the last hourly run
+        feed_status += [s for s in previous.get("sources", []) if s.get("name") == "GDELT"]
     prev_items = {it["id"]: it for it in (previous or {}).get("items", [])}
     new_ids = [it["id"] for it in items if it["id"] not in prev_items]
     pending = [it["id"] for it in items if not prev_items.get(it["id"], {}).get("ai")]
@@ -535,11 +546,12 @@ def main():
 
     summarize(items, prev_items)
     prev_dig = (previous or {}).get("digest")
-    if FORCE or NOW.hour % 3 == 0 or not (prev_dig or {}).get("ai"):
+    if not NEWS_ONLY and (FORCE or NOW.hour % 3 == 0 or not (prev_dig or {}).get("ai")):
         dig = digest(items, conflicts, prev_dig)
     else:
         ids = {it["id"] for it in items}
-        dig = {**prev_dig, "highlights": [h for h in prev_dig["highlights"] if h["id"] in ids]}
+        prev_dig = prev_dig or {"highlights": [], "conflict_latest": {}, "ai": False}
+        dig = {**prev_dig, "highlights": [h for h in prev_dig.get("highlights", []) if h["id"] in ids]}
 
     status = lifecycle.read(lifecycle.STATUS, {})
     if DAILY:
@@ -547,11 +559,14 @@ def main():
             status = lifecycle.run(items, conflicts, llm_json, match_keywords)
         except Exception as ex:  # noqa: BLE001
             log(f"lifecycle failed: {ex}")
-    try:
-        field_posts = field.collect((previous or {}).get("field") or [], items, llm_json, DAILY)
-    except Exception as ex:  # noqa: BLE001
-        log(f"field failed: {ex}")
-        field_posts = (previous or {}).get("field") or []
+    if NEWS_ONLY:
+        field_posts = previous.get("field") or []
+    else:
+        try:
+            field_posts = field.collect((previous or {}).get("field") or [], items, llm_json, DAILY)
+        except Exception as ex:  # noqa: BLE001
+            log(f"field failed: {ex}")
+            field_posts = (previous or {}).get("field") or []
 
     systems_doc = load("systems.json")
     tag_systems(items, systems_doc["systems"])
@@ -566,22 +581,25 @@ def main():
                                "latest": dig["conflict_latest"].get(c["key"]),
                                "status": {k: v for k, v in (status.get(c["key"]) or {"status": "active"}).items()}})
 
-    stats = {"ukraine": {"losses": conflict_data.ukraine_losses(),
-                         "territory": conflict_data.territory(TERRITORY_OUT)},
-             "gaza": {"casualties": conflict_data.gaza()}}
     prev_stats = (previous or {}).get("stats") or {}
-    for ck, block in stats.items():  # keep yesterday's figures if a source is down today
-        for k, v in block.items():
-            if v is None:
-                block[k] = (prev_stats.get(ck) or {}).get(k)
-    if stats["ukraine"]["territory"]:
-        stats["ukraine"]["territory"]["has_layer"] = TERRITORY_OUT.exists()
+    if NEWS_ONLY:  # figures from outside sources change at most daily; the hourly run refreshes them
+        stats = prev_stats
+    else:
+        stats = {"ukraine": {"losses": conflict_data.ukraine_losses(),
+                             "territory": conflict_data.territory(TERRITORY_OUT)},
+                 "gaza": {"casualties": conflict_data.gaza()}}
+        for ck, block in stats.items():  # keep yesterday's figures if a source is down today
+            for k, v in block.items():
+                if v is None:
+                    block[k] = (prev_stats.get(ck) or {}).get(k)
+        if stats["ukraine"]["territory"]:
+            stats["ukraine"]["territory"]["has_layer"] = TERRITORY_OUT.exists()
 
-    try:
-        stats["losses"] = losses.build(conflicts, items, stats)
-    except Exception as ex:  # noqa: BLE001
-        log(f"losses failed: {ex}")
-        stats["losses"] = prev_stats.get("losses")
+        try:
+            stats["losses"] = losses.build(conflicts, items, stats)
+        except Exception as ex:  # noqa: BLE001
+            log(f"losses failed: {ex}")
+            stats["losses"] = prev_stats.get("losses")
     export_history(conflicts)
 
     out = {

@@ -1,0 +1,79 @@
+name: Check for news
+
+# Light check every 15 minutes: fetches only the RSS feeds and, when there are new articles,
+# starts "Build and deploy" in news-only mode (new articles and their summaries; the rest of
+# the site keeps the data from the hourly run). Minute 17 is left to the hourly build.
+on:
+  schedule:
+    - cron: "2,32,47 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: write   # start the build and keep the list of seen articles in the cache
+
+concurrency:
+  group: news-check
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          sparse-checkout: |
+            scripts
+            data
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - run: pip install feedparser==6.0.11
+
+      # Articles seen in earlier checks. Caches can't be overwritten, so every run saves a new
+      # one and the next run restores the newest.
+      - uses: actions/cache/restore@v4
+        with:
+          path: seen.json
+          key: news-seen-${{ github.run_id }}
+          restore-keys: news-seen-
+
+      - name: Look for new articles
+        id: check
+        env:
+          SEEN_FILE: seen.json
+        run: python scripts/check_news.py
+
+      - name: Start news update
+        id: start
+        if: steps.check.outputs.new != '0'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          # A queued build would be replaced (and cancelled) by a new one, and a running build
+          # picks up these articles anyway; try again at the next check.
+          busy=0
+          for st in queued in_progress waiting pending requested; do
+            n=$(gh api "repos/${{ github.repository }}/actions/workflows/build.yml/runs?status=$st&per_page=1" --jq .total_count)
+            busy=$((busy + n))
+          done
+          if [ "$busy" -gt 0 ]; then
+            echo "a build is already queued or running; trying again next check"
+            echo "started=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          gh workflow run build.yml --ref "${{ github.ref_name }}" -f news_only=true
+          echo "started=true" >> "$GITHUB_OUTPUT"
+
+      - name: Remember seen articles
+        if: steps.check.outputs.new == '0' || steps.start.outputs.started == 'true'
+        run: if [ -f seen.json.next ]; then mv seen.json.next seen.json; fi
+
+      - uses: actions/cache/save@v4
+        if: hashFiles('seen.json') != ''
+        with:
+          path: seen.json
+          key: news-seen-${{ github.run_id }}

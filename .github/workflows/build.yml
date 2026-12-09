@@ -13,6 +13,10 @@ on:
         description: "Run the daily tasks (status, timelines, new-conflict detection)"
         type: boolean
         default: false
+      news_only:
+        description: "Only new articles (started by the news check every 15 minutes)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write   # commit conflict history (data/state, data/timeline, data/conflicts_auto.json)
@@ -40,7 +44,11 @@ jobs:
           python-version: "3.12"
           cache: pip
 
+      # A news-only update needs just the feed parser (the map libraries are for the hourly run).
       - run: pip install -r requirements.txt
+        if: inputs.news_only != true
+      - run: pip install feedparser==6.0.11
+        if: inputs.news_only == true
 
       # State between runs lives on the `state` branch, because the private Pages site cannot be
       # fetched without signing in: the previous news.json, the other deployed data files (so an hour
@@ -67,7 +75,8 @@ jobs:
           PREVIOUS_FILE: ${{ runner.temp }}/previous.json
           # one-time fallback for the first run: the old public site (before the move to the org)
           PREVIOUS_URL: https://g-verkerk.github.io/defensie-tldr/data/news.json
-          FORCE: ${{ github.event_name != 'schedule' || github.event.schedule == '5 5 * * *' }}
+          FORCE: ${{ (github.event_name != 'schedule' && inputs.news_only != true) || github.event.schedule == '5 5 * * *' }}
+          NEWS_ONLY: ${{ inputs.news_only == true }}
           DAILY: ${{ github.event.schedule == '5 5 * * *' || inputs.daily == true }}
           UCDP_TOKEN: ${{ secrets.UCDP_TOKEN }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -77,6 +86,7 @@ jobs:
       # FIRMS_MAP_KEY secret) inside each conflict zone. Runs every hour, also when there is no news.
       - name: Situation picture
         id: situation
+        if: inputs.news_only != true
         continue-on-error: true
         env:
           FIRMS_MAP_KEY: ${{ secrets.FIRMS_MAP_KEY }}
