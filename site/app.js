@@ -685,7 +685,15 @@ function renderConflictList() {
 /* ----------------------------------------------------------- highlights */
 function renderHighlights() {
   const ids = byId();
-  const hls = (state.data.digest?.highlights || []).filter((h) => ids[h.id]);
+  const key = state.conflict;
+  let hls = (state.data.digest?.highlights || []).filter((h) => ids[h.id] && (!key || ids[h.id].conflicts.includes(key)));
+  if (key && hls.length < 4) {
+    // Few of the overall highlights are about this conflict: top up with its most important articles.
+    const have = new Set(hls.map((h) => h.id));
+    hls = hls.concat(rankedFor(key).filter((it) => !have.has(it.id)).slice(0, 4 - hls.length).map((it) => ({ id: it.id })));
+  }
+  const c = currentConflict();
+  $("#highlights-title").textContent = c ? `${t("highlights")}: ${c.name[state.lang]}` : t("highlights");
   $("#highlights-section").hidden = !hls.length;
   $("#highlights").innerHTML = hls.map((h, i) => {
     const it = ids[h.id];
