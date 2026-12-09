@@ -258,7 +258,13 @@
   "license": "CC BY-SA 3.0",
   "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
  },
- "umpk": null,
+ "umpk": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/UMPK_in_Museum.jpg/960px-UMPK_in_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:UMPK_in_Museum.jpg",
+  "artist": "F.Alexsandr",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0"
+ },
  "javelin": {
   "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/76/Javelin_with_checkout_equipment.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
   "page": "https://commons.wikimedia.org/wiki/File:Javelin_with_checkout_equipment.jpg",
