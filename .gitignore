@@ -7,3 +7,4 @@ site/data/situation.json
 build/
 site/data/signals.json
 site/data/events.json
+site/data/watch.json

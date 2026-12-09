@@ -27,6 +27,9 @@ const SIG_I18N = {
     air: (c) => `${c}: meer militaire vliegtuigen dan normaal`,
     air_key: (c) => `${c}: meer tankers, AWACS, verkenners of drones dan normaal`,
     air_d: (n, m) => `${n} nu in het gebied (normaal ±${m}). Alleen toestellen met transponder aan zijn zichtbaar.`,
+    ships_drop: (p, x) => `${p}: ${x}% minder scheepvaart`,
+    ships_rise: (p, x) => `${p}: ${x}% meer scheepvaart`,
+    ships_d: (n, m, b, d) => `Gemiddeld ${n} schepen per dag in de laatste 7 dagen, tegen ${m} ${b === "ly" ? "in dezelfde week vorig jaar" : "in de 4 weken daarvoor"}. Gegevens tot en met ${d} (IMF PortWatch).`,
     link_fires: (p) => `Verband: nieuwe branden bij ${p}`,
     link_fires_d: (f, p, a) => `${f} ${f === 1 ? "brand" : "branden"} op plekken die normaal niet branden, vlak bij ${p}, waar ${a} ${a === 1 ? "bericht" : "berichten"} over ${a === 1 ? "gaat" : "gaan"} (laatste 48 uur).`,
     link_together: (c) => `Verband: ${c} laat op meerdere fronten een stijging zien`,
@@ -55,6 +58,9 @@ const SIG_I18N = {
     air: (c) => `${c}: more military aircraft than normal`,
     air_key: (c) => `${c}: more tankers, AWACS, reconnaissance aircraft or drones than normal`,
     air_d: (n, m) => `${n} in the area now (normally ±${m}). Only aircraft with their transponder on are visible.`,
+    ships_drop: (p, x) => `${p}: ${x}% less shipping`,
+    ships_rise: (p, x) => `${p}: ${x}% more shipping`,
+    ships_d: (n, m, b, d) => `On average ${n} ships a day over the last 7 days, against ${m} ${b === "ly" ? "in the same week last year" : "in the 4 weeks before"}. Data up to ${d} (IMF PortWatch).`,
     link_fires: (p) => `Connection: new fires near ${p}`,
     link_fires_d: (f, p, a) => `${f} ${f === 1 ? "fire" : "fires"} on spots that normally don't burn, close to ${p}, which ${a} ${a === 1 ? "report is" : "reports are"} about (last 48 hours).`,
     link_together: (c) => `Connection: ${c} is rising on several fronts`,
@@ -64,7 +70,7 @@ const SIG_I18N = {
   },
 };
 const st_ = (k, ...a) => { const v = SIG_I18N[state.lang][k]; return typeof v === "function" ? v(...a) : v; };
-const SIG_ICON = { news: "📰", quiet: "🔕", place: "📍", fires: "🔥", air: "✈️", link: "🔗" };
+const SIG_ICON = { news: "📰", quiet: "🔕", place: "📍", fires: "🔥", air: "✈️", ships: "⚓", link: "🔗" };
 
 async function loadTrends(force) {
   if (TR.loading && !force) return TR.loading;
@@ -96,6 +102,10 @@ function signalText(s, key) {
     case "fires": return [s.ratio ? st_("fires", c, n(s.ratio)) : st_("fires_spots", c, n(s.new_spots)),
       (s.now != null ? st_("fires_d", n(s.now), n(s.norm)) : "") + (s.new_spots ? st_("spots_d", n(s.new_spots)) : "") + (s.seasonal ? st_("seasonal") : "")];
     case "air": return [s.key ? st_("air_key", c) : st_("air", c), st_("air_d", n(s.now), n(s.norm))];
+    case "ships": {
+      const p = s.name?.[state.lang] || s.place, pct = Math.round(Math.abs(s.change) * 100);
+      return [s.change < 0 ? st_("ships_drop", p, pct) : st_("ships_rise", p, pct), st_("ships_d", n(s.now), n(s.norm), s.base, fmtDate(s.latest))];
+    }
     case "link":
       if (s.sub === "fires_news") return [st_("link_fires", s.place), st_("link_fires_d", s.fires, s.place, s.articles)];
       return [st_("link_together", c), st_("link_together_d", joinList((s.kinds || []).map((k) => SIG_I18N[state.lang].kinds[k] || k)))];
@@ -118,7 +128,7 @@ function signalCard(s) {
   const arts = (s.ids || []).map((i) => ids[i]).filter(Boolean).slice(0, 2);
   const ser = TR.signals?.series?.[s.conflict] || {};
   const bars = s.kind === "fires" ? miniBars(ser.fires, st_("fires14")) : ["news", "quiet", "link"].includes(s.kind) ? miniBars(ser.news, st_("trend14")) : "";
-  const mapLink = (s.kind === "fires" || s.kind === "air" || s.sub === "fires_news") && s.conflict ? `#situatie/c=${encodeURIComponent(s.conflict)}` : null;
+  const mapLink = (s.kind === "fires" || s.kind === "air" || s.kind === "ships" || s.sub === "fires_news") && s.conflict ? `#situatie?c=${encodeURIComponent(s.conflict)}` : null;
   return `<article class="sig sig-l${s.level} sig-${esc(s.kind)}">
     <div class="sig-top">
       <span class="sig-icon" aria-hidden="true">${SIG_ICON[s.kind] || "•"}</span>

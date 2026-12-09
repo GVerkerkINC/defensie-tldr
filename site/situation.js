@@ -2,13 +2,77 @@
 /* Situatiebeeld: military aircraft and fires per conflict zone (data/situation.json, hourly).
    Uses the helpers and state from app.js ($, t, esc, state, go, ...). */
 
-const SIT = { data: null, loading: null, map: null, zoneLayer: null, itemLayer: null, show: { air: true, fires: true, key: false }, sel: null };
+const SIT = { data: null, watch: null, loading: null, map: null, zoneLayer: null, itemLayer: null, show: { air: true, fires: true, ships: true, warn: true, key: false }, sel: null };
 const SIT_PALETTE = ["#e5534b", "#4fa3ff", "#e0a030", "#b07cff", "#2ec4b6", "#ff5fa2", "#9ccc65", "#ffd54f", "#8d6e63",
   "#26c6da", "#f06292", "#7986cb", "#aed581", "#ff8a65", "#4db6ac", "#ba68c8", "#90a4ae", "#dce775"];
 const ROLE_COLORS = { tanker: "#4fa3ff", awacs: "#b07cff", isr: "#2ec4b6", drone: "#ff5fa2", bomber: "#ff3b30",
   fighter: "#e0a030", helicopter: "#9ccc65", transport: "#c9d1d9", other: "#8b98a6" };
 const KEY_ROLES = ["tanker", "awacs", "isr", "drone", "bomber"];
 const FIRE_NEW = "#ff3b30", FIRE_OLD = "#ffa64d";
+
+/* Zeestraten en waarschuwingen (data/watch.json): ship transits per chokepoint (IMF PortWatch),
+   airspace prohibitions and advisories (FAA) and military navigational warnings (NGA). */
+const W_I18N = {
+  nl: {
+    ships: "Zeestraten", warn: "Waarschuwingen", chokepoints: "Scheepvaart door zeestraten", warnings: "Luchtruim- en zeewaarschuwingen",
+    per_day: (n) => `${n} schepen/dag`, vs_ly: (x) => `${x} t.o.v. vorig jaar`, vs_prev: (x) => `${x} t.o.v. de 4 weken ervoor`,
+    drop: "Sterke daling", rise: "Sterke stijging", normal: "Normaal",
+    cp_title: "Zeestraat", cp_now: "Laatste 7 dagen", cp_ly: "Zelfde week vorig jaar", cp_prev: "4 weken ervoor", cp_tanker: "Tankers (7 dagen)",
+    cp_upto: "Gegevens t/m", cp_chart: "Schepen per dag (lijn), vorig jaar (stippel), laatste 120 dagen",
+    cp_note: "Telling van passages op basis van AIS (satelliet en kust). Schepen met hun AIS uit tellen niet mee. IMF PortWatch publiceert met enkele dagen vertraging.",
+    cp_link: "Bekijk op IMF PortWatch ↗",
+    air_prohib: "Vliegverbod (VS)", air_adv: "Waarschuwing luchtruim (VS)",
+    air_note: "Verboden en waarschuwingen van de Amerikaanse luchtvaartautoriteit FAA voor Amerikaanse maatschappijen. Europese maatschappijen volgen meestal vergelijkbare EASA-adviezen.",
+    air_docs: "Documenten", air_newest: (y) => `Nieuwste NOTAM uit ${y}`, faa_link: "Overzicht op faa.gov ↗",
+    nav: { launch: "Raket- of lanceerwaarschuwing", firing: "Schietoefening", mines: "Mijnen", threat: "Dreiging voor scheepvaart", exercise: "Militaire activiteit op zee" },
+    nav_note: "Officiële navigatiewaarschuwing (NGA). Gebied en tijden staan in de tekst.", nav_issued: "Uitgegeven", nav_by: "Afgegeven door",
+    none_warn: "Geen actieve waarschuwingen in dit gebied.", none_ships: "Geen zeestraat in dit gebied.",
+    fail_ships: "Scheepvaartcijfers konden niet worden bijgewerkt; je ziet de laatst bekende cijfers.",
+    fail_air: "Luchtruimwaarschuwingen konden niet worden bijgewerkt.",
+    fail_nav: "Navigatiewaarschuwingen van de NGA zijn op dit moment niet bereikbaar.",
+    leg_drop: "zeestraat: veel minder schepen", leg_rise: "zeestraat: veel meer schepen", leg_cp: "zeestraat: normaal",
+    leg_prohib: "vliegverbod", leg_adv: "luchtruimwaarschuwing", leg_nav: "waarschuwing op zee",
+  },
+  en: {
+    ships: "Chokepoints", warn: "Warnings", chokepoints: "Shipping through chokepoints", warnings: "Airspace and sea warnings",
+    per_day: (n) => `${n} ships/day`, vs_ly: (x) => `${x} vs. last year`, vs_prev: (x) => `${x} vs. the 4 weeks before`,
+    drop: "Sharp drop", rise: "Sharp rise", normal: "Normal",
+    cp_title: "Chokepoint", cp_now: "Last 7 days", cp_ly: "Same week last year", cp_prev: "4 weeks before", cp_tanker: "Tankers (7 days)",
+    cp_upto: "Data up to", cp_chart: "Ships per day (line), last year (dotted), last 120 days",
+    cp_note: "Count of transits based on AIS (satellite and coastal). Ships with their AIS off are not counted. IMF PortWatch publishes with a few days' delay.",
+    cp_link: "View on IMF PortWatch ↗",
+    air_prohib: "Flight prohibition (US)", air_adv: "Airspace warning (US)",
+    air_note: "Prohibitions and advisories from the US Federal Aviation Administration for US operators. European airlines usually follow similar EASA advice.",
+    air_docs: "Documents", air_newest: (y) => `Newest NOTAM from ${y}`, faa_link: "Overview on faa.gov ↗",
+    nav: { launch: "Missile or launch warning", firing: "Firing exercise", mines: "Mines", threat: "Threat to shipping", exercise: "Military activity at sea" },
+    nav_note: "Official navigational warning (NGA). Area and times are in the text.", nav_issued: "Issued", nav_by: "Issued by",
+    none_warn: "No active warnings in this area.", none_ships: "No chokepoint in this area.",
+    fail_ships: "Shipping figures could not be updated; showing the last known figures.",
+    fail_air: "Airspace warnings could not be updated.",
+    fail_nav: "NGA navigational warnings are not reachable right now.",
+    leg_drop: "chokepoint: far fewer ships", leg_rise: "chokepoint: far more ships", leg_cp: "chokepoint: normal",
+    leg_prohib: "flight prohibition", leg_adv: "airspace warning", leg_nav: "warning at sea",
+  },
+};
+const wt = (k, ...a) => { const v = W_I18N[state.lang][k]; return typeof v === "function" ? v(...a) : v; };
+const CP_COLORS = { drop: "#e5534b", rise: "#4fa3ff", normal: "#8b98a6" };
+const pct = (x) => (x == null ? "–" : `${x > 0 ? "+" : x < 0 ? "−" : ""}${Math.round(Math.abs(x) * 100)}%`);
+const wName = (o) => o.name?.[state.lang] || o.name?.en || "";
+function cpChange(cp) {
+  return cp.change_ly != null ? wt("vs_ly", pct(cp.change_ly)) : cp.change_prev != null ? wt("vs_prev", pct(cp.change_prev)) : "";
+}
+function sitChokepoints() {
+  const sel = state.sitConflict;
+  return (SIT.watch?.chokepoints || []).filter((c) => (!sel || c.conflict === sel) && (!SIT.show.key || c.flag));
+}
+function sitAirspace() {
+  const sel = state.sitConflict;
+  return (SIT.watch?.airspace || []).filter((a) => (!sel || a.conflict === sel) && (!SIT.show.key || a.level === "prohibition"));
+}
+function sitNav() {
+  const sel = state.sitConflict;
+  return (SIT.watch?.navwarnings || []).filter((w) => !sel || w.conflict === sel);
+}
 
 const sitKeys = () => Object.keys(SIT.data?.zones || {});
 const sitColor = (key) => SIT_PALETTE[Math.max(0, sitKeys().indexOf(key)) % SIT_PALETTE.length];
@@ -35,6 +99,7 @@ async function renderSituation() {
     SIT.loading = SIT.loading || fetch("data/situation.json", { cache: "no-cache" }).then((r) => (r.ok ? r.json() : null)).catch(() => null);
     SIT.data = (await SIT.loading) || { empty: true, zones: {}, aircraft: [], fires: [], activity: {}, sources: {} };
   }
+  if (!SIT.watch) SIT.watch = (await fetch("data/watch.json", { cache: "no-cache" }).then((r) => (r.ok ? r.json() : null)).catch(() => null)) || {};
   if (state.tab !== "situation") return;
   if (state.sitConflict && !SIT.data.zones[state.sitConflict]) state.sitConflict = null;
   SIT.sel = null;
@@ -57,7 +122,10 @@ function renderSitControls() {
   const firesOk = D.sources?.fires?.ok;
   const box = (id, on, label, disabled) => `<label class="${disabled ? "off" : ""}"><input type="checkbox" data-sit="${id}" ${on && !disabled ? "checked" : ""} ${disabled ? "disabled" : ""}> ${label}</label>`;
   $("#sit-layers").innerHTML = `<span>${t("sit_layers")}:</span>` + box("air", SIT.show.air, `✈ ${t("sit_aircraft")}`) +
-    box("fires", SIT.show.fires, `🔥 ${t("sit_fires")}`, !firesOk) + box("key", SIT.show.key, `⚠ ${t("sit_only_key")}`);
+    box("fires", SIT.show.fires, `🔥 ${t("sit_fires")}`, !firesOk) +
+    box("ships", SIT.show.ships, `⚓ ${wt("ships")}`, !(SIT.watch?.chokepoints || []).length) +
+    box("warn", SIT.show.warn, `⛔ ${wt("warn")}`, !(SIT.watch?.airspace || []).length && !(SIT.watch?.navwarnings || []).length) +
+    box("key", SIT.show.key, `⚠ ${t("sit_only_key")}`);
 }
 
 function renderSitStatus() {
@@ -67,6 +135,10 @@ function renderSitStatus() {
     if (!S.aircraft?.ok) msgs.push(t("sit_air_failed"));
     if (!S.fires?.ok) msgs.push(S.fires?.reason === "no_key" ? t("sit_fires_off") : t("sit_fires_failed"));
   }
+  const W = SIT.watch?.sources || {};
+  if (W.chokepoints && !W.chokepoints.ok) msgs.push(wt("fail_ships"));
+  if (W.airspace && !W.airspace.ok) msgs.push(wt("fail_air"));
+  if (W.navwarnings && !W.navwarnings.ok) msgs.push(wt("fail_nav"));
   $("#sit-status").innerHTML = msgs.map((m) => `<p>${esc(m)}</p>`).join("");
 }
 
@@ -90,6 +162,12 @@ function planeIcon(p, color) {
     html: `<svg viewBox="0 0 24 24" width="${s}" height="${s}">${ring}<g transform="rotate(${p.trk || 0} 12 12)"><path d="M12 2.5l1.6 6.2 6.9 4v1.9l-6.9-2-.7 4.6 2.6 1.9v1.6L12 19.8l-3.5.9v-1.6l2.6-1.9-.7-4.6-6.9 2v-1.9l6.9-4z" fill="${color}" stroke="#111" stroke-width=".7"/></g></svg>` });
 }
 
+function warnIcon(glyph, color, on) {
+  const s = on ? 30 : 24;
+  return L.divIcon({ className: "sit-warn", iconSize: [s, s], iconAnchor: [s / 2, s / 2],
+    html: `<span style="width:${s}px;height:${s}px;border-color:${on ? "#fff" : color};background:${color}">${glyph}</span>` });
+}
+
 function renderSitMap(fit) {
   const m = SIT.map; if (!m) return;
   const D = SIT.data, sel = state.sitConflict;
@@ -108,6 +186,29 @@ function renderSitMap(fit) {
         .on("click", () => sitSelect("fire", f)).addTo(SIT.itemLayer);
     });
   }
+  if (SIT.show.warn) {
+    sitAirspace().forEach((a) => {
+      const on = SIT.sel?.kind === "airspace" && SIT.sel.obj === a, col = a.level === "prohibition" ? "#e5534b" : "#e0a030";
+      L.marker([a.lat, a.lon], { icon: warnIcon("⛔", col, on), zIndexOffset: 300 })
+        .bindTooltip(`${esc(wName(a))} · ${esc(a.level === "prohibition" ? wt("air_prohib") : wt("air_adv"))}`)
+        .on("click", () => sitSelect("airspace", a)).addTo(SIT.itemLayer);
+    });
+    sitNav().forEach((w) => {
+      const on = SIT.sel?.kind === "nav" && SIT.sel.obj === w;
+      if (w.area?.length >= 3) L.polygon(w.area, { color: "#e0a030", weight: on ? 2.5 : 1, fillOpacity: 0.08, dashArray: "2 3", interactive: false }).addTo(SIT.itemLayer);
+      L.marker([w.lat, w.lon], { icon: warnIcon("⚠", "#e0a030", on), zIndexOffset: 300 })
+        .bindTooltip(`${esc(W_I18N[state.lang].nav[w.kind] || "")} · ${esc(w.num)}`)
+        .on("click", () => sitSelect("nav", w)).addTo(SIT.itemLayer);
+    });
+  }
+  if (SIT.show.ships) {
+    sitChokepoints().forEach((c) => {
+      const on = SIT.sel?.kind === "ship" && SIT.sel.obj === c;
+      L.marker([c.lat, c.lon], { icon: warnIcon("⚓", CP_COLORS[c.flag || "normal"], on), zIndexOffset: 400 })
+        .bindTooltip(`${esc(wName(c))} · ${esc(wt("per_day", num(c.now7)))}${cpChange(c) ? " · " + esc(cpChange(c)) : ""}`)
+        .on("click", () => sitSelect("ship", c)).addTo(SIT.itemLayer);
+    });
+  }
   if (SIT.show.air) {
     sitAircraft().forEach((p) => {
       const color = sel ? ROLE_COLORS[p.role] || ROLE_COLORS.other : sitColor(p.conflicts[0]);
@@ -121,7 +222,10 @@ function renderSitMap(fit) {
   renderSitLegend();
   if (fit) {
     const rings = sel ? [D.zones[sel]] : Object.values(D.zones || {});
-    if (rings.length) m.fitBounds(L.latLngBounds(rings.flatMap(ringLL)), { padding: [16, 16], maxZoom: 7 });
+    // chokepoints just outside the zone (Bosporus) are included; far-away ones (Cape of Good Hope) are not
+    const zb = sel && rings.length ? L.latLngBounds(rings.flatMap(ringLL)).pad(0.3) : null;
+    const extra = zb && SIT.show.ships ? sitChokepoints().map((c) => [c.lat, c.lon]).filter((ll) => zb.contains(ll)) : [];
+    if (rings.length) m.fitBounds(L.latLngBounds(rings.flatMap(ringLL).concat(extra)), { padding: [24, 24], maxZoom: 7 });
   }
 }
 
@@ -134,6 +238,13 @@ function renderSitLegend() {
   if (SIT.show.fires && SIT.data.sources?.fires?.ok) {
     L_.push(`<span><i class="sw round" style="background:${FIRE_NEW}"></i>${t("sit_leg_new")}</span>`,
       `<span><i class="sw round" style="background:${FIRE_OLD}"></i>${t("sit_leg_old")}</span>`);
+  }
+  if (SIT.show.ships && (SIT.watch?.chokepoints || []).length) {
+    ["drop", "rise", "normal"].forEach((f) => L_.push(`<span><i class="sw round" style="background:${CP_COLORS[f]}"></i>⚓ ${wt(f === "normal" ? "leg_cp" : "leg_" + f)}</span>`));
+  }
+  if (SIT.show.warn && ((SIT.watch?.airspace || []).length || (SIT.watch?.navwarnings || []).length)) {
+    L_.push(`<span><i class="sw round" style="background:#e5534b"></i>⛔ ${wt("leg_prohib")}</span>`, `<span><i class="sw round" style="background:#e0a030"></i>⛔ ${wt("leg_adv")}</span>`,
+      `<span><i class="sw round" style="background:#e0a030"></i>⚠ ${wt("leg_nav")}</span>`);
   }
   $("#sit-legend").innerHTML = L_.join("");
 }
@@ -193,15 +304,85 @@ function renderSitPanel() {
         <span class="sit-act-line">${actLines(k) || "–"}</span></a>`).join("");
   }
   h += `<h3>${t("sit_notable")}</h3>` + notableList();
+  h += watchPanel();
   P.innerHTML = h;
   requestAnimationFrame(updateScrollHints);
 }
 
+function watchPanel() {
+  const sel = state.sitConflict, W = SIT.watch || {};
+  let h = "";
+  const cps = (W.chokepoints || []).filter((c) => !sel || c.conflict === sel)
+    .sort((a, b) => Math.abs(b.change_ly ?? b.change_prev ?? 0) - Math.abs(a.change_ly ?? a.change_prev ?? 0));
+  if ((W.chokepoints || []).length && (cps.length || sel)) {
+    h += `<h3>⚓ ${wt("chokepoints")}</h3>` + (cps.length ? cps.map((c) =>
+      `<div class="sit-item" data-w-ship="${W.chokepoints.indexOf(c)}" role="button" tabindex="0"><span class="ic" style="color:${CP_COLORS[c.flag || "normal"]}">⚓</span><span><b>${esc(wName(c))}</b> · ${esc(wt("per_day", num(c.now7)))}
+        <small>${esc(cpChange(c))}${c.flag ? ` · <span class="sit-flag">${esc(wt(c.flag))}</span>` : ""} · ${esc(wt("cp_upto"))} ${esc(fmtDate(c.latest))}</small></span></div>`).join("")
+      : `<p class="empty">${wt("none_ships")}</p>`);
+  }
+  const air = (W.airspace || []).filter((a) => !sel || a.conflict === sel), nav = (W.navwarnings || []).filter((w) => !sel || w.conflict === sel);
+  if ((W.airspace || []).length || (W.navwarnings || []).length) {
+    h += `<h3>⛔ ${wt("warnings")}</h3>`;
+    h += air.map((a) => `<div class="sit-item" data-w-air="${W.airspace.indexOf(a)}" role="button" tabindex="0"><span class="ic" style="color:${a.level === "prohibition" ? "#e5534b" : "#e0a030"}">⛔</span><span><b>${esc(wName(a))}</b>
+        <small>${esc(a.level === "prohibition" ? wt("air_prohib") : wt("air_adv"))}${a.newest ? ` · ${esc(wt("air_newest", a.newest))}` : ""}</small></span></div>`).join("");
+    h += nav.slice(0, 30).map((w) => `<div class="sit-item" data-w-nav="${W.navwarnings.indexOf(w)}" role="button" tabindex="0"><span class="ic" style="color:#e0a030">⚠</span><span><b>${esc(W_I18N[state.lang].nav[w.kind] || "")}</b>
+        <small>${esc(w.num)}${sel ? "" : ` · ${esc(sitName(w.conflict))}`}</small></span></div>`).join("");
+    if (!air.length && !nav.length) h += `<p class="empty">${wt("none_warn")}</p>`;
+  }
+  return h;
+}
+
+function shipChart(series) {
+  const pts = (series || []);
+  const vals = pts.flatMap((p) => [p[1], p[2]]).filter((v) => v != null);
+  if (vals.length < 4) return "";
+  const W = 320, H = 96, pad = 4, hi = Math.max(...vals, 1), n = pts.length;
+  const x = (i) => pad + (i / (n - 1)) * (W - 2 * pad), y = (v) => H - pad - (v / hi) * (H - 2 * pad);
+  const line = (k) => { let d = "", pen = false; pts.forEach((p, i) => { if (p[k] == null) { pen = false; return; } d += `${pen ? "L" : "M"}${x(i).toFixed(1)},${y(p[k]).toFixed(1)}`; pen = true; }); return d; };
+  return `<svg class="cp-chart" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(wt("cp_chart"))}">
+    <path d="${line(2)}" fill="none" stroke="#8b98a6" stroke-width="1.2" stroke-dasharray="3 3"/>
+    <path d="${line(1)}" fill="none" stroke="#4fa3ff" stroke-width="1.8"/>
+    <text x="${W - pad}" y="12" text-anchor="end">${num(Math.round(hi))}</text></svg>
+    <div class="cp-axis small muted"><span>${esc(fmtDate(pts[0][0]))}</span><span>${esc(fmtDate(pts[n - 1][0]))}</span></div>
+    <p class="small muted">${esc(wt("cp_chart"))}</p>`;
+}
+
+function watchDetail(kind, o) {
+  let h = "";
+  if (kind === "ship") {
+    h += `<h3 style="color:${CP_COLORS[o.flag || "normal"]}">⚓ ${esc(wName(o))}${o.flag ? ` <span class="sit-flag">${esc(wt(o.flag))}</span>` : ""}</h3>
+      <dl class="sit-kv"><dt>${wt("cp_now")}</dt><dd>${esc(wt("per_day", num(o.now7)))}</dd>
+        <dt>${wt("cp_ly")}</dt><dd>${o.ly7 != null ? esc(wt("per_day", num(o.ly7))) + ` (${pct(o.change_ly)})` : "–"}</dd>
+        <dt>${wt("cp_prev")}</dt><dd>${o.prev28 != null ? esc(wt("per_day", num(o.prev28))) + ` (${pct(o.change_prev)})` : "–"}</dd>
+        <dt>${wt("cp_tanker")}</dt><dd>${o.tanker7 != null ? `${esc(wt("per_day", num(o.tanker7)))}${o.change_tanker_ly != null ? ` (${esc(wt("vs_ly", pct(o.change_tanker_ly)))})` : ""}` : "–"}</dd>
+        ${o.conflict ? `<dt>${t("sit_in_conflict")}</dt><dd>${esc(sitName(o.conflict))}</dd>` : ""}
+        <dt>${wt("cp_upto")}</dt><dd>${esc(fmtDate(o.latest))}</dd></dl>
+      ${shipChart(o.series)}
+      <p class="small">${esc(wt("cp_note"))}</p>
+      <p class="small"><a href="https://portwatch.imf.org/" target="_blank" rel="noopener">${wt("cp_link")}</a></p>`;
+  } else if (kind === "airspace") {
+    h += `<h3 style="color:${o.level === "prohibition" ? "#e5534b" : "#e0a030"}">⛔ ${esc(wName(o))}</h3>
+      <p><b>${esc(o.level === "prohibition" ? wt("air_prohib") : wt("air_adv"))}</b>${o.newest ? ` · ${esc(wt("air_newest", o.newest))}` : ""}</p>
+      <p class="small muted">${esc(wt("air_note"))}</p>
+      <h4>${wt("air_docs")}</h4><ul class="sit-rel">${o.docs.map((d) => `<li><a href="${esc(safeUrl(d.url))}" target="_blank" rel="noopener">${esc(d.title)}</a></li>`).join("")}</ul>
+      <p class="small"><a href="https://www.faa.gov/air_traffic/publications/us_restrictions/" target="_blank" rel="noopener">${wt("faa_link")}</a></p>`;
+  } else {
+    h += `<h3 style="color:#e0a030">⚠ ${esc(W_I18N[state.lang].nav[o.kind] || "")}</h3>
+      <dl class="sit-kv"><dt>NAVAREA</dt><dd>${esc(o.num)}</dd>
+        ${o.issued ? `<dt>${wt("nav_issued")}</dt><dd>${esc(o.issued)}</dd>` : ""}
+        ${o.authority ? `<dt>${wt("nav_by")}</dt><dd>${esc(o.authority)}</dd>` : ""}
+        <dt>${t("sit_in_conflict")}</dt><dd>${esc(sitName(o.conflict))}</dd></dl>
+      <pre class="nav-text">${esc(o.text)}</pre>
+      <p class="small muted">${esc(wt("nav_note"))}</p>`;
+  }
+  return h;
+}
+
 /* ---------------------------------------------------- related (links) */
 function related(kind, o) {
-  const conf = kind === "fire" ? o.conflict : o.conflicts[0];
-  const tRef = Date.parse(kind === "fire" ? o.t : SIT.data.generated);
-  const radius = kind === "fire" ? 60 : 250, win = (kind === "fire" ? 36 : 24) * 3600e3;
+  const conf = kind === "air" ? o.conflicts[0] : o.conflict;
+  const tRef = Date.parse(kind === "fire" ? o.t : SIT.data.generated || SIT.watch?.generated);
+  const radius = kind === "fire" ? 60 : kind === "air" ? 250 : 300, win = (kind === "fire" ? 36 : kind === "air" ? 24 : 72) * 3600e3;
   const near = [], other = [];
   for (const it of state.data.items) {
     const dt = Date.parse(it.published) - tRef;
@@ -237,7 +418,9 @@ function relatedHtml(kind, o) {
 
 function detailHtml(kind, o) {
   let h = `<button class="link-btn" data-sit-back>${t("sit_back")}</button>`;
-  if (kind === "fire") {
+  if (["ship", "airspace", "nav"].includes(kind)) {
+    h += watchDetail(kind, o);
+  } else if (kind === "fire") {
     h += `<h3>🔥 ${t("sit_fire")}${o.unusual ? ` <span class="sit-flag">${t("sit_new")}</span>` : ""}</h3>
       <dl class="sit-kv"><dt>${t("sit_in_conflict")}</dt><dd>${esc(sitName(o.conflict))}</dd>
         <dt>${t("sit_seen")}</dt><dd>${esc(sitTime(o.t))}</dd>
@@ -274,9 +457,12 @@ $("#sit-panel").addEventListener("click", (e) => {
   const a = e.target.closest("[data-sit-air]"), f = e.target.closest("[data-sit-fire]");
   if (a) { e.preventDefault(); sitSelect("air", SIT.data.aircraft[+a.dataset.sitAir]); return; }
   if (f) { e.preventDefault(); sitSelect("fire", SIT.data.fires[+f.dataset.sitFire]); return; }
+  const ws = e.target.closest("[data-w-ship]"), wa = e.target.closest("[data-w-air]"), wn = e.target.closest("[data-w-nav]");
+  const wsel = ws ? ["ship", SIT.watch.chokepoints[+ws.dataset.wShip]] : wa ? ["airspace", SIT.watch.airspace[+wa.dataset.wAir]] : wn ? ["nav", SIT.watch.navwarnings[+wn.dataset.wNav]] : null;
+  if (wsel) { sitSelect(...wsel); if (SIT.map) SIT.map.panTo([wsel[1].lat, wsel[1].lon]); return; }
   const it = e.target.closest("[data-sit-i]");
   if (it) { const [kind, o] = SIT.list[+it.dataset.sitI]; sitSelect(kind, o); if (SIT.map) SIT.map.panTo([o.lat, o.lon]); }
 });
-$("#sit-panel").addEventListener("keydown", (e) => { if ((e.key === "Enter" || e.key === " ") && e.target.closest("[data-sit-i]")) { e.preventDefault(); e.target.click(); } });
+$("#sit-panel").addEventListener("keydown", (e) => { if ((e.key === "Enter" || e.key === " ") && e.target.closest("[data-sit-i],[data-w-ship],[data-w-air],[data-w-nav]")) { e.preventDefault(); e.target.click(); } });
 // the page may already be on #situatie when this script loads
 if (state.data && state.tab === "situation") renderSituation();
