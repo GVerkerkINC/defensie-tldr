@@ -21,14 +21,14 @@ GitHub starts scheduled workflows on a best-effort basis, and in this repository
 - **Scheduler:** a Cloudflare Worker (`cloudflare/scheduler/`) with a cron trigger every 15 minutes starts the GitHub workflows through the API: the news check every 15 minutes, the hourly build at :15 (`scheduled` mode, so it only rebuilds what changed), the daily build at 05:15 UTC, the system cards at 03:30 UTC and the reference data on Mondays at 04:30 UTC. Its token is the Worker secret `GITHUB_TOKEN`. The GitHub schedules stay as a backup.
 - **Site:** every build that deploys also uploads `site/` to the Cloudflare Pages project `defensie-tldr` (https://defensie-tldr.pages.dev), as long as the secret `CLOUDFLARE_API_TOKEN` is set. GitHub Pages keeps working alongside it until it is switched off.
 - **Live refresh:** the open page checks for new data every 2 minutes (`site/live.js`).
-- **Private:** Cloudflare Access (Zero Trust, free up to 50 users) puts a login (one-time code by email) in front of the site.
+- **Private:** `functions/_middleware.js` asks for a password on every request (pages, data files, previews) once the repository secret `SITE_PASSWORD` is set and **Set up Cloudflare** has run; any user name works. Cloudflare Access on the pages.dev domain did not take effect, hence this.
 
 Setup, once:
 
 1. Cloudflare account (free). Note the **Account ID** (Workers & Pages overview, right-hand column).
 2. Cloudflare API token (My Profile → API Tokens → Create token → Custom token) with **Account → Cloudflare Pages → Edit** and **Account → Workers Scripts → Edit**.
 3. GitHub fine-grained token (Settings → Developer settings → Fine-grained tokens), resource owner GVerkerkINC, only this repository, permission **Actions: Read and write**.
-4. Repository secrets: `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID`, `DISPATCH_TOKEN` (the GitHub token).
+4. Repository secrets: `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID`, `DISPATCH_TOKEN` (the GitHub token) and `SITE_PASSWORD` (the password for the site).
 5. Run **Actions → Set up Cloudflare → Run workflow**. It creates the Pages project, deploys the scheduler and starts a full build.
 6. Cloudflare dashboard → Zero Trust → Access → Applications → Add → Self-hosted, domain `defensie-tldr.pages.dev` (and `*.defensie-tldr.pages.dev`), policy Allow with the e-mail addresses that may read the site.
 
