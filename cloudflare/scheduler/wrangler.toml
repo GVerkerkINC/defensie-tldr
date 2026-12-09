@@ -4,7 +4,7 @@
 name = "defensie-tldr-scheduler"
 main = "src/index.js"
 compatibility_date = "2026-12-01"
-workers_dev = false
+workers_dev = false   # no public URL; the cron trigger still needs the account to have a workers.dev subdomain
 
 [triggers]
 crons = ["*/15 * * * *"]
