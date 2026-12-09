@@ -593,7 +593,7 @@ def main():
         field_posts = previous.get("field") or []
     else:
         try:
-            field_posts = field.collect((previous or {}).get("field") or [], items, llm_json, DAILY)
+            field_posts = field.collect((previous or {}).get("field") or [], items, llm_json, DAILY, conflicts, match_keywords)
         except Exception as ex:  # noqa: BLE001
             log(f"field failed: {ex}")
             field_posts = (previous or {}).get("field") or []
