@@ -146,7 +146,19 @@ def kiel():
             continue
         dummy = col.get("total_value_dummy")
         out = {}
+        diag = {}  # per value column: US military total with and without the dummy filter (for the log)
+        vcols = [h for h in col if "value" in h.lower() and "dummy" not in h.lower()]
         for r in rows:
+            if r and r[col["donor"]] == "United States" and str(r[col["aid_type_general"]] or "").lower() == "military":
+                for h in vcols:
+                    try:
+                        x = float(r[col[h]] or 0)
+                    except (TypeError, ValueError):
+                        continue
+                    d = diag.setdefault(h, [0, 0])
+                    d[0] += x
+                    if dummy is not None and str(r[dummy]).strip() in ("1", "1.0", "True"):
+                        d[1] += x
             if not r or r[col["donor"]] is None:
                 continue
             if dummy is not None and str(r[dummy]).strip() not in ("1", "1.0", "True"):
@@ -161,8 +173,14 @@ def kiel():
             d[kind] = d.get(kind, 0) + v
         total = sum(sum(d.values()) for d in out.values())
         log(f"Kiel sheet '{ws.title}': {len(out)} donors, total EUR {total / 1e9:.0f} bn")
-        if not 50e9 < total < 1500e9:  # sanity check: the tracker counts a few hundred billion
-            raise RuntimeError(f"Kiel total looks wrong ({total / 1e9:.0f} bn); format changed?")
+        for h, (all_, dum) in diag.items():
+            log(f"  US military, column {h}: all rows {all_ / 1e9:.1f} bn, total_value_dummy=1 {dum / 1e9:.1f} bn")
+        # sanity checks: the tracker counts a few hundred billion, and the US and Germany each committed
+        # well over EUR 10 bn in military aid, so anything lower means the sheet is read the wrong way
+        us_de = sum((out.get(d) or {}).get("military", 0) for d in ("United States", "Germany"))
+        if not 150e9 < total < 1500e9 or us_de < 30e9:
+            raise RuntimeError(f"Kiel figures look wrong (total {total / 1e9:.0f} bn, US+DE military "
+                               f"{us_de / 1e9:.0f} bn); not shown")
         donors = {k: {kk: round(vv / 1e9, 2) for kk, vv in v.items()} for k, v in out.items()}
         return {"release": release, "url": page_url, "file": link, "donors": donors}
     raise RuntimeError("no sheet with donor and aid_type_general columns")
@@ -237,8 +255,9 @@ def build_countries():
         top = sorted(((sum(v.values()), d) for d, v in kd["donors"].items()), reverse=True)[:12]
         ukraine_kiel = {"total": total, "top": [{"donor": d, "iso2": KIEL_ALIASES.get(d) or names.get(d),
                                                  "bn_eur": round(t, 2)} for t, d in top]}
-    else:
-        ukraine_kiel = (prev_c.get("ua") or {}).get("kiel_received")
+    else:  # never keep Kiel numbers that were not checked in this run
+        ukraine_kiel = None
+        sources.pop("kiel", None)
 
     out = []
     for c in cfg["countries"]:
@@ -262,8 +281,6 @@ def build_countries():
         if kd:
             if iso2 in kiel_by_iso:
                 row["kiel_given"] = kiel_by_iso[iso2]
-        elif p.get("kiel_given"):
-            row["kiel_given"] = p["kiel_given"]
         if iso2 == "ua" and ukraine_kiel:
             row["kiel_received"] = ukraine_kiel
         out.append(row)
