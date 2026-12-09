@@ -48,6 +48,23 @@ jobs:
           # Fails harmlessly when the project already exists; a real problem shows up in the build's deploy.
           npx --yes wrangler@4 pages project create defensie-tldr --production-branch=main || echo "project not created (probably exists already)"
 
+      # Cron triggers need a workers.dev subdomain on the account; a new account has none until
+      # someone opens the Workers page in the dashboard. Create one through the API if missing.
+      - name: Make sure the account has a workers.dev subdomain
+        if: steps.secrets.outputs.ready == 'true'
+        run: |
+          api="https://api.cloudflare.com/client/v4/accounts/$CLOUDFLARE_ACCOUNT_ID/workers/subdomain"
+          auth="Authorization: Bearer $CLOUDFLARE_API_TOKEN"
+          current=$(curl -s -H "$auth" "$api" | jq -r '.result.subdomain // empty')
+          if [ -n "$current" ]; then echo "subdomain: $current"; exit 0; fi
+          for name in defensie-tldr "defensie-tldr-$(date +%s | tail -c 6)"; do
+            out=$(curl -s -X PUT -H "$auth" -H "Content-Type: application/json" --data "{\"subdomain\":\"$name\"}" "$api")
+            if [ "$(echo "$out" | jq -r .success)" = "true" ]; then echo "created subdomain $name"; exit 0; fi
+            echo "$out" | jq -c .errors
+          done
+          echo "::error::Could not create a workers.dev subdomain. Open Workers & Pages in the Cloudflare dashboard once, then run this workflow again."
+          exit 1
+
       - name: Deploy the scheduler Worker
         if: steps.secrets.outputs.ready == 'true'
         working-directory: cloudflare/scheduler
