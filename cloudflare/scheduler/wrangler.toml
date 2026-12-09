@@ -1,0 +1,13 @@
+# Scheduler for Defensie TLDR: Cloudflare cron triggers are reliable, GitHub's schedules in this
+# repository are not. Every 15 minutes this Worker starts the right GitHub Actions workflow.
+# Deployed by .github/workflows/cloudflare.yml; the GitHub token is the Worker secret GITHUB_TOKEN.
+name = "defensie-tldr-scheduler"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+workers_dev = false
+
+[triggers]
+crons = ["*/15 * * * *"]
+
+[vars]
+REPO = "GVerkerkINC/defensie-tldr"
