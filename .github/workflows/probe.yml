@@ -14,14 +14,25 @@ jobs:
           UA="DefensieTLDR/1.0 (+https://github.com/GVerkerkINC/defensie-tldr)"
           curl -sSL -m 60 -A "$UA" -o faa.html "https://www.faa.gov/air_traffic/publications/us_restrictions/"
           python3 - <<'PY'
-          import re
+          import re, html
           s=open('faa.html',encoding='utf-8',errors='replace').read()
-          i=s.find('id="Iran"'); j=s.find('id="Iraq"')
-          print("IRAN SECTION RAW:"); print(s[i-300:j][:5000])
-          print("ALL IDS:", re.findall(r'<h[2-4][^>]*id="([^"]+)"', s))
-          k=s.find('id="Ukraine"'); print("UKRAINE RAW:"); print(s[k-300:k+3000])
+          for m in re.finditer(r'<h2 id="(restrict[^"]*)">(.*?)</h2>(.*?)(?=<h2 |<!--/PAGEWATCH)', s, flags=re.S):
+              name=re.sub('<[^>]+>','',m.group(2)).replace('&nbsp;',' ').strip()
+              print('##', m.group(1), name)
+              for h,x in re.findall(r'<a href="([^"]+)"[^>]*>(.*?)</a>', m.group(3), flags=re.S):
+                  x=html.unescape(re.sub('<[^>]+>','',x)).strip()
+                  if x and 'Back to top' not in x: print('   ', x[:170], '|', h[-60:])
           PY
           curl -sSL -m 60 -A "$UA" -o ukmto.html "https://www.ukmto.org/recent-incidents"
-          grep -o '<script[^>]*src="[^"]*"' ukmto.html
-          grep -oiE '(fetch|axios|api|json)[^ ]{0,120}' ukmto.html | head -20
-          sed -n '/Recent/,+40p' ukmto.html | head -80 | cut -c1-300
+          python3 - <<'PY'
+          import re, json
+          s=open('ukmto.html',encoding='utf-8').read()
+          m=re.search(r'<script id="__NEXT_DATA__" type="application/json">(.*?)</script>', s, flags=re.S)
+          d=json.loads(m.group(1))
+          txt=json.dumps(d)
+          print(len(txt))
+          for k in re.findall(r'"([A-Za-z]*[Ii]ncident[A-Za-z]*)"', txt)[:30]: print('key', k)
+          i=txt.lower().find('incident'); 
+          for mm in list(re.finditer('incident', txt.lower()))[:6]: print(txt[max(0,mm.start()-200):mm.start()+300].replace('\\n',' '))
+          print(re.findall(r'https?://[^"\\ ]*(?:api|graphql|incident)[^"\\ ]*', txt)[:20])
+          PY
