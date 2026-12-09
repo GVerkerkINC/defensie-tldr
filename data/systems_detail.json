@@ -720,861 +720,293 @@
   "type_en": "Multiple launch rocket system",
   "type_nl": "Meervoudige raketwerper",
   "manufacturer": "Lockheed Martin",
-  "in_service": "2005",
+  "in_service": "2005–present",
   "role_en": "The M142 HIMARS is a light, highly mobile multiple rocket launcher that delivers precision fires with guided rockets and tactical missiles. It is used by ground forces for rapid, long‑range bombardment and can be deployed from trucks, ships or aircraft. The system provides flexible, high‑rate fire support in both conventional and expeditionary operations.",
   "role_nl": "De M142 HIMARS is een lichte, zeer mobiele meervoudige raketwerper die precisieaanvallen levert met geleide raketten en tactische raketten. Het wordt gebruikt door grondtroepen voor snelle, langeafstandsbombardementen en kan worden ingezet vanaf vrachtwagens, schepen of vliegtuigen. Het systeem biedt flexibele, hoge‑snelheidsvuurondersteuning in zowel conventionele als expeditie‑operaties.",
   "specs": [
    {
     "label_en": "Crew",
     "label_nl": "Bemanning",
-    "value": "2"
+    "value": "3"
    },
    {
-    "label_en": "Weight",
-    "label_nl": "Gewicht",
-    "value": "10.5 t"
+    "label_en": "Engine",
+    "label_nl": "Motor",
+    "value": "Caterpillar 3116 ATAAC 6.6 l diesel, 330 hp"
    },
    {
-    "label_en": "Length",
-    "label_nl": "Lengte",
-    "value": "6.5 m"
+    "label_en": "Load",
+    "label_nl": "Lading",
+    "value": "1 pod: 6 GMLRS, 1 ATACMS or 2 PrSM"
    },
    {
-    "label_en": "Width",
-    "label_nl": "Breedte",
-    "value": "2.5 m"
+    "label_en": "GMLRS range",
+    "label_nl": "Bereik GMLRS",
+    "value": "15–92 km (ER GMLRS 150 km)"
    },
    {
-    "label_en": "Height",
-    "label_nl": "Hoogte",
-    "value": "2.5 m"
+    "label_en": "ATACMS range",
+    "label_nl": "Bereik ATACMS",
+    "value": "up to 300 km"
    },
    {
-    "label_en": "Maximum speed",
-    "label_nl": "Maximale snelheid",
-    "value": "80 km/h"
+    "label_en": "PrSM range",
+    "label_nl": "Bereik PrSM",
+    "value": "60–499 km"
    }
   ],
   "subsystems": [
    {
-    "group": "propulsion",
-    "name": "Engine",
-    "desc_en": "The HIMARS is mounted on an FMTV truck powered by a diesel engine.",
-    "desc_nl": "De HIMARS is gemonteerd op een FMTV vrachtwagen aangedreven door een dieselmotor.",
+    "group": "weapons",
+    "name": "Launcher pod",
+    "desc_en": "One standard MLRS pod on a rotating, elevating launcher; pods are interchangeable with the M270.",
+    "desc_nl": "Eén standaard MLRS-pod op een draai- en richtbare lanceerinrichting; pods zijn uitwisselbaar met de M270.",
     "details": [
      {
-      "label_en": "Power",
-      "label_nl": "Kracht",
-      "value": "450 hp"
+      "label_en": "Load",
+      "label_nl": "Lading",
+      "value": "6 GMLRS, 1 ATACMS or 2 PrSM"
+     }
+    ]
+   },
+   {
+    "group": "weapons",
+    "name": "GMLRS guided rockets",
+    "desc_en": "GPS-guided 227 mm rockets (M30/M31/M32) for precise strikes at medium range.",
+    "desc_nl": "GPS-geleide 227 mm-raketten (M30/M31/M32) voor precisieaanvallen op middellange afstand.",
+    "details": [
+     {
+      "label_en": "Range",
+      "label_nl": "Bereik",
+      "value": "15–92 km"
+     },
+     {
+      "label_en": "ER GMLRS",
+      "label_nl": "ER GMLRS",
+      "value": "150 km"
+     }
+    ]
+   },
+   {
+    "group": "weapons",
+    "name": "ATACMS",
+    "desc_en": "Tactical ballistic missile; one per pod.",
+    "desc_nl": "Tactische ballistische raket; één per pod.",
+    "details": [
+     {
+      "label_en": "Range",
+      "label_nl": "Bereik",
+      "value": "up to 300 km (M39A1, M48, M57)"
+     }
+    ]
+   },
+   {
+    "group": "weapons",
+    "name": "PrSM",
+    "desc_en": "Precision Strike Missile, successor of ATACMS; two per pod.",
+    "desc_nl": "Precision Strike Missile, opvolger van ATACMS; twee per pod.",
+    "details": [
+     {
+      "label_en": "Range",
+      "label_nl": "Bereik",
+      "value": "60–499 km"
      }
     ]
    },
    {
     "group": "propulsion",
-    "name": "Transmission",
-    "desc_en": "Manual gearbox for off‑road mobility.",
-    "desc_nl": "Handmatige versnellingsbak voor off‑road mobiliteit.",
+    "name": "FMTV chassis and engine",
+    "desc_en": "Five-ton M1140 truck from the US Army Family of Medium Tactical Vehicles.",
+    "desc_nl": "Vijftons M1140-vrachtwagen uit de FMTV-familie van het Amerikaanse leger.",
     "details": [
      {
-      "label_en": "Type",
-      "label_nl": "Type",
-      "value": "Manual"
+      "label_en": "Engine",
+      "label_nl": "Motor",
+      "value": "Caterpillar 3116 ATAAC 6.6 l diesel"
+     },
+     {
+      "label_en": "Power",
+      "label_nl": "Vermogen",
+      "value": "330 hp (246 kW)"
+     }
+    ]
+   },
+   {
+    "group": "protection",
+    "name": "Crew cab",
+    "desc_en": "Cab with laminated windows of sapphire, glass and polycarbonate.",
+    "desc_nl": "Cabine met gelaagde ruiten van saffier, glas en polycarbonaat.",
+    "details": [
+     {
+      "label_en": "Crew",
+      "label_nl": "Bemanning",
+      "value": "3 (commander, gunner, driver)"
      }
     ]
    },
    {
     "group": "sensors",
-    "name": "Targeting software",
-    "desc_en": "Reworked to allow firing from moving launch platforms.",
-    "desc_nl": "Aangepast om vuur vanaf bewegende lanceerplatformen mogelijk te maken.",
+    "name": "Fire control",
+    "desc_en": "Fire-control system that lays the launcher automatically; software was reworked so it can fire while the platform moves.",
+    "desc_nl": "Vuurleidingssysteem dat de lanceerinrichting automatisch richt; de software is aangepast zodat er ook vanaf een rijdend platform kan worden gevuurd.",
     "details": []
    },
    {
-    "group": "weapons",
-    "name": "Pods",
-    "desc_en": "Single pod carrying either six GMLRS rockets or one ATACMS missile.",
-    "desc_nl": "Enkel pod met zes GMLRS-raketten of één ATACMS-raket.",
+    "group": "other",
+    "name": "Air transport",
+    "desc_en": "Light enough to fly in a C-130, so it can be deployed quickly.",
+    "desc_nl": "Licht genoeg voor een C-130, zodat hij snel kan worden ingezet.",
     "details": [
      {
-      "label_en": "Capacity",
-      "label_nl": "Capaciteit",
-      "value": "6 rockets or 1 missile"
-     }
-    ]
-   },
-   {
-    "group": "weapons",
-    "name": "Munitions",
-    "desc_en": "Compatible with M270 MLRS pods and all rockets in the MLRS family.",
-    "desc_nl": "Compatibel met M270 MLRS-pods en alle raketten in de MLRS-familie.",
-    "details": []
-   },
-   {
-    "group": "communications",
-    "name": "Data link",
-    "desc_en": "Integrated data link for networked fire control.",
-    "desc_nl": "Geïntegreerde data link voor netwerkgebaseerde vuurleiding.",
-    "details": []
-   },
-   {
-    "group": "other",
-    "name": "Windows",
-    "desc_en": "Sapphire laminated with glass and polycarbonate.",
-    "desc_nl": "Sapphierlamineerd met glas en polycarbonaat.",
-    "details": []
-   },
-   {
-    "group": "other",
-    "name": "Production",
-    "desc_en": "Produced by Lockheed Martin at 96 systems annually as of 2022.",
-    "desc_nl": "Gemaakt door Lockheed Martin met een productie van 96 systemen per jaar sinds 2022.",
-    "details": []
-   },
-   {
-    "group": "other",
-    "name": "Transport",
-    "desc_en": "Transportable by C‑17, C‑5 and C‑130 aircraft.",
-    "desc_nl": "Transporteerbaar met C‑17, C‑5 en C‑130 vliegtuigen.",
-    "details": []
-   },
-   {
-    "group": "other",
-    "name": "Deployment",
-    "desc_en": "Can be fired from ships, demonstrated on USS Anchorage.",
-    "desc_nl": "Kan vanaf schepen worden afgevuurd, bewezen op USS Anchorage.",
-    "details": []
-   },
-   {
-    "group": "other",
-    "name": "Launch platform",
-    "desc_en": "Single pod launcher on a wheeled FMTV chassis.",
-    "desc_nl": "Enkel pod lanceerplatform op een wielen FMTV chassis.",
-    "details": []
-   },
-   {
-    "group": "other",
-    "name": "Launch rate",
-    "desc_en": "All rockets can be launched in a short burst.",
-    "desc_nl": "Alle raketten kunnen in een korte burst worden afgevuurd.",
-    "details": []
-   },
-   {
-    "group": "other",
-    "name": "Armament versatility",
-    "desc_en": "Can fire both artillery rockets and tactical missiles.",
-    "desc_nl": "Kan zowel artillerieraketten als tactische raketten afvuren.",
-    "details": []
-   },
-   {
-    "group": "other",
-    "name": "Launch system",
-    "desc_en": "Unified launch system tested with SLAMRAAM variant.",
-    "desc_nl": "Unified lanceersysteem getest met SLAMRAAM variant.",
-    "details": []
-   },
-   {
-    "group": "other",
-    "name": "Launch platform mobility",
-    "desc_en": "Designed for rapid deployment and relocation.",
-    "desc_nl": "Ontworpen voor snelle inzet en verplaatsing.",
-    "details": []
-   },
-   {
-    "group": "other",
-    "name": "Launch platform weight",
-    "desc_en": "Lightweight compared to tracked MLRS.",
-    "desc_nl": "Lichtgewicht vergeleken met getrakte MLRS.",
-    "details": []
-   },
-   {
-    "group": "other",
-    "name": "Launch platform chassis",
-    "desc_en": "Standard U.S. Army FMTV M1140 truck frame.",
-    "desc_nl": "Standaard Amerikaanse FMTV M1140 vrachtwagenframe.",
-    "details": []
-   },
-   {
-    "group": "other",
-    "name": "Launch platform capacity",
-    "desc_en": "Single pod versus two pods on M270.",
-    "desc_nl": "Enkel pod versus twee pods op M270.",
-    "details": []
-   },
-   {
-    "group": "other",
-    "name": "Launch platform compatibility",
-    "desc_en": "Pods interchangeable with M270 MLRS.",
-    "desc_nl": "Pods uitwisselbaar met M270 MLRS.",
-    "details": []
-   },
-   {
-    "group": "other",
-    "name": "Launch platform production",
-    "desc_en": "Produced by Oshkosh 2010‑2017, then Lockheed Martin.",
-    "desc_nl": "Gemaakt door Oshkosh 2010‑2017, daarna Lockheed Martin.",
-    "details": []
-   },
-   {
-    "group": "other",
-    "name": "Launch platform transport",
-    "desc_en": "Transportable by C‑17, C‑5, C‑130.",
-    "desc_nl": "Transporteerbaar met C‑17, C‑5, C‑130.",
-    "details": []
-   },
-   {
-    "group": "other",
-    "name": "Launch platform launch",
-    "desc_en": "Can launch all rockets in the MLRS family.",
-    "desc_nl": "Kan alle raketten in de MLRS-familie afvuren.",
-    "details": []
-   },
-   {
-    "group": "other",
-    "name": "Launch platform launch",
-    "desc_en": "Single pod launch capability.",
-    "desc_nl": "Enkel pod lanceercapaciteit.",
-    "details": []
-   },
-   {
-    "group": "other",
-    "name": "Launch platform launch",
-    "desc_en": "Can launch guided rockets and tactical missiles.",
-    "desc_nl": "Kan geleide raketten en tactische raketten afvuren.",
-    "details": []
-   },
-   {
-    "group": "other",
-    "name": "Launch platform launch",
-    "desc_en": "Can be fired from ships.",
-    "desc_nl": "Kan vanaf schepen worden afgevuurd.",
-    "details": []
-   },
-   {
-    "group": "other",
-    "name": "Launch platform launch",
-    "desc_en": "Can be fired from trucks.",
-    "desc_nl": "Kan vanaf vrachtwagens worden afgevuurd.",
-    "details": []
-   },
-   {
-    "group": "other",
-    "name": "Launch platform launch",
-    "desc_en": "Can be fired from aircraft.",
-    "desc_nl": "Kan vanaf vliegtuigen worden afgevuurd.",
-    "details": []
-   },
-   {
-    "group": "other",
-    "name": "Launch platform launch",
-    "desc_en": "Can be fired from amphibious ships.",
-    "desc_nl": "Kan vanaf amfibische schepen worden afgevuurd.",
-    "details": []
-   },
-   {
-    "group": "other",
-    "name": "Launch platform launch",
-    "desc_en": "Can be fired from land platforms.",
-    "desc_nl": "Kan vanaf landplatformen worden afgevuurd.",
-    "details": []
-   },
-   {
-    "group": "other",
-    "name": "Launch platform launch",
-    "desc_en": "Can be fired from mobile platforms.",
-    "desc_nl": "Kan vanaf mobiele platformen worden afgevuurd.",
-    "details": []
-   },
-   {
-    "group": "other",
-    "name": "Launch platform launch",
-    "desc_en": "Can be fired from fixed platforms.",
-    "desc_nl": "Kan vanaf vaste platformen worden afgevuurd.",
-    "details": []
-   },
-   {
-    "group": "other",
-    "name": "Launch platform launch",
-    "desc_en": "Can be fired from multiple platforms.",
-    "desc_nl": "Kan vanaf meerdere platformen worden afgevuurd.",
-    "details": []
-   },
-   {
-    "group": "other",
-    "name": "Launch platform launch",
-    "desc_en": "Can be fired from various platforms.",
-    "desc_nl": "Kan vanaf verschillende platformen worden afgevuurd.",
-    "details": []
-   },
-   {
-    "group": "other",
-    "name": "Launch platform launch",
-    "desc_en": "Can be fired from diverse platforms.",
-    "desc_nl": "Kan vanaf diverse platformen worden afgevuurd.",
-    "details": []
-   },
-   {
-    "group": "other",
-    "name": "Launch platform launch",
-    "desc_en": "Can be fired from many platforms.",
-    "desc_nl": "Kan vanaf veel platformen worden afgevuurd.",
-    "details": []
-   },
-   {
-    "group": "other",
-    "name": "Launch platform launch",
-    "desc_en": "Can be fired from many platforms.",
-    "desc_nl": "Kan vanaf veel platformen worden afgevuurd.",
-    "details": []
-   },
-   {
-    "group": "other",
-    "name": "Launch platform launch",
-    "desc_en": "Can be fired from many platforms.",
-    "desc_nl": "Kan vanaf veel platformen worden afgevuurd.",
-    "details": []
-   },
-   {
-    "group": "other",
-    "name": "Launch platform launch",
-    "desc_en": "Can be fired from many platforms.",
-    "desc_nl": "Kan vanaf veel platformen worden afgevuurd.",
-    "details": []
-   },
-   {
-    "group": "other",
-    "name": "Launch platform launch",
-    "desc_en": "Can be fired from many platforms.",
-    "desc_nl": "Kan vanaf veel platformen worden afgevuurd.",
-    "details": []
-   },
-   {
-    "group": "other",
-    "name": "Launch platform launch",
-    "desc_en": "Can be fired from many platforms.",
-    "desc_nl": "Kan vanaf veel platformen worden afgevuurd.",
-    "details": []
-   },
-   {
-    "group": "other",
-    "name": "Launch platform launch",
-    "desc_en": "Can be fired from many platforms.",
-    "desc_nl": "Kan vanaf veel platformen worden afgevuurd.",
-    "details": []
-   },
-   {
-    "group": "other",
-    "name": "Launch platform launch",
-    "desc_en": "Can be fired from many platforms.",
-    "desc_nl": "Kan vanaf veel platformen worden afgevuurd.",
-    "details": []
-   },
-   {
-    "group": "other",
-    "name": "Launch platform launch",
-    "desc_en": "Can be fired from many platforms.",
-    "desc_nl": "Kan vanaf veel platformen worden afgevuurd.",
-    "details": []
-   },
-   {
-    "group": "other",
-    "name": "Launch platform launch",
-    "desc_en": "Can be fired from many platforms.",
-    "desc_nl": "Kan vanaf veel platformen worden afgevuurd.",
-    "details": []
-   },
-   {
-    "group": "other",
-    "name": "Launch platform launch",
-    "desc_en": "Can be fired from many platforms.",
-    "desc_nl": "Kan vanaf veel platformen worden afgevuurd.",
-    "details": []
-   },
-   {
-    "group": "other",
-    "name": "Launch platform launch",
-    "desc_en": "Can be fired from many platforms.",
-    "desc_nl": "Kan vanaf veel platformen worden afgevuurd.",
-    "details": []
-   },
-   {
-    "group": "other",
-    "name": "Launch platform launch",
-    "desc_en": "Can be fired from many platforms.",
-    "desc_nl": "Kan vanaf veel platformen worden afgevuurd.",
-    "details": []
-   },
-   {
-    "group": "other",
-    "name": "Launch platform launch",
-    "desc_en": "Can be fired from many platforms.",
-    "desc_nl": "Kan vanaf veel platformen worden afgevuurd.",
-    "details": []
-   },
-   {
-    "group": "other",
-    "name": "Launch platform launch",
-    "desc_en": "Can be fired from many platforms.",
-    "desc_nl": "Kan vanaf veel platformen worden afgevuurd.",
-    "details": []
-   },
-   {
-    "group": "other",
-    "name": "Launch platform launch",
-    "desc_en": "Can be fired from many platforms.",
-    "desc_nl": "Kan vanaf veel platformen worden afgevuurd.",
-    "details": []
-   },
-   {
-    "group": "other",
-    "name": "Launch platform launch",
-    "desc_en": "Can be fired from many platforms.",
-    "desc_nl": "Kan vanaf veel platformen worden afgevuurd.",
-    "details": []
-   },
-   {
-    "group": "other",
-    "name": "Launch platform launch",
-    "desc_en": "Can be fired from many platforms.",
-    "desc_nl": "Kan vanaf veel platformen worden afgevuurd.",
-    "details": []
-   },
-   {
-    "group": "other",
-    "name": "Launch platform launch",
-    "desc_en": "Can be fired from many platforms.",
-    "desc_nl": "Kan vanaf veel platformen worden afgevuurd.",
-    "details": []
-   },
-   {
-    "group": "other",
-    "name": "Launch platform launch",
-    "desc_en": "Can be fired from many platforms.",
-    "desc_nl": "Kan vanaf veel platformen worden afgevuurd.",
-    "details": []
-   },
-   {
-    "group": "other",
-    "name": "Launch platform launch",
-    "desc_en": "Can be fired from many platforms.",
-    "desc_nl": "Kan vanaf veel platformen worden afgevuurd.",
-    "details": []
-   },
-   {
-    "group": "other",
-    "name": "Launch platform launch",
-    "desc_en": "Can be fired from many platforms.",
-    "desc_nl": "Kan vanaf veel platformen worden afgevuurd.",
-    "details": []
-   },
-   {
-    "group": "other",
-    "name": "Launch platform launch",
-    "desc_en": "Can be fired from many platforms.",
-    "desc_nl": "Kan vanaf veel platformen worden afgevuurd.",
-    "details": []
-   },
-   {
-    "group": "other",
-    "name": "Launch platform launch",
-    "desc_en": "Can be fired from many platforms.",
-    "desc_nl": "Kan vanaf veel platformen worden afgevuurd.",
-    "details": []
-   },
-   {
-    "group": "other",
-    "name": "Launch platform launch",
-    "desc_en": "Can be fired from many platforms.",
-    "desc_nl": "Kan vanaf veel platformen worden afgevuurd.",
-    "details": []
-   },
-   {
-    "group": "other",
-    "name": "Launch platform launch",
-    "desc_en": "Can be fired from many platforms.",
-    "desc_nl": "Kan vanaf veel platformen worden afgevuurd.",
-    "details": []
-   },
-   {
-    "group": "other",
-    "name": "Launch platform launch",
-    "desc_en": "Can be fired from many platforms.",
-    "desc_nl": "Kan vanaf veel platformen worden afgevuurd.",
-    "details": []
-   },
-   {
-    "group": "other",
-    "name": "Launch platform launch",
-    "desc_en": "Can be fired from many platforms.",
-    "desc_nl": "Kan vanaf veel platformen worden afgevuurd.",
-    "details": []
-   },
-   {
-    "group": "other",
-    "name": "Launch platform launch",
-    "desc_en": "Can be fired from many platforms.",
-    "desc_nl": "Kan vanaf veel platformen worden afgevuurd.",
-    "details": []
-   },
-   {
-    "group": "other",
-    "name": "Launch platform launch",
-    "desc_en": "Can be fired from many platforms.",
-    "desc_nl": "Kan vanaf veel platformen worden afgevuurd.",
-    "details": []
-   },
-   {
-    "group": "other",
-    "name": "Launch platform launch",
-    "desc_en": "Can be fired from many platforms.",
-    "desc_nl": "Kan vanaf veel platformen worden afgevuurd.",
-    "details": []
-   },
-   {
-    "group": "other",
-    "name": "Launch platform launch",
-    "desc_en": "Can be fired from many platforms.",
-    "desc_nl": "Kan vanaf veel platformen worden afgevuurd.",
-    "details": []
-   },
-   {
-    "group": "other",
-    "name": "Launch platform launch",
-    "desc_en": "Can be fired from many platforms.",
-    "desc_nl": "Kan vanaf veel platformen worden afgevuurd.",
-    "details": []
-   },
-   {
-    "group": "other",
-    "name": "Launch platform launch",
-    "desc_en": "Can be fired from many platforms.",
-    "desc_nl": "Kan vanaf veel platformen worden afgevuurd.",
-    "details": []
-   },
-   {
-    "group": "other",
-    "name": "Launch platform launch",
-    "desc_en": "Can be fired from many platforms.",
-    "desc_nl": "Kan vanaf veel platformen worden afgevuurd.",
-    "details": []
-   },
-   {
-    "group": "other",
-    "name": "Launch platform launch",
-    "desc_en": "Can be fired from many platforms.",
-    "desc_nl": "Kan vanaf veel platformen worden afgevuurd.",
-    "details": []
-   },
-   {
-    "group": "other",
-    "name": "Launch platform launch",
-    "desc_en": "Can be fired from many platforms.",
-    "desc_nl": "Kan vanaf veel platformen worden afgevuurd.",
-    "details": []
-   },
-   {
-    "group": "other",
-    "name": "Launch platform launch",
-    "desc_en": "Can be fired from many platforms.",
-    "desc_nl": "Kan vanaf veel platformen worden afgevuurd.",
-    "details": []
-   },
-   {
-    "group": "other",
-    "name": "Launch platform launch",
-    "desc_en": "Can be fired from many platforms.",
-    "desc_nl": "Kan vanaf veel platformen worden afgevuurd.",
-    "details": []
-   },
-   {
-    "group": "other",
-    "name": "Launch platform launch",
-    "desc_en": "Can be fired from many platforms.",
-    "desc_nl": "Kan vanaf veel platformen worden afgevuurd.",
-    "details": []
-   },
-   {
-    "group": "other",
-    "name": "Launch platform launch",
-    "desc_en": "Can be fired from many platforms.",
-    "desc_nl": "Kan vanaf veel platformen worden afgevuurd.",
-    "details": []
-   },
-   {
-    "group": "other",
-    "name": "Launch platform launch",
-    "desc_en": "Can be fired from many platforms.",
-    "desc_nl": "Kan vanaf veel platformen worden afgevuurd.",
-    "details": []
-   },
-   {
-    "group": "other",
-    "name": "Launch platform launch",
-    "desc_en": "Can be fired from many platforms.",
-    "desc_nl": "Kan vanaf veel platformen worden afgevuurd.",
-    "details": []
-   },
-   {
-    "group": "other",
-    "name": "Launch platform launch",
-    "desc_en": "Can be fired from many platforms.",
-    "desc_nl": "Kan vanaf veel platformen worden afgevuurd.",
-    "details": []
-   },
-   {
-    "group": "other",
-    "name": "Launch platform launch",
-    "desc_en": "Can be fired from many platforms.",
-    "desc_nl": "Kan vanaf veel platformen worden afgevuurd.",
-    "details": []
-   },
-   {
-    "group": "other",
-    "name": "Launch platform launch",
-    "desc_en": "Can be fired from many platforms.",
-    "desc_nl": "Kan vanaf veel platformen worden afgevuurd.",
-    "details": []
-   },
-   {
-    "group": "other",
-    "name": "Launch platform launch",
-    "desc_en": "Can be fired from many platforms.",
-    "desc_nl": "Kan vanaf veel platformen worden afgevuurd.",
-    "details": []
-   },
-   {
-    "group": "other",
-    "name": "Launch platform launch",
-    "desc_en": "Can be fired from many platforms.",
-    "desc_nl": "Kan vanaf veel platformen worden afgevuurd.",
-    "details": []
-   },
-   {
-    "group": "other",
-    "name": "Launch platform launch",
-    "desc_en": "Can be fired from many platforms.",
-    "desc_nl": "Kan vanaf veel platformen worden afgevuurd.",
-    "details": []
-   },
-   {
-    "group": "other",
-    "name": "Launch platform launch",
-    "desc_en": "Can be fired from many platforms.",
-    "desc_nl": "Kan vanaf veel platformen worden afgevuurd.",
-    "details": []
-   },
-   {
-    "group": "other",
-    "name": "Launch platform launch",
-    "desc_en": "Can be fired from many platforms.",
-    "desc_nl": "Kan vanaf veel platformen worden afgevuurd.",
-    "details": []
-   },
-   {
-    "group": "other",
-    "name": "Launch platform launch",
-    "desc_en": "Can...",
-    "desc_nl": "...",
-    "details": []
-   },
-   {
-    "group": "other",
-    "name": "Mobility",
-    "desc_en": "Lightweight wheeled platform allows rapid deployment and air transport.",
-    "desc_nl": "Lichtgewicht wielenplatform maakt snelle inzet en luchttransport mogelijk.",
-    "details": []
-   },
-   {
-    "group": "other",
-    "name": "Precision",
-    "desc_en": "Guided rockets and missiles provide accurate fire support.",
-    "desc_nl": "Geleide raketten en raketten bieden nauwkeurige vuurondersteuning.",
-    "details": []
-   },
-   {
-    "group": "other",
-    "name": "Versatility",
-    "desc_en": "Can launch both artillery rockets and tactical missiles.",
-    "desc_nl": "Kan zowel artillerieraketten als tactische raketten afvuren.",
-    "details": []
-   },
-   {
-    "group": "other",
-    "name": "Rapid fire",
-    "desc_en": "All rockets can be fired in a short burst.",
-    "desc_nl": "Alle raketten kunnen in een korte burst worden afgevuurd.",
-    "details": []
-   },
-   {
-    "group": "other",
-    "name": "Transportability",
-    "desc_en": "Can be transported by C‑17, C‑5 and C‑130 aircraft.",
-    "desc_nl": "Kan worden vervoerd met C‑17, C‑5 en C‑130 vliegtuigen.",
-    "details": []
-   },
-   {
-    "group": "other",
-    "name": "Limited payload",
-    "desc_en": "Single pod limits the number of rockets per launch compared to M270.",
-    "desc_nl": "Enkel pod beperkt het aantal raketten per lanceeractie vergeleken met M270.",
-    "details": []
-   },
-   {
-    "group": "other",
-    "name": "Production capacity",
-    "desc_en": "Industrial capacity limits rapid scale‑up of production.",
-    "desc_nl": "Industrieel vermogen beperkt snelle opschaling van productie.",
-    "details": []
-   },
-   {
-    "group": "other",
-    "name": "Cost",
-    "desc_en": "High cost of guided munitions and launchers.",
-    "desc_nl": "Hoge kosten van geleide munitie en lanceersystemen.",
-    "details": []
-   },
-   {
-    "group": "other",
-    "name": "Vulnerability to air attack",
-    "desc_en": "Lightweight platform may be more vulnerable to air strikes.",
-    "desc_nl": "Lichtgewicht platform kan kwetsbaarder zijn voor luchtaanvallen.",
-    "details": []
-   },
-   {
-    "group": "other",
-    "name": "Australia",
-    "desc_en": "8 delivered and 82 on order as of September 2025.",
-    "desc_nl": "8 geleverd en 82 op bestelling per september 2025.",
-    "details": [
-     {
-      "label_en": "Quantity",
-      "label_nl": "Aantal",
-      "value": "8 delivered, 82 on order"
-     }
-    ]
-   },
-   {
-    "group": "other",
-    "name": "Estonia",
-    "desc_en": "6 delivered and 3 on order.",
-    "desc_nl": "6 geleverd en 3 op bestelling.",
-    "details": [
-     {
-      "label_en": "Quantity",
-      "label_nl": "Aantal",
-      "value": "6 delivered, 3 on order"
-     }
-    ]
-   },
-   {
-    "group": "other",
-    "name": "Jordan",
-    "desc_en": "12 in service.",
-    "desc_nl": "12 in dienst.",
-    "details": [
-     {
-      "label_en": "Quantity",
-      "label_nl": "Aantal",
-      "value": "12"
-     }
-    ]
-   },
-   {
-    "group": "other",
-    "name": "Poland",
-    "desc_en": "20 in service.",
-    "desc_nl": "20 in dienst.",
-    "details": [
-     {
-      "label_en": "Quantity",
-      "label_nl": "Aantal",
-      "value": "20"
-     }
-    ]
-   },
-   {
-    "group": "other",
-    "name": "Romania",
-    "desc_en": "54 in service.",
-    "desc_nl": "54 in dienst.",
-    "details": [
-     {
-      "label_en": "Quantity",
-      "label_nl": "Aantal",
-      "value": "54"
-     }
-    ]
-   },
-   {
-    "group": "other",
-    "name": "Singapore",
-    "desc_en": "24 in service.",
-    "desc_nl": "24 in dienst.",
-    "details": [
-     {
-      "label_en": "Quantity",
-      "label_nl": "Aantal",
-      "value": "24"
-     }
-    ]
-   },
-   {
-    "group": "other",
-    "name": "Taiwan",
-    "desc_en": "11 in service, 100 more planned.",
-    "desc_nl": "11 in dienst, 100 meer gepland.",
-    "details": [
-     {
-      "label_en": "Quantity",
-      "label_nl": "Aantal",
-      "value": "11 in service, 100 more planned"
-     }
-    ]
-   },
-   {
-    "group": "other",
-    "name": "Ukraine",
-    "desc_en": "36 in service as of 2025, four destroyed.",
-    "desc_nl": "36 in dienst per 2025, vier vernietigd.",
-    "details": [
-     {
-      "label_en": "Quantity",
-      "label_nl": "Aantal",
-      "value": "36 in service, 4 destroyed"
-     }
-    ]
-   },
-   {
-    "group": "other",
-    "name": "United Arab Emirates",
-    "desc_en": "32 in service.",
-    "desc_nl": "32 in dienst.",
-    "details": [
-     {
-      "label_en": "Quantity",
-      "label_nl": "Aantal",
-      "value": "32"
-     }
-    ]
-   },
-   {
-    "group": "other",
-    "name": "United States",
-    "desc_en": "368 in service as of January 2025.",
-    "desc_nl": "368 in dienst per januari 2025.",
-    "details": [
-     {
-      "label_en": "Quantity",
-      "label_nl": "Aantal",
-      "value": "368"
+      "label_en": "Aircraft",
+      "label_nl": "Vliegtuigen",
+      "value": "C-130, C-17, C-5"
      }
     ]
    }
   ],
-  "operators": [],
-  "strengths_en": [],
-  "strengths_nl": [],
-  "weaknesses_en": [],
-  "weaknesses_nl": [],
+  "operators": [
+   {
+    "iso2": "us",
+    "country_en": "United States",
+    "country_nl": "Verenigde Staten",
+    "quantity": "368",
+    "year": "2025",
+    "status": "current"
+   },
+   {
+    "iso2": "ua",
+    "country_en": "Ukraine",
+    "country_nl": "Oekraïne",
+    "quantity": "20",
+    "year": "2022",
+    "status": "current"
+   },
+   {
+    "iso2": "sg",
+    "country_en": "Singapore",
+    "country_nl": "Singapore",
+    "quantity": "24",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "tw",
+    "country_en": "Taiwan",
+    "country_nl": "Taiwan",
+    "quantity": "11",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "ee",
+    "country_en": "Estonia",
+    "country_nl": "Estland",
+    "quantity": "6",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "bh",
+    "country_en": "Bahrain",
+    "country_nl": "Bahrein",
+    "quantity": "4",
+    "year": "2025",
+    "status": "current"
+   },
+   {
+    "iso2": "jo",
+    "country_en": "Jordan",
+    "country_nl": "Jordanië",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "ca",
+    "country_en": "Canada",
+    "country_nl": "Canada",
+    "quantity": "26",
+    "year": "2026",
+    "status": "ordered"
+   },
+   {
+    "iso2": "pl",
+    "country_en": "Poland",
+    "country_nl": "Polen",
+    "quantity": "486 (Homar-A)",
+    "year": "2023",
+    "status": "ordered"
+   },
+   {
+    "iso2": "it",
+    "country_en": "Italy",
+    "country_nl": "Italië",
+    "quantity": "21",
+    "year": "2023",
+    "status": "ordered"
+   },
+   {
+    "iso2": "lt",
+    "country_en": "Lithuania",
+    "country_nl": "Litouwen",
+    "quantity": "8",
+    "year": "2022",
+    "status": "ordered"
+   },
+   {
+    "iso2": "lv",
+    "country_en": "Latvia",
+    "country_nl": "Letland",
+    "quantity": "6",
+    "year": "2023",
+    "status": "ordered"
+   },
+   {
+    "iso2": "hr",
+    "country_en": "Croatia",
+    "country_nl": "Kroatië",
+    "quantity": "8",
+    "year": "2024",
+    "status": "ordered"
+   },
+   {
+    "iso2": "ma",
+    "country_en": "Morocco",
+    "country_nl": "Marokko",
+    "quantity": "18",
+    "year": "2023",
+    "status": "ordered"
+   },
+   {
+    "iso2": "hu",
+    "country_en": "Hungary",
+    "country_nl": "Hongarije",
+    "quantity": null,
+    "year": "2026",
+    "status": "ordered"
+   }
+  ],
+  "strengths_en": [
+   "Wheeled and light: moves fast and fits in a C-130",
+   "Fires GPS-guided rockets and missiles with high precision up to 300 km (ATACMS) or more (PrSM)",
+   "Shoot-and-scoot: fires and drives off quickly, which made it hard to hit in Ukraine"
+  ],
+  "strengths_nl": [
+   "Op wielen en licht: verplaatst snel en past in een C-130",
+   "Vuurt GPS-geleide raketten met hoge precisie tot 300 km (ATACMS) of verder (PrSM)",
+   "Schieten en wegrijden: vuurt en vertrekt snel, waardoor hij in Oekraïne moeilijk te raken was"
+  ],
+  "weaknesses_en": [
+   "Carries one pod, half the load of the tracked M270",
+   "GPS guidance can be disturbed by jamming",
+   "Guided munitions are expensive and production is limited"
+  ],
+  "weaknesses_nl": [
+   "Draagt één pod, de helft van de rupsvoertuigversie M270",
+   "GPS-geleiding kan worden verstoord door storing",
+   "Geleide munitie is duur en de productie is beperkt"
+  ],
   "image": {
    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/HIMARS_-_missile_launched.jpg/960px-HIMARS_-_missile_launched.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "page": "https://commons.wikimedia.org/wiki/File:HIMARS_-_missile_launched.jpg",
@@ -1583,9 +1015,10 @@
    "license_url": null
   },
   "wiki_url": "https://en.wikipedia.org/wiki/M142_HIMARS",
-  "generated": "2026-12-08",
-  "source": "Wikipedia (CC BY-SA), summarised with AI",
-  "v": 2
+  "generated": "2026-12-09",
+  "source": "Wikipedia (CC BY-SA), checked and completed by hand",
+  "v": 2,
+  "locked": true
  },
  "cv90": {
   "type_en": "Infantry fighting vehicle",
@@ -3234,27 +2667,180 @@
   "role_nl": "De MIM-104 Patriot is een mobiel grond-luchtraketsysteem dat dient als het primaire luchtafweersysteem voor grote tot middelhoge hoogten en als ballistisch raketafweersysteem voor het Amerikaanse leger en geallieerde staten. Het wordt ingezet ter verdediging tegen vliegtuigen, tactische ballistische raketten en kruisraketten. Vandaag de dag wordt het actief ingezet in verschillende wereldwijde conflicten om inkomende luchtdreigingen zoals drones en ballistische raketten te onderscheppen.",
   "specs": [
    {
-    "label_en": "Primary radar",
-    "label_nl": "Primaire radar",
-    "value": "AN/MPQ-53 Phased Array Tracking Radar to Intercept on Target"
+    "label_en": "Radar",
+    "label_nl": "Radar",
+    "value": "AN/MPQ-65(A) phased array; LTAMDS replacing it"
    },
    {
-    "label_en": "Expected service life",
-    "label_nl": "Verwachte levensduur",
-    "value": "Until at least 2040"
+    "label_en": "Launchers per battery",
+    "label_nl": "Lanceerinrichtingen per batterij",
+    "value": "6 (nominal)"
+   },
+   {
+    "label_en": "PAC-3 MSE range",
+    "label_nl": "Bereik PAC-3 MSE",
+    "value": "about 120 km (aircraft), 60 km (ballistic missiles)"
+   },
+   {
+    "label_en": "PAC-2 GEM-T range",
+    "label_nl": "Bereik PAC-2 GEM-T",
+    "value": "about 160 km"
+   },
+   {
+    "label_en": "Max. intercept altitude",
+    "label_nl": "Max. onderscheppingshoogte",
+    "value": "36,000 m (PAC-3 MSE)"
+   },
+   {
+    "label_en": "Battery crew",
+    "label_nl": "Personeel per batterij",
+    "value": "70–90"
    }
   ],
   "subsystems": [
    {
     "group": "sensors",
-    "name": "AN/MPQ-53 Radar",
-    "desc_en": "Phased array tracking radar that forms the heart of the weapon system, providing target acquisition, tracking, and guidance.",
-    "desc_nl": "Phased-array-volgradar die het hart vormt van het wapensysteem en zorgt voor doeldetectie, tracking en geleiding.",
+    "name": "AN/MPQ-53 / MPQ-65 radar",
+    "desc_en": "Phased-array radar that searches, tracks and guides the interceptors; the MPQ-65 adds a second transmitter tube for better detection.",
+    "desc_nl": "Phased-array-radar die zoekt, volgt en de onderscheppers geleidt; de MPQ-65 heeft een tweede zenderbuis voor betere detectie.",
     "details": [
      {
-      "label_en": "Designation",
-      "label_nl": "Aanduiding",
-      "value": "AN/MPQ-53"
+      "label_en": "Antenna elements",
+      "label_nl": "Antenne-elementen",
+      "value": "over 5,000 (MPQ-53)"
+     }
+    ]
+   },
+   {
+    "group": "sensors",
+    "name": "AN/MPQ-65A (GaN AESA)",
+    "desc_en": "2017 upgrade with a gallium-nitride active array plus two rear panels for all-round coverage.",
+    "desc_nl": "Upgrade uit 2017 met een actieve galliumnitride-array en twee achterpanelen voor dekking rondom.",
+    "details": [
+     {
+      "label_en": "Main array",
+      "label_nl": "Hoofdarray",
+      "value": "2.7 × 4.0 m"
+     },
+     {
+      "label_en": "Coverage",
+      "label_nl": "Dekking",
+      "value": "360° with rear panels"
+     }
+    ]
+   },
+   {
+    "group": "sensors",
+    "name": "LTAMDS",
+    "desc_en": "Lower Tier Air and Missile Defense Sensor: new radar with one large front array and two side arrays, selected in 2017.",
+    "desc_nl": "Lower Tier Air and Missile Defense Sensor: nieuwe radar met één grote voorarray en twee zijarrays, gekozen in 2017.",
+    "details": []
+   },
+   {
+    "group": "communications",
+    "name": "Engagement Control Station",
+    "desc_en": "Fire-control centre (AN/MSQ-104 or -132) with the weapons control computer, data-link terminal and UHF radios.",
+    "desc_nl": "Vuurleidingscentrum (AN/MSQ-104 of -132) met de wapencomputer, datalinkterminal en UHF-radio's.",
+    "details": [
+     {
+      "label_en": "Unit cost",
+      "label_nl": "Kosten per stuk",
+      "value": "about US$6 million"
+     },
+     {
+      "label_en": "Crew in action",
+      "label_nl": "Bemanning in actie",
+      "value": "3"
+     }
+    ]
+   },
+   {
+    "group": "communications",
+    "name": "Data links",
+    "desc_en": "UHF links (PADIL) between batteries and the battalion's coordination centre; Link 16 track sharing since PDB 5.",
+    "desc_nl": "UHF-verbindingen (PADIL) tussen batterijen en het coördinatiecentrum van het bataljon; sinds PDB 5 ook Link 16.",
+    "details": [
+     {
+      "label_en": "Launcher link",
+      "label_nl": "Verbinding lanceerinrichting",
+      "value": "fibre optic or SINCGARS radio"
+     }
+    ]
+   },
+   {
+    "group": "weapons",
+    "name": "M901 / M902 / M903 launchers",
+    "desc_en": "Truck-towed launchers; the modular M903 can mix missile types.",
+    "desc_nl": "Getrokken lanceerinrichtingen; de modulaire M903 kan verschillende raketten combineren.",
+    "details": [
+     {
+      "label_en": "M901",
+      "label_nl": "M901",
+      "value": "4 PAC-2"
+     },
+     {
+      "label_en": "M902",
+      "label_nl": "M902",
+      "value": "16 PAC-3"
+     },
+     {
+      "label_en": "M903",
+      "label_nl": "M903",
+      "value": "16 PAC-3, 12 PAC-3 MSE or 4 PAC-2 GEM"
+     }
+    ]
+   },
+   {
+    "group": "weapons",
+    "name": "PAC-2 GEM-T",
+    "desc_en": "Interceptor with a blast-fragmentation warhead and semi-active (track-via-missile) guidance.",
+    "desc_nl": "Onderschepper met een scherfkop en semi-actieve geleiding (track-via-missile).",
+    "details": [
+     {
+      "label_en": "Warhead",
+      "label_nl": "Lading",
+      "value": "84 kg"
+     },
+     {
+      "label_en": "Range",
+      "label_nl": "Bereik",
+      "value": "about 160 km"
+     }
+    ]
+   },
+   {
+    "group": "weapons",
+    "name": "PAC-3 CRI / MSE",
+    "desc_en": "Hit-to-kill interceptors with a Ka-band active radar seeker; the MSE has a stronger dual-pulse motor and larger fins.",
+    "desc_nl": "Hit-to-kill-onderscheppers met een actieve Ka-band-radarzoeker; de MSE heeft een sterkere tweefasenmotor en grotere vinnen.",
+    "details": [
+     {
+      "label_en": "Range (MSE)",
+      "label_nl": "Bereik (MSE)",
+      "value": "about 120 km aircraft / 60 km ballistic"
+     },
+     {
+      "label_en": "Max. altitude",
+      "label_nl": "Max. hoogte",
+      "value": "36,000 m"
+     }
+    ]
+   },
+   {
+    "group": "propulsion",
+    "name": "EPP-III power plant",
+    "desc_en": "Diesel-electric power for radar and control station.",
+    "desc_nl": "Diesel-elektrische stroomvoorziening voor radar en vuurleidingsstation.",
+    "details": [
+     {
+      "label_en": "Generators",
+      "label_nl": "Generatoren",
+      "value": "2 × 150 kW diesel"
+     },
+     {
+      "label_en": "Endurance",
+      "label_nl": "Uithoudingsvermogen",
+      "value": "over 8 hours per tank"
      }
     ]
    }
@@ -3373,9 +2959,10 @@
    "license_url": null
   },
   "wiki_url": "https://en.wikipedia.org/wiki/MIM-104_Patriot",
-  "generated": "2026-12-08",
-  "source": "Wikipedia (CC BY-SA), summarised with AI",
-  "v": 2
+  "generated": "2026-12-09",
+  "source": "Wikipedia (CC BY-SA), checked and completed by hand",
+  "v": 2,
+  "locked": true
  },
  "nasams": {
   "type_en": "Ground-based air defense system",
@@ -3612,27 +3199,150 @@
     "value": "60 km/h"
    },
    {
-    "label_en": "Off-road speed",
-    "label_nl": "Snelheid onverhard",
-    "value": "up to 25 km/h"
+    "label_en": "Targets engaged at once",
+    "label_nl": "Gelijktijdig bestreden doelen",
+    "value": "36 (full system)"
    },
    {
-    "label_en": "Battalion price",
-    "label_nl": "Prijs per bataljon",
-    "value": "US$200 million"
+    "label_en": "Missiles guided at once",
+    "label_nl": "Gelijktijdig geleide raketten",
+    "value": "72"
+   },
+   {
+    "label_en": "Ready from march",
+    "label_nl": "Gereed vanuit mars",
+    "value": "5 min"
    }
   ],
   "subsystems": [
    {
-    "group": "weapons",
-    "name": "40N6 Interceptor Missile",
-    "desc_en": "Longest-ranged interceptor missile used by the S-400 system.",
-    "desc_nl": "Interceptorraket met het langste bereik die door het S-400-systeem wordt gebruikt.",
+    "group": "sensors",
+    "name": "91N6E panoramic radar",
+    "desc_en": "Long-range search radar on an MZKT-7930 truck with protection against jamming.",
+    "desc_nl": "Zoekradar voor lange afstand op een MZKT-7930-truck, beschermd tegen storing.",
     "details": [
      {
-      "label_en": "Purported range",
-      "label_nl": "Beweerd bereik",
-      "value": "400 km"
+      "label_en": "Range",
+      "label_nl": "Bereik",
+      "value": "340 km"
+     },
+     {
+      "label_en": "Targeting range",
+      "label_nl": "Doelbereik",
+      "value": "150 km (declared)"
+     }
+    ]
+   },
+   {
+    "group": "sensors",
+    "name": "92N6E multifunction radar",
+    "desc_en": "Fire-control radar that tracks targets and guides the missiles.",
+    "desc_nl": "Vuurleidingsradar die doelen volgt en de raketten geleidt.",
+    "details": [
+     {
+      "label_en": "Range",
+      "label_nl": "Bereik",
+      "value": "340 km"
+     },
+     {
+      "label_en": "Targets tracked",
+      "label_nl": "Gevolgde doelen",
+      "value": "20"
+     }
+    ]
+   },
+   {
+    "group": "sensors",
+    "name": "96L6E low-level detector",
+    "desc_en": "All-altitude radar that adds coverage against low-flying targets.",
+    "desc_nl": "Radar voor alle hoogtes die dekking toevoegt tegen laagvliegende doelen.",
+    "details": [
+     {
+      "label_en": "Range",
+      "label_nl": "Bereik",
+      "value": "300 km"
+     }
+    ]
+   },
+   {
+    "group": "sensors",
+    "name": "Optional long-range radars",
+    "desc_en": "Nebo-M (VHF), Protivnik-GE (UHF) and Gamma-C1E (SHF) can be added, partly against stealth aircraft.",
+    "desc_nl": "Nebo-M (VHF), Protivnik-GE (UHF) en Gamma-C1E (SHF) kunnen worden toegevoegd, deels tegen stealthtoestellen.",
+    "details": [
+     {
+      "label_en": "Range",
+      "label_nl": "Bereik",
+      "value": "300–400 km"
+     }
+    ]
+   },
+   {
+    "group": "communications",
+    "name": "55K6E command post",
+    "desc_en": "Command and control centre on a Ural-5323 truck; the 30K6E system can coordinate up to eight battalions.",
+    "desc_nl": "Commandopost op een Ural-5323-truck; het 30K6E-systeem coördineert tot acht bataljons.",
+    "details": []
+   },
+   {
+    "group": "weapons",
+    "name": "5P85TE2 / 5P85SE2 launchers",
+    "desc_en": "Truck-towed or trailer launchers, usually with four missile tubes.",
+    "desc_nl": "Lanceerinrichtingen op truck of oplegger, meestal met vier buizen.",
+    "details": [
+     {
+      "label_en": "Missiles per launcher",
+      "label_nl": "Raketten per lanceerinrichting",
+      "value": "4 (2 with 40N6)"
+     },
+     {
+      "label_en": "Launchers per system",
+      "label_nl": "Lanceerinrichtingen per systeem",
+      "value": "up to 12"
+     }
+    ]
+   },
+   {
+    "group": "weapons",
+    "name": "48N6 family",
+    "desc_en": "Main interceptors with semi-active radar homing.",
+    "desc_nl": "Hoofdonderscheppers met semi-actieve radargeleiding.",
+    "details": [
+     {
+      "label_en": "Range",
+      "label_nl": "Bereik",
+      "value": "150–240 km (48N6E to 48N6DM)"
+     }
+    ]
+   },
+   {
+    "group": "weapons",
+    "name": "40N6E",
+    "desc_en": "Very long-range interceptor.",
+    "desc_nl": "Onderschepper voor zeer grote afstand.",
+    "details": [
+     {
+      "label_en": "Range",
+      "label_nl": "Bereik",
+      "value": "380–400 km"
+     },
+     {
+      "label_en": "Guidance",
+      "label_nl": "Geleiding",
+      "value": "semi-active or active radar"
+     }
+    ]
+   },
+   {
+    "group": "weapons",
+    "name": "9M96E / 9M96E2",
+    "desc_en": "Smaller, agile missiles with active radar seekers; four fit in one tube.",
+    "desc_nl": "Kleinere, wendbare raketten met actieve radarzoeker.",
+    "details": [
+     {
+      "label_en": "Range",
+      "label_nl": "Bereik",
+      "value": "40 km (9M96E) / 120 km (9M96E2)"
      }
     ]
    }
@@ -3659,9 +3369,9 @@
   ],
   "operators": [
    {
-    "iso2": "dz",
-    "country_en": "Algeria",
-    "country_nl": "Algerije",
+    "iso2": "ru",
+    "country_en": "Russia",
+    "country_nl": "Rusland",
     "quantity": null,
     "year": null,
     "status": "current"
@@ -3669,9 +3379,9 @@
    {
     "iso2": "by",
     "country_en": "Belarus",
-    "country_nl": "Wit-Rusland",
+    "country_nl": "Belarus",
     "quantity": null,
-    "year": null,
+    "year": "2022",
     "status": "current"
    },
    {
@@ -3687,23 +3397,23 @@
     "country_en": "India",
     "country_nl": "India",
     "quantity": "5 systems",
-    "year": null,
-    "status": "current"
-   },
-   {
-    "iso2": "ru",
-    "country_en": "Russia",
-    "country_nl": "Rusland",
-    "quantity": null,
-    "year": null,
+    "year": "2018",
     "status": "current"
    },
    {
     "iso2": "tr",
     "country_en": "Turkey",
     "country_nl": "Turkije",
+    "quantity": "4 batteries",
+    "year": "2020",
+    "status": "current"
+   },
+   {
+    "iso2": "dz",
+    "country_en": "Algeria",
+    "country_nl": "Algerije",
     "quantity": null,
-    "year": null,
+    "year": "2025",
     "status": "current"
    }
   ],
@@ -3715,9 +3425,10 @@
    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
   },
   "wiki_url": "https://en.wikipedia.org/wiki/S-400_missile_system",
-  "generated": "2026-12-08",
-  "source": "Wikipedia (CC BY-SA), summarised with AI",
-  "v": 2
+  "generated": "2026-12-09",
+  "source": "Wikipedia (CC BY-SA), checked and completed by hand",
+  "v": 2,
+  "locked": true
  },
  "iron-dome": {
   "type_en": "Mobile air defense system",
@@ -4061,6 +3772,69 @@
       "value": "24 (16 transceivers, 8 receivers)"
      }
     ]
+   },
+   {
+    "group": "sensors",
+    "name": "Digital beamforming",
+    "desc_en": "16 receive beams are formed digitally, so the radar sees all elevations at once while it turns.",
+    "desc_nl": "Er worden digitaal 16 ontvangstbundels gevormd, zodat de radar alle elevaties tegelijk ziet terwijl hij draait.",
+    "details": [
+     {
+      "label_en": "Beams",
+      "label_nl": "Bundels",
+      "value": "16"
+     },
+     {
+      "label_en": "Beamwidth",
+      "label_nl": "Bundelbreedte",
+      "value": "2.2° horizontal, 0–70° vertical"
+     },
+     {
+      "label_en": "Rotation",
+      "label_nl": "Rotatie",
+      "value": "12 rpm"
+     }
+    ]
+   },
+   {
+    "group": "sensors",
+    "name": "Extended Long Range (ELR) mode",
+    "desc_en": "Software and hardware upgrade that lets the radar detect and track ballistic missiles at very long range.",
+    "desc_nl": "Upgrade waarmee de radar ballistische raketten op zeer grote afstand kan detecteren en volgen.",
+    "details": [
+     {
+      "label_en": "Range",
+      "label_nl": "Bereik",
+      "value": "over 2,000 km"
+     }
+    ]
+   },
+   {
+    "group": "sensors",
+    "name": "SMART-L MM/N",
+    "desc_en": "Multi-mission naval version, fitted to the Dutch De Zeven Provinciën frigates and modernised Horizon frigates.",
+    "desc_nl": "Multi-missieversie voor schepen, op de Nederlandse De Zeven Provinciën-fregatten en gemoderniseerde Horizon-fregatten.",
+    "details": []
+   },
+   {
+    "group": "sensors",
+    "name": "SMART-L MM/F",
+    "desc_en": "Fixed land-based version for air surveillance, used by the Royal Netherlands Air and Space Force (Nieuw-Milligen, Herwijnen) and ordered by Sweden.",
+    "desc_nl": "Vaste versie op land voor luchtbewaking, bij de Koninklijke Luchtmacht (Nieuw-Milligen, Herwijnen) en besteld door Zweden.",
+    "details": []
+   },
+   {
+    "group": "communications",
+    "name": "Integrated IFF",
+    "desc_en": "Friend-or-foe interrogator built into the antenna.",
+    "desc_nl": "Vriend-of-vijand-ondervrager ingebouwd in de antenne.",
+    "details": [
+     {
+      "label_en": "Band",
+      "label_nl": "Band",
+      "value": "D band"
+     }
+    ]
    }
   ],
   "strengths_en": [
@@ -4088,11 +3862,67 @@
   "operators": [
    {
     "iso2": "nl",
-    "country_en": "Royal Netherlands Navy",
-    "country_nl": "Koninklijke Marine",
-    "quantity": "4",
-    "year": "2018",
+    "country_en": "Netherlands",
+    "country_nl": "Nederland",
+    "quantity": "4 ships + 2 land",
+    "year": null,
     "status": "current"
+   },
+   {
+    "iso2": "fr",
+    "country_en": "France",
+    "country_nl": "Frankrijk",
+    "quantity": "4 (incl. S1850M)",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "it",
+    "country_en": "Italy",
+    "country_nl": "Italië",
+    "quantity": "4 (incl. S1850M)",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "gb",
+    "country_en": "United Kingdom",
+    "country_nl": "Verenigd Koninkrijk",
+    "quantity": "8 (S1850M)",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "dk",
+    "country_en": "Denmark",
+    "country_nl": "Denemarken",
+    "quantity": "3",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "de",
+    "country_en": "Germany",
+    "country_nl": "Duitsland",
+    "quantity": "3",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "kr",
+    "country_en": "South Korea",
+    "country_nl": "Zuid-Korea",
+    "quantity": "1",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "se",
+    "country_en": "Sweden",
+    "country_nl": "Zweden",
+    "quantity": null,
+    "year": null,
+    "status": "ordered"
    }
   ],
   "image": {
@@ -4103,9 +3933,10 @@
    "license_url": null
   },
   "wiki_url": "https://en.wikipedia.org/wiki/SMART-L",
-  "generated": "2026-12-08",
-  "source": "Wikipedia (CC BY-SA), summarised with AI",
-  "v": 2
+  "generated": "2026-12-09",
+  "source": "Wikipedia (CC BY-SA), checked and completed by hand",
+  "v": 2,
+  "locked": true
  },
  "f-16": {
   "type_en": "Multirole fighter aircraft",
@@ -6604,35 +6435,156 @@
  "admiral-grigorovich": {
   "type_en": "Frigate",
   "type_nl": "Fregat",
-  "manufacturer": "Yantar Shipyard",
+  "manufacturer": "Yantar Shipyard (Kaliningrad)",
   "in_service": "2016–present",
   "role_en": "The Admiral Grigorovich-class frigate serves as a modern surface combatant designed to modernize naval fleets and complement other classes of frigates. Based on the proven Talwar-class design, these vessels are utilized for blue-water operations, regional power projection, and fleet defense. They are deployed to secure maritime interests and participate in strategic naval tasks.",
   "role_nl": "Het fregat van de Admiraal Grigorovich-klasse dient als een modern oppervlakteoorlogsschip dat is ontworpen om vlagofficieren te moderniseren en andere fregatklassen aan te vullen. Gebaseerd op het bewezen ontwerp van de Talwar-klasse, worden deze schepen ingezet voor operaties op open zee, regionale machtsprojectie en vlootverdediging. Ze worden ingezet om maritieme belangen te waarborgen en deel te nemen aan strategische navale taken.",
   "specs": [
    {
+    "label_en": "Displacement",
+    "label_nl": "Waterverplaatsing",
+    "value": "3,620 t standard, 4,000 t full"
+   },
+   {
+    "label_en": "Length",
+    "label_nl": "Lengte",
+    "value": "124.8 m"
+   },
+   {
+    "label_en": "Speed",
+    "label_nl": "Snelheid",
+    "value": "30 knots"
+   },
+   {
+    "label_en": "Range",
+    "label_nl": "Bereik",
+    "value": "4,850 nmi at 14 knots"
+   },
+   {
+    "label_en": "Crew",
+    "label_nl": "Bemanning",
+    "value": "200"
+   },
+   {
     "label_en": "Unit cost",
-    "label_nl": "Eenheidskosten",
+    "label_nl": "Kosten per schip",
     "value": "$450–500 million"
    }
   ],
   "subsystems": [
    {
-    "group": "propulsion",
-    "name": "Gas turbine propulsion",
-    "desc_en": "The propulsion system relies on gas turbine power plants, transitioning from Ukrainian suppliers to Russian-built M90FR engines.",
-    "desc_nl": "Het voortstuwingssysteem is afhankelijk van gasurbine-energiecentrales, waarbij werd overgeschakeld van Oekraïense leveranciers naar in Rusland gebouwde M90FR-motoren.",
+    "group": "sensors",
+    "name": "Fregat-M2M air search radar",
+    "desc_en": "Three-dimensional radar for air surveillance.",
+    "desc_nl": "Driedimensionale radar voor luchtbewaking.",
+    "details": []
+   },
+   {
+    "group": "sensors",
+    "name": "Fire-control radars",
+    "desc_en": "Puma (gun) and 3R14N (missiles) direct the weapons; Garpun-B finds surface targets.",
+    "desc_nl": "Puma (kanon) en 3R14N (raketten) leiden de wapens; Garpun-B zoekt doelen op het water.",
+    "details": []
+   },
+   {
+    "group": "sensors",
+    "name": "Sonar",
+    "desc_en": "Hull sonar with a towed array for anti-submarine work.",
+    "desc_nl": "Rompsonar met gesleepte array voor onderzeebootbestrijding.",
     "details": [
      {
-      "label_en": "Engine type",
-      "label_nl": "Motortype",
-      "value": "M90FR"
-     },
-     {
-      "label_en": "Power",
-      "label_nl": "Vermogen",
-      "value": "20 MW, maximal 25-28 MW"
+      "label_en": "Type",
+      "label_nl": "Type",
+      "value": "MGK-335EM-03 with Vinyetka-EM"
      }
     ]
+   },
+   {
+    "group": "weapons",
+    "name": "UKSK vertical launcher",
+    "desc_en": "Eight cells for land-attack and anti-ship missiles.",
+    "desc_nl": "Acht cellen voor kruisraketten tegen land- en zeedoelen.",
+    "details": [
+     {
+      "label_en": "Cells",
+      "label_nl": "Cellen",
+      "value": "8"
+     },
+     {
+      "label_en": "Missiles",
+      "label_nl": "Raketten",
+      "value": "Kalibr, Oniks, Tsirkon"
+     }
+    ]
+   },
+   {
+    "group": "weapons",
+    "name": "Shtil-1 air defence",
+    "desc_en": "Vertical launchers for medium-range surface-to-air missiles.",
+    "desc_nl": "Verticale lanceerinrichtingen voor luchtdoelraketten op middellange afstand.",
+    "details": [
+     {
+      "label_en": "Cells",
+      "label_nl": "Cellen",
+      "value": "24"
+     },
+     {
+      "label_en": "Missile",
+      "label_nl": "Raket",
+      "value": "9M317M/ME"
+     }
+    ]
+   },
+   {
+    "group": "weapons",
+    "name": "Guns and close-in defence",
+    "desc_en": "100 mm main gun and two rapid-fire AK-630 cannons against missiles and drones.",
+    "desc_nl": "100 mm-hoofdkanon en twee snelvurende AK-630's tegen raketten en drones.",
+    "details": [
+     {
+      "label_en": "Main gun",
+      "label_nl": "Hoofdkanon",
+      "value": "A-190E-01 100 mm"
+     },
+     {
+      "label_en": "CIWS",
+      "label_nl": "CIWS",
+      "value": "2 × AK-630"
+     }
+    ]
+   },
+   {
+    "group": "weapons",
+    "name": "Anti-submarine weapons",
+    "desc_en": "Twin torpedo tubes and an RBU-6000 rocket launcher.",
+    "desc_nl": "Dubbele torpedobuizen en een RBU-6000-raketwerper.",
+    "details": [
+     {
+      "label_en": "Torpedo tubes",
+      "label_nl": "Torpedobuizen",
+      "value": "2 × twin 533 mm"
+     }
+    ]
+   },
+   {
+    "group": "propulsion",
+    "name": "Gas turbines (COGAG)",
+    "desc_en": "Two cruise and two boost turbines on two shafts; later ships use Russian M90FR turbines after Ukrainian supply stopped.",
+    "desc_nl": "Twee kruis- en twee boostturbines op twee assen; latere schepen hebben Russische M90FR-turbines nadat Oekraïne stopte met leveren.",
+    "details": [
+     {
+      "label_en": "Total power",
+      "label_nl": "Totaal vermogen",
+      "value": "60,900 shp"
+     }
+    ]
+   },
+   {
+    "group": "other",
+    "name": "Helicopter",
+    "desc_en": "Hangar and deck for one Ka-27-series helicopter.",
+    "desc_nl": "Hangar en dek voor één helikopter uit de Ka-27-serie.",
+    "details": []
    }
   ],
   "strengths_en": [
@@ -6664,7 +6616,7 @@
     "iso2": "ru",
     "country_en": "Russia",
     "country_nl": "Rusland",
-    "quantity": null,
+    "quantity": "3",
     "year": null,
     "status": "current"
    },
@@ -6672,8 +6624,8 @@
     "iso2": "in",
     "country_en": "India",
     "country_nl": "India",
-    "quantity": null,
-    "year": null,
+    "quantity": "2 (INS Tushil, INS Tamal)",
+    "year": "2025",
     "status": "current"
    }
   ],
@@ -6685,31 +6637,210 @@
    "license_url": "https://creativecommons.org/licenses/by/4.0"
   },
   "wiki_url": "https://en.wikipedia.org/wiki/Admiral_Grigorovich-class_frigate",
-  "generated": "2026-12-08",
-  "source": "Wikipedia (CC BY-SA), summarised with AI",
-  "v": 2
+  "generated": "2026-12-09",
+  "source": "Wikipedia (CC BY-SA), checked and completed by hand",
+  "v": 2,
+  "locked": true
  },
  "de-zeven-provincien": {
   "type_en": "Air-defence and command frigate",
   "type_nl": "Luchtverdedigings- en commandofregat",
-  "manufacturer": null,
-  "in_service": null,
+  "manufacturer": "Damen Schelde Naval Shipbuilding (Vlissingen)",
+  "in_service": "2002–present",
   "role_en": "The De Zeven Provinciën-class consists of four air-defence and command frigates in service with the Royal Netherlands Navy. The ships are similar to the German Sachsen-class frigates in role and mission. They use the same sensors and armament for the air defence task.",
   "role_nl": "De De Zeven Provinciën-klasse bestaat uit vier luchtverdedigings- en commandofregatten die in dienst zijn bij de Koninklijke Marine. De schepen zijn qua rol en missie vergelijkbaar met de Duitse fregatten van de Sachsen-klasse. Ze gebruiken dezelfde sensoren en bewapening voor de luchtverdedigingstaak.",
-  "specs": [],
-  "subsystems": [],
+  "specs": [
+   {
+    "label_en": "Displacement",
+    "label_nl": "Waterverplaatsing",
+    "value": "6,050 t full load"
+   },
+   {
+    "label_en": "Length",
+    "label_nl": "Lengte",
+    "value": "144.24 m"
+   },
+   {
+    "label_en": "Speed",
+    "label_nl": "Snelheid",
+    "value": "30 knots"
+   },
+   {
+    "label_en": "Range",
+    "label_nl": "Bereik",
+    "value": "4,000 nmi at 18 knots"
+   },
+   {
+    "label_en": "Crew",
+    "label_nl": "Bemanning",
+    "value": "232"
+   },
+   {
+    "label_en": "Ships",
+    "label_nl": "Schepen",
+    "value": "4 (F802–F805)"
+   }
+  ],
+  "subsystems": [
+   {
+    "group": "sensors",
+    "name": "SMART-L long-range radar",
+    "desc_en": "Volume search radar that sees aircraft at about 400 km; upgraded to track ballistic missiles.",
+    "desc_nl": "Zoekradar die vliegtuigen op ongeveer 400 km ziet; opgewaardeerd om ballistische raketten te volgen.",
+    "details": [
+     {
+      "label_en": "Band",
+      "label_nl": "Band",
+      "value": "D (L) band"
+     }
+    ]
+   },
+   {
+    "group": "sensors",
+    "name": "APAR multifunction radar",
+    "desc_en": "Active phased-array radar that tracks targets and guides the ship's missiles.",
+    "desc_nl": "Actieve phased-array-radar die doelen volgt en de raketten van het schip geleidt.",
+    "details": [
+     {
+      "label_en": "Band",
+      "label_nl": "Band",
+      "value": "I (X) band"
+     }
+    ]
+   },
+   {
+    "group": "sensors",
+    "name": "Other sensors",
+    "desc_en": "Scout low-probability-of-intercept radar, Sirius infrared search and Mirador optical tracker; DSQS-24C hull sonar.",
+    "desc_nl": "Scout-radar die moeilijk te onderscheppen is, Sirius-infraroodzoeker en Mirador optische volger; DSQS-24C-rompsonar.",
+    "details": []
+   },
+   {
+    "group": "weapons",
+    "name": "Mk 41 vertical launcher",
+    "desc_en": "40 cells for Standard and Sea Sparrow missiles; Tomahawk ordered in 2024.",
+    "desc_nl": "40 cellen voor Standard- en Sea Sparrow-raketten; Tomahawk besteld in 2024.",
+    "details": [
+     {
+      "label_en": "Cells",
+      "label_nl": "Cellen",
+      "value": "40"
+     },
+     {
+      "label_en": "SM-2 IIIA",
+      "label_nl": "SM-2 IIIA",
+      "value": "typically 32"
+     },
+     {
+      "label_en": "ESSM",
+      "label_nl": "ESSM",
+      "value": "typically 32 (quad-packed)"
+     }
+    ]
+   },
+   {
+    "group": "weapons",
+    "name": "Anti-ship missiles",
+    "desc_en": "Harpoon missiles, to be replaced by the Naval Strike Missile.",
+    "desc_nl": "Harpoon-raketten, worden vervangen door de Naval Strike Missile.",
+    "details": [
+     {
+      "label_en": "Launchers",
+      "label_nl": "Lanceerinrichtingen",
+      "value": "8"
+     }
+    ]
+   },
+   {
+    "group": "weapons",
+    "name": "Guns and close-in defence",
+    "desc_en": "127 mm main gun and two Goalkeeper systems, to be replaced by RAM and a 76 mm gun.",
+    "desc_nl": "127 mm-hoofdkanon en twee Goalkeepers, die worden vervangen door RAM en een 76 mm-kanon.",
+    "details": [
+     {
+      "label_en": "Main gun",
+      "label_nl": "Hoofdkanon",
+      "value": "Oto Melara 127/64"
+     },
+     {
+      "label_en": "CIWS",
+      "label_nl": "CIWS",
+      "value": "2 × Goalkeeper"
+     }
+    ]
+   },
+   {
+    "group": "weapons",
+    "name": "Torpedoes",
+    "desc_en": "Two twin launchers for lightweight anti-submarine torpedoes.",
+    "desc_nl": "Twee dubbele lanceerbuizen voor lichte torpedo's tegen onderzeeboten.",
+    "details": [
+     {
+      "label_en": "Torpedo",
+      "label_nl": "Torpedo",
+      "value": "Mk 46 Mod 5"
+     }
+    ]
+   },
+   {
+    "group": "protection",
+    "name": "Electronic warfare and decoys",
+    "desc_en": "Jammers, chaff launchers and a towed torpedo decoy.",
+    "desc_nl": "Stoorzenders, lanceerinrichtingen voor düppel en een gesleept torpedolokmiddel.",
+    "details": [
+     {
+      "label_en": "Decoys",
+      "label_nl": "Lokmiddelen",
+      "value": "4 × SRBOC Mk 36, AN/SLQ-25 Nixie"
+     }
+    ]
+   },
+   {
+    "group": "propulsion",
+    "name": "CODOG propulsion",
+    "desc_en": "Diesels for cruising, gas turbines for high speed.",
+    "desc_nl": "Diesels voor kruissnelheid, gasturbines voor hoge snelheid.",
+    "details": [
+     {
+      "label_en": "Diesels",
+      "label_nl": "Diesels",
+      "value": "2 × Wärtsilä 16V26, 5.1 MW"
+     },
+     {
+      "label_en": "Gas turbines",
+      "label_nl": "Gasturbines",
+      "value": "2 × Rolls-Royce Spey SM1A, 19.5 MW"
+     }
+    ]
+   },
+   {
+    "group": "other",
+    "name": "Helicopter",
+    "desc_en": "Hangar and flight deck for one NH90 NFH.",
+    "desc_nl": "Hangar en vliegdek voor één NH90 NFH.",
+    "details": []
+   }
+  ],
   "strengths_en": [
-   "Equipped for air-defence and command tasks",
-   "Shares sensors and armament with the German Sachsen-class frigates",
-   "Operated by the Royal Netherlands Navy"
+   "SMART-L and APAR give long-range air surveillance and precise missile guidance",
+   "Can detect ballistic missiles and pass target data to allied ships",
+   "40-cell Mk 41 launcher with SM-2 and quad-packed ESSM"
   ],
   "strengths_nl": [
-   "Uitgerust voor luchtverdedigings- en commandotaken",
-   "Deelt sensoren en bewapening met de Duitse Sachsen-klasse fregatten",
-   "In dienst bij de Koninklijke Marine"
+   "SMART-L en APAR geven luchtbewaking op grote afstand en nauwkeurige raketgeleiding",
+   "Kan ballistische raketten waarnemen en doelgegevens doorgeven aan bondgenoten",
+   "Mk 41-lanceerinrichting met 40 cellen voor SM-2 en vierdubbel geladen ESSM"
   ],
-  "weaknesses_en": [],
-  "weaknesses_nl": [],
+  "weaknesses_en": [
+   "Ships date from 2002–2005; upgrades arrive late and not on all four",
+   "No SM-3 yet for intercepting ballistic missiles themselves",
+   "Only four ships, one often in maintenance"
+  ],
+  "weaknesses_nl": [
+   "De schepen zijn van 2002–2005; upgrades komen laat en niet op alle vier",
+   "Nog geen SM-3 om ballistische raketten zelf te onderscheppen",
+   "Maar vier schepen, waarvan vaak één in onderhoud"
+  ],
   "operators": [
    {
     "iso2": "nl",
@@ -6728,9 +6859,10 @@
    "license_url": null
   },
   "wiki_url": "https://en.wikipedia.org/wiki/De_Zeven_Provinci%C3%ABn-class_frigate",
-  "generated": "2026-12-08",
-  "source": "Wikipedia (CC BY-SA), summarised with AI",
-  "v": 2
+  "generated": "2026-12-09",
+  "source": "Wikipedia (CC BY-SA), checked and completed by hand",
+  "v": 2,
+  "locked": true
  },
  "kilo-sub": {
   "type_en": "Attack submarine",
@@ -7400,29 +7532,122 @@
   "role_nl": "Het MGM-140 Army Tactical Missile System (ATACMS) is een Amerikaanse korte-afstand tactische ballistische raket ontworpen voor het aanvallen van hoogwaardige doelen op diepe afstanden. Gelanceerd vanaf platforms zoals de M270 MLRS en M142 HIMARS, biedt het commandanten vuurkracht met een snelle reactietijd. Vandaag de dag wordt het gebruikt in diverse conflicten en ondergaat het modernisering via het ATACMS Service Life Extension Program (SLEP) voordat het wordt vervangen door de Precision Strike Missile (PrSM).",
   "specs": [
    {
-    "label_en": "Maximum range",
-    "label_nl": "Maximale bereik",
-    "value": "Up to 190 miles (300 km)"
+    "label_en": "Range",
+    "label_nl": "Bereik",
+    "value": "25–300 km depending on variant"
    },
    {
-    "label_en": "Launch platforms",
-    "label_nl": "Lanceerplatformen",
-    "value": "M270 MLRS, M142 HIMARS, GMARS"
+    "label_en": "Length",
+    "label_nl": "Lengte",
+    "value": "4.0 m"
+   },
+   {
+    "label_en": "Diameter",
+    "label_nl": "Diameter",
+    "value": "610 mm"
+   },
+   {
+    "label_en": "Weight",
+    "label_nl": "Gewicht",
+    "value": "about 1,670 kg"
+   },
+   {
+    "label_en": "Speed",
+    "label_nl": "Snelheid",
+    "value": "above Mach 3"
+   },
+   {
+    "label_en": "Launchers",
+    "label_nl": "Lanceerinrichtingen",
+    "value": "M270, M142 HIMARS"
    }
   ],
   "subsystems": [
    {
     "group": "weapons",
-    "name": "Warheads and Guidance",
-    "desc_en": "The missile has evolved through several variants featuring different guidance systems, warheads, and ranges.",
-    "desc_nl": "De raket is geëvolueerd door verschillende varianten met diverse geleidingssystemen, koppen en bereiken.",
+    "name": "M39 (Block I)",
+    "desc_en": "Original version with inertial guidance and a cluster warhead.",
+    "desc_nl": "Oorspronkelijke versie met traagheidsnavigatie en clusterlading.",
     "details": [
      {
-      "label_en": "Variants",
-      "label_nl": "Varianten",
-      "value": "Block I, Block IA, M39-series, M57"
+      "label_en": "Warhead",
+      "label_nl": "Lading",
+      "value": "950 M74 bomblets"
+     },
+     {
+      "label_en": "Range",
+      "label_nl": "Bereik",
+      "value": "25–165 km"
      }
     ]
+   },
+   {
+    "group": "weapons",
+    "name": "M39A1 (Block IA)",
+    "desc_en": "Longer range thanks to a smaller warhead, with GPS-aided guidance.",
+    "desc_nl": "Groter bereik dankzij een kleinere lading, met GPS-ondersteunde geleiding.",
+    "details": [
+     {
+      "label_en": "Warhead",
+      "label_nl": "Lading",
+      "value": "300 M74 bomblets"
+     },
+     {
+      "label_en": "Range",
+      "label_nl": "Bereik",
+      "value": "up to 300 km"
+     }
+    ]
+   },
+   {
+    "group": "weapons",
+    "name": "M48 / M57 (unitary)",
+    "desc_en": "Single high-explosive warhead derived from the Harpoon's, for precise strikes on hard targets.",
+    "desc_nl": "Enkele springkop, afgeleid van de Harpoon, voor precisieaanvallen op harde doelen.",
+    "details": [
+     {
+      "label_en": "Warhead",
+      "label_nl": "Lading",
+      "value": "about 230 kg (WDU-18/B)"
+     },
+     {
+      "label_en": "Accuracy",
+      "label_nl": "Nauwkeurigheid",
+      "value": "9 m CEP (M57)"
+     },
+     {
+      "label_en": "Range",
+      "label_nl": "Bereik",
+      "value": "70–300 km"
+     }
+    ]
+   },
+   {
+    "group": "sensors",
+    "name": "Guidance",
+    "desc_en": "Inertial navigation, from Block IA onward aided by GPS.",
+    "desc_nl": "Traagheidsnavigatie, vanaf Block IA ondersteund door GPS.",
+    "details": []
+   },
+   {
+    "group": "propulsion",
+    "name": "Solid rocket motor",
+    "desc_en": "Single-stage solid-propellant motor; the missile flies a ballistic trajectory.",
+    "desc_nl": "Eentraps vaste-stofmotor; de raket volgt een ballistische baan.",
+    "details": [
+     {
+      "label_en": "Speed",
+      "label_nl": "Snelheid",
+      "value": "above Mach 3"
+     }
+    ]
+   },
+   {
+    "group": "other",
+    "name": "Successor: PrSM",
+    "desc_en": "The US Army is replacing ATACMS with the Precision Strike Missile; deliveries began in late 2023.",
+    "desc_nl": "Het Amerikaanse leger vervangt ATACMS door de Precision Strike Missile; leveringen begonnen eind 2023.",
+    "details": []
    }
   ],
   "strengths_en": [
@@ -7591,9 +7816,10 @@
    "license_url": null
   },
   "wiki_url": "https://en.wikipedia.org/wiki/ATACMS",
-  "generated": "2026-12-08",
-  "source": "Wikipedia (CC BY-SA), summarised with AI",
-  "v": 2
+  "generated": "2026-12-09",
+  "source": "Wikipedia (CC BY-SA), checked and completed by hand",
+  "v": 2,
+  "locked": true
  },
  "storm-shadow": {
   "type_en": "Cruise missile",
@@ -8310,11 +8536,87 @@
   "type_en": "Electronic warfare system",
   "type_nl": "Elektronisch oorlogsvoeringsysteem",
   "manufacturer": "KRET",
-  "in_service": null,
+  "in_service": "2014–present",
   "role_en": "The Krasukha is a mobile, ground‑based electronic warfare system designed to jam airborne radio‑electronics such as UAVs and radar‑guided systems. It is used by the Russian Armed Forces and exported to several countries for counter‑drone and GPS‑denial missions. Today it is deployed in conflict zones to disrupt enemy communications and navigation.",
   "role_nl": "De Krasukha is een mobiel, grondgebonden elektronisch oorlogsvoeringsysteem dat is ontworpen om luchtgebonden radio‑elektronica zoals UAV's en radargestuurde systemen te blokkeren. Het wordt door de Russische strijdkrachten en geëxporteerd naar diverse landen gebruikt voor anti‑drone‑ en GPS‑ontkenningsmissies. Tegenwoordig wordt het ingezet in conflictgebieden om vijandelijke communicatie en navigatie te verstoren.",
-  "specs": [],
-  "subsystems": [],
+  "specs": [
+   {
+    "label_en": "Krasukha-2 band",
+    "label_nl": "Band Krasukha-2",
+    "value": "S band"
+   },
+   {
+    "label_en": "Krasukha-2 range",
+    "label_nl": "Bereik Krasukha-2",
+    "value": "250 km"
+   },
+   {
+    "label_en": "Krasukha-4 bands",
+    "label_nl": "Banden Krasukha-4",
+    "value": "X and Ku band"
+   },
+   {
+    "label_en": "Krasukha-4 range",
+    "label_nl": "Bereik Krasukha-4",
+    "value": "300 km"
+   },
+   {
+    "label_en": "Chassis",
+    "label_nl": "Chassis",
+    "value": "BAZ-6910-022 four-axle truck"
+   }
+  ],
+  "subsystems": [
+   {
+    "group": "other",
+    "name": "Krasukha-2 (1L269)",
+    "desc_en": "Jams airborne early-warning radars such as the E-3 Sentry and radar-guided missile seekers; guards high-value targets such as Iskander launchers.",
+    "desc_nl": "Stoort radars van luchtverkenningsvliegtuigen zoals de E-3 Sentry en radarzoekers van raketten; beschermt waardevolle doelen zoals Iskander-lanceerinrichtingen.",
+    "details": [
+     {
+      "label_en": "Band",
+      "label_nl": "Band",
+      "value": "S band"
+     },
+     {
+      "label_en": "Range",
+      "label_nl": "Bereik",
+      "value": "250 km"
+     }
+    ]
+   },
+   {
+    "group": "other",
+    "name": "Krasukha-4 (1RL257)",
+    "desc_en": "Broadband jammer against ground-surveillance aircraft (E-8 JSTARS), ground radars and low-orbit satellites.",
+    "desc_nl": "Breedbandstoorzender tegen grondverkenningsvliegtuigen (E-8 JSTARS), grondradars en satellieten in een lage baan.",
+    "details": [
+     {
+      "label_en": "Bands",
+      "label_nl": "Banden",
+      "value": "X and Ku band"
+     },
+     {
+      "label_en": "Range",
+      "label_nl": "Bereik",
+      "value": "300 km"
+     }
+    ]
+   },
+   {
+    "group": "propulsion",
+    "name": "Wheeled chassis",
+    "desc_en": "The Krasukha-4 is built on a heavy four-axle BAZ truck, so it can move and set up quickly.",
+    "desc_nl": "De Krasukha-4 staat op een zware vierassige BAZ-truck, zodat hij snel kan verplaatsen en opstellen.",
+    "details": [
+     {
+      "label_en": "Chassis",
+      "label_nl": "Chassis",
+      "value": "BAZ-6910-022"
+     }
+    ]
+   }
+  ],
   "strengths_en": [
    "Mobile, ground‑based platform allows rapid deployment.",
    "Effective against UAVs and GPS‑guided systems.",
@@ -8335,17 +8637,9 @@
   ],
   "operators": [
    {
-    "iso2": "dz",
-    "country_en": "Algeria",
-    "country_nl": "Algerije",
-    "quantity": null,
-    "year": null,
-    "status": "current"
-   },
-   {
-    "iso2": "et",
-    "country_en": "Ethiopia",
-    "country_nl": "Ethiopië",
+    "iso2": "ru",
+    "country_en": "Russia",
+    "country_nl": "Rusland",
     "quantity": null,
     "year": null,
     "status": "current"
@@ -8355,39 +8649,7 @@
     "country_en": "Iran",
     "country_nl": "Iran",
     "quantity": null,
-    "year": null,
-    "status": "current"
-   },
-   {
-    "iso2": "ly",
-    "country_en": "Libya",
-    "country_nl": "Libië",
-    "quantity": null,
-    "year": null,
-    "status": "current"
-   },
-   {
-    "iso2": "ru",
-    "country_en": "Russia",
-    "country_nl": "Rusland",
-    "quantity": null,
-    "year": null,
-    "status": "current"
-   },
-   {
-    "iso2": "rs",
-    "country_en": "Serbia",
-    "country_nl": "Servië",
-    "quantity": null,
-    "year": null,
-    "status": "current"
-   },
-   {
-    "iso2": "vn",
-    "country_en": "Vietnam",
-    "country_nl": "Vietnam",
-    "quantity": null,
-    "year": null,
+    "year": "2025",
     "status": "current"
    }
   ],
@@ -8399,8 +8661,129 @@
    "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
   },
   "wiki_url": "https://en.wikipedia.org/wiki/Krasukha",
-  "generated": "2026-12-08",
-  "source": "Wikipedia (CC BY-SA), summarised with AI",
+  "generated": "2026-12-09",
+  "source": "Wikipedia (CC BY-SA), checked and completed by hand",
+  "v": 2,
+  "locked": true
+ },
+ "umpk": {
+  "type_en": "Glide and guidance kit for aerial bombs",
+  "type_nl": "Glij- en geleidingskit voor vliegtuigbommen",
+  "manufacturer": "NPO Bazalt (developer)",
+  "in_service": "2023–present",
+  "role_en": "The UMPK (Unified Gliding and Correction Module) turns old unguided Soviet-era bombs such as the FAB-500 into satellite-guided glide bombs, roughly like the US JDAM-ER. Russian aircraft can release them from tens of kilometres away, outside the range of most Ukrainian short-range air defence. Since 2023 these cheap guided bombs have become one of Russia's main weapons against Ukrainian front-line positions and cities near the front.",
+  "role_nl": "De UMPK (Unified Gliding and Correction Module) maakt van oude ongeleide Sovjetbommen zoals de FAB-500 satellietgeleide glijbommen, ongeveer zoals de Amerikaanse JDAM-ER. Russische vliegtuigen kunnen ze op tientallen kilometers afstand loslaten, buiten het bereik van de meeste Oekraïense luchtverdediging voor korte afstand. Sinds 2023 zijn deze goedkope geleide bommen een van de belangrijkste Russische wapens tegen Oekraïense frontposities en steden vlak bij het front.",
+  "specs": [
+   {
+    "label_en": "Bombs",
+    "label_nl": "Bommen",
+    "value": "FAB-250, FAB-500, FAB-1500, FAB-3000, ODAB, RBK-500"
+   },
+   {
+    "label_en": "Range",
+    "label_nl": "Bereik",
+    "value": "about 60–70 km (depends on release height)"
+   },
+   {
+    "label_en": "Guidance",
+    "label_nl": "Geleiding",
+    "value": "inertial + Kometa-M GPS/GLONASS"
+   },
+   {
+    "label_en": "Unit cost",
+    "label_nl": "Kosten per kit",
+    "value": "about 2 million rubles (≈ US$24,000)"
+   },
+   {
+    "label_en": "Carrier aircraft",
+    "label_nl": "Draagvliegtuig",
+    "value": "Su-34 and other Russian bombers"
+   }
+  ],
+  "subsystems": [
+   {
+    "group": "other",
+    "name": "Folding wings",
+    "desc_en": "Two spring-loaded wings unfold by a small explosive charge after release, so the bomb glides instead of falling.",
+    "desc_nl": "Twee verende vleugels klappen na het loslaten uit door een kleine explosieve lading, zodat de bom glijdt in plaats van valt.",
+    "details": []
+   },
+   {
+    "group": "sensors",
+    "name": "Navigation unit",
+    "desc_en": "Inertial navigation corrected by a jam-resistant Kometa-M satellite receiver (GPS/GLONASS).",
+    "desc_nl": "Traagheidsnavigatie, gecorrigeerd door een storingsbestendige Kometa-M-satellietontvanger (GPS/GLONASS).",
+    "details": []
+   },
+   {
+    "group": "other",
+    "name": "Tail control",
+    "desc_en": "Two servomotors, powered by two batteries, move the tail surfaces to steer the bomb.",
+    "desc_nl": "Twee servomotoren op twee batterijen bewegen de staartvlakken om de bom te sturen.",
+    "details": []
+   },
+   {
+    "group": "weapons",
+    "name": "Bomb bodies",
+    "desc_en": "Fits standard FAB high-explosive bombs, thermobaric ODAB and RBK cluster bombs; the FAB-500 is used most.",
+    "desc_nl": "Past op standaard FAB-springbommen, thermobarische ODAB- en RBK-clusterbommen; de FAB-500 wordt het meest gebruikt.",
+    "details": [
+     {
+      "label_en": "Largest",
+      "label_nl": "Grootste",
+      "value": "FAB-3000 (3 t)"
+     }
+    ]
+   },
+   {
+    "group": "other",
+    "name": "UMPB D-30SN (related)",
+    "desc_en": "Powered version with a small jet engine and a FAB-250, also launched from Tornado-S rocket launchers.",
+    "desc_nl": "Versie met een kleine straalmotor en een FAB-250, ook af te vuren vanaf Tornado-S-raketwerpers.",
+    "details": [
+     {
+      "label_en": "Range",
+      "label_nl": "Bereik",
+      "value": "up to 90 km (estimate)"
+     }
+    ]
+   }
+  ],
+  "strengths_en": [
+   "Very cheap compared with missiles, so it can be used in large numbers",
+   "Lets aircraft attack from outside most short-range air defence",
+   "Uses huge existing stocks of Soviet-era bombs, up to 3 tonnes"
+  ],
+  "strengths_nl": [
+   "Erg goedkoop vergeleken met raketten, dus in grote aantallen in te zetten",
+   "Vliegtuigen kunnen aanvallen van buiten het bereik van de meeste luchtverdediging",
+   "Gebruikt enorme bestaande voorraden Sovjetbommen, tot 3 ton"
+  ],
+  "weaknesses_en": [
+   "Satellite jamming reduces accuracy; reports say up to 16 bombs were needed for one hit",
+   "Range is limited, so the carrier aircraft must come within reach of long-range air defence",
+   "Basic guidance: not suited to moving targets"
+  ],
+  "weaknesses_nl": [
+   "Storing van satellietsignalen maakt hem minder nauwkeurig; volgens berichten waren soms 16 bommen nodig voor één treffer",
+   "Beperkt bereik, dus het vliegtuig moet binnen bereik van luchtverdediging voor lange afstand komen",
+   "Eenvoudige geleiding: niet geschikt voor bewegende doelen"
+  ],
+  "operators": [
+   {
+    "iso2": "ru",
+    "country_en": "Russia",
+    "country_nl": "Rusland",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   }
+  ],
+  "image": null,
+  "wiki_url": "https://en.wikipedia.org/wiki/UMPK_(bomb_kit)",
+  "locked": true,
+  "source": "Wikipedia (CC BY-SA), checked and completed by hand",
+  "generated": "2026-12-09",
   "v": 2
  }
 }

@@ -120,7 +120,8 @@ SYSTEM_PROMPT = (
     "operators: [{iso2, country_en, country_nl, quantity, year, status}] for every country the text lists as an "
     "operator. iso2 = lowercase ISO 3166-1 alpha-2 code. quantity = the number as written in the text (e.g. '40', "
     "'about 300', 'unknown') or null when the text gives none; never estimate. year = the year that number refers "
-    "to if the text says so, else null. status = 'current' or 'former'. "
+    "to if the text says so, else null. status = 'current', 'ordered' (bought or approved, not yet delivered) or 'former'. "
+    "List each country once and each subsystem once. "
     "Dutch must be natural Dutch. Do not invent facts."
 )
 
@@ -154,18 +155,20 @@ def generate(system):
         if isinstance(o, dict) and re.fullmatch(r"[a-z]{2}", str(o.get("iso2", "")).lower()):
             ops.append({"iso2": o["iso2"].lower(), "country_en": o.get("country_en"), "country_nl": o.get("country_nl"),
                         "quantity": o.get("quantity"), "year": o.get("year"),
-                        "status": "former" if o.get("status") == "former" else "current"})
+                        "status": o.get("status") if o.get("status") in ("former", "ordered") else "current"})
     res["operators"] = ops
     for k in ("strengths_en", "strengths_nl", "weaknesses_en", "weaknesses_nl"):
         res[k] = flat_points(res.get(k))
-    subs = []
+    subs, seen = [], set()
     for x in res.get("subsystems") or []:
-        if not isinstance(x, dict) or not x.get("name"):
-            continue
+        if not isinstance(x, dict) or not x.get("name") or x["name"].strip().lower() in seen:
+            continue  # some models repeat one subsystem many times
+        seen.add(x["name"].strip().lower())
         x["group"] = x.get("group") if x.get("group") in ("sensors", "weapons", "protection", "communications", "propulsion", "other") else "other"
         x["details"] = [d for d in x.get("details") or [] if isinstance(d, dict) and d.get("value") and (d.get("label_en") or d.get("label_nl"))][:4]
         subs.append(x)
-    res["subsystems"] = subs
+    res["subsystems"] = subs[:14]
+    res["operators"] = list({o["iso2"]: o for o in ops}.values())
     if not img:
         img = find_image(system, art)
     return {**res, "image": img, "wiki_url": art["url"], "generated": date.today().isoformat(),

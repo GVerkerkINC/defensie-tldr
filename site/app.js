@@ -6,6 +6,7 @@ const I18N = {
     tagline: "Defensienieuws in het kort",
     tab_news: "Nieuws & conflicten",
     tab_systems: "Wapensystemen",
+    tab_countries: "Landen",
     tab_archive: "Archief",
     tab_situation: "Situatiebeeld",
     sit_title: "Situatiebeeld",
@@ -134,7 +135,9 @@ const I18N = {
     origin: "Herkomst", manufacturer: "Fabrikant", in_service: "In dienst",
     role: "Toepassing", specs: "Kerngegevens", subsystems: "Subsystemen",
     strengths: "Sterke punten", weaknesses: "Zwakke punten",
-    operators: "Gebruikers", former: "Voormalige gebruikers",
+    operators: "Gebruikers", former: "Voormalige gebruikers", ordered: "Besteld of goedgekeurd",
+    wd_facts: "Wikidata", wd_service_entry: "In dienst sinds", wd_produced: "Aantal gebouwd", wd_mass: "Gewicht", wd_length: "Lengte",
+    wd_wingspan: "Spanwijdte", wd_speed: "Snelheid", wd_range: "Bereik", wd_manufacturer: "Fabrikant", wd_op_note: "Gebruikers zonder aantal komen uit Wikidata.",
     in_conflicts: "In conflicten", recent_news: "Recent nieuws",
     no_detail: "De uitgebreide systeemkaart wordt nog gemaakt.",
     photo: "Foto", card_source: "Bron: Wikipedia (CC BY-SA), samengevat met AI en kan fouten bevatten.",
@@ -151,6 +154,7 @@ const I18N = {
     tagline: "Defence news in brief",
     tab_news: "News & conflicts",
     tab_systems: "Weapon systems",
+    tab_countries: "Countries",
     tab_archive: "Archive",
     tab_situation: "Situation",
     sit_title: "Situation picture",
@@ -279,7 +283,9 @@ const I18N = {
     origin: "Origin", manufacturer: "Manufacturer", in_service: "In service",
     role: "Role", specs: "Key data", subsystems: "Subsystems",
     strengths: "Strengths", weaknesses: "Weaknesses",
-    operators: "Operators", former: "Former operators",
+    operators: "Operators", former: "Former operators", ordered: "Ordered or approved",
+    wd_facts: "Wikidata", wd_service_entry: "In service since", wd_produced: "Number built", wd_mass: "Mass", wd_length: "Length",
+    wd_wingspan: "Wingspan", wd_speed: "Speed", wd_range: "Range", wd_manufacturer: "Manufacturer", wd_op_note: "Operators without a number come from Wikidata.",
     in_conflicts: "In conflicts", recent_news: "Recent news",
     no_detail: "The full system card is still being prepared.",
     photo: "Photo", card_source: "Source: Wikipedia (CC BY-SA), summarised with AI and may contain errors.",
@@ -332,10 +338,12 @@ const flag = (iso, label) => `<span class="flag" tabindex="0" data-tip="${esc(la
 /* ---------------------------------------------------------------- routing */
 function readHash() {
   const h = decodeURIComponent(location.hash.replace(/^#/, ""));
-  state.tab = "news"; state.conflict = null; state.system = null; state.sysConflict = null;
+  state.tab = "news"; state.conflict = null; state.system = null; state.sysConflict = null; state.country = null; state.ctyAlliance = null;
   if (h.startsWith("situatie")) { state.tab = "situation"; const m = h.match(/c=([\w-]+)/); state.sitConflict = m ? m[1] : null; }
   else if (h.startsWith("archief")) { state.tab = "archive"; const m = h.match(/c=([\w-]+)/); state.arch.open = m ? m[1] : state.arch.open; }
   else if (h.startsWith("systeem/")) { state.tab = "systems"; state.system = h.slice(8); }
+  else if (h.startsWith("land/")) { state.tab = "countries"; state.country = h.slice(5).toLowerCase(); }
+  else if (h.startsWith("landen")) { state.tab = "countries"; const m = h.match(/a=([\w-]+)/); state.ctyAlliance = m ? m[1] : null; }
   else if (h.startsWith("systemen")) { state.tab = "systems"; const m = h.match(/c=([\w-]+)/); state.sysConflict = m ? m[1] : null; }
   else { const m = h.match(/^c=([\w-]+)/); state.conflict = m ? m[1] : null; }
 }
@@ -347,12 +355,14 @@ function route() {
   $("#view-systems").hidden = state.tab !== "systems";
   $("#view-archive").hidden = state.tab !== "archive";
   $("#view-situation").hidden = state.tab !== "situation";
+  $("#view-countries").hidden = state.tab !== "countries";
   document.querySelectorAll(".tabs a").forEach((a) => a.classList.toggle("on", a.dataset.tab === state.tab));
   state.confMore = false;
   if (!state.data) return;
   if (state.tab === "news") { renderNewsPage(); setTimeout(() => map && map.invalidateSize(), 50); }
   else if (state.tab === "archive") renderArchive();
   else if (state.tab === "situation") renderSituation();
+  else if (state.tab === "countries") renderCountries();
   else renderSystemsPage();
   window.scrollTo({ top: 0 });
 }
@@ -877,8 +887,14 @@ function renderSystemDetail() {
   const ids = byId();
   const arts = s.articles.map((id) => ids[id]).filter(Boolean);
   const img = s.image || D?.image;
-  const ops = (D?.operators || []);
-  const opHtml = (list) => `<div class="ops">${list.map((o) => `<div class="op">${flag(o.iso2, countryName(o.iso2))}<span class="op-q">${o.quantity ? esc(o.quantity) : "?"}${o.year ? ` <span class="muted">(${esc(o.year)})</span>` : ""}</span></div>`).join("")}</div>`;
+  const wd = s.wd || {};
+  const ops = [...(D?.operators || [])];
+  for (const o of wd.operators || []) {  // Wikidata adds operators the article summary missed
+    if (!ops.some((x) => x.iso2 === o.iso2)) ops.push({ iso2: o.iso2, quantity: null, year: null, status: o.former ? "former" : "current", wd: true });
+  }
+  const opHtml = (list) => `<div class="ops">${list.map((o) => `<a class="op" href="#land/${esc(o.iso2)}">${flag(o.iso2, countryName(o.iso2))}<span class="op-q">${o.quantity ? esc(o.quantity) : o.wd ? "·" : "?"}${o.year ? ` <span class="muted">(${esc(o.year)})</span>` : ""}</span></a>`).join("")}</div>`;
+  const wdRows = ["service_entry", "produced", "mass", "length", "wingspan", "speed", "range"].filter((k) => wd[k]).map((k) => [t("wd_" + k), wd[k]]);
+  if (wd.manufacturer && !D?.manufacturer) wdRows.unshift([t("wd_manufacturer"), wd.manufacturer.join(", ")]);
   const groups = {};
   (D?.subsystems || []).forEach((x) => (groups[x.group] = groups[x.group] || []).push(x));
   $("#sys-detail").innerHTML = `
@@ -888,6 +904,8 @@ function renderSystemDetail() {
         <div class="sys-photo">${img?.thumb ? `<img src="${esc(safeUrl(img.thumb))}" alt="${esc(s.name)}" referrerpolicy="no-referrer">` : placeholder(s)}</div>
         ${img ? `<p class="credit">${t("photo")}: ${esc(img.artist || "Wikimedia Commons")} · ${img.license_url ? `<a href="${esc(safeUrl(img.license_url))}" target="_blank" rel="noopener">${esc(img.license)}</a>` : esc(img.license)} · <a href="${esc(safeUrl(img.page))}" target="_blank" rel="noopener">Wikimedia Commons</a></p>` : ""}
         ${D?.specs?.length ? `<h3>${t("specs")}</h3><table class="stats specs"><tbody>${D.specs.map((x) => `<tr><td>${esc(x["label_" + L])}</td><td>${esc(x.value)}</td></tr>`).join("")}</tbody></table>` : ""}
+        ${wdRows.length ? `<h3>${t("wd_facts")}</h3><table class="stats specs"><tbody>${wdRows.map(([k, v]) => `<tr><td>${esc(k)}</td><td>${esc(v)}</td></tr>`).join("")}</tbody></table>
+          <p class="src"><a href="https://www.wikidata.org/wiki/${esc(wd.qid)}" target="_blank" rel="noopener">Wikidata ${esc(wd.qid)} ↗</a> (CC0)</p>` : ""}
       </div>
       <div class="sys-right">
         <h1>${esc(s.name)}</h1>
@@ -908,9 +926,10 @@ function renderSystemDetail() {
             <div><h3 class="good">${t("strengths")}</h3><ul>${(D["strengths_" + L] || []).map((x) => `<li>${esc(x)}</li>`).join("")}</ul></div>
             <div><h3 class="bad">${t("weaknesses")}</h3><ul>${(D["weaknesses_" + L] || []).map((x) => `<li>${esc(x)}</li>`).join("")}</ul></div>
           </div>
-          ${ops.length ? `<h3>${t("operators")}</h3>${opHtml(ops.filter((o) => o.status !== "former"))}
+          ${ops.length ? `<h3>${t("operators")}</h3>${opHtml(ops.filter((o) => o.status !== "former" && o.status !== "ordered"))}
+            ${ops.some((o) => o.status === "ordered") ? `<h4 class="muted">${t("ordered")}</h4>${opHtml(ops.filter((o) => o.status === "ordered"))}` : ""}
             ${ops.some((o) => o.status === "former") ? `<h4 class="muted">${t("former")}</h4>${opHtml(ops.filter((o) => o.status === "former"))}` : ""}
-            <p class="small muted">${t("quantity_note")}</p>` : ""}
+            <p class="small muted">${t("quantity_note")}${ops.some((o) => o.wd) ? " " + t("wd_op_note") : ""}</p>` : ""}
           <p class="small muted">${t("card_source")} <a href="${esc(safeUrl(D.wiki_url))}" target="_blank" rel="noopener">Wikipedia ↗</a></p>
         ` : `<p class="muted">${t("no_detail")}</p>`}
         ${confs.length ? `<h3>${t("in_conflicts")}</h3><div class="chips-row">${confs.map((c) => `<a class="chip" href="#c=${esc(c.key)}"><i class="dot ${esc(c.level)}"></i>${esc(c.name[L])} ${(s.used_in[c.key] || []).map((iso) => flag(iso)).join("")}</a>`).join("")}</div>` : ""}

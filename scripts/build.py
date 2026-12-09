@@ -448,6 +448,8 @@ def write_systems(doc, items):
     details = json.loads(detail_path.read_text(encoding="utf-8")) if detail_path.exists() else {}
     images_path = DATA / "systems_images.json"
     images = json.loads(images_path.read_text(encoding="utf-8")) if images_path.exists() else {}
+    wd_path = DATA / "systems_wikidata.json"  # weekly, from scripts/reference.py
+    wikidata = json.loads(wd_path.read_text(encoding="utf-8")) if wd_path.exists() else {}
     out = []
     for s in doc["systems"]:
         rel = [it for it in items if s["id"] in it["systems"]]
@@ -460,7 +462,8 @@ def write_systems(doc, items):
                     "conflicts": conflicts,
                     "articles": [it["id"] for it in rel][:12],
                     "image": images.get(s["id"]) or (details.get(s["id"]) or {}).get("image"),
-                    "detail": details.get(s["id"])})
+                    "detail": details.get(s["id"]),
+                    "wd": wikidata.get(s["id"])})
     SYSTEMS_OUT.parent.mkdir(parents=True, exist_ok=True)
     SYSTEMS_OUT.write_text(json.dumps({"groups": doc["groups"], "systems": out}, ensure_ascii=False,
                                       separators=(",", ":")), encoding="utf-8")

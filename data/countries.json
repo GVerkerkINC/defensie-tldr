@@ -1,0 +1,561 @@
+{
+ "_note": "Countries on the Landen tab. iso3 is used to match SIPRI/World Bank data. Alliance membership is kept by hand.",
+ "countries": [
+  {
+   "iso2": "al",
+   "iso3": "ALB"
+  },
+  {
+   "iso2": "be",
+   "iso3": "BEL"
+  },
+  {
+   "iso2": "bg",
+   "iso3": "BGR"
+  },
+  {
+   "iso2": "ca",
+   "iso3": "CAN"
+  },
+  {
+   "iso2": "hr",
+   "iso3": "HRV"
+  },
+  {
+   "iso2": "cz",
+   "iso3": "CZE"
+  },
+  {
+   "iso2": "dk",
+   "iso3": "DNK"
+  },
+  {
+   "iso2": "ee",
+   "iso3": "EST"
+  },
+  {
+   "iso2": "fi",
+   "iso3": "FIN"
+  },
+  {
+   "iso2": "fr",
+   "iso3": "FRA"
+  },
+  {
+   "iso2": "de",
+   "iso3": "DEU"
+  },
+  {
+   "iso2": "gr",
+   "iso3": "GRC"
+  },
+  {
+   "iso2": "hu",
+   "iso3": "HUN"
+  },
+  {
+   "iso2": "is",
+   "iso3": "ISL"
+  },
+  {
+   "iso2": "it",
+   "iso3": "ITA"
+  },
+  {
+   "iso2": "lv",
+   "iso3": "LVA"
+  },
+  {
+   "iso2": "lt",
+   "iso3": "LTU"
+  },
+  {
+   "iso2": "lu",
+   "iso3": "LUX"
+  },
+  {
+   "iso2": "me",
+   "iso3": "MNE"
+  },
+  {
+   "iso2": "nl",
+   "iso3": "NLD"
+  },
+  {
+   "iso2": "mk",
+   "iso3": "MKD"
+  },
+  {
+   "iso2": "no",
+   "iso3": "NOR"
+  },
+  {
+   "iso2": "pl",
+   "iso3": "POL"
+  },
+  {
+   "iso2": "pt",
+   "iso3": "PRT"
+  },
+  {
+   "iso2": "ro",
+   "iso3": "ROU"
+  },
+  {
+   "iso2": "sk",
+   "iso3": "SVK"
+  },
+  {
+   "iso2": "si",
+   "iso3": "SVN"
+  },
+  {
+   "iso2": "es",
+   "iso3": "ESP"
+  },
+  {
+   "iso2": "se",
+   "iso3": "SWE"
+  },
+  {
+   "iso2": "tr",
+   "iso3": "TUR"
+  },
+  {
+   "iso2": "gb",
+   "iso3": "GBR"
+  },
+  {
+   "iso2": "us",
+   "iso3": "USA"
+  },
+  {
+   "iso2": "ru",
+   "iso3": "RUS"
+  },
+  {
+   "iso2": "ua",
+   "iso3": "UKR"
+  },
+  {
+   "iso2": "by",
+   "iso3": "BLR"
+  },
+  {
+   "iso2": "cn",
+   "iso3": "CHN"
+  },
+  {
+   "iso2": "ir",
+   "iso3": "IRN"
+  },
+  {
+   "iso2": "il",
+   "iso3": "ISR"
+  },
+  {
+   "iso2": "in",
+   "iso3": "IND"
+  },
+  {
+   "iso2": "pk",
+   "iso3": "PAK"
+  },
+  {
+   "iso2": "kp",
+   "iso3": "PRK"
+  },
+  {
+   "iso2": "kr",
+   "iso3": "KOR"
+  },
+  {
+   "iso2": "jp",
+   "iso3": "JPN"
+  },
+  {
+   "iso2": "tw",
+   "iso3": "TWN"
+  },
+  {
+   "iso2": "au",
+   "iso3": "AUS"
+  },
+  {
+   "iso2": "sa",
+   "iso3": "SAU"
+  },
+  {
+   "iso2": "ae",
+   "iso3": "ARE"
+  },
+  {
+   "iso2": "qa",
+   "iso3": "QAT"
+  },
+  {
+   "iso2": "eg",
+   "iso3": "EGY"
+  },
+  {
+   "iso2": "dz",
+   "iso3": "DZA"
+  },
+  {
+   "iso2": "sy",
+   "iso3": "SYR"
+  },
+  {
+   "iso2": "lb",
+   "iso3": "LBN"
+  },
+  {
+   "iso2": "ye",
+   "iso3": "YEM"
+  },
+  {
+   "iso2": "sd",
+   "iso3": "SDN"
+  },
+  {
+   "iso2": "ml",
+   "iso3": "MLI"
+  },
+  {
+   "iso2": "bf",
+   "iso3": "BFA"
+  },
+  {
+   "iso2": "ne",
+   "iso3": "NER"
+  },
+  {
+   "iso2": "cd",
+   "iso3": "COD"
+  },
+  {
+   "iso2": "so",
+   "iso3": "SOM"
+  },
+  {
+   "iso2": "ht",
+   "iso3": "HTI"
+  },
+  {
+   "iso2": "ve",
+   "iso3": "VEN"
+  },
+  {
+   "iso2": "ph",
+   "iso3": "PHL"
+  },
+  {
+   "iso2": "vn",
+   "iso3": "VNM"
+  },
+  {
+   "iso2": "mm",
+   "iso3": "MMR"
+  },
+  {
+   "iso2": "sg",
+   "iso3": "SGP"
+  },
+  {
+   "iso2": "jo",
+   "iso3": "JOR"
+  },
+  {
+   "iso2": "ma",
+   "iso3": "MAR"
+  },
+  {
+   "iso2": "bh",
+   "iso3": "BHR"
+  },
+  {
+   "iso2": "kz",
+   "iso3": "KAZ"
+  },
+  {
+   "iso2": "am",
+   "iso3": "ARM"
+  },
+  {
+   "iso2": "az",
+   "iso3": "AZE"
+  },
+  {
+   "iso2": "ge",
+   "iso3": "GEO"
+  },
+  {
+   "iso2": "ch",
+   "iso3": "CHE"
+  },
+  {
+   "iso2": "at",
+   "iso3": "AUT"
+  },
+  {
+   "iso2": "ie",
+   "iso3": "IRL"
+  },
+  {
+   "iso2": "nz",
+   "iso3": "NZL"
+  },
+  {
+   "iso2": "br",
+   "iso3": "BRA"
+  },
+  {
+   "iso2": "za",
+   "iso3": "ZAF"
+  },
+  {
+   "iso2": "id",
+   "iso3": "IDN"
+  },
+  {
+   "iso2": "my",
+   "iso3": "MYS"
+  },
+  {
+   "iso2": "th",
+   "iso3": "THA"
+  },
+  {
+   "iso2": "et",
+   "iso3": "ETH"
+  },
+  {
+   "iso2": "rs",
+   "iso3": "SRB"
+  }
+ ],
+ "alliances": {
+  "nato": {
+   "nl": "NAVO",
+   "en": "NATO",
+   "members": [
+    "al",
+    "be",
+    "bg",
+    "ca",
+    "hr",
+    "cz",
+    "dk",
+    "ee",
+    "fi",
+    "fr",
+    "de",
+    "gr",
+    "hu",
+    "is",
+    "it",
+    "lv",
+    "lt",
+    "lu",
+    "me",
+    "nl",
+    "mk",
+    "no",
+    "pl",
+    "pt",
+    "ro",
+    "sk",
+    "si",
+    "es",
+    "se",
+    "tr",
+    "gb",
+    "us"
+   ]
+  },
+  "eu": {
+   "nl": "EU",
+   "en": "EU",
+   "members": [
+    "at",
+    "be",
+    "bg",
+    "hr",
+    "cy",
+    "cz",
+    "dk",
+    "ee",
+    "fi",
+    "fr",
+    "de",
+    "gr",
+    "hu",
+    "ie",
+    "it",
+    "lv",
+    "lt",
+    "lu",
+    "mt",
+    "nl",
+    "pl",
+    "pt",
+    "ro",
+    "sk",
+    "si",
+    "es",
+    "se"
+   ]
+  },
+  "jef": {
+   "nl": "Joint Expeditionary Force",
+   "en": "Joint Expeditionary Force",
+   "members": [
+    "gb",
+    "dk",
+    "ee",
+    "fi",
+    "is",
+    "lv",
+    "lt",
+    "nl",
+    "no",
+    "se"
+   ]
+  },
+  "five_eyes": {
+   "nl": "Five Eyes",
+   "en": "Five Eyes",
+   "members": [
+    "us",
+    "gb",
+    "ca",
+    "au",
+    "nz"
+   ]
+  },
+  "aukus": {
+   "nl": "AUKUS",
+   "en": "AUKUS",
+   "members": [
+    "au",
+    "gb",
+    "us"
+   ]
+  },
+  "quad": {
+   "nl": "Quad",
+   "en": "Quad",
+   "members": [
+    "us",
+    "jp",
+    "in",
+    "au"
+   ]
+  },
+  "anzus": {
+   "nl": "ANZUS",
+   "en": "ANZUS",
+   "members": [
+    "au",
+    "nz",
+    "us"
+   ]
+  },
+  "us_treaty": {
+   "nl": "Verdragsbondgenoot VS",
+   "en": "US treaty ally",
+   "members": [
+    "jp",
+    "kr",
+    "ph"
+   ]
+  },
+  "csto": {
+   "nl": "CSTO",
+   "en": "CSTO",
+   "members": [
+    "ru",
+    "by",
+    "kz",
+    "kg",
+    "tj",
+    "am"
+   ],
+   "note": {
+    "am": {
+     "nl": "deelname bevroren",
+     "en": "participation frozen"
+    }
+   }
+  },
+  "sco": {
+   "nl": "SCO",
+   "en": "SCO",
+   "members": [
+    "cn",
+    "ru",
+    "in",
+    "pk",
+    "ir",
+    "kz",
+    "kg",
+    "tj",
+    "uz",
+    "by"
+   ]
+  },
+  "ru_kp": {
+   "nl": "Verdrag Rusland–Noord-Korea (2024)",
+   "en": "Russia–North Korea treaty (2024)",
+   "members": [
+    "ru",
+    "kp"
+   ]
+  },
+  "cn_kp": {
+   "nl": "Verdrag China–Noord-Korea (1961)",
+   "en": "China–North Korea treaty (1961)",
+   "members": [
+    "cn",
+    "kp"
+   ]
+  },
+  "gcc": {
+   "nl": "Samenwerkingsraad van de Golf",
+   "en": "Gulf Cooperation Council",
+   "members": [
+    "sa",
+    "ae",
+    "qa",
+    "bh",
+    "kw",
+    "om"
+   ]
+  },
+  "aes": {
+   "nl": "Alliantie van Sahelstaten",
+   "en": "Alliance of Sahel States",
+   "members": [
+    "ml",
+    "bf",
+    "ne"
+   ]
+  },
+  "brics": {
+   "nl": "BRICS",
+   "en": "BRICS",
+   "members": [
+    "br",
+    "ru",
+    "in",
+    "cn",
+    "za",
+    "eg",
+    "et",
+    "ir",
+    "ae",
+    "id"
+   ]
+  }
+ }
+}
