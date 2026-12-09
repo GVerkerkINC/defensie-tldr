@@ -1,0 +1,34 @@
+name: Check Cloudflare Access
+
+# Read-only: lists the Access applications and their policies for the site, so problems with the
+# login can be diagnosed without the dashboard. Needs "Access: Apps and Policies" on the token.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+    steps:
+      - name: Secrets present
+        env:
+          SITE_PASSWORD: ${{ secrets.SITE_PASSWORD }}
+        run: |
+          [ -n "$SITE_PASSWORD" ] && echo "SITE_PASSWORD: set" || echo "SITE_PASSWORD: not set"
+      - name: Access applications and policies
+        run: |
+          api="https://api.cloudflare.com/client/v4/accounts/$CLOUDFLARE_ACCOUNT_ID/access"
+          auth="Authorization: Bearer $CLOUDFLARE_API_TOKEN"
+          apps=$(curl -s -H "$auth" "$api/apps")
+          echo "$apps" | jq -c '{success, errors}'
+          echo "$apps" | jq -c '.result[]? | {id, name, domain, self_hosted_domains, destinations, type, policies: [.policies[]? | {name, decision, include, exclude, require}]}'
+          echo "--- organization"
+          curl -s -H "$auth" "$api/organizations" | jq -c '{success, errors, auth_domain: .result.auth_domain, name: .result.name}'
+          echo "--- login methods"
+          curl -s -H "$auth" "$api/identity_providers" | jq -c '{success, errors, idps: [.result[]? | {name, type}]}'
