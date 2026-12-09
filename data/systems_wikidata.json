@@ -7,6 +7,10 @@
     "former": false
    },
    {
+    "iso2": "ca",
+    "former": false
+   },
+   {
     "iso2": "ch",
     "former": false
    },
@@ -108,10 +112,6 @@
  "m1-abrams": {
   "qid": "Q173684",
   "operators": [
-   {
-    "iso2": "au",
-    "former": false
-   },
    {
     "iso2": "eg",
     "former": false
@@ -326,10 +326,6 @@
   "qid": "Q2590112",
   "operators": [
    {
-    "iso2": "au",
-    "former": false
-   },
-   {
     "iso2": "cl",
     "former": false
    },
@@ -381,6 +377,10 @@
  "s-400": {
   "qid": "Q861006",
   "operators": [
+   {
+    "iso2": "cn",
+    "former": false
+   },
    {
     "iso2": "ru",
     "former": false
@@ -564,10 +564,6 @@
  "f-35": {
   "qid": "Q29261",
   "operators": [
-   {
-    "iso2": "au",
-    "former": false
-   },
    {
     "iso2": "gb",
     "former": false
@@ -887,6 +883,10 @@
   "qid": "Q55520",
   "operators": [
    {
+    "iso2": "cn",
+    "former": false
+   },
+   {
     "iso2": "ir",
     "former": false
    },
@@ -1026,6 +1026,10 @@
   "qid": "Q1333260",
   "operators": [
    {
+    "iso2": "cn",
+    "former": false
+   },
+   {
     "iso2": "dz",
     "former": false
    },
@@ -1060,10 +1064,6 @@
   "operators": [
    {
     "iso2": "ae",
-    "former": false
-   },
-   {
-    "iso2": "au",
     "former": false
    },
    {
@@ -1112,10 +1112,6 @@
    },
    {
     "iso2": "no",
-    "former": false
-   },
-   {
-    "iso2": "nz",
     "former": false
    },
    {
