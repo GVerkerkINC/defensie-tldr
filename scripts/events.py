@@ -129,11 +129,11 @@ def update(items, conflicts, llm_json, now, force=False, log=print):
             "\n\nALREADY ON THE TIMELINE:\n" +
             ("\n".join(f"- {e['conflict']} | {e['date']} | {e['title_en']}" for e in known[:40]) or "(none)"))
     res = llm_json(SYSTEM, user, max_tokens=3500)
-    doc["ai_run"] = now.strftime("%Y-%m-%dT%H:%M:%SZ")
-    if not res:
+    if not res:  # quota or model trouble: try again on the next hourly run
         log("events: no answer from the model")
         save(doc, now)
         return doc
+    doc["ai_run"] = now.strftime("%Y-%m-%dT%H:%M:%SZ")
     by_id = {it["id"]: it for it in items}
     used = {i for e in doc["events"] for i in e.get("ids") or []}
     today = now.strftime("%Y-%m-%d")
