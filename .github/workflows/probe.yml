@@ -1,0 +1,30 @@
+name: Probe sources (temporary)
+on:
+  push:
+    branches: [claude/project-thread-zgnhao]
+    paths: [.github/workflows/probe.yml]
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - run: |
+          set -x
+          B=https://services9.arcgis.com/weJ1QsnbMYJlCHdG/ArcGIS/rest/services
+          curl -s -m 60 "$B?f=json" | head -c 6000; echo
+          curl -s -m 60 "$B/Daily_Chokepoints_Data/FeatureServer/0/query?where=1%3D1&outFields=portid,portname&returnDistinctValues=true&returnGeometry=false&f=json" | head -c 5000; echo
+          curl -s -m 60 "$B/Daily_Chokepoints_Data/FeatureServer/0/query?where=1%3D1&outFields=*&orderByFields=date%20DESC&resultRecordCount=3&returnGeometry=false&f=json" | head -c 4000; echo
+          curl -s -m 60 "$B/PortWatch_chokepoints_database/FeatureServer/0/query?where=1%3D1&outFields=*&resultRecordCount=2&f=json" | head -c 4000; echo
+          curl -s -m 60 -A "Mozilla/5.0" "https://www.easa.europa.eu/en/domains/air-operations/czibs/export-json" | head -c 4000; echo
+          curl -s -m 60 -A "Mozilla/5.0" "https://msi.nga.mil/api/publications/broadcast-warn?status=active&output=json" -o bw.json; ls -la bw.json; head -c 3000 bw.json; echo
+          python3 - <<'PY'
+          import json
+          d=json.load(open('bw.json'))
+          ws=d.get('broadcast-warn',d)
+          print(type(ws), len(ws))
+          from collections import Counter
+          print(Counter(w.get('navArea') for w in ws))
+          for w in ws[:3]: print(json.dumps(w)[:1500])
+          PY
