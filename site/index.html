@@ -25,6 +25,7 @@
         <a href="#" data-tab="news" data-i18n="tab_news"></a>
         <a href="#situatie" data-tab="situation" data-i18n="tab_situation"></a>
         <a href="#systemen" data-tab="systems" data-i18n="tab_systems"></a>
+        <a href="#landen" data-tab="countries" data-i18n="tab_countries"></a>
         <a href="#archief" data-tab="archive" data-i18n="tab_archive"></a>
       </nav>
       <div class="top-right">
@@ -130,6 +131,24 @@
     <div id="sys-detail" hidden></div>
   </main>
 
+  <!-- ============ Page: countries ============ -->
+  <main id="view-countries" class="wrap" hidden>
+    <div id="cty-list-view">
+      <div class="section-head">
+        <h1 data-i18n="cty_title"></h1>
+        <div class="cty-tools">
+          <select id="cty-sort" aria-label="Sort"></select>
+          <input id="cty-search" type="search" autocomplete="off">
+        </div>
+      </div>
+      <p class="muted" data-i18n="cty_intro"></p>
+      <div id="cty-alliances" class="filters"></div>
+      <div id="cty-grid" class="cty-grid"></div>
+      <p id="cty-sources" class="src"></p>
+    </div>
+    <div id="cty-detail" hidden></div>
+  </main>
+
   <!-- ============ Page 3: archive ============ -->
   <main id="view-archive" class="wrap" hidden>
     <div class="section-head"><h1 data-i18n="archive_title"></h1></div>
@@ -147,6 +166,7 @@
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
   <script src="app.js?v=dev"></script>
   <script src="situation.js?v=dev"></script>
+  <script src="countries.js?v=dev"></script>
   <script src="briefing.js?v=dev"></script>
 </body>
 </html>
