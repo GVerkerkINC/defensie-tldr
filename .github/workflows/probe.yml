@@ -12,12 +12,7 @@ jobs:
     steps:
       - run: |
           UA="DefensieTLDR/1.0 (+https://github.com/GVerkerkINC/defensie-tldr)"
-          echo "== NGA"; curl -sS -m 60 -A "$UA" -o bw.json -w "%{http_code} %{size_download}\n" "https://msi.nga.mil/api/publications/broadcast-warn?status=active&output=json" 2>&1 | tail -5
-          python3 - <<'PY' || true
-          import json
-          from collections import Counter
-          d=json.load(open('bw.json')); ws=d.get('broadcast-warn',d)
-          print(len(ws)); print(Counter(w.get('navArea') for w in ws))
-          for w in ws[:2]: print(json.dumps(w)[:1200])
-          PY
-          echo "== USCG navalAct"; curl -sS -m 60 -A "$UA" -w "\n%{http_code}\n" "https://navcen.uscg.gov/sites/default/files/msi/navalAct_1.geojson" 2>&1 | head -c 1500; echo
+          for u in "https://msi.nga.mil/api/publications/broadcast-warn?output=json" "https://msi.nga.mil/" ; do
+            echo "== $u"; curl -sS -m 60 -A "$UA" -D - -o b.out -w "%{http_code} %{size_download}\n" "$u" 2>&1 | head -20
+            sed -e 's/<[^>]*>//g' b.out | tr -s ' \n' | head -c 800; echo
+          done
