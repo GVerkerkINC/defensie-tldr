@@ -141,7 +141,9 @@ def kiel():
         if not head:
             continue
         col = {h: i for i, h in enumerate(head) if h}
-        val_col = next((col[c] for c in ("tot_sub_activity_value_EUR", "tot_activity_value_EUR") if c in col), None)
+        # rows with total_value_dummy == 1 carry the commitment total at the activity level
+        # (release 32: US military EUR 65.9 bn); the sub-activity column holds only the parts
+        val_col = next((col[c] for c in ("tot_activity_value_EUR", "tot_sub_activity_value_EUR") if c in col), None)
         if val_col is None:
             continue
         dummy = col.get("total_value_dummy")
