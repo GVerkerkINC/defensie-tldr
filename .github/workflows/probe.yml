@@ -12,7 +12,7 @@ jobs:
     steps:
       - run: |
           UA="DefensieTLDR/1.0 (+https://github.com/GVerkerkINC/defensie-tldr)"
-          for u in "https://msi.nga.mil/api/publications/broadcast-warn?output=json" "https://msi.nga.mil/" ; do
-            echo "== $u"; curl -sS -m 60 -A "$UA" -D - -o b.out -w "%{http_code} %{size_download}\n" "$u" 2>&1 | head -20
-            sed -e 's/<[^>]*>//g' b.out | tr -s ' \n' | head -c 800; echo
+          for u in "https://msi.nga.mil/api/publications/broadcast-warn?output=json&status=A" "https://msi.om.east.paas.nga.mil/api/publications/broadcast-warn?output=json" "https://msi.nga.mil/home"; do
+            echo "== $u"; curl -sS -m 60 -A "$UA" -H "Accept: application/json" -o b.out -w "%{http_code} %{size_download} %{content_type}\n" "$u" 2>&1 | tail -3
+            head -c 600 b.out | tr -s ' \n'; echo
           done
