@@ -32,3 +32,9 @@ jobs:
           curl -s -H "$auth" "$api/organizations" | jq -c '{success, errors, auth_domain: .result.auth_domain, name: .result.name}'
           echo "--- login methods"
           curl -s -H "$auth" "$api/identity_providers" | jq -c '{success, errors, idps: [.result[]? | {name, type}]}'
+      - name: What an anonymous visitor gets
+        run: |
+          for u in https://defensie-tldr.pages.dev/ https://defensie-tldr.pages.dev/data/news.json; do
+            echo "== $u"
+            curl -s -o /dev/null -D - "$u?nocache=$RANDOM" | grep -iE '^(HTTP|location|cf-access|www-authenticate|cache-control|cf-cache-status|server)' || true
+          done
