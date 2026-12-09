@@ -22,6 +22,7 @@
       </a>
       <nav class="tabs" aria-label="Pages">
         <a href="#" data-tab="news" data-i18n="tab_news"></a>
+        <a href="#situatie" data-tab="situation" data-i18n="tab_situation"></a>
         <a href="#systemen" data-tab="systems" data-i18n="tab_systems"></a>
         <a href="#archief" data-tab="archive" data-i18n="tab_archive"></a>
       </nav>
@@ -88,6 +89,30 @@
     </section>
   </main>
 
+  <!-- ============ Page: situation picture (aircraft and fires per conflict) ============ -->
+  <main id="view-situation" class="wrap" hidden>
+    <div class="section-head">
+      <h1 data-i18n="sit_title"></h1>
+      <span id="sit-updated" class="muted small"></span>
+    </div>
+    <p class="muted" data-i18n="sit_intro"></p>
+    <div id="sit-conflicts" class="filters"></div>
+    <div id="sit-layers" class="sit-layers"></div>
+    <section class="sit-top">
+      <div class="sit-map-col">
+        <div id="sit-map"></div>
+        <div id="sit-legend" class="map-legend"></div>
+      </div>
+      <div class="scroll-box panel-box"><aside id="sit-panel" class="panel"></aside><div class="scroll-hint" aria-hidden="true"></div></div>
+    </section>
+    <div id="sit-status" class="sit-status"></div>
+    <p class="muted small" data-i18n="sit_limits"></p>
+    <p class="muted small"><span data-i18n="sit_attrib"></span>: aircraft positions <a href="https://airplanes.live/" target="_blank" rel="noopener">airplanes.live</a>
+      (ADS-B, community receivers); aircraft roles <a href="https://github.com/sdr-enthusiasts/plane-alert-db" target="_blank" rel="noopener">plane-alert-db</a>
+      (<a href="https://opendatacommons.org/licenses/odbl/1-0/" target="_blank" rel="noopener">ODbL</a>); fires
+      <a href="https://firms.modaps.eosdis.nasa.gov/" target="_blank" rel="noopener">NASA FIRMS</a> (VIIRS).</p>
+  </main>
+
   <!-- ============ Page 2: weapon systems ============ -->
   <main id="view-systems" class="wrap" hidden>
     <div id="sys-list-view">
@@ -118,5 +143,6 @@
 
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
   <script src="app.js?v=dev"></script>
+  <script src="situation.js?v=dev"></script>
 </body>
 </html>

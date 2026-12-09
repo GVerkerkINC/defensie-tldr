@@ -41,12 +41,18 @@ jobs:
 
       - run: pip install -r requirements.txt
 
-      # State between runs (the previous news.json) lives on the `state` branch,
-      # because the private Pages site cannot be fetched without signing in.
+      # State between runs lives on the `state` branch, because the private Pages site cannot be
+      # fetched without signing in: the previous news.json, the other deployed data files (so an hour
+      # without new articles can still redeploy the situation picture) and the situation baselines.
       - name: Load previous state
         run: |
+          mkdir -p "$RUNNER_TEMP/state" site/data
           if git fetch --depth=1 origin state 2>/dev/null; then
-            git show FETCH_HEAD:news.json > "$RUNNER_TEMP/previous.json" || true
+            git archive FETCH_HEAD | tar -x -C "$RUNNER_TEMP/state" || true
+            cp "$RUNNER_TEMP/state/news.json" "$RUNNER_TEMP/previous.json" || true
+            for f in news.json systems.json ukraine_territory.geojson situation.json; do
+              if [ -f "$RUNNER_TEMP/state/$f" ]; then cp "$RUNNER_TEMP/state/$f" site/data/; fi
+            done
           else
             echo "no state branch yet"
           fi
@@ -66,6 +72,16 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python scripts/build.py
 
+      # Situatiebeeld: military aircraft (airplanes.live) and fires (NASA FIRMS, only with the
+      # FIRMS_MAP_KEY secret) inside each conflict zone. Runs every hour, also when there is no news.
+      - name: Situation picture
+        id: situation
+        continue-on-error: true
+        env:
+          FIRMS_MAP_KEY: ${{ secrets.FIRMS_MAP_KEY }}
+          SITUATION_STATE: ${{ runner.temp }}/state/situation_state.json
+        run: python scripts/situation.py
+
       - name: Save conflict history
         if: github.event.schedule == '0 5 * * *' || inputs.daily == true
         run: |
@@ -76,38 +92,52 @@ jobs:
           git commit -m "Daily conflict history"
           for i in 1 2 3; do git pull --rebase origin main && git push && break; sleep 5; done
 
+      # Deploy when there are new articles or a new situation snapshot, as long as the news data
+      # exists (it comes from this build or, in a quiet hour, from the state branch).
+      - name: Decide on deploy
+        id: deploy_check
+        run: |
+          if [ -f site/data/news.json ] && { [ "${{ steps.build.outputs.changed }}" = "true" ] || [ "${{ steps.situation.outputs.changed }}" = "true" ]; }; then
+            echo "deploy=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "deploy=false" >> "$GITHUB_OUTPUT"
+          fi
+
       - name: Cache-bust CSS and JS
-        if: steps.build.outputs.changed == 'true'
+        if: steps.deploy_check.outputs.deploy == 'true'
         run: sed -i "s/?v=dev/?v=${GITHUB_SHA::8}/g" site/index.html
 
       - uses: actions/configure-pages@v5
-        if: steps.build.outputs.changed == 'true'
+        if: steps.deploy_check.outputs.deploy == 'true'
 
       - uses: actions/upload-pages-artifact@v4
-        if: steps.build.outputs.changed == 'true'
+        if: steps.deploy_check.outputs.deploy == 'true'
         with:
           path: site
 
       - id: deploy
         uses: actions/deploy-pages@v4
-        if: steps.build.outputs.changed == 'true'
+        if: steps.deploy_check.outputs.deploy == 'true'
         continue-on-error: true   # GitHub's Pages API sometimes can't see the artifact yet; retried below
 
       - name: Wait before retrying the deploy
-        if: steps.build.outputs.changed == 'true' && steps.deploy.outcome == 'failure'
+        if: steps.deploy_check.outputs.deploy == 'true' && steps.deploy.outcome == 'failure'
         run: sleep 30
 
       - id: deploy_retry
         uses: actions/deploy-pages@v4
-        if: steps.build.outputs.changed == 'true' && steps.deploy.outcome == 'failure'
+        if: steps.deploy_check.outputs.deploy == 'true' && steps.deploy.outcome == 'failure'
 
       - name: Save state
-        if: steps.build.outputs.changed == 'true'
+        if: steps.deploy_check.outputs.deploy == 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          blob=$(git hash-object -w site/data/news.json)
-          tree=$(printf '100644 blob %s\tnews.json\n' "$blob" | git mktree)
+          entries=""
+          add() { if [ -f "$1" ]; then entries="$entries$(printf '100644 blob %s\t%s' "$(git hash-object -w "$1")" "$2")\n"; fi; }
+          for f in news.json systems.json ukraine_territory.geojson situation.json; do add "site/data/$f" "$f"; done
+          add "$RUNNER_TEMP/state/situation_state.json" situation_state.json
+          tree=$(printf "$entries" | git mktree)
           commit=$(git commit-tree "$tree" -m "State $(date -u +%FT%TZ)")
           for i in 1 2 3; do git push -f origin "$commit:refs/heads/state" && break; sleep 5; done
 
