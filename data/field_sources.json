@@ -16,7 +16,7 @@
  "reddit": [
   {"sub": "UkraineWarVideoReport", "conflict": "ukraine", "min_score": 1500, "graphic": true},
   {"sub": "UkrainianConflict", "conflict": "ukraine", "min_score": 300},
-  {"sub": "UkraineRussiaReport", "conflict": "ukraine", "min_score": 300, "graphic": true},
+  {"sub": "UkraineRussiaReport", "conflict": "ukraine", "min_score": 100, "graphic": true},
   {"sub": "UkraineWarReports", "conflict": "ukraine", "min_score": 20, "graphic": true},
   {"sub": "CredibleDefense", "conflict": null, "min_score": 100},
   {"sub": "geopolitics", "conflict": null, "min_score": 150},
