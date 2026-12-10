@@ -57,9 +57,27 @@
  },
  {
   "date": "2026-12-10",
-  "count": 9,
-  "fighting": 9,
+  "count": 5,
+  "fighting": 5,
   "top": [
+   {
+    "title_en": "Mali: Lawyer Mountaga Tall Celebrates 70th Birthday in Secret State Security Cell",
+    "title_nl": "Mali: advocaat Mountaga Tall viert 70e verjaardag in geheime staatsveiligheidscel",
+    "link": "https://www.rfi.fr/fr/afrique/20261210-mali-l-avocat-mountaga-tall-passe-l-anniversaire-de-ses-70-ans-dans-une-cellule-secr%C3%A8te-de-la-s%C3%A9curit%C3%A9-d-%C3%A9tat",
+    "source": "RFI Afrique"
+   },
+   {
+    "title_en": "SC denounces nepotism and favouritism in appointments to state departments",
+    "title_nl": "Hooggerechtshof veroordeelt nepotisme en vriendjespolitiek bij benoemingen",
+    "link": "https://www.dawn.com/news/2050332/sc-denounces-nepotism-and-favouritism-in-appointments-to-state-departments",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "EU‑AES relations: Europe wants to steer its African policy differently",
+    "title_nl": "EU‑AES‑relaties: Europa wil Afrikaans beleid anders inrichten",
+    "link": "https://www.rfi.fr/fr/podcasts/le-grand-invit%C3%A9-afrique/20261210-relations-ue-aes-l-europe-veut-orienter-sa-politique-africaine-de-mani%C3%A8re-diff%C3%A9rente",
+    "source": "RFI Afrique"
+   },
    {
     "title_en": "N-Cert warns of Microsoft Exchange spoofing flaw",
     "title_nl": "N-Cert waarschuwt voor Microsoft Exchange-spoofingfout",
@@ -71,24 +89,6 @@
     "title_nl": "Mali: journalist Chahana Takiou uit de gevangenis vrijgelaten, “zijn strijd voor vrijheden zal niet sterven”",
     "link": "https://www.rfi.fr/fr/afrique/20261209-mali-le-journaliste-chahana-takiou-est-sorti-de-prison-son-combat-pour-les-libert%C3%A9s-ne-s-%C3%A9teindra-pas",
     "source": "RFI Afrique"
-   },
-   {
-    "title_en": "Sahel: nine European countries want to resume dialogue with juntas, France opposes",
-    "title_nl": "Sahel: negen Europese landen willen dialoog met junta's hervatten, Frankrijk weerstaat",
-    "link": "https://www.rfi.fr/fr/afrique/20261209-sahel-neuf-pays-europ%C3%A9ens-veulent-renouer-le-dialogue-avec-les-juntes-la-france-s-y-oppose",
-    "source": "RFI Afrique"
-   },
-   {
-    "title_en": "Niger: Arab nationals expelled to Chad",
-    "title_nl": "Niger: Arabische onderdanen uitgezet naar Tsjaad",
-    "link": "https://www.france24.com/fr/vid%C3%A9o/20261209-niger-des-ressortissants-arabes-expuls%C3%A9s-vers-le-tchad",
-    "source": "France 24 Afrique"
-   },
-   {
-    "title_en": "Niger: Mahamid Arab community ordered to leave the country",
-    "title_nl": "Niger: Mahamid Arabische gemeenschap moet land verlaten",
-    "link": "https://www.france24.com/fr/vid%C3%A9o/20261209-niger-la-communaut%C3%A9-arabe-mahamid-somm%C3%A9e-de-quitter-le-pays",
-    "source": "France 24 Afrique"
    }
   ]
  }

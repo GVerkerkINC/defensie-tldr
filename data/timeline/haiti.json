@@ -13,9 +13,15 @@
  },
  {
   "date": "2026-12-10",
-  "count": 1,
-  "fighting": 1,
+  "count": 2,
+  "fighting": 2,
   "top": [
+   {
+    "title_en": "Haiti Intensifies Attack on Gangs",
+    "title_nl": "Haïti versterkt aanval op bendeleden",
+    "link": "https://www.taipeitimes.com/News/world/archives/2026/12/11/2003869285",
+    "source": "Taipei Times"
+   },
    {
     "title_en": "Haiti gang violence drives families from their homes in Carrefour",
     "title_nl": "Bendegeweld in Haïti dwingt families hun huizen in Carrefour te verlaten",

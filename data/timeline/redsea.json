@@ -51,9 +51,21 @@
  },
  {
   "date": "2026-12-10",
-  "count": 13,
-  "fighting": 13,
+  "count": 5,
+  "fighting": 5,
   "top": [
+   {
+    "title_en": "Women in Yemen face growing hardship as war rages on",
+    "title_nl": "Vrouwen in Jemen ondervinden toenemende moeilijkheden terwijl de oorlog voortwoedt",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/women-in-yemen-face-growing-hardship-as-war-rages-on?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Saudi Arabia spends billions on defence but Houthi attacks keep hitting high‑rise targets",
+    "title_nl": "Saudi-Arabië geeft miljarden uit aan defensie, toch raken Houthi's hoge gebouwen",
+    "link": "https://nos.nl/l/2643231",
+    "source": "NOS Buitenland"
+   },
    {
     "title_en": "Air strikes intensify on Sanaa as Saudi Arabia, Houthis trade harsher blows",
     "title_nl": "Luchtaanvallen intensiveren in Sanaa terwijl Saoedi-Arabië en Houthi's hardere slagen uitwisselen",
@@ -71,18 +83,6 @@
     "title_nl": "Saudische coalitie en Jemenitische regering slaan op Houthi’s na aanval op Riyadh",
     "link": "https://www.aljazeera.com/news/2026/12/9/saudi-led-coalition-yemeni-government-attack-houthis-after-riyadh-strike?traffic_source=rss",
     "source": "Al Jazeera"
-   },
-   {
-    "title_en": "Houthis launch attacks on targets in Riyadh, Jeddah, other cities in Saudi Arabia",
-    "title_nl": "Houthi's lanceren aanvallen op doelen in Riyad, Jeddah en andere Saoedische steden",
-    "link": "https://tass.com/world/2232063",
-    "source": "TASS"
-   },
-   {
-    "title_en": "Saudi Arabia Says Houthi Strike on Riyadh’s Kingdom Tower Injured 13",
-    "title_nl": "Saoedi-Arabië meldt Houthi‑aanval op Kingdom Tower in Riyadh verwondde 13",
-    "link": "https://thedefensepost.com/2026/12/09/saudi-arabia-houthi-strike/",
-    "source": "The Defense Post"
    }
   ]
  }

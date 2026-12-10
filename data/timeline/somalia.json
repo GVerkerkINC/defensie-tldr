@@ -20,8 +20,15 @@
  },
  {
   "date": "2026-12-10",
-  "count": 0,
-  "fighting": 0,
-  "top": []
+  "count": 1,
+  "fighting": 1,
+  "top": [
+   {
+    "title_en": "What’s the impact of renewed violence in Somalia?",
+    "title_nl": "Wat is de impact van de hernieuwde geweld in Somalië?",
+    "link": "https://www.aljazeera.com/video/inside-story/2026/12/10/whats-the-impact-of-renewed-violence-in-somalia?traffic_source=rss",
+    "source": "Al Jazeera"
+   }
+  ]
  }
 ]
