@@ -50,14 +50,27 @@ MAX_NEW_SUMMARIES = int(os.environ.get("MAX_NEW_SUMMARIES", "40"))
 BATCH = 10
 # AI providers (OpenAI-compatible chat endpoints), tried in order. A model that answers 429
 # (quota) is skipped for the rest of the run, so the free quotas of several providers add up.
+# Each provider is only used when its key is set. FREE_LLM_API is a generic slot for any
+# OpenAI-compatible endpoint, such as a self-hosted FreeLLMAPI router (base URL ending in /v1).
 GROQ_KEY = os.environ.get("GROQ_API_KEY", "")
 GEMINI_KEY = os.environ.get("GEMINI_API_KEY", "")
 GROQ_URL = "https://api.groq.com/openai/v1/chat/completions"
 GEMINI_URL = "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions"
-_groq_models = os.environ.get("GROQ_MODELS") or "openai/gpt-oss-120b,qwen/qwen3.8-27b,openai/gpt-oss-20b"
-_gemini_models = os.environ.get("GEMINI_MODELS") or "gemini-flash-lite-latest,gemini-flash-latest"
-PROVIDERS = ([("groq", GROQ_URL, GROQ_KEY, m.strip()) for m in _groq_models.split(",") if m.strip()] if GROQ_KEY else []) + \
-            ([("gemini", GEMINI_URL, GEMINI_KEY, m.strip()) for m in _gemini_models.split(",") if m.strip()] if GEMINI_KEY else [])
+_free_base = (os.environ.get("FREE_LLM_API_URL") or "").strip().rstrip("/")
+_PROVIDER_SPECS = [
+    # name, key, chat-completions URL, models (env override, then default)
+    ("groq", GROQ_KEY, GROQ_URL,
+     os.environ.get("GROQ_MODELS") or "openai/gpt-oss-120b,qwen/qwen3.8-27b,openai/gpt-oss-20b"),
+    ("gemini", GEMINI_KEY, GEMINI_URL,
+     os.environ.get("GEMINI_MODELS") or "gemini-flash-lite-latest,gemini-flash-latest"),
+    ("mistral", os.environ.get("MISTRAL_API_KEY", ""), "https://api.mistral.ai/v1/chat/completions",
+     os.environ.get("MISTRAL_MODELS") or "mistral-small-latest,mistral-medium-latest"),
+    ("freellm", os.environ.get("FREE_LLM_API_KEY", ""),
+     (_free_base if _free_base.endswith("/chat/completions") else _free_base + "/chat/completions") if _free_base else "",
+     os.environ.get("FREE_LLM_API_MODELS") or "auto"),
+]
+PROVIDERS = [(name, url, key, m.strip()) for name, key, url, models in _PROVIDER_SPECS if key and url
+             for m in models.split(",") if m.strip()]
 if os.environ.get("PREFER") == "gemini":  # system cards: Gemini first for quality
     PROVIDERS.sort(key=lambda p: p[0] != "gemini")
 MODELS = [p[3] for p in PROVIDERS]
@@ -259,7 +272,7 @@ def llm_json(system, user, max_tokens=3000):
     global _llm_disabled, _llm_calls
     if _llm_disabled or not PROVIDERS:
         return None
-    for name, url, key, model in [p for p in PROVIDERS if p[3] not in _exhausted]:
+    for name, url, key, model in [p for p in PROVIDERS if (p[0], p[3]) not in _exhausted]:
         for attempt in range(2):
             if _llm_calls:
                 time.sleep(5 + attempt * 20)  # stay under per-minute limits
@@ -299,7 +312,7 @@ def llm_json(system, user, max_tokens=3000):
                     time.sleep(float(retry_after) + 1)  # per-minute limit: wait and retry this model
                     continue
                 if ex.code in (401, 403, 404, 429):
-                    _exhausted.add(model)  # no access, unknown model or out of quota
+                    _exhausted.add((name, model))  # no access, unknown model or out of quota
                     break
                 if ex.code not in (500, 502, 503, 504):
                     break
