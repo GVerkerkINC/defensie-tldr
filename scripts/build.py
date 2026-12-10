@@ -37,12 +37,14 @@ import lifecycle  # noqa: E402
 import losses  # noqa: E402
 import briefing  # noqa: E402  (parked: see BRIEFING below)
 import events  # noqa: E402
+import archive  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 OUT = ROOT / "site" / "data" / "news.json"
 SYSTEMS_OUT = ROOT / "site" / "data" / "systems.json"
 TERRITORY_OUT = ROOT / "site" / "data" / "ukraine_territory.geojson"
+ARCHIVE_DIR = ROOT / "site" / "data" / "archive"
 
 WINDOW_DAYS = int(os.environ.get("WINDOW_DAYS", "14"))
 MAX_ITEMS = 500
@@ -671,6 +673,11 @@ def main():
         f"; items with loss claims {sum(1 for it in items if it.get('loss_claims'))}; status " +
         json.dumps({c["key"]: c["status"]["status"] for c in conflict_out if c["status"]["status"] != "active"}))
     log(f"wrote {OUT} ({OUT.stat().st_size // 1024} KB), {_llm_calls} model calls")
+    try:  # Archief: keep every article beyond the newest MAX_ITEMS shown on the news page
+        added, ndays = archive.update(items, ARCHIVE_DIR)
+        log(f"archive: {added} new articles, {ndays} days")
+    except Exception as ex:  # noqa: BLE001
+        log(f"archive failed: {ex}")
     set_output("changed", "true")
 
 

@@ -78,6 +78,11 @@ const I18N = {
     timeline: "Tijdlijn (artikelen per dag)", no_timeline: "Nog geen tijdlijn: die wordt vanaf nu dagelijks opgebouwd.",
     history: "Statusgeschiedenis", ended_on: "Beëindigd op", outcome: "Uitkomst", agreement: "Akkoord",
     archive_empty: "Geen conflicten gevonden met deze filters.",
+    aa_title: "Artikelarchief",
+    aa_intro: "Alle artikelen die op de site hebben gestaan, per dag bewaard. De nieuwspagina toont alleen de nieuwste 500.",
+    aa_7: "Laatste 7 dagen", aa_30: "Laatste 30 dagen", aa_all: "Alles", aa_conflict: "Conflict", aa_all_conf: "Alle conflicten",
+    aa_search: "Zoeken in titels en samenvattingen", aa_count: (n, d) => `${n} artikelen uit ${d} dagen`,
+    aa_empty: "Geen artikelen gevonden met deze filters.", aa_none: "Het archief wordt vanaf nu opgebouwd.", aa_loading: "Archief laden…",
     open_conflict: "Open conflict →", fighting_week: (n) => `${n} gevechtsmeldingen in 7 dagen`,
     world: "Wereldoverzicht",
     back_world: "← Terug naar wereldoverzicht",
@@ -230,6 +235,11 @@ const I18N = {
     timeline: "Timeline (articles per day)", no_timeline: "No timeline yet: it is built up daily from now on.",
     history: "Status history", ended_on: "Ended on", outcome: "Outcome", agreement: "Agreement",
     archive_empty: "No conflicts match these filters.",
+    aa_title: "Article archive",
+    aa_intro: "Every article that has been on the site, kept per day. The news page only shows the newest 500.",
+    aa_7: "Last 7 days", aa_30: "Last 30 days", aa_all: "All", aa_conflict: "Conflict", aa_all_conf: "All conflicts",
+    aa_search: "Search titles and summaries", aa_count: (n, d) => `${n} articles from ${d} days`,
+    aa_empty: "No articles match these filters.", aa_none: "The archive is built up from now on.", aa_loading: "Loading archive…",
     open_conflict: "Open conflict →", fighting_week: (n) => `${n} fighting reports in 7 days`,
     world: "World overview",
     back_world: "← Back to world overview",
@@ -317,6 +327,7 @@ const state = {
   tab: "news", conflict: null, system: null, sysConflict: null,
   cat: "all", q: "", sysQ: "", shown: PAGE, confMore: false, party: 0, mapTheme: localStorage.getItem("mapTheme") || "light", cbar: { open: false, level: null },
   arch: { period: "all", region: "", party: "", open: null }, timelines: {},
+  aa: { range: "7", conf: "", q: "", shown: 50, index: null, days: {} },
 };
 
 let map, markers = {}, overlay = null, territoryGeo = null;
@@ -806,6 +817,7 @@ function renderArchive() {
   $("#af-region").onchange = (e) => { A.region = e.target.value; renderArchiveList(); };
   $("#af-party").oninput = (e) => { A.party = e.target.value; renderArchiveList(); };
   renderArchiveList();
+  renderArticleArchive();
 }
 function partyText(c) {
   return (c.sides || []).flat().map((p) => [p.name?.en, p.name?.nl, p.flag ? countryName(p.flag) : ""].join(" ")).join(" ") + " " + (c.countries || []).map(countryName).join(" ");
@@ -842,6 +854,55 @@ function renderArchiveList() {
     </article>`;
   }).join("") : `<p class="empty">${t("archive_empty")}</p>`;
   if (A.open && list.some((c) => c.key === A.open)) loadTimeline(A.open);
+}
+/* Artikelarchief: data/archive/index.json lists the days, data/archive/YYYY-MM-DD.json the articles. */
+async function renderArticleArchive() {
+  const A = state.aa, L = state.lang, d = state.data;
+  if (!A.index) {
+    $("#aa-list").innerHTML = `<p class="small muted">${t("aa_loading")}</p>`;
+    try { A.index = await (await fetch("data/archive/index.json", { cache: "no-cache" })).json(); } catch { A.index = { days: {} }; }
+  }
+  const allDays = Object.keys(A.index.days || {}).sort().reverse();
+  const months = [...new Set(allDays.map((x) => x.slice(0, 7)))];
+  const sel = (id, opts, val) => `<select id="${id}">${opts.map(([v, l]) => `<option value="${esc(v)}" ${v === val ? "selected" : ""}>${esc(l)}</option>`).join("")}</select>`;
+  const monthName = (m) => new Date(m + "-15T12:00:00Z").toLocaleDateString(L10(), { month: "long", year: "numeric" });
+  $("#aa-filters").innerHTML = `
+    <label>${t("f_period")} ${sel("aa-range", [["7", t("aa_7")], ["30", t("aa_30")], ...months.map((m) => [m, monthName(m)]), ["all", t("aa_all")]], A.range)}</label>
+    <label>${t("aa_conflict")} ${sel("aa-conf", [["", t("aa_all_conf")], ...d.conflicts.map((c) => [c.key, c.name[L]])], A.conf)}</label>
+    <label>${t("search")} <input id="aa-q" type="search" value="${esc(A.q)}" placeholder="${esc(t("aa_search"))}"></label>`;
+  $("#aa-range").onchange = (e) => { A.range = e.target.value; A.shown = 50; renderArticleArchive(); };
+  $("#aa-conf").onchange = (e) => { A.conf = e.target.value; A.shown = 50; renderArticleList(); };
+  $("#aa-q").oninput = (e) => { A.q = e.target.value; A.shown = 50; renderArticleList(); };
+  if (!allDays.length) { $("#aa-list").innerHTML = `<p class="empty">${t("aa_none")}</p>`; return; }
+  const from = /^\d+$/.test(A.range) ? new Date(Date.now() - (Number(A.range) - 1) * 864e5).toISOString().slice(0, 10) : "";
+  A.want = allDays.filter((x) => A.range === "all" || (from ? x >= from : x.startsWith(A.range)));
+  const missing = A.want.filter((x) => !A.days[x]);
+  if (missing.length) {
+    $("#aa-list").innerHTML = `<p class="small muted">${t("aa_loading")}</p>`;
+    await Promise.all(missing.map(async (x) => {
+      try { A.days[x] = await (await fetch(`data/archive/${x}.json`, { cache: "no-cache" })).json(); } catch { A.days[x] = []; }
+    }));
+  }
+  renderArticleList();
+}
+function renderArticleList() {
+  const A = state.aa, d = state.data, q = A.q.trim().toLowerCase();
+  const confName = Object.fromEntries(d.conflicts.map((c) => [c.key, c.name[state.lang]]));
+  const list = (A.want || []).flatMap((x) => A.days[x] || []).filter((r) =>
+    (!A.conf || (r.conflicts || []).includes(A.conf)) &&
+    (!q || [r.title_nl, r.title_en, r.tldr_nl, r.tldr_en, r.source].join(" ").toLowerCase().includes(q)));
+  const rows = list.slice(0, A.shown).map((r) => `<article class="card compact"><div class="card-body">
+      <div class="meta"><span>${esc(r.source)}${stypeBadge(r)}</span><span>${fmtDate(r.published)} ${r.published.slice(11, 16)}</span></div>
+      <h3><a href="${esc(safeUrl(r.link))}" target="_blank" rel="noopener">${esc(r["title_" + state.lang] || r.title_en || r.title_nl)}</a></h3>
+      ${tldr(r) ? `<p class="tldr">${esc(tldr(r))}</p>` : ""}
+      <div class="tags">${(r.conflicts || []).map((k) => `<a class="tag conflict-tag" href="#c=${esc(k)}">${esc(confName[k] || k)}</a>`).join("")}
+        ${(r.cats || []).slice(0, 3).map((k) => `<span class="tag" data-cat="${esc(k)}">${esc(d.categories[k]?.[state.lang] || k)}</span>`).join("")}</div>
+    </div></article>`).join("");
+  $("#aa-list").innerHTML = `<p class="small muted">${t("aa_count", list.length, (A.want || []).length)}</p>` +
+    (list.length ? `<div class="aa-items">${rows}</div>` : `<p class="empty">${t("aa_empty")}</p>`) +
+    (list.length > A.shown ? `<button id="aa-more" class="btn">${t("show_more", list.length - A.shown)}</button>` : "");
+  const more = $("#aa-more");
+  if (more) more.onclick = () => { A.shown += 100; renderArticleList(); };
 }
 async function loadTimeline(key) {
   const box = () => document.getElementById("tl-" + key);

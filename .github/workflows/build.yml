@@ -23,7 +23,7 @@ on:
         default: false
 
 permissions:
-  contents: write   # commit conflict history (data/state, data/timeline, data/conflicts_auto.json)
+  contents: write   # commit conflict history (data/state, data/timeline, data/conflicts_auto.json, data/archive)
   issues: write     # notify about newly detected conflicts
   pages: write
   id-token: write
@@ -71,6 +71,10 @@ jobs:
           else
             echo "no state branch yet"
           fi
+          # Archief: articles per day. The repository's daily copy first, the state branch on top (newer).
+          mkdir -p site/data/archive
+          if [ -d data/archive ]; then cp data/archive/*.json site/data/archive/ 2>/dev/null || true; fi
+          if [ -d "$RUNNER_TEMP/state/archive" ]; then cp "$RUNNER_TEMP/state/archive/"*.json site/data/archive/ 2>/dev/null || true; fi
           # the timeline's daily copy in the repository, in case the state branch lost it
           if [ ! -f site/data/events.json ] && [ -f data/state/events.json ]; then cp data/state/events.json site/data/; fi
 
@@ -130,9 +134,16 @@ jobs:
         if: github.event.schedule == '5 5 * * *' || inputs.daily == true
         run: |
           if [ -f site/data/events.json ]; then mkdir -p data/state && cp site/data/events.json data/state/events.json; fi
+          # Archief: finished days (not today) into the repository, so the archive survives without the state branch
+          today=$(date -u +%F)
+          mkdir -p data/archive
+          for f in site/data/archive/????-??-??.json; do
+            [ -f "$f" ] || continue
+            if [ "$(basename "$f" .json)" \< "$today" ]; then cp "$f" data/archive/; fi
+          done
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          for p in data/state data/timeline data/conflicts_auto.json; do if [ -e "$p" ]; then git add "$p"; fi; done
+          for p in data/state data/timeline data/conflicts_auto.json data/archive; do if [ -e "$p" ]; then git add "$p"; fi; done
           if git diff --cached --quiet; then exit 0; fi
           git commit -m "Daily conflict history"
           for i in 1 2 3; do git pull --rebase origin main && git push && break; sleep 5; done
@@ -199,6 +210,15 @@ jobs:
           add "$RUNNER_TEMP/state/situation_state.json" situation_state.json
           add "$RUNNER_TEMP/state/signals_state.json" signals_state.json
           tree=$(printf "$entries" | git mktree)
+          # Archief: one file per day in an archive/ folder of the state tree
+          arch=""
+          for f in site/data/archive/*.json; do
+            [ -f "$f" ] && arch="$arch$(printf '100644 blob %s\t%s' "$(git hash-object -w "$f")" "$(basename "$f")")\n"
+          done
+          if [ -n "$arch" ]; then
+            atree=$(printf "$arch" | git mktree)
+            tree=$( { git ls-tree "$tree"; printf '040000 tree %s\tarchive\n' "$atree"; } | git mktree)
+          fi
           commit=$(git commit-tree "$tree" -m "State $(date -u +%FT%TZ)")
           for i in 1 2 3; do git push -f origin "$commit:refs/heads/state" && break; sleep 5; done
 
