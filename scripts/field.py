@@ -186,15 +186,19 @@ def reddit(sub, conflict, min_score, conflicts=None, matcher=None, graphic_sub=F
         except Exception as ex2:  # noqa: BLE001
             log(f"reddit r/{sub} failed: {ex2}")
             return []
-    out = []
+    out, why = [], {}
     for d in rows:
         rss = d.get("_rss")
-        if not rss and ((d.get("score") or 0) < min_score or d.get("over_18") or d.get("spoiler") or d.get("stickied")
-                        or d.get("removed_by_category") or d.get("distinguished")):
-            continue
+        if not rss:
+            skip = ("score" if (d.get("score") or 0) < min_score else "nsfw" if d.get("over_18") else
+                    "other" if d.get("spoiler") or d.get("stickied") or d.get("removed_by_category") or d.get("distinguished") else None)
+            if skip:
+                why[skip] = why.get(skip, 0) + 1
+                continue
         flair = (d.get("link_flair_text") or "").lower()
         title = d.get("title") or ""
         if any(w in flair or w in title.lower() for w in ("nsfw", "nsfl", "graphic", "gore", "megathread", "daily thread")):
+            why["flair"] = why.get("flair", 0) + 1
             continue
         body = (d.get("selftext") or "").strip()
         conf = conflict
@@ -229,6 +233,7 @@ def reddit(sub, conflict, min_score, conflicts=None, matcher=None, graphic_sub=F
                     "likes": d.get("score", 0), "comments": d.get("num_comments", 0),
                     **({"media": media} if media else {}), **({"side": post_side, "side_by": "flair" if flair_side(d.get("link_flair_text")) else "source"} if post_side else {}),
                     **({"flair": d.get("link_flair_text")[:60]} if d.get("link_flair_text") else {})})
+    log(f"reddit r/{sub}: {len(rows)} fetched, {len(out)} passed, skipped {why}")
     return out
 
 
@@ -262,7 +267,7 @@ def classify(posts, items, llm_json):
         f"id: {p['id']}\nplatform: {p['platform']}\nauthor: {p['author']}{' (official)' if p.get('official') else ''}\n"
         f"conflict: {p['conflict']}\ntext: {p['text'][:400]}\nnews:\n" + "\n".join(heads.get(p["conflict"], [])[:8])
         for p in posts)
-    res = llm_json(CLASSIFY_SYSTEM, user, max_tokens=3000) or {}
+    res = llm_json(CLASSIFY_SYSTEM, user, max_tokens=1000) or {}
     by = {r.get("id"): r for r in res.get("posts", []) if isinstance(r, dict)}
     for p in posts:
         r = by.get(p["id"])
@@ -361,24 +366,30 @@ def collect(prev_posts, items, llm_json, daily, conflicts=None, matcher=None):
         rd += reddit(r["sub"], r.get("conflict"), r.get("min_score", 100), conflicts, matcher, r.get("graphic", False), side=r.get("side"))
     log(f"field: reddit {len(rd)} posts passed the filters")
 
-    def fresh_new(lst, cap):
+    def fresh_new(lst, cap, ranked=False):
         seen, out = set(posts), []
-        for p in sorted(lst, key=lambda p: p.get("likes", 0), reverse=True):
+        for p in (lst if ranked else sorted(lst, key=lambda p: p.get("likes", 0), reverse=True)):
             if p["id"] not in seen and (p.get("published") or "") >= cutoff and p["text"]:
                 seen.add(p["id"])
                 out.append(p)
         return out[:cap]
-    new = fresh_new(fresh, MAX_NEW) + fresh_new(rd, MAX_NEW_REDDIT)
+    # Reddit: take the best post of every subreddit first, then the second best, ... so small subreddits get a turn
+    rank = {}
+    for p in sorted(rd, key=lambda p: p.get("likes", 0), reverse=True):
+        p["_rank"] = rank[p["author"]] = rank.get(p["author"], -1) + 1
+    rd.sort(key=lambda p: (p.pop("_rank"), -p.get("likes", 0)))
+    new = fresh_new(fresh, MAX_NEW) + fresh_new(rd, MAX_NEW_REDDIT, ranked=True)
     fresh += rd
     for p in new:
         p["status"] = "unverified"
         posts[p["id"]] = p
-    for i in range(0, len(new), 5):  # small batches: the free AI tier has a low tokens-per-minute limit
-        classify(new[i:i + 5], items, llm_json)
+    # batches of 3 with at most 1000 output tokens: the fallback model on Groq's free tier allows 1000 output tokens per minute
+    for i in range(0, len(new), 3):
+        classify(new[i:i + 3], items, llm_json)
     if daily:  # re-check posts that are still unverified against newer news
         recheck = [p for p in posts.values() if p.get("status") == "unverified" and p.get("classified")][:10]
-        for i in range(0, len(recheck), 5):
-            classify(recheck[i:i + 5], items, llm_json)
+        for i in range(0, len(recheck), 3):
+            classify(recheck[i:i + 3], items, llm_json)
     place_posts(posts.values(), items, conflicts)
     log(f"field: {len(fresh)} fetched, {len(new)} new, {len(posts)} kept, {sum(1 for p in posts.values() if p.get('place'))} on the map")
     return sorted([p for p in posts.values() if p.get("relevant", True)],
