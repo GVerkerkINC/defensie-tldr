@@ -52,6 +52,16 @@ Setup, once:
 - Stored in `site/data/events.json` (kept on the `state` branch, a daily copy in `data/state/events.json`), for 400 days. Status changes (ceasefire, dormant, ended) come from news.json.
 - Shown on the news page under the map (`site/timeline.js`): a time axis per conflict (7 days, 30 days or everything) and the list of events; with a conflict selected, only that conflict.
 
+## Algemeen (defence news per country)
+
+The news map has a **Conflict | Algemeen** switch (`#algemeen`, `#algemeen/nl`). Conflict is the default. In Algemeen the left column shows defence news (official defence websites first, then the press), the map a bubble per country (size = articles in the last 7 days, colour = most common kind of news) and pins on places named in articles, and the right column an overview or the profile of the clicked country: figures from the Landen tab, recent developments (AI), procurements, exercises, weapon systems, conflicts and a comparison with another country.
+
+- **Sources:** `data/official_sources.json`, per country the defence ministry and armed forces websites (84 countries and NATO). A source is an own RSS/Atom feed (`feed`: UK MOD, US DoD incl. contracts, Canada, BMVg) or a Google News search on the site (`site`), or for countries without a usable site a Google News search on the forces (`q`, shown as press). Google News is asked for a third of the countries per run.
+- **Script:** `scripts/general.py` runs hourly after the news build and writes `site/data/general.json`. The AI gives each new official article a Dutch/English title and summary, the countries, the kind of news (procurement, exercise, deployment, industry, policy, personnel), the place it is about, and procurement or exercise details. The news-feed articles get the same fields from the normal summary prompt (`scripts/gfields.py`); without AI, keywords decide. War reporting without such a topic stays in the Conflict view.
+- **Places:** the AI's place, or a factory, base or headquarters from `data/places.json` named in the text (Thales Nederland → Hengelo). The same list is the "Industrie en bases" layer.
+- **Country shapes:** `site/data/world.geojson`, Natural Earth 1:50m (public domain), made with `scripts/make_world.py`.
+- **Check the sources:** the workflow **Check official defence sources** (`general-check.yml`) fetches every source once, prints which return news and does a trial run without deploying. Locally: `python scripts/general.py --check`.
+
 ## Dagbriefing (parked)
 
 - The daily briefing is off for now: it is not shown on the site and not made in the daily run. It will come back later as an e-mail.

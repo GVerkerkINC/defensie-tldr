@@ -1,0 +1,1086 @@
+{
+ "_note": "Defence industry, bases and headquarters: a map layer in the Algemeen view, and places for articles that name one (alias = lowercase text in the title or text). Approximate coordinates (town level).",
+ "places": [
+  {
+   "name": "Thales Nederland, Hengelo",
+   "kind": "industry",
+   "iso2": "nl",
+   "lat": 52.266,
+   "lon": 6.793,
+   "aliases": [
+    "thales nederland",
+    "thales hengelo",
+    "hengelo"
+   ]
+  },
+  {
+   "name": "Damen Naval, Vlissingen",
+   "kind": "industry",
+   "iso2": "nl",
+   "lat": 51.443,
+   "lon": 3.596,
+   "aliases": [
+    "damen naval",
+    "damen schelde",
+    "vlissingen"
+   ]
+  },
+  {
+   "name": "Fokker / GKN Aerospace, Papendrecht",
+   "kind": "industry",
+   "iso2": "nl",
+   "lat": 51.83,
+   "lon": 4.69,
+   "aliases": [
+    "gkn fokker",
+    "fokker techniek",
+    "papendrecht"
+   ]
+  },
+  {
+   "name": "Marinebasis Den Helder",
+   "kind": "naval",
+   "iso2": "nl",
+   "lat": 52.959,
+   "lon": 4.776,
+   "aliases": [
+    "den helder",
+    "marinebasis den helder",
+    "nieuwe haven"
+   ]
+  },
+  {
+   "name": "Vliegbasis Volkel",
+   "kind": "air",
+   "iso2": "nl",
+   "lat": 51.657,
+   "lon": 5.708,
+   "aliases": [
+    "volkel"
+   ]
+  },
+  {
+   "name": "Vliegbasis Leeuwarden",
+   "kind": "air",
+   "iso2": "nl",
+   "lat": 53.229,
+   "lon": 5.761,
+   "aliases": [
+    "leeuwarden"
+   ]
+  },
+  {
+   "name": "Vliegbasis Woensdrecht",
+   "kind": "air",
+   "iso2": "nl",
+   "lat": 51.449,
+   "lon": 4.342,
+   "aliases": [
+    "woensdrecht"
+   ]
+  },
+  {
+   "name": "Vliegbasis Eindhoven",
+   "kind": "air",
+   "iso2": "nl",
+   "lat": 51.45,
+   "lon": 5.374,
+   "aliases": [
+    "vliegbasis eindhoven"
+   ]
+  },
+  {
+   "name": "Gilze-Rijen",
+   "kind": "air",
+   "iso2": "nl",
+   "lat": 51.567,
+   "lon": 4.932,
+   "aliases": [
+    "gilze-rijen",
+    "gilze rijen"
+   ]
+  },
+  {
+   "name": "De Peel",
+   "kind": "air",
+   "iso2": "nl",
+   "lat": 51.517,
+   "lon": 5.856,
+   "aliases": [
+    "de peel"
+   ]
+  },
+  {
+   "name": "Oirschot",
+   "kind": "base",
+   "iso2": "nl",
+   "lat": 51.503,
+   "lon": 5.313,
+   "aliases": [
+    "oirschot"
+   ]
+  },
+  {
+   "name": "Ermelo / Harskamp",
+   "kind": "base",
+   "iso2": "nl",
+   "lat": 52.1,
+   "lon": 5.73,
+   "aliases": [
+    "harskamp",
+    "ermelo"
+   ]
+  },
+  {
+   "name": "Havelte",
+   "kind": "base",
+   "iso2": "nl",
+   "lat": 52.77,
+   "lon": 6.24,
+   "aliases": [
+    "havelte"
+   ]
+  },
+  {
+   "name": "Seedorf (Duits-Nederlandse brigade)",
+   "kind": "base",
+   "iso2": "de",
+   "lat": 53.33,
+   "lon": 9.21,
+   "aliases": [
+    "seedorf"
+   ]
+  },
+  {
+   "name": "Ministerie van Defensie, Den Haag",
+   "kind": "hq",
+   "iso2": "nl",
+   "lat": 52.08,
+   "lon": 4.31,
+   "aliases": [
+    "ministerie van defensie",
+    "den haag"
+   ]
+  },
+  {
+   "name": "NAVO-hoofdkwartier, Brussel",
+   "kind": "hq",
+   "iso2": "be",
+   "lat": 50.879,
+   "lon": 4.425,
+   "aliases": [
+    "nato headquarters",
+    "navo-hoofdkwartier",
+    "nato hq",
+    "evere"
+   ]
+  },
+  {
+   "name": "SHAPE, Mons",
+   "kind": "hq",
+   "iso2": "be",
+   "lat": 50.497,
+   "lon": 3.98,
+   "aliases": [
+    "shape headquarters",
+    "mons"
+   ]
+  },
+  {
+   "name": "JFC Brunssum",
+   "kind": "hq",
+   "iso2": "nl",
+   "lat": 50.94,
+   "lon": 5.97,
+   "aliases": [
+    "brunssum"
+   ]
+  },
+  {
+   "name": "FN Herstal",
+   "kind": "industry",
+   "iso2": "be",
+   "lat": 50.66,
+   "lon": 5.62,
+   "aliases": [
+    "fn herstal",
+    "herstal"
+   ]
+  },
+  {
+   "name": "John Cockerill Defense, Seraing",
+   "kind": "industry",
+   "iso2": "be",
+   "lat": 50.6,
+   "lon": 5.5,
+   "aliases": [
+    "john cockerill"
+   ]
+  },
+  {
+   "name": "Rheinmetall, Düsseldorf",
+   "kind": "industry",
+   "iso2": "de",
+   "lat": 51.23,
+   "lon": 6.78,
+   "aliases": [
+    "rheinmetall"
+   ]
+  },
+  {
+   "name": "Rheinmetall Unterlüß",
+   "kind": "industry",
+   "iso2": "de",
+   "lat": 52.84,
+   "lon": 10.29,
+   "aliases": [
+    "unterlüß",
+    "unterluss"
+   ]
+  },
+  {
+   "name": "KNDS Deutschland, München",
+   "kind": "industry",
+   "iso2": "de",
+   "lat": 48.14,
+   "lon": 11.48,
+   "aliases": [
+    "knds deutschland",
+    "krauss-maffei",
+    "kmw"
+   ]
+  },
+  {
+   "name": "Hensoldt, Taufkirchen",
+   "kind": "industry",
+   "iso2": "de",
+   "lat": 48.05,
+   "lon": 11.61,
+   "aliases": [
+    "hensoldt"
+   ]
+  },
+  {
+   "name": "Diehl Defence, Überlingen",
+   "kind": "industry",
+   "iso2": "de",
+   "lat": 47.77,
+   "lon": 9.16,
+   "aliases": [
+    "diehl defence",
+    "diehl"
+   ]
+  },
+  {
+   "name": "TKMS, Kiel",
+   "kind": "industry",
+   "iso2": "de",
+   "lat": 54.32,
+   "lon": 10.14,
+   "aliases": [
+    "tkms",
+    "thyssenkrupp marine"
+   ]
+  },
+  {
+   "name": "Airbus Defence and Space, Manching",
+   "kind": "industry",
+   "iso2": "de",
+   "lat": 48.71,
+   "lon": 11.53,
+   "aliases": [
+    "airbus defence",
+    "manching"
+   ]
+  },
+  {
+   "name": "Ramstein Air Base",
+   "kind": "air",
+   "iso2": "de",
+   "lat": 49.437,
+   "lon": 7.6,
+   "aliases": [
+    "ramstein"
+   ]
+  },
+  {
+   "name": "Wiesbaden (USAREUR)",
+   "kind": "hq",
+   "iso2": "de",
+   "lat": 50.05,
+   "lon": 8.32,
+   "aliases": [
+    "wiesbaden"
+   ]
+  },
+  {
+   "name": "Thales, Paris",
+   "kind": "industry",
+   "iso2": "fr",
+   "lat": 48.83,
+   "lon": 2.27,
+   "aliases": [
+    "thales group",
+    "thales sa"
+   ]
+  },
+  {
+   "name": "Naval Group, Lorient",
+   "kind": "industry",
+   "iso2": "fr",
+   "lat": 47.74,
+   "lon": -3.37,
+   "aliases": [
+    "naval group"
+   ]
+  },
+  {
+   "name": "Dassault Aviation, Mérignac",
+   "kind": "industry",
+   "iso2": "fr",
+   "lat": 44.83,
+   "lon": -0.71,
+   "aliases": [
+    "dassault",
+    "rafale production"
+   ]
+  },
+  {
+   "name": "MBDA, Le Plessis-Robinson",
+   "kind": "industry",
+   "iso2": "fr",
+   "lat": 48.78,
+   "lon": 2.26,
+   "aliases": [
+    "mbda"
+   ]
+  },
+  {
+   "name": "Safran, Paris",
+   "kind": "industry",
+   "iso2": "fr",
+   "lat": 48.85,
+   "lon": 2.29,
+   "aliases": [
+    "safran"
+   ]
+  },
+  {
+   "name": "KNDS France (Nexter), Versailles",
+   "kind": "industry",
+   "iso2": "fr",
+   "lat": 48.8,
+   "lon": 2.13,
+   "aliases": [
+    "nexter",
+    "knds france"
+   ]
+  },
+  {
+   "name": "Toulon naval base",
+   "kind": "naval",
+   "iso2": "fr",
+   "lat": 43.11,
+   "lon": 5.92,
+   "aliases": [
+    "toulon"
+   ]
+  },
+  {
+   "name": "BAE Systems, Barrow-in-Furness",
+   "kind": "industry",
+   "iso2": "gb",
+   "lat": 54.11,
+   "lon": -3.23,
+   "aliases": [
+    "barrow-in-furness",
+    "barrow"
+   ]
+  },
+  {
+   "name": "BAE Systems, Glasgow (Govan)",
+   "kind": "industry",
+   "iso2": "gb",
+   "lat": 55.86,
+   "lon": -4.32,
+   "aliases": [
+    "govan",
+    "scotstoun",
+    "type 26"
+   ]
+  },
+  {
+   "name": "Babcock, Rosyth",
+   "kind": "industry",
+   "iso2": "gb",
+   "lat": 56.02,
+   "lon": -3.44,
+   "aliases": [
+    "rosyth",
+    "babcock"
+   ]
+  },
+  {
+   "name": "HMNB Clyde, Faslane",
+   "kind": "naval",
+   "iso2": "gb",
+   "lat": 56.06,
+   "lon": -4.82,
+   "aliases": [
+    "faslane"
+   ]
+  },
+  {
+   "name": "HMNB Portsmouth",
+   "kind": "naval",
+   "iso2": "gb",
+   "lat": 50.8,
+   "lon": -1.11,
+   "aliases": [
+    "portsmouth naval base",
+    "portsmouth"
+   ]
+  },
+  {
+   "name": "RAF Lossiemouth",
+   "kind": "air",
+   "iso2": "gb",
+   "lat": 57.71,
+   "lon": -3.34,
+   "aliases": [
+    "lossiemouth"
+   ]
+  },
+  {
+   "name": "RAF Marham",
+   "kind": "air",
+   "iso2": "gb",
+   "lat": 52.65,
+   "lon": 0.55,
+   "aliases": [
+    "marham"
+   ]
+  },
+  {
+   "name": "Northwood (PJHQ)",
+   "kind": "hq",
+   "iso2": "gb",
+   "lat": 51.62,
+   "lon": -0.42,
+   "aliases": [
+    "northwood"
+   ]
+  },
+  {
+   "name": "Saab, Linköping",
+   "kind": "industry",
+   "iso2": "se",
+   "lat": 58.41,
+   "lon": 15.62,
+   "aliases": [
+    "saab",
+    "linköping",
+    "gripen"
+   ]
+  },
+  {
+   "name": "Kockums, Karlskrona",
+   "kind": "industry",
+   "iso2": "se",
+   "lat": 56.16,
+   "lon": 15.59,
+   "aliases": [
+    "kockums",
+    "karlskrona"
+   ]
+  },
+  {
+   "name": "BAE Systems Hägglunds, Örnsköldsvik",
+   "kind": "industry",
+   "iso2": "se",
+   "lat": 63.29,
+   "lon": 18.72,
+   "aliases": [
+    "hägglunds",
+    "hagglunds",
+    "örnsköldsvik"
+   ]
+  },
+  {
+   "name": "Bofors, Karlskoga",
+   "kind": "industry",
+   "iso2": "se",
+   "lat": 59.33,
+   "lon": 14.52,
+   "aliases": [
+    "bofors",
+    "karlskoga"
+   ]
+  },
+  {
+   "name": "Kongsberg, Kongsberg",
+   "kind": "industry",
+   "iso2": "no",
+   "lat": 59.67,
+   "lon": 9.65,
+   "aliases": [
+    "kongsberg"
+   ]
+  },
+  {
+   "name": "Nammo, Raufoss",
+   "kind": "industry",
+   "iso2": "no",
+   "lat": 60.73,
+   "lon": 10.61,
+   "aliases": [
+    "nammo",
+    "raufoss"
+   ]
+  },
+  {
+   "name": "Patria, Hämeenlinna",
+   "kind": "industry",
+   "iso2": "fi",
+   "lat": 61.0,
+   "lon": 24.46,
+   "aliases": [
+    "patria"
+   ]
+  },
+  {
+   "name": "PGZ, Radom",
+   "kind": "industry",
+   "iso2": "pl",
+   "lat": 51.4,
+   "lon": 21.15,
+   "aliases": [
+    "pgz",
+    "polska grupa zbrojeniowa"
+   ]
+  },
+  {
+   "name": "Huta Stalowa Wola",
+   "kind": "industry",
+   "iso2": "pl",
+   "lat": 50.58,
+   "lon": 22.05,
+   "aliases": [
+    "huta stalowa wola",
+    "stalowa wola"
+   ]
+  },
+  {
+   "name": "Rzeszów (logistiek hub Oekraïne)",
+   "kind": "air",
+   "iso2": "pl",
+   "lat": 50.11,
+   "lon": 22.02,
+   "aliases": [
+    "rzeszów",
+    "rzeszow"
+   ]
+  },
+  {
+   "name": "Leonardo, Rome",
+   "kind": "industry",
+   "iso2": "it",
+   "lat": 41.9,
+   "lon": 12.48,
+   "aliases": [
+    "leonardo"
+   ]
+  },
+  {
+   "name": "Fincantieri, Trieste",
+   "kind": "industry",
+   "iso2": "it",
+   "lat": 45.65,
+   "lon": 13.77,
+   "aliases": [
+    "fincantieri"
+   ]
+  },
+  {
+   "name": "Navantia, Ferrol",
+   "kind": "industry",
+   "iso2": "es",
+   "lat": 43.48,
+   "lon": -8.24,
+   "aliases": [
+    "navantia",
+    "ferrol"
+   ]
+  },
+  {
+   "name": "Indra, Madrid",
+   "kind": "industry",
+   "iso2": "es",
+   "lat": 40.48,
+   "lon": -3.62,
+   "aliases": [
+    "indra"
+   ]
+  },
+  {
+   "name": "Rota naval base",
+   "kind": "naval",
+   "iso2": "es",
+   "lat": 36.64,
+   "lon": -6.35,
+   "aliases": [
+    "rota"
+   ]
+  },
+  {
+   "name": "Czechoslovak Group, Praag",
+   "kind": "industry",
+   "iso2": "cz",
+   "lat": 50.08,
+   "lon": 14.43,
+   "aliases": [
+    "czechoslovak group",
+    "csg"
+   ]
+  },
+  {
+   "name": "Lockheed Martin, Fort Worth",
+   "kind": "industry",
+   "iso2": "us",
+   "lat": 32.77,
+   "lon": -97.44,
+   "aliases": [
+    "lockheed martin",
+    "f-35 production",
+    "fort worth"
+   ]
+  },
+  {
+   "name": "Lockheed Martin Missiles, Camden",
+   "kind": "industry",
+   "iso2": "us",
+   "lat": 33.58,
+   "lon": -92.83,
+   "aliases": [
+    "lockheed martin camden"
+   ]
+  },
+  {
+   "name": "RTX / Raytheon, Tucson",
+   "kind": "industry",
+   "iso2": "us",
+   "lat": 32.15,
+   "lon": -110.93,
+   "aliases": [
+    "raytheon",
+    "rtx"
+   ]
+  },
+  {
+   "name": "Northrop Grumman, Palmdale",
+   "kind": "industry",
+   "iso2": "us",
+   "lat": 34.62,
+   "lon": -118.08,
+   "aliases": [
+    "northrop grumman",
+    "b-21"
+   ]
+  },
+  {
+   "name": "General Dynamics Electric Boat, Groton",
+   "kind": "industry",
+   "iso2": "us",
+   "lat": 41.35,
+   "lon": -72.08,
+   "aliases": [
+    "electric boat",
+    "groton"
+   ]
+  },
+  {
+   "name": "Newport News Shipbuilding",
+   "kind": "industry",
+   "iso2": "us",
+   "lat": 36.98,
+   "lon": -76.43,
+   "aliases": [
+    "newport news",
+    "huntington ingalls"
+   ]
+  },
+  {
+   "name": "Boeing Defense, St. Louis",
+   "kind": "industry",
+   "iso2": "us",
+   "lat": 38.75,
+   "lon": -90.37,
+   "aliases": [
+    "boeing defense",
+    "st. louis"
+   ]
+  },
+  {
+   "name": "General Atomics, San Diego",
+   "kind": "industry",
+   "iso2": "us",
+   "lat": 32.9,
+   "lon": -117.12,
+   "aliases": [
+    "general atomics"
+   ]
+  },
+  {
+   "name": "Anduril, Costa Mesa",
+   "kind": "industry",
+   "iso2": "us",
+   "lat": 33.68,
+   "lon": -117.87,
+   "aliases": [
+    "anduril"
+   ]
+  },
+  {
+   "name": "Pentagon, Arlington",
+   "kind": "hq",
+   "iso2": "us",
+   "lat": 38.871,
+   "lon": -77.056,
+   "aliases": [
+    "pentagon"
+   ]
+  },
+  {
+   "name": "Naval Station Norfolk",
+   "kind": "naval",
+   "iso2": "us",
+   "lat": 36.95,
+   "lon": -76.31,
+   "aliases": [
+    "norfolk"
+   ]
+  },
+  {
+   "name": "Pearl Harbor",
+   "kind": "naval",
+   "iso2": "us",
+   "lat": 21.35,
+   "lon": -157.95,
+   "aliases": [
+    "pearl harbor"
+   ]
+  },
+  {
+   "name": "Guam (Andersen AFB)",
+   "kind": "air",
+   "iso2": "us",
+   "lat": 13.58,
+   "lon": 144.93,
+   "aliases": [
+    "guam",
+    "andersen"
+   ]
+  },
+  {
+   "name": "Hanwha Aerospace, Changwon",
+   "kind": "industry",
+   "iso2": "kr",
+   "lat": 35.23,
+   "lon": 128.68,
+   "aliases": [
+    "hanwha",
+    "changwon"
+   ]
+  },
+  {
+   "name": "Hyundai Rotem, Changwon",
+   "kind": "industry",
+   "iso2": "kr",
+   "lat": 35.22,
+   "lon": 128.65,
+   "aliases": [
+    "hyundai rotem",
+    "k2 black panther"
+   ]
+  },
+  {
+   "name": "KAI, Sacheon",
+   "kind": "industry",
+   "iso2": "kr",
+   "lat": 35.09,
+   "lon": 128.07,
+   "aliases": [
+    "korea aerospace",
+    "fa-50",
+    "kf-21"
+   ]
+  },
+  {
+   "name": "Mitsubishi Heavy Industries, Nagoya",
+   "kind": "industry",
+   "iso2": "jp",
+   "lat": 35.17,
+   "lon": 136.9,
+   "aliases": [
+    "mitsubishi heavy",
+    "mhi"
+   ]
+  },
+  {
+   "name": "Yokosuka",
+   "kind": "naval",
+   "iso2": "jp",
+   "lat": 35.29,
+   "lon": 139.66,
+   "aliases": [
+    "yokosuka"
+   ]
+  },
+  {
+   "name": "Kadena Air Base, Okinawa",
+   "kind": "air",
+   "iso2": "jp",
+   "lat": 26.36,
+   "lon": 127.77,
+   "aliases": [
+    "kadena",
+    "okinawa"
+   ]
+  },
+  {
+   "name": "Israel Aerospace Industries, Lod",
+   "kind": "industry",
+   "iso2": "il",
+   "lat": 31.99,
+   "lon": 34.89,
+   "aliases": [
+    "israel aerospace",
+    "iai"
+   ]
+  },
+  {
+   "name": "Rafael, Haifa",
+   "kind": "industry",
+   "iso2": "il",
+   "lat": 32.82,
+   "lon": 35.0,
+   "aliases": [
+    "rafael advanced",
+    "rafael defense"
+   ]
+  },
+  {
+   "name": "Elbit Systems, Haifa",
+   "kind": "industry",
+   "iso2": "il",
+   "lat": 32.79,
+   "lon": 34.99,
+   "aliases": [
+    "elbit"
+   ]
+  },
+  {
+   "name": "Baykar, Istanbul",
+   "kind": "industry",
+   "iso2": "tr",
+   "lat": 41.0,
+   "lon": 28.97,
+   "aliases": [
+    "baykar",
+    "bayraktar"
+   ]
+  },
+  {
+   "name": "Aselsan, Ankara",
+   "kind": "industry",
+   "iso2": "tr",
+   "lat": 39.93,
+   "lon": 32.86,
+   "aliases": [
+    "aselsan"
+   ]
+  },
+  {
+   "name": "Embraer, São José dos Campos",
+   "kind": "industry",
+   "iso2": "br",
+   "lat": -23.22,
+   "lon": -45.86,
+   "aliases": [
+    "embraer"
+   ]
+  },
+  {
+   "name": "HAL, Bengaluru",
+   "kind": "industry",
+   "iso2": "in",
+   "lat": 12.95,
+   "lon": 77.67,
+   "aliases": [
+    "hindustan aeronautics",
+    "hal tejas"
+   ]
+  },
+  {
+   "name": "Austal, Henderson",
+   "kind": "industry",
+   "iso2": "au",
+   "lat": -32.16,
+   "lon": 115.77,
+   "aliases": [
+    "austal"
+   ]
+  },
+  {
+   "name": "ASC, Osborne (Adelaide)",
+   "kind": "industry",
+   "iso2": "au",
+   "lat": -34.79,
+   "lon": 138.5,
+   "aliases": [
+    "osborne",
+    "adelaide shipyard",
+    "aukus submarine"
+   ]
+  },
+  {
+   "name": "Rosoboronexport, Moskou",
+   "kind": "industry",
+   "iso2": "ru",
+   "lat": 55.75,
+   "lon": 37.62,
+   "aliases": [
+    "rosoboronexport",
+    "rostec"
+   ]
+  },
+  {
+   "name": "Uralvagonzavod, Nizjni Tagil",
+   "kind": "industry",
+   "iso2": "ru",
+   "lat": 57.91,
+   "lon": 59.97,
+   "aliases": [
+    "uralvagonzavod",
+    "nizhny tagil"
+   ]
+  },
+  {
+   "name": "Sevmash, Severodvinsk",
+   "kind": "industry",
+   "iso2": "ru",
+   "lat": 64.56,
+   "lon": 39.83,
+   "aliases": [
+    "sevmash",
+    "severodvinsk"
+   ]
+  },
+  {
+   "name": "Alabuga (Shahed-productie)",
+   "kind": "industry",
+   "iso2": "ru",
+   "lat": 55.79,
+   "lon": 52.05,
+   "aliases": [
+    "alabuga",
+    "yelabuga"
+   ]
+  },
+  {
+   "name": "Kaliningrad",
+   "kind": "base",
+   "iso2": "ru",
+   "lat": 54.71,
+   "lon": 20.51,
+   "aliases": [
+    "kaliningrad"
+   ]
+  },
+  {
+   "name": "Severomorsk (Noordelijke Vloot)",
+   "kind": "naval",
+   "iso2": "ru",
+   "lat": 69.07,
+   "lon": 33.42,
+   "aliases": [
+    "severomorsk",
+    "northern fleet"
+   ]
+  },
+  {
+   "name": "AVIC, Beijing",
+   "kind": "industry",
+   "iso2": "cn",
+   "lat": 39.9,
+   "lon": 116.4,
+   "aliases": [
+    "avic",
+    "aviation industry corporation of china"
+   ]
+  },
+  {
+   "name": "Shenyang Aircraft",
+   "kind": "industry",
+   "iso2": "cn",
+   "lat": 41.8,
+   "lon": 123.43,
+   "aliases": [
+    "shenyang aircraft",
+    "j-35"
+   ]
+  },
+  {
+   "name": "CSSC Jiangnan Shipyard, Shanghai",
+   "kind": "industry",
+   "iso2": "cn",
+   "lat": 31.35,
+   "lon": 121.75,
+   "aliases": [
+    "jiangnan",
+    "cssc"
+   ]
+  },
+  {
+   "name": "Zhuhai Airshow",
+   "kind": "industry",
+   "iso2": "cn",
+   "lat": 22.0,
+   "lon": 113.38,
+   "aliases": [
+    "zhuhai"
+   ]
+  },
+  {
+   "name": "Ukroboronprom, Kyiv",
+   "kind": "industry",
+   "iso2": "ua",
+   "lat": 50.45,
+   "lon": 30.52,
+   "aliases": [
+    "ukroboronprom",
+    "ukrainian defense industry"
+   ]
+  },
+  {
+   "name": "Edge Group, Abu Dhabi",
+   "kind": "industry",
+   "iso2": "ae",
+   "lat": 24.45,
+   "lon": 54.38,
+   "aliases": [
+    "edge group"
+   ]
+  },
+  {
+   "name": "Changi Naval Base",
+   "kind": "naval",
+   "iso2": "sg",
+   "lat": 1.32,
+   "lon": 104.02,
+   "aliases": [
+    "changi naval"
+   ]
+  }
+ ]
+}

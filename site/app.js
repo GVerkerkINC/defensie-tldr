@@ -358,11 +358,13 @@ const flag = (iso, label) => `<span class="flag" tabindex="0" data-tip="${esc(la
 function readHash() {
   const h = decodeURIComponent(location.hash.replace(/^#/, ""));
   state.tab = "news"; state.conflict = null; state.system = null; state.sysConflict = null; state.country = null; state.ctyAlliance = null;
+  state.mode = "conflict"; state.gcountry = null;
   if (h.startsWith("situatie")) { state.tab = "situation"; const m = h.match(/c=([\w-]+)/); state.sitConflict = m ? m[1] : null; }
   else if (h.startsWith("archief")) { state.tab = "archive"; const m = h.match(/c=([\w-]+)/); state.arch.open = m ? m[1] : state.arch.open; }
   else if (h.startsWith("systeem/")) { state.tab = "systems"; state.system = h.slice(8); }
   else if (h.startsWith("land/")) { state.tab = "countries"; state.country = h.slice(5).toLowerCase(); }
   else if (h.startsWith("landen")) { state.tab = "countries"; const m = h.match(/a=([\w-]+)/); state.ctyAlliance = m ? m[1] : null; }
+  else if (h.startsWith("algemeen")) { state.mode = "general"; state.gcountry = (h.split("/")[1] || "").toLowerCase() || null; }
   else if (h.startsWith("systemen")) { state.tab = "systems"; const m = h.match(/c=([\w-]+)/); state.sysConflict = m ? m[1] : null; }
   else { const m = h.match(/^c=([\w-]+)/); state.conflict = m ? m[1] : null; state.panelTab = /[?&]sit\b/.test(h) ? "situation" : "conflict"; }
 }
@@ -1033,7 +1035,7 @@ function renderSystemDetail() {
 document.querySelectorAll(".lang button").forEach((b) => b.addEventListener("click", () => {
   state.lang = b.dataset.lang; localStorage.setItem("lang", state.lang); renderStatic(); route();
 }));
-$("#conf-reset").addEventListener("click", () => go("#"));
+$("#conf-reset").addEventListener("click", () => go(state.mode === "general" ? "#algemeen" : "#"));
 $("#search").addEventListener("input", (e) => { state.q = e.target.value; state.shown = PAGE; renderNews(); });
 $("#sys-search").addEventListener("input", (e) => { state.sysQ = e.target.value; renderSystemsPage(); });
 $("#more").addEventListener("click", () => { state.shown += PAGE; renderNews(); });

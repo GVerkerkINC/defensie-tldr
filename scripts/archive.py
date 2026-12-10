@@ -11,7 +11,7 @@ days to data/archive in the repository, so the archive survives if the state bra
 import json
 from pathlib import Path
 
-FIELDS = ("id", "published", "source", "stype", "lang", "link", "cats", "conflicts",
+FIELDS = ("id", "published", "source", "stype", "lang", "link", "cats", "conflicts", "countries", "topic",
           "title_nl", "title_en", "tldr_nl", "tldr_en", "systems")
 
 

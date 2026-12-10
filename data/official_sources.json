@@ -1,0 +1,944 @@
+{
+ "_note": "Official defence websites per country for the Algemeen view. feed = own RSS/Atom; site = Google News search on that site (titles, date, link); q = Google News search on the forces (press, not official). gn = Google News edition (country:language). Checked with scripts/general.py --check.",
+ "countries": [
+  {
+   "iso2": "al",
+   "gn": "US:en",
+   "sources": [
+    {
+     "name": "Ministria e Mbrojtjes",
+     "site": "mod.gov.al"
+    }
+   ]
+  },
+  {
+   "iso2": "be",
+   "gn": "BE:nl",
+   "sources": [
+    {
+     "name": "Defensie België",
+     "site": "mil.be"
+    }
+   ]
+  },
+  {
+   "iso2": "bg",
+   "gn": "BG:bg",
+   "sources": [
+    {
+     "name": "Ministry of Defence Bulgaria",
+     "site": "mod.bg"
+    }
+   ]
+  },
+  {
+   "iso2": "ca",
+   "gn": "CA:en",
+   "sources": [
+    {
+     "name": "National Defence Canada",
+     "feed": "https://api.io.canada.ca/io-server/gc/news/en/v2?dept=departmentnationaldefense&sort=publishedDate&orderBy=desc&pick=30&format=atom&atomtitle=National%20Defence",
+     "home": "https://www.canada.ca/en/department-national-defence.html"
+    }
+   ]
+  },
+  {
+   "iso2": "hr",
+   "gn": "HR:hr",
+   "sources": [
+    {
+     "name": "MORH",
+     "site": "morh.hr"
+    }
+   ]
+  },
+  {
+   "iso2": "cz",
+   "gn": "CZ:cs",
+   "sources": [
+    {
+     "name": "Ministerstvo obrany",
+     "site": "mocr.army.cz"
+    }
+   ]
+  },
+  {
+   "iso2": "dk",
+   "gn": "DK:da",
+   "sources": [
+    {
+     "name": "Forsvarsministeriet",
+     "site": "fmn.dk"
+    },
+    {
+     "name": "Forsvaret",
+     "site": "forsvaret.dk"
+    }
+   ]
+  },
+  {
+   "iso2": "ee",
+   "gn": "EE:et",
+   "sources": [
+    {
+     "name": "Kaitseministeerium",
+     "site": "kaitseministeerium.ee"
+    },
+    {
+     "name": "Kaitsevägi",
+     "site": "mil.ee"
+    }
+   ]
+  },
+  {
+   "iso2": "fi",
+   "gn": "FI:fi",
+   "sources": [
+    {
+     "name": "Puolustusministeriö",
+     "site": "defmin.fi"
+    },
+    {
+     "name": "Puolustusvoimat",
+     "site": "puolustusvoimat.fi"
+    }
+   ]
+  },
+  {
+   "iso2": "fr",
+   "gn": "FR:fr",
+   "sources": [
+    {
+     "name": "Ministère des Armées",
+     "site": "defense.gouv.fr"
+    }
+   ]
+  },
+  {
+   "iso2": "de",
+   "gn": "DE:de",
+   "sources": [
+    {
+     "name": "BMVg",
+     "feed": "https://www.bmvg.de/service/rss/de/17680/feed"
+    },
+    {
+     "name": "Bundeswehr",
+     "site": "bundeswehr.de"
+    }
+   ]
+  },
+  {
+   "iso2": "gr",
+   "gn": "GR:el",
+   "sources": [
+    {
+     "name": "Υπουργείο Εθνικής Άμυνας",
+     "site": "mod.mil.gr"
+    }
+   ]
+  },
+  {
+   "iso2": "hu",
+   "gn": "HU:hu",
+   "sources": [
+    {
+     "name": "Honvédelem",
+     "site": "honvedelem.hu"
+    }
+   ]
+  },
+  {
+   "iso2": "is",
+   "gn": "US:en",
+   "sources": [
+    {
+     "name": "Landhelgisgæslan",
+     "site": "lhg.is"
+    }
+   ]
+  },
+  {
+   "iso2": "it",
+   "gn": "IT:it",
+   "sources": [
+    {
+     "name": "Ministero della Difesa",
+     "site": "difesa.it"
+    }
+   ]
+  },
+  {
+   "iso2": "lv",
+   "gn": "LV:lv",
+   "sources": [
+    {
+     "name": "Aizsardzības ministrija",
+     "site": "mod.gov.lv"
+    }
+   ]
+  },
+  {
+   "iso2": "lt",
+   "gn": "LT:lt",
+   "sources": [
+    {
+     "name": "Krašto apsaugos ministerija",
+     "site": "kam.lt"
+    }
+   ]
+  },
+  {
+   "iso2": "lu",
+   "gn": "FR:fr",
+   "sources": [
+    {
+     "name": "Défense Luxembourg",
+     "site": "defense.public.lu"
+    }
+   ]
+  },
+  {
+   "iso2": "me",
+   "gn": "US:en",
+   "sources": [
+    {
+     "name": "Ministarstvo odbrane",
+     "site": "mod.gov.me"
+    }
+   ]
+  },
+  {
+   "iso2": "nl",
+   "gn": "NL:nl",
+   "sources": [
+    {
+     "name": "Defensie.nl",
+     "site": "defensie.nl"
+    }
+   ]
+  },
+  {
+   "iso2": "mk",
+   "gn": "US:en",
+   "sources": [
+    {
+     "name": "Министерство за одбрана",
+     "site": "mod.gov.mk"
+    }
+   ]
+  },
+  {
+   "iso2": "no",
+   "gn": "NO:no",
+   "sources": [
+    {
+     "name": "Forsvaret",
+     "site": "forsvaret.no"
+    }
+   ]
+  },
+  {
+   "iso2": "pl",
+   "gn": "PL:pl",
+   "sources": [
+    {
+     "name": "Wojsko Polskie",
+     "site": "wojsko-polskie.pl"
+    },
+    {
+     "name": "MON",
+     "site": "gov.pl/web/obrona-narodowa"
+    }
+   ]
+  },
+  {
+   "iso2": "pt",
+   "gn": "PT:pt-150",
+   "sources": [
+    {
+     "name": "Defesa Nacional",
+     "site": "defesa.gov.pt"
+    },
+    {
+     "name": "EMGFA",
+     "site": "emgfa.pt"
+    }
+   ]
+  },
+  {
+   "iso2": "ro",
+   "gn": "RO:ro",
+   "sources": [
+    {
+     "name": "MApN",
+     "site": "mapn.ro"
+    }
+   ]
+  },
+  {
+   "iso2": "sk",
+   "gn": "SK:sk",
+   "sources": [
+    {
+     "name": "MO SR",
+     "site": "mosr.sk"
+    }
+   ]
+  },
+  {
+   "iso2": "si",
+   "gn": "SI:sl",
+   "sources": [
+    {
+     "name": "Slovenska vojska",
+     "site": "slovenskavojska.si"
+    }
+   ]
+  },
+  {
+   "iso2": "es",
+   "gn": "ES:es",
+   "sources": [
+    {
+     "name": "Ministerio de Defensa",
+     "site": "defensa.gob.es"
+    }
+   ]
+  },
+  {
+   "iso2": "se",
+   "gn": "SE:sv",
+   "sources": [
+    {
+     "name": "Försvarsmakten",
+     "site": "forsvarsmakten.se"
+    }
+   ]
+  },
+  {
+   "iso2": "tr",
+   "gn": "TR:tr",
+   "sources": [
+    {
+     "name": "Milli Savunma Bakanlığı",
+     "site": "msb.gov.tr"
+    }
+   ]
+  },
+  {
+   "iso2": "gb",
+   "gn": "GB:en",
+   "sources": [
+    {
+     "name": "UK MOD (gov.uk)",
+     "feed": "https://www.gov.uk/search/news-and-communications.atom?organisations%5B%5D=ministry-of-defence",
+     "home": "https://www.gov.uk/government/organisations/ministry-of-defence"
+    },
+    {
+     "name": "Royal Navy",
+     "site": "royalnavy.mod.uk"
+    }
+   ]
+  },
+  {
+   "iso2": "us",
+   "gn": "US:en",
+   "sources": [
+    {
+     "name": "U.S. Department of Defense",
+     "feed": "https://www.defense.gov/DesktopModules/ArticleCS/RSS.ashx?ContentType=1&Site=945&max=10"
+    },
+    {
+     "name": "DoD Contracts",
+     "feed": "https://www.defense.gov/DesktopModules/ArticleCS/RSS.ashx?ContentType=400&Site=945&max=10",
+     "home": "https://www.defense.gov/News/Contracts/"
+    },
+    {
+     "name": "U.S. Department of Defense",
+     "site": "defense.gov"
+    }
+   ]
+  },
+  {
+   "iso2": "ru",
+   "gn": "US:en",
+   "sources": [
+    {
+     "name": "Минобороны России",
+     "site": "mil.ru"
+    },
+    {
+     "name": "Russian MoD",
+     "site": "eng.mil.ru"
+    }
+   ]
+  },
+  {
+   "iso2": "ua",
+   "gn": "UA:uk",
+   "sources": [
+    {
+     "name": "Міноборони України",
+     "site": "mod.gov.ua"
+    },
+    {
+     "name": "ЗСУ",
+     "site": "zsu.gov.ua"
+    }
+   ]
+  },
+  {
+   "iso2": "by",
+   "gn": "US:en",
+   "sources": [
+    {
+     "name": "Минобороны Беларуси",
+     "site": "mil.by"
+    }
+   ]
+  },
+  {
+   "iso2": "cn",
+   "gn": "US:en",
+   "sources": [
+    {
+     "name": "Ministry of National Defense PRC",
+     "site": "eng.mod.gov.cn"
+    },
+    {
+     "name": "China Military Online",
+     "site": "81.cn"
+    }
+   ]
+  },
+  {
+   "iso2": "ir",
+   "gn": "US:en",
+   "sources": [
+    {
+     "name": "Iran (pers)",
+     "q": "Iran defence ministry army",
+     "official": false
+    }
+   ]
+  },
+  {
+   "iso2": "il",
+   "gn": "IL:en",
+   "sources": [
+    {
+     "name": "IDF",
+     "site": "idf.il"
+    },
+    {
+     "name": "Israel MOD",
+     "site": "mod.gov.il"
+    }
+   ]
+  },
+  {
+   "iso2": "in",
+   "gn": "IN:en",
+   "sources": [
+    {
+     "name": "PIB Ministry of Defence",
+     "q": "site:pib.gov.in defence",
+     "official": false
+    },
+    {
+     "name": "Ministry of Defence India",
+     "site": "mod.gov.in"
+    }
+   ]
+  },
+  {
+   "iso2": "pk",
+   "gn": "PK:en",
+   "sources": [
+    {
+     "name": "ISPR",
+     "site": "ispr.gov.pk"
+    }
+   ]
+  },
+  {
+   "iso2": "kp",
+   "gn": "US:en",
+   "sources": [
+    {
+     "name": "Noord-Korea (pers)",
+     "q": "KCNA North Korea military",
+     "official": false
+    }
+   ]
+  },
+  {
+   "iso2": "kr",
+   "gn": "KR:ko",
+   "sources": [
+    {
+     "name": "국방부",
+     "site": "mnd.go.kr"
+    },
+    {
+     "name": "Zuid-Korea (pers)",
+     "q": "South Korea defense ministry",
+     "official": false
+    }
+   ]
+  },
+  {
+   "iso2": "jp",
+   "gn": "JP:ja",
+   "sources": [
+    {
+     "name": "防衛省",
+     "site": "mod.go.jp"
+    }
+   ]
+  },
+  {
+   "iso2": "tw",
+   "gn": "TW:zh-Hant",
+   "sources": [
+    {
+     "name": "國防部",
+     "site": "mnd.gov.tw"
+    }
+   ]
+  },
+  {
+   "iso2": "au",
+   "gn": "AU:en",
+   "sources": [
+    {
+     "name": "Defence Australia",
+     "site": "defence.gov.au"
+    }
+   ]
+  },
+  {
+   "iso2": "sa",
+   "gn": "SA:ar",
+   "sources": [
+    {
+     "name": "وزارة الدفاع",
+     "site": "mod.gov.sa"
+    }
+   ]
+  },
+  {
+   "iso2": "ae",
+   "gn": "AE:ar",
+   "sources": [
+    {
+     "name": "وزارة الدفاع",
+     "site": "mod.gov.ae"
+    }
+   ]
+  },
+  {
+   "iso2": "qa",
+   "gn": "US:en",
+   "sources": [
+    {
+     "name": "Qatar Armed Forces",
+     "site": "mod.gov.qa"
+    }
+   ]
+  },
+  {
+   "iso2": "eg",
+   "gn": "EG:ar",
+   "sources": [
+    {
+     "name": "Egypte (pers)",
+     "q": "Egypt armed forces defence ministry",
+     "official": false
+    }
+   ]
+  },
+  {
+   "iso2": "dz",
+   "gn": "FR:fr",
+   "sources": [
+    {
+     "name": "MDN Algérie",
+     "site": "mdn.dz"
+    }
+   ]
+  },
+  {
+   "iso2": "sy",
+   "gn": "US:en",
+   "sources": [
+    {
+     "name": "Syrië (pers)",
+     "q": "Syria defence ministry army",
+     "official": false
+    }
+   ]
+  },
+  {
+   "iso2": "lb",
+   "gn": "LB:ar",
+   "sources": [
+    {
+     "name": "Lebanese Army",
+     "site": "lebarmy.gov.lb"
+    }
+   ]
+  },
+  {
+   "iso2": "ye",
+   "gn": "US:en",
+   "sources": [
+    {
+     "name": "Jemen (pers)",
+     "q": "Yemen army defence ministry",
+     "official": false
+    }
+   ]
+  },
+  {
+   "iso2": "sd",
+   "gn": "US:en",
+   "sources": [
+    {
+     "name": "Soedan (pers)",
+     "q": "Sudan armed forces SAF",
+     "official": false
+    }
+   ]
+  },
+  {
+   "iso2": "ml",
+   "gn": "FR:fr",
+   "sources": [
+    {
+     "name": "Mali (pers)",
+     "q": "Mali armée FAMa",
+     "official": false
+    }
+   ]
+  },
+  {
+   "iso2": "bf",
+   "gn": "FR:fr",
+   "sources": [
+    {
+     "name": "Burkina Faso (pers)",
+     "q": "Burkina Faso armée",
+     "official": false
+    }
+   ]
+  },
+  {
+   "iso2": "ne",
+   "gn": "FR:fr",
+   "sources": [
+    {
+     "name": "Niger (pers)",
+     "q": "Niger armée FAN",
+     "official": false
+    }
+   ]
+  },
+  {
+   "iso2": "cd",
+   "gn": "FR:fr",
+   "sources": [
+    {
+     "name": "DR Congo (pers)",
+     "q": "RDC FARDC armée",
+     "official": false
+    }
+   ]
+  },
+  {
+   "iso2": "so",
+   "gn": "US:en",
+   "sources": [
+    {
+     "name": "Somalië (pers)",
+     "q": "Somalia army SNA",
+     "official": false
+    }
+   ]
+  },
+  {
+   "iso2": "ht",
+   "gn": "US:en",
+   "sources": [
+    {
+     "name": "Haïti (pers)",
+     "q": "Haiti security mission army",
+     "official": false
+    }
+   ]
+  },
+  {
+   "iso2": "ve",
+   "gn": "US:es-419",
+   "sources": [
+    {
+     "name": "Venezuela (pers)",
+     "q": "Venezuela FANB fuerza armada",
+     "official": false
+    }
+   ]
+  },
+  {
+   "iso2": "ph",
+   "gn": "PH:en",
+   "sources": [
+    {
+     "name": "DND Philippines",
+     "site": "dnd.gov.ph"
+    },
+    {
+     "name": "AFP",
+     "site": "afp.mil.ph"
+    }
+   ]
+  },
+  {
+   "iso2": "vn",
+   "gn": "VN:vi",
+   "sources": [
+    {
+     "name": "Vietnam (pers)",
+     "q": "Vietnam defence ministry military",
+     "official": false
+    }
+   ]
+  },
+  {
+   "iso2": "mm",
+   "gn": "US:en",
+   "sources": [
+    {
+     "name": "Myanmar (pers)",
+     "q": "Myanmar military junta army",
+     "official": false
+    }
+   ]
+  },
+  {
+   "iso2": "sg",
+   "gn": "SG:en",
+   "sources": [
+    {
+     "name": "MINDEF Singapore",
+     "site": "mindef.gov.sg"
+    }
+   ]
+  },
+  {
+   "iso2": "jo",
+   "gn": "US:en",
+   "sources": [
+    {
+     "name": "Jordan Armed Forces",
+     "site": "jaf.mil.jo"
+    }
+   ]
+  },
+  {
+   "iso2": "ma",
+   "gn": "MA:fr",
+   "sources": [
+    {
+     "name": "Marokko (pers)",
+     "q": "Maroc FAR forces armées royales",
+     "official": false
+    }
+   ]
+  },
+  {
+   "iso2": "bh",
+   "gn": "US:en",
+   "sources": [
+    {
+     "name": "Bahrain Defence Force",
+     "site": "bdf.bh"
+    }
+   ]
+  },
+  {
+   "iso2": "kz",
+   "gn": "US:en",
+   "sources": [
+    {
+     "name": "Kazachstan (pers)",
+     "q": "Kazakhstan defence ministry army",
+     "official": false
+    }
+   ]
+  },
+  {
+   "iso2": "am",
+   "gn": "US:en",
+   "sources": [
+    {
+     "name": "Ministry of Defence Armenia",
+     "site": "mil.am"
+    }
+   ]
+  },
+  {
+   "iso2": "az",
+   "gn": "US:en",
+   "sources": [
+    {
+     "name": "Ministry of Defense Azerbaijan",
+     "site": "mod.gov.az"
+    }
+   ]
+  },
+  {
+   "iso2": "ge",
+   "gn": "US:en",
+   "sources": [
+    {
+     "name": "Ministry of Defence Georgia",
+     "site": "mod.gov.ge"
+    }
+   ]
+  },
+  {
+   "iso2": "ch",
+   "gn": "CH:de",
+   "sources": [
+    {
+     "name": "Schweizer Armee",
+     "site": "vtg.admin.ch"
+    }
+   ]
+  },
+  {
+   "iso2": "at",
+   "gn": "AT:de",
+   "sources": [
+    {
+     "name": "Bundesheer",
+     "site": "bundesheer.at"
+    }
+   ]
+  },
+  {
+   "iso2": "ie",
+   "gn": "IE:en",
+   "sources": [
+    {
+     "name": "Defence Forces Ireland",
+     "site": "military.ie"
+    }
+   ]
+  },
+  {
+   "iso2": "nz",
+   "gn": "NZ:en",
+   "sources": [
+    {
+     "name": "NZDF",
+     "site": "nzdf.mil.nz"
+    }
+   ]
+  },
+  {
+   "iso2": "br",
+   "gn": "BR:pt-419",
+   "sources": [
+    {
+     "name": "Exército Brasileiro",
+     "site": "eb.mil.br"
+    },
+    {
+     "name": "Ministério da Defesa",
+     "site": "gov.br/defesa"
+    }
+   ]
+  },
+  {
+   "iso2": "za",
+   "gn": "ZA:en",
+   "sources": [
+    {
+     "name": "SA Department of Defence",
+     "site": "dod.mil.za"
+    }
+   ]
+  },
+  {
+   "iso2": "id",
+   "gn": "ID:id",
+   "sources": [
+    {
+     "name": "Kemhan",
+     "site": "kemhan.go.id"
+    },
+    {
+     "name": "TNI",
+     "site": "tni.mil.id"
+    }
+   ]
+  },
+  {
+   "iso2": "my",
+   "gn": "MY:en",
+   "sources": [
+    {
+     "name": "MINDEF Malaysia",
+     "site": "mod.gov.my"
+    }
+   ]
+  },
+  {
+   "iso2": "th",
+   "gn": "TH:th",
+   "sources": [
+    {
+     "name": "กระทรวงกลาโหม",
+     "site": "mod.go.th"
+    }
+   ]
+  },
+  {
+   "iso2": "et",
+   "gn": "ET:en",
+   "sources": [
+    {
+     "name": "Ethiopië (pers)",
+     "q": "Ethiopia ENDF defence",
+     "official": false
+    }
+   ]
+  },
+  {
+   "iso2": "rs",
+   "gn": "RS:sr",
+   "sources": [
+    {
+     "name": "Министарство одбране",
+     "site": "mod.gov.rs"
+    }
+   ]
+  },
+  {
+   "iso2": "nato",
+   "gn": "US:en",
+   "sources": [
+    {
+     "name": "NATO",
+     "site": "nato.int"
+    },
+    {
+     "name": "SHAPE",
+     "site": "shape.nato.int"
+    }
+   ]
+  }
+ ]
+}

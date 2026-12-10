@@ -1,0 +1,73 @@
+name: Check official defence sources
+
+# Read-only test of the Algemeen view: fetches every official defence website in
+# data/official_sources.json once and prints which ones return news, then does a trial run of
+# scripts/general.py on the current news (a few AI summaries) and keeps the result as an artifact.
+# Nothing is deployed and the state branch is not changed. Runs by hand and when the sources change.
+on:
+  workflow_dispatch:
+  push:
+    branches: ["claude/**"]
+    paths:
+      - data/official_sources.json
+      - scripts/general.py
+      - scripts/gfields.py
+      - .github/workflows/general-check.yml
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+
+      - name: Every source once
+        run: python scripts/general.py --check | tee "$RUNNER_TEMP/sources.txt"
+
+      - name: Trial run on the current news
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          MISTRAL_API_KEY: ${{ secrets.MISTRAL_API_KEY }}
+          MISTRAL_MODELS: ${{ vars.MISTRAL_MODELS }}
+          FREE_LLM_API_URL: ${{ vars.FREE_LLM_API_URL }}
+          FREE_LLM_API_KEY: ${{ secrets.FREE_LLM_API_KEY }}
+          FREE_LLM_API_MODELS: ${{ vars.FREE_LLM_API_MODELS }}
+          GEMINI_MODELS: ${{ vars.GEMINI_MODELS }}
+          GENERAL_MAX_NEW: "20"
+          FORCE: "true"
+        run: |
+          mkdir -p "$RUNNER_TEMP/state" site/data
+          if git fetch --depth=1 origin state 2>/dev/null; then
+            git archive FETCH_HEAD news.json | tar -x -C site/data || true
+          fi
+          python scripts/general.py
+          python - <<'EOF'
+          import json
+          d = json.load(open("site/data/general.json"))
+          ai = [it for it in d["items"] if it.get("ai")]
+          print(f"official articles: {len(d['items'])}, with AI: {len(ai)}, news articles with a country: {len(d['media'])}")
+          print(f"procurements: {len(d['procurements'])}, exercises: {len(d['exercises'])}, country summaries: {len(d['developments'])}")
+          print("countries with most news:", sorted(((v['n'], k) for k, v in d['counts'].items()), reverse=True)[:12])
+          for it in ai[:8]:
+              print("-", it["src_iso"], it.get("topic"), it.get("countries"), it.get("place"), "|", it["title_nl"])
+          for p in d["procurements"][:8]:
+              print("* proc", p["buyer"], p["system"], p.get("quantity"), p["status"], p["date"])
+          EOF
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: general-check
+          path: |
+            site/data/general.json
+            ${{ runner.temp }}/sources.txt
+          if-no-files-found: ignore

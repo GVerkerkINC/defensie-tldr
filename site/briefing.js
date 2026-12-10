@@ -5,9 +5,11 @@
 
 const BRIEF_I18N = {
   nl: { title: "Dagbriefing", why: "Waarom het ertoe doet", based: (n) => `op basis van ${n} artikelen van de afgelopen 24 uur`,
-        hide: "Inklappen", show: "Uitklappen", sources: "Bronnen", old: "Let op: deze briefing is ouder dan een dag." },
+        hide: "Inklappen", show: "Uitklappen", sources: "Bronnen", old: "Let op: deze briefing is ouder dan een dag.",
+        official: "Van de ministeries en krijgsmachten" },
   en: { title: "Daily briefing", why: "Why it matters", based: (n) => `based on ${n} articles from the last 24 hours`,
-        hide: "Collapse", show: "Expand", sources: "Sources", old: "Note: this briefing is more than a day old." },
+        hide: "Collapse", show: "Expand", sources: "Sources", old: "Note: this briefing is more than a day old.",
+        official: "From defence ministries and armed forces" },
 };
 const bt = (k, ...a) => { const v = BRIEF_I18N[state.lang][k]; return typeof v === "function" ? v(...a) : v; };
 
@@ -42,11 +44,22 @@ function renderBriefing() {
             `<a href="${esc(safeUrl(it.link))}" target="_blank" rel="noopener" title="${esc(it["title_" + lang] || it.title_orig)}">${esc(it.source)}</a>`).join(", ")}</p>` : ""}
         </li>`;
       }).join("")}
-    </ol>`;
+    </ol>
+    ${!key ? briefingOfficial() : ""}`;
   box.querySelector(".brief-toggle").addEventListener("click", () => {
     localStorage.setItem("briefCollapsed", collapsed ? "0" : "1");
     renderBriefing();
   });
+}
+
+// The three newest official defence-website articles of the last 24 hours (Algemeen data, general.js).
+function briefingOfficial() {
+  if (typeof GEN === "undefined" || !GEN.data) return "";
+  const since = new Date(Date.now() - 864e5).toISOString();
+  const top = (GEN.data.items || []).filter((it) => it.official !== false && it.ai && it.published >= since).slice(0, 3);
+  if (!top.length) return "";
+  return `<div class="brief-official"><h3>${esc(bt("official"))}</h3><ul>${top.map((it) =>
+    `<li><a href="#algemeen/${esc(it.src_iso)}">${esc(gName(it.src_iso))}</a>: <a href="${esc(safeUrl(it.link))}" target="_blank" rel="noopener">${esc(it["title_" + state.lang] || it.title_orig)}</a></li>`).join("")}</ul></div>`;
 }
 
 // Render together with the news page (also on language and conflict changes).

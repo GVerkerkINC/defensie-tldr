@@ -10,6 +10,7 @@
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/lipis/flag-icons@7.2.3/css/flag-icons.min.css">
   <link rel="stylesheet" href="style.css?v=dev">
   <link rel="stylesheet" href="trends.css?v=dev">
+  <link rel="stylesheet" href="general.css?v=dev">
   <!-- Dagbriefing parked (comes back later as an e-mail): briefing.css / briefing.js are kept in site/ -->
 </head>
 <body>
@@ -55,11 +56,15 @@
 
     <div class="conf-title">
       <h1 id="conf-heading"></h1>
+      <div id="mode-toggle" class="mode-toggle" role="group">
+        <a href="#" data-mode="conflict" data-i18n="mode_conflict"></a>
+        <a href="#algemeen" data-mode="general" data-i18n="mode_general"></a>
+      </div>
       <button id="conf-reset" class="link-btn" hidden></button>
     </div>
     <section class="conf-top">
       <div class="col-news">
-        <h2 data-i18n="conflict_news"></h2>
+        <h2 id="news-col-title" data-i18n="conflict_news"></h2>
         <div class="scroll-box"><div id="conf-news" class="conf-scroll"></div><div class="scroll-hint" aria-hidden="true"></div></div>
       </div>
       <div class="col-map">
@@ -178,5 +183,6 @@
   <script src="signals.js?v=dev"></script>
   <script src="timeline.js?v=dev"></script>
   <script src="live.js?v=dev"></script>
+  <script src="general.js?v=dev"></script>
 </body>
 </html>
