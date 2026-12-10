@@ -407,3 +407,25 @@ h1 .st { font-size: .7rem; margin-left: 6px; }
 .cp-chart text { font-size: 10px; fill: var(--muted); }
 .cp-axis { display: flex; justify-content: space-between; }
 .nav-text { white-space: pre-wrap; font-size: .78rem; max-height: 260px; overflow: auto; background: rgba(127,127,127,.08); padding: 8px; border-radius: 6px; }
+
+/* Berichten on the Situatiebeeld map: popup with summary and media */
+.post-pop .leaflet-popup-content { margin: 10px 12px; font-size: .85rem; line-height: 1.4; }
+.pp p { margin: 6px 0; }
+.pp-title { display: block; margin-top: 6px; }
+.pp-tiles { display: flex; flex-wrap: wrap; gap: 4px; align-items: center; }
+.src-tile { color: #fff; font-size: .7rem; font-weight: 700; padding: 2px 7px; border-radius: 999px; }
+.side-tile { font-size: .7rem; font-weight: 700; padding: 2px 7px; border-radius: 999px; cursor: help; }
+.side-ua { background: #0057b7; color: #ffd700; }
+.side-ru { background: #8b1e1e; color: #fff; }
+.side-neutral { background: #5b6672; color: #fff; }
+.pp-meta { font-size: .75rem; color: #6b7785; }
+.pp-media { position: relative; margin: 8px 0; border-radius: 6px; overflow: hidden; background: #000; }
+.pp-media img, .pp-media video { display: block; width: 100%; max-height: 240px; object-fit: contain; background: #000; }
+.pp-media iframe { display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; }
+.pp-media:fullscreen img, .pp-media img:fullscreen, .pp-media video:fullscreen { max-height: none; height: 100%; }
+.pp-media.blurred img, .pp-media.blurred video, .pp-media.blurred iframe { filter: blur(22px) brightness(.5); pointer-events: none; }
+.pp-reveal { position: absolute; inset: 0; z-index: 3; background: rgba(60,15,15,.55); color: #fff; border: 0; cursor: pointer; font-size: .8rem; }
+.pp-play { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); z-index: 2; width: 54px; height: 54px; border-radius: 50%;
+  border: 2px solid #fff; background: rgba(0,0,0,.6); color: #fff; font-size: 1.4rem; cursor: pointer; }
+.pp-full { position: absolute; right: 6px; top: 6px; z-index: 2; background: rgba(0,0,0,.65); color: #fff; border: 0; border-radius: 4px; padding: 2px 7px; cursor: pointer; font-size: 1rem; }
+.post-badges .side-tile { margin-right: 4px; }
