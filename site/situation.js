@@ -2,7 +2,15 @@
 /* Situatiebeeld: military aircraft and fires per conflict zone (data/situation.json, hourly).
    Uses the helpers and state from app.js ($, t, esc, state, go, ...). */
 
-const SIT = { data: null, watch: null, loading: null, map: null, zoneLayer: null, itemLayer: null, show: { posts: true, air: true, fires: true, ships: true, warn: true, key: false }, sel: null };
+const SIT = { data: null, watch: null, loading: null,
+  show: Object.assign({ posts: true, air: true, fires: true, ships: true, warn: true, key: false }, JSON.parse(localStorage.getItem("sitLayers") || "{}")) };
+/* The situation layers are drawn on two maps: the Situatiebeeld tab and the news map (after a conflict is picked).
+   Each map is a "view"; V is the view being drawn. Only one tab is visible at a time. */
+const SV = {
+  sit: { id: "sit", map: null, zoneLayer: null, itemLayer: null, sel: null, list: [], conf: () => state.sitConflict, panel: () => $("#sit-panel"), legend: () => $("#sit-legend"), scroller: () => $("#sit-panel") },
+  news: { id: "news", map: null, zoneLayer: null, itemLayer: null, sel: null, list: [], conf: () => state.conflict, panel: () => $("#news-sit-panel"), legend: () => $("#news-sit-legend"), scroller: () => $("#panel") },
+};
+let V = SV.sit;
 const SIT_PALETTE = ["#e5534b", "#4fa3ff", "#e0a030", "#b07cff", "#2ec4b6", "#ff5fa2", "#9ccc65", "#ffd54f", "#8d6e63",
   "#26c6da", "#f06292", "#7986cb", "#aed581", "#ff8a65", "#4db6ac", "#ba68c8", "#90a4ae", "#dce775"];
 const ROLE_COLORS = { tanker: "#4fa3ff", awacs: "#b07cff", isr: "#2ec4b6", drone: "#ff5fa2", bomber: "#ff3b30",
@@ -62,15 +70,15 @@ function cpChange(cp) {
   return cp.change_ly != null ? wt("vs_ly", pct(cp.change_ly)) : cp.change_prev != null ? wt("vs_prev", pct(cp.change_prev)) : "";
 }
 function sitChokepoints() {
-  const sel = state.sitConflict;
+  const sel = V.conf();
   return (SIT.watch?.chokepoints || []).filter((c) => (!sel || c.conflict === sel) && (!SIT.show.key || c.flag));
 }
 function sitAirspace() {
-  const sel = state.sitConflict;
+  const sel = V.conf();
   return (SIT.watch?.airspace || []).filter((a) => (!sel || a.conflict === sel) && (!SIT.show.key || a.level === "prohibition"));
 }
 function sitNav() {
-  const sel = state.sitConflict;
+  const sel = V.conf();
   return (SIT.watch?.navwarnings || []).filter((w) => !sel || w.conflict === sel);
 }
 
@@ -86,42 +94,52 @@ const sitTime = (iso) => new Date(iso).toLocaleString(L10(), { weekday: "short",
 const ringLL = (ring) => ring.map(([lon, lat]) => [lat, lon]);
 
 function sitAircraft() {
-  const sel = state.sitConflict;
+  const sel = V.conf();
   return (SIT.data.aircraft || []).filter((p) => (!sel || p.conflicts.includes(sel)) && (!SIT.show.key || p.key));
 }
 function sitFires() {
-  const sel = state.sitConflict;
+  const sel = V.conf();
   return (SIT.data.fires || []).filter((f) => (!sel || f.conflict === sel) && (!SIT.show.key || f.unusual));
 }
 
+// situation.json and watch.json are only fetched once a situation map is shown
+function sitLoad() {
+  const get = (f) => fetch(f, { cache: "no-cache" }).then((r) => (r.ok ? r.json() : null)).catch(() => null);
+  return (SIT.loading = SIT.loading || Promise.all([get("data/situation.json"), get("data/watch.json")]).then(([d, w]) => {
+    SIT.data = d || { empty: true, zones: {}, aircraft: [], fires: [], activity: {}, sources: {} };
+    SIT.watch = w || {};
+  }));
+}
+
 async function renderSituation() {
-  if (!SIT.data) {
-    SIT.loading = SIT.loading || fetch("data/situation.json", { cache: "no-cache" }).then((r) => (r.ok ? r.json() : null)).catch(() => null);
-    SIT.data = (await SIT.loading) || { empty: true, zones: {}, aircraft: [], fires: [], activity: {}, sources: {} };
-  }
-  if (!SIT.watch) SIT.watch = (await fetch("data/watch.json", { cache: "no-cache" }).then((r) => (r.ok ? r.json() : null)).catch(() => null)) || {};
+  await sitLoad();
   if (state.tab !== "situation") return;
+  V = SV.sit;
   if (state.sitConflict && !SIT.data.zones[state.sitConflict]) state.sitConflict = null;
-  SIT.sel = null;
+  V.sel = null;
   initSitMap();
   renderSitControls();
   renderSitStatus();
   renderSitMap(true);
   renderSitPanel();
-  setTimeout(() => { SIT.map && SIT.map.invalidateSize(); requestAnimationFrame(updateScrollHints); }, 60);
+  setTimeout(() => { V.map && V.map.invalidateSize(); requestAnimationFrame(updateScrollHints); }, 60);
 }
 
 /* ------------------------------------------------------------ controls */
 function renderSitControls() {
-  const D = SIT.data, sel = state.sitConflict;
+  const D = SIT.data, sel = V.conf();
   $("#sit-updated").textContent = D.generated ? `${t("sit_snapshot")}: ${new Date(D.generated).toLocaleString(L10(), { dateStyle: "medium", timeStyle: "short" })}` : "";
   const score = (k) => (D.aircraft || []).filter((p) => p.conflicts.includes(k)).length + (D.fires || []).filter((f) => f.conflict === k).length;
   const keys = sitKeys().filter((k) => sitConf(k)).sort((a, b) => score(b) - score(a));
   $("#sit-conflicts").innerHTML = `<a class="chip ${sel ? "" : "on"}" href="#situatie">${t("sit_all")}</a>` +
     keys.map((k) => `<a class="chip ${sel === k ? "on" : ""}" href="#situatie?c=${esc(k)}"><i class="sit-sw" style="background:${sitColor(k)}"></i>${esc(sitName(k))} <small>${score(k)}</small></a>`).join("");
-  const firesOk = D.sources?.fires?.ok;
+  $("#sit-layers").innerHTML = layersHtml();
+}
+
+function layersHtml() {
+  const D = SIT.data, firesOk = D.sources?.fires?.ok;
   const box = (id, on, label, disabled) => `<label class="${disabled ? "off" : ""}"><input type="checkbox" data-sit="${id}" ${on && !disabled ? "checked" : ""} ${disabled ? "disabled" : ""}> ${label}</label>`;
-  $("#sit-layers").innerHTML = `<span>${t("sit_layers")}:</span>` + box("posts", SIT.show.posts, `📍 ${pt("layer")}`) + box("air", SIT.show.air, `✈ ${t("sit_aircraft")}`) +
+  return `<span>${t("sit_layers")}:</span>` + box("posts", SIT.show.posts, `📍 ${pt("layer")}`) + box("air", SIT.show.air, `✈ ${t("sit_aircraft")}`) +
     box("fires", SIT.show.fires, `🔥 ${t("sit_fires")}`, !firesOk) +
     box("ships", SIT.show.ships, `⚓ ${wt("ships")}`, !(SIT.watch?.chokepoints || []).length) +
     box("warn", SIT.show.warn, `⛔ ${wt("warn")}`, !(SIT.watch?.airspace || []).length && !(SIT.watch?.navwarnings || []).length) +
@@ -144,16 +162,58 @@ function renderSitStatus() {
 
 /* ----------------------------------------------------------------- map */
 function initSitMap() {
-  if (SIT.map || typeof L === "undefined") return;
-  SIT.map = L.map("sit-map", { worldCopyJump: true, zoomSnap: 0.5 }).setView([30, 30], 2);
+  if (V.map || typeof L === "undefined") return;
+  V.map = L.map("sit-map", { worldCopyJump: true, zoomSnap: 0.5 }).setView([30, 30], 2);
   L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
     maxZoom: 12, attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
-  }).addTo(SIT.map);
-  addThemeToggle(SIT.map);
+  }).addTo(V.map);
+  addThemeToggle(V.map);
   applyMapTheme();
-  SIT.zoneLayer = L.layerGroup().addTo(SIT.map);
-  SIT.itemLayer = L.layerGroup().addTo(SIT.map);
-  SIT.map.on("popupclose", (e) => e.popup.getElement()?.querySelectorAll("video").forEach((v) => { v.pause(); v._hls?.destroy(); }));
+  V.zoneLayer = L.layerGroup().addTo(V.map);
+  V.itemLayer = L.layerGroup().addTo(V.map);
+  V.map.on("popupclose", stopVideos);
+}
+const stopVideos = (e) => e.popup.getElement()?.querySelectorAll("video").forEach((v) => { v.pause(); v._hls?.destroy(); });
+
+/* ------------------------------------------- situation on the news map (after a conflict is picked) */
+// Draws the layers of the picked conflict on the news map. Returns true when the map was fitted to the zone.
+async function newsSituation(fit) {
+  const v = SV.news, key = state.conflict;
+  if (typeof map === "undefined" || !map) return false;
+  if (!v.map) {
+    v.map = map;
+    v.zoneLayer = L.layerGroup().addTo(map);
+    v.itemLayer = L.layerGroup().addTo(map);
+    map.on("popupclose", stopVideos);
+    // the layer bar above the map can take one or two lines: keep Leaflet's size in step
+    if (window.ResizeObserver) new ResizeObserver(() => map.invalidateSize()).observe($("#map"));
+  }
+  const bar = $("#news-layers");
+  const clear = () => { v.zoneLayer.clearLayers(); v.itemLayer.clearLayers(); bar.hidden = true; $("#news-sit-legend").innerHTML = ""; $(".col-map").classList.remove("with-layers"); };
+  if (!key) { clear(); v.for = null; return false; }
+  await sitLoad();
+  if (state.tab !== "news" || state.conflict !== key) return false;
+  if (!SIT.data.zones?.[key]) { clear(); renderNewsSitPanel(); return false; }
+  if (v.for !== key) { v.sel = null; v.for = key; }
+  V = v;
+  bar.innerHTML = layersHtml();
+  bar.hidden = false;
+  $(".col-map").classList.add("with-layers");
+  map.invalidateSize();
+  renderSitMap(fit);
+  renderNewsSitPanel();
+  return true;
+}
+
+// The "Situatie" tab of the news panel. Called by renderPanel (app.js) after it rebuilt the panel.
+function renderNewsSitPanel() {
+  const el = $("#news-sit-panel");
+  if (!el) return;
+  if (!SIT.data || !state.conflict) { el.innerHTML = `<p class="muted">${t("loading")}</p>`; return; }
+  if (!SIT.data.zones?.[state.conflict]) { el.innerHTML = `<p class="empty">${t("sit_nozone")}</p>`; return; }
+  if (SV.news.for !== state.conflict) { SV.news.sel = null; SV.news.for = state.conflict; }
+  V = SV.news;
+  renderSitPanel();
 }
 
 function planeIcon(p, color) {
@@ -170,54 +230,54 @@ function warnIcon(glyph, color, on) {
 }
 
 function renderSitMap(fit) {
-  const m = SIT.map; if (!m) return;
-  const D = SIT.data, sel = state.sitConflict;
-  SIT.zoneLayer.clearLayers(); SIT.itemLayer.clearLayers();
+  const m = V.map; if (!m) return;
+  const D = SIT.data, sel = V.conf();
+  V.zoneLayer.clearLayers(); V.itemLayer.clearLayers();
   for (const [k, ring] of Object.entries(D.zones || {})) {
     if (sel && k !== sel) continue;
     L.polygon(ringLL(ring), { color: sitColor(k), weight: sel ? 2 : 1.2, dashArray: "4 4", fillOpacity: sel ? 0.04 : 0.07, interactive: !sel })
-      .bindTooltip(esc(sitName(k)), { sticky: true }).on("click", () => go(`#situatie?c=${k}`)).addTo(SIT.zoneLayer);
+      .bindTooltip(esc(sitName(k)), { sticky: true }).on("click", () => go(`#situatie?c=${k}`)).addTo(V.zoneLayer);
   }
   if (SIT.show.fires && D.sources?.fires?.ok) {
     sitFires().forEach((f) => {
-      const on = SIT.sel?.kind === "fire" && SIT.sel.obj === f;
+      const on = V.sel?.kind === "fire" && V.sel.obj === f;
       L.circleMarker([f.lat, f.lon], { radius: Math.min(10, 3 + Math.sqrt(f.n) * 1.4) + (on ? 3 : 0), weight: on ? 3 : (sel ? 1 : 1.5),
         color: on ? "#fff" : (sel ? "#5a1a00" : sitColor(f.conflict)), fillColor: f.unusual ? FIRE_NEW : FIRE_OLD, fillOpacity: f.unusual ? 0.95 : 0.55 })
         .bindTooltip(`${f.unusual ? "⚠ " : ""}${t("sit_fire")} · ${t("sit_detections", f.n)} · ${sitTime(f.t)}`)
-        .on("click", () => sitSelect("fire", f)).addTo(SIT.itemLayer);
+        .on("click", () => sitSelect("fire", f)).addTo(V.itemLayer);
     });
   }
   if (SIT.show.warn) {
     sitAirspace().forEach((a) => {
-      const on = SIT.sel?.kind === "airspace" && SIT.sel.obj === a, col = a.level === "prohibition" ? "#e5534b" : "#e0a030";
+      const on = V.sel?.kind === "airspace" && V.sel.obj === a, col = a.level === "prohibition" ? "#e5534b" : "#e0a030";
       L.marker([a.lat, a.lon], { icon: warnIcon("⛔", col, on), zIndexOffset: 300 })
         .bindTooltip(`${esc(wName(a))} · ${esc(a.level === "prohibition" ? wt("air_prohib") : wt("air_adv"))}`)
-        .on("click", () => sitSelect("airspace", a)).addTo(SIT.itemLayer);
+        .on("click", () => sitSelect("airspace", a)).addTo(V.itemLayer);
     });
     sitNav().forEach((w) => {
-      const on = SIT.sel?.kind === "nav" && SIT.sel.obj === w;
-      if (w.area?.length >= 3) L.polygon(w.area, { color: "#e0a030", weight: on ? 2.5 : 1, fillOpacity: 0.08, dashArray: "2 3", interactive: false }).addTo(SIT.itemLayer);
+      const on = V.sel?.kind === "nav" && V.sel.obj === w;
+      if (w.area?.length >= 3) L.polygon(w.area, { color: "#e0a030", weight: on ? 2.5 : 1, fillOpacity: 0.08, dashArray: "2 3", interactive: false }).addTo(V.itemLayer);
       L.marker([w.lat, w.lon], { icon: warnIcon("⚠", "#e0a030", on), zIndexOffset: 300 })
         .bindTooltip(`${esc(W_I18N[state.lang].nav[w.kind] || "")} · ${esc(w.num)}`)
-        .on("click", () => sitSelect("nav", w)).addTo(SIT.itemLayer);
+        .on("click", () => sitSelect("nav", w)).addTo(V.itemLayer);
     });
   }
   if (SIT.show.ships) {
     sitChokepoints().forEach((c) => {
-      const on = SIT.sel?.kind === "ship" && SIT.sel.obj === c;
+      const on = V.sel?.kind === "ship" && V.sel.obj === c;
       L.marker([c.lat, c.lon], { icon: warnIcon("⚓", CP_COLORS[c.flag || "normal"], on), zIndexOffset: 400 })
         .bindTooltip(`${esc(wName(c))} · ${esc(wt("per_day", num(c.now7)))}${cpChange(c) ? " · " + esc(cpChange(c)) : ""}`)
-        .on("click", () => sitSelect("ship", c)).addTo(SIT.itemLayer);
+        .on("click", () => sitSelect("ship", c)).addTo(V.itemLayer);
     });
   }
   if (SIT.show.air) {
     sitAircraft().forEach((p) => {
       const color = sel ? ROLE_COLORS[p.role] || ROLE_COLORS.other : sitColor(p.conflicts[0]);
-      const on = SIT.sel?.kind === "air" && SIT.sel.obj === p;
-      if (p.trail?.length) L.polyline([...p.trail.map((x) => [x[0], x[1]]), [p.lat, p.lon]], { color, weight: on ? 3 : 1.5, opacity: on ? 0.95 : 0.6, dashArray: "3 4", interactive: false }).addTo(SIT.itemLayer);
+      const on = V.sel?.kind === "air" && V.sel.obj === p;
+      if (p.trail?.length) L.polyline([...p.trail.map((x) => [x[0], x[1]]), [p.lat, p.lon]], { color, weight: on ? 3 : 1.5, opacity: on ? 0.95 : 0.6, dashArray: "3 4", interactive: false }).addTo(V.itemLayer);
       L.marker([p.lat, p.lon], { icon: planeIcon(p, on ? "#ffffff" : color), zIndexOffset: p.key ? 500 : 0 })
         .bindTooltip(`${esc(p.call || p.reg || p.hex)} · ${esc(t("role_" + p.role))}${p.type ? " · " + esc(p.type) : ""}`)
-        .on("click", () => sitSelect("air", p)).addTo(SIT.itemLayer);
+        .on("click", () => sitSelect("air", p)).addTo(V.itemLayer);
     });
   }
   renderPostDots();
@@ -232,35 +292,47 @@ function renderSitMap(fit) {
 }
 
 function renderSitLegend() {
-  const sel = state.sitConflict, L_ = [];
+  const sel = V.conf(), L_ = [];
+  // on the news map the legend only lists what is on the map right now, so it stays short
+  const only = V.id === "news";
+  const has = (list, f) => !only || list.some(f);
+  const posts = only && SIT.show.posts ? sitPosts() : [];
   if (SIT.show.posts) {
-    L_.push(...Object.entries(SRC_COLORS).map(([k, c]) => `<span><i class="sw round" style="background:${c}"></i>${esc(k === "news" ? pt("news") : k)}</span>`),
-      `<span><i class="sw round" style="background:#fff;border:2px solid #8b98a6"></i>${esc(pt("open_leg"))}</span>`);
+    L_.push(...Object.entries(SRC_COLORS).filter(([k]) => has(posts, (d) => d.src === k)).map(([k, c]) => `<span><i class="sw round" style="background:${c}"></i>${esc(k === "news" ? pt("news") : k)}</span>`));
+    if (has(posts, (d) => !d.solid)) L_.push(`<span><i class="sw round" style="background:#fff;border:2px solid #8b98a6"></i>${esc(pt("open_leg"))}</span>`);
   }
   if (SIT.show.air) {
-    if (sel) KEY_ROLES.concat(["other"]).forEach((r) => L_.push(`<span><i class="sw round" style="background:${ROLE_COLORS[r]}"></i>${t("role_" + r)}</span>`));
+    const planes = only ? sitAircraft() : [];
+    if (sel) KEY_ROLES.concat(["other"]).filter((r) => has(planes, (p) => (KEY_ROLES.includes(p.role) ? p.role : "other") === r))
+      .forEach((r) => L_.push(`<span><i class="sw round" style="background:${ROLE_COLORS[r]}"></i>${t("role_" + r)}</span>`));
     else L_.push(`<span>✈ ${t("sit_leg_all")}</span>`);
   }
   if (SIT.show.fires && SIT.data.sources?.fires?.ok) {
-    L_.push(`<span><i class="sw round" style="background:${FIRE_NEW}"></i>${t("sit_leg_new")}</span>`,
-      `<span><i class="sw round" style="background:${FIRE_OLD}"></i>${t("sit_leg_old")}</span>`);
+    const fires = only ? sitFires() : [];
+    if (has(fires, (f) => f.unusual)) L_.push(`<span><i class="sw round" style="background:${FIRE_NEW}"></i>${t("sit_leg_new")}</span>`);
+    if (has(fires, (f) => !f.unusual)) L_.push(`<span><i class="sw round" style="background:${FIRE_OLD}"></i>${t("sit_leg_old")}</span>`);
   }
   if (SIT.show.ships && (SIT.watch?.chokepoints || []).length) {
-    ["drop", "rise", "normal"].forEach((f) => L_.push(`<span><i class="sw round" style="background:${CP_COLORS[f]}"></i>⚓ ${wt(f === "normal" ? "leg_cp" : "leg_" + f)}</span>`));
+    const cps = only ? sitChokepoints() : [];
+    ["drop", "rise", "normal"].filter((f) => has(cps, (c) => (c.flag || "normal") === f))
+      .forEach((f) => L_.push(`<span><i class="sw round" style="background:${CP_COLORS[f]}"></i>⚓ ${wt(f === "normal" ? "leg_cp" : "leg_" + f)}</span>`));
   }
   if (SIT.show.warn && ((SIT.watch?.airspace || []).length || (SIT.watch?.navwarnings || []).length)) {
-    L_.push(`<span><i class="sw round" style="background:#e5534b"></i>⛔ ${wt("leg_prohib")}</span>`, `<span><i class="sw round" style="background:#e0a030"></i>⛔ ${wt("leg_adv")}</span>`,
-      `<span><i class="sw round" style="background:#e0a030"></i>⚠ ${wt("leg_nav")}</span>`);
+    const air = only ? sitAirspace() : [], nav = only ? sitNav() : [];
+    if (has(air, (a) => a.level === "prohibition")) L_.push(`<span><i class="sw round" style="background:#e5534b"></i>⛔ ${wt("leg_prohib")}</span>`);
+    if (has(air, (a) => a.level !== "prohibition")) L_.push(`<span><i class="sw round" style="background:#e0a030"></i>⛔ ${wt("leg_adv")}</span>`);
+    if (has(nav, () => true)) L_.push(`<span><i class="sw round" style="background:#e0a030"></i>⚠ ${wt("leg_nav")}</span>`);
   }
-  $("#sit-legend").innerHTML = L_.join("");
+  V.legend().innerHTML = L_.join("");
 }
 
 function sitSelect(kind, obj) {
-  SIT.sel = { kind, obj };
+  V.sel = { kind, obj };
   renderSitMap(false);
   renderSitPanel();
-  $("#sit-panel").scrollTop = 0;
-  if (window.innerWidth <= 1000) $("#sit-panel").scrollIntoView({ behavior: "smooth", block: "start" });
+  if (V.id === "news") setPanelTab("situation");
+  V.scroller().scrollTop = 0;
+  if (window.innerWidth <= 1000) V.scroller().scrollIntoView({ behavior: "smooth", block: "start" });
 }
 
 /* --------------------------------------------------------------- panel */
@@ -282,13 +354,13 @@ function actLines(k) {
 }
 
 function notableList() {
-  const sel = state.sitConflict;
+  const sel = V.conf();
   const planes = (SIT.data.aircraft || []).filter((p) => p.key && (!sel || p.conflicts.includes(sel)));
   const fires = (SIT.data.sources?.fires?.ok ? SIT.data.fires || [] : []).filter((f) => f.unusual && (!sel || f.conflict === sel))
     .sort((a, b) => b.frp - a.frp).slice(0, 40);
-  SIT.list = [...planes.map((p) => ["air", p]), ...fires.map((f) => ["fire", f])];
-  if (!SIT.list.length) return `<p class="empty">${t("sit_none")}</p>`;
-  return SIT.list.map(([kind, o], i) => kind === "air"
+  V.list = [...planes.map((p) => ["air", p]), ...fires.map((f) => ["fire", f])];
+  if (!V.list.length) return `<p class="empty">${t("sit_none")}</p>`;
+  return V.list.map(([kind, o], i) => kind === "air"
     ? `<div class="sit-item" data-sit-i="${i}" role="button" tabindex="0"><span class="ic" style="color:${ROLE_COLORS[o.role]}">✈</span><span><b>${esc(t("role_" + o.role))}</b> · ${esc(o.type || o.tc)}
         <small>${esc([o.op, o.call].filter(Boolean).join(" · "))}${sel ? "" : ` · ${esc(sitName(o.conflicts[0]))}`}</small></span></div>`
     : `<div class="sit-item" data-sit-i="${i}" role="button" tabindex="0"><span class="ic">🔥</span><span><b>${t("sit_fire")}</b> · ${t("sit_detections", o.n)} · ${esc(sitTime(o.t))}
@@ -296,10 +368,12 @@ function notableList() {
 }
 
 function renderSitPanel() {
-  const P = $("#sit-panel"), sel = state.sitConflict;
-  if (SIT.sel) { P.innerHTML = detailHtml(SIT.sel.kind, SIT.sel.obj); requestAnimationFrame(updateScrollHints); return; }
+  const P = V.panel(), sel = V.conf();
+  if (V.sel) { P.innerHTML = detailHtml(V.sel.kind, V.sel.obj); requestAnimationFrame(updateScrollHints); return; }
   let h = "";
-  if (sel) {
+  if (sel && V.id === "news") {
+    h += `<div class="sit-act-line">${actLines(sel)}</div>`;
+  } else if (sel) {
     h += `<h3 style="margin-top:0"><i class="sit-sw" style="background:${sitColor(sel)}"></i> ${esc(sitName(sel))}</h3>
       <div class="sit-act-line">${actLines(sel)}</div>`;
   } else {
@@ -316,7 +390,7 @@ function renderSitPanel() {
 }
 
 function watchPanel() {
-  const sel = state.sitConflict, W = SIT.watch || {};
+  const sel = V.conf(), W = SIT.watch || {};
   let h = "";
   const cps = (W.chokepoints || []).filter((c) => !sel || c.conflict === sel)
     .sort((a, b) => Math.abs(b.change_ly ?? b.change_prev ?? 0) - Math.abs(a.change_ly ?? a.change_prev ?? 0));
@@ -453,23 +527,34 @@ function detailHtml(kind, o) {
 }
 
 /* -------------------------------------------------------------- events */
-$("#sit-layers").addEventListener("change", (e) => {
-  const k = e.target.dataset.sit; if (!k) return;
-  SIT.show[k] = e.target.checked;
-  renderSitMap(false);
-});
-$("#sit-panel").addEventListener("click", (e) => {
-  if (e.target.closest("[data-sit-back]")) { SIT.sel = null; renderSitMap(false); renderSitPanel(); return; }
+function onLayers(view) {
+  return (e) => {
+    const k = e.target.dataset.sit; if (!k) return;
+    SIT.show[k] = e.target.checked;
+    localStorage.setItem("sitLayers", JSON.stringify(SIT.show));
+    V = view;
+    renderSitMap(false);
+  };
+}
+$("#sit-layers").addEventListener("change", onLayers(SV.sit));
+$("#news-layers").addEventListener("change", onLayers(SV.news));
+function onSitPanelClick(e) {
+  if (e.target.closest("[data-sit-back]")) { V.sel = null; renderSitMap(false); renderSitPanel(); return; }
   const a = e.target.closest("[data-sit-air]"), f = e.target.closest("[data-sit-fire]");
   if (a) { e.preventDefault(); sitSelect("air", SIT.data.aircraft[+a.dataset.sitAir]); return; }
   if (f) { e.preventDefault(); sitSelect("fire", SIT.data.fires[+f.dataset.sitFire]); return; }
   const ws = e.target.closest("[data-w-ship]"), wa = e.target.closest("[data-w-air]"), wn = e.target.closest("[data-w-nav]");
   const wsel = ws ? ["ship", SIT.watch.chokepoints[+ws.dataset.wShip]] : wa ? ["airspace", SIT.watch.airspace[+wa.dataset.wAir]] : wn ? ["nav", SIT.watch.navwarnings[+wn.dataset.wNav]] : null;
-  if (wsel) { sitSelect(...wsel); if (SIT.map) SIT.map.panTo([wsel[1].lat, wsel[1].lon]); return; }
+  if (wsel) { sitSelect(...wsel); if (V.map) V.map.panTo([wsel[1].lat, wsel[1].lon]); return; }
   const it = e.target.closest("[data-sit-i]");
-  if (it) { const [kind, o] = SIT.list[+it.dataset.sitI]; sitSelect(kind, o); if (SIT.map) SIT.map.panTo([o.lat, o.lon]); }
-});
-$("#sit-panel").addEventListener("keydown", (e) => { if ((e.key === "Enter" || e.key === " ") && e.target.closest("[data-sit-i],[data-w-ship],[data-w-air],[data-w-nav]")) { e.preventDefault(); e.target.click(); } });
+  if (it) { const [kind, o] = V.list[+it.dataset.sitI]; sitSelect(kind, o); if (V.map) V.map.panTo([o.lat, o.lon]); }
+}
+const onSitPanelKey = (e) => { if ((e.key === "Enter" || e.key === " ") && e.target.closest("[data-sit-i],[data-w-ship],[data-w-air],[data-w-nav]")) { e.preventDefault(); e.target.click(); } };
+$("#sit-panel").addEventListener("click", (e) => { V = SV.sit; onSitPanelClick(e); });
+$("#sit-panel").addEventListener("keydown", onSitPanelKey);
+// the news panel is re-rendered often, so listen on the panel itself and act on clicks inside the Situatie tab
+$("#panel").addEventListener("click", (e) => { if (e.target.closest("#news-sit-panel")) { V = SV.news; onSitPanelClick(e); } });
+$("#panel").addEventListener("keydown", (e) => { if (e.target.closest("#news-sit-panel")) onSitPanelKey(e); });
 
 /* ------------------------------------------------- berichten (news + posts) on the map
    Dots for news articles and field posts that name a place (last 48 hours). Colour = source,
@@ -492,7 +577,7 @@ const pt = (k) => P_I18N[state.lang][k];
 const AREA_RX = /\b(region|oblast|province|governorate|state|krai|district|raion|county|front)\b/i;
 
 function sitPosts() {
-  const sel = state.sitConflict, since = Date.now() - POST_HOURS * 3600e3, out = [];
+  const sel = V.conf(), since = Date.now() - POST_HOURS * 3600e3, out = [];
   for (const it of state.data?.items || []) {
     if (Date.parse(it.published) < since || (sel && !it.conflicts.includes(sel))) continue;
     (it.places || []).filter((p) => p.lat != null && p.type !== "other" && !AREA_RX.test(p.name)).slice(0, 2)
@@ -556,13 +641,13 @@ function postPopup(d) {
 
 function renderPostDots() {
   if (!SIT.show.posts) return;
-  if (!SIT.map.getPane("posts")) SIT.map.createPane("posts").style.zIndex = 620;
+  if (!V.map.getPane("posts")) V.map.createPane("posts").style.zIndex = 620;
   sitPosts().forEach((d) => {
     const col = SRC_COLORS[d.src] || "#8b98a6";
     L.circleMarker([d.lat, d.lon], { pane: "posts", radius: 6.5, weight: 2.5, color: col, fillColor: d.solid ? col : "#ffffff", fillOpacity: 0.95 })
       .bindTooltip(`${esc(d.src === "news" ? `${pt("news")} · ${d.o.source || ""}` : d.src)} · ${esc(d.place.name)}`)
       .bindPopup(() => postPopup(d), { maxWidth: 380, minWidth: 280, className: "post-pop", autoPanPadding: [20, 20] })
-      .addTo(SIT.itemLayer);
+      .addTo(V.itemLayer);
   });
 }
 

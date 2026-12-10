@@ -128,7 +128,7 @@ function signalCard(s) {
   const arts = (s.ids || []).map((i) => ids[i]).filter(Boolean).slice(0, 2);
   const ser = TR.signals?.series?.[s.conflict] || {};
   const bars = s.kind === "fires" ? miniBars(ser.fires, st_("fires14")) : ["news", "quiet", "link"].includes(s.kind) ? miniBars(ser.news, st_("trend14")) : "";
-  const mapLink = (s.kind === "fires" || s.kind === "air" || s.kind === "ships" || s.sub === "fires_news") && s.conflict ? `#situatie?c=${encodeURIComponent(s.conflict)}` : null;
+  const mapLink = (s.kind === "fires" || s.kind === "air" || s.kind === "ships" || s.sub === "fires_news") && s.conflict ? `#c=${encodeURIComponent(s.conflict)}&sit` : null;
   return `<article class="sig sig-l${s.level} sig-${esc(s.kind)}">
     <div class="sig-top">
       <span class="sig-icon" aria-hidden="true">${SIG_ICON[s.kind] || "•"}</span>

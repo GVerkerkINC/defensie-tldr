@@ -32,6 +32,7 @@ const I18N = {
     sit_rel_none: "Geen nieuws of posts gevonden uit dezelfde omgeving en tijd.", sit_km: (n) => `${n} km`,
     sit_rel_note: "Een verband is een aanwijzing op basis van plaats en tijd, geen bevestiging.",
     sit_link: "Situatiebeeld (vliegtuigen, branden)",
+    ptab_conf: "Conflict", ptab_sit: "Situatie", loading: "Laden…", sit_nozone: "Voor dit conflict is er (nog) geen situatiebeeld.",
     sit_nodata: "Er is nog geen situatiebeeld. Het eerste wordt bij de volgende uurlijkse update gemaakt.",
     sit_det_label: "Detecties", sit_new: "Nieuw", sit_pos: "Positie",
     sit_leg_all: "kleur = conflict; omcirkeld = tanker, AWACS, verkenning, drone of bommenwerper", sit_leg_new: "nieuwe brandhaard", sit_leg_old: "terugkerende brand",
@@ -183,6 +184,7 @@ const I18N = {
     sit_rel_none: "No news or posts found from the same area and time.", sit_km: (n) => `${n} km`,
     sit_rel_note: "A link is a hint based on place and time, not a confirmation.",
     sit_link: "Situation (aircraft, fires)",
+    ptab_conf: "Conflict", ptab_sit: "Situation", loading: "Loading…", sit_nozone: "There is no situation picture for this conflict (yet).",
     sit_nodata: "No situation picture yet. The first one is made at the next hourly update.",
     sit_det_label: "Detections", sit_new: "New", sit_pos: "Position",
     sit_leg_all: "colour = conflict; circled = tanker, AWACS, reconnaissance, drone or bomber", sit_leg_new: "new fire spot", sit_leg_old: "recurring fire",
@@ -351,7 +353,7 @@ function readHash() {
   else if (h.startsWith("land/")) { state.tab = "countries"; state.country = h.slice(5).toLowerCase(); }
   else if (h.startsWith("landen")) { state.tab = "countries"; const m = h.match(/a=([\w-]+)/); state.ctyAlliance = m ? m[1] : null; }
   else if (h.startsWith("systemen")) { state.tab = "systems"; const m = h.match(/c=([\w-]+)/); state.sysConflict = m ? m[1] : null; }
-  else { const m = h.match(/^c=([\w-]+)/); state.conflict = m ? m[1] : null; }
+  else { const m = h.match(/^c=([\w-]+)/); state.conflict = m ? m[1] : null; state.panelTab = /[?&]sit\b/.test(h) ? "situation" : "conflict"; }
 }
 function go(hash) { if (location.hash !== hash) location.hash = hash; else route(); }
 
@@ -474,7 +476,14 @@ function renderPanel() {
   if (start) { const months = Math.max(0, Math.floor((Date.now() - start) / (30.44 * 864e5))); dur = t("duration", Math.floor(months / 12), months % 12); }
   const side = (list, i) => `<ul class="party ${state.party === i ? "on" : ""}" data-party="${i}" role="button" tabindex="0">` + (list || []).map((p) => `<li>${p.flag ? flag(p.flag, p.name[state.lang]) : `<span class="grp-icon ${p.kind === "org" ? "org" : ""}" aria-hidden="true"></span>`}<span>${esc(p.name[state.lang])}</span></li>`).join("") + "</ul>";
   const st = c.status || {};
+  const tab = state.panelTab === "situation" ? "situation" : "conflict";
   $("#panel").innerHTML = `
+    <div class="ptabs" role="tablist">
+      <button type="button" role="tab" data-ptab="conflict" aria-selected="${tab === "conflict"}" class="${tab === "conflict" ? "on" : ""}">${t("ptab_conf")}</button>
+      <button type="button" role="tab" data-ptab="situation" aria-selected="${tab === "situation"}" class="${tab === "situation" ? "on" : ""}">${t("ptab_sit")}</button>
+    </div>
+    <div id="news-sit-panel" ${tab === "situation" ? "" : "hidden"}></div>
+    <div id="panel-conf" ${tab === "conflict" ? "" : "hidden"}>
     <div class="facts">
       <div><span class="k">${t("since")}</span><span class="v">${start ? fmtDate(c.start) : "–"}${dur ? ` <span class="muted">(${dur})</span>` : ""}</span></div>
       ${c.start_label ? `<div class="muted small">${esc(c.start_label[state.lang])}</div>` : ""}
@@ -493,13 +502,27 @@ function renderPanel() {
       ${c.liveuamap ? `<a class="btn" href="${esc(safeUrl(c.liveuamap))}" target="_blank" rel="noopener">${t("liveuamap")}</a>` : ""}
       <a class="btn" href="#systemen/c=${esc(c.key)}">${t("systems_in")}</a>
       <a class="btn" href="#situatie?c=${esc(c.key)}">${t("sit_link")}</a>
+    </div>
     </div>`;
+  if (typeof renderNewsSitPanel === "function") renderNewsSitPanel();
   $("#panel").querySelectorAll("[data-party]").forEach((el) => {
     const pick = () => { state.party = Number(el.dataset.party); renderPanel(); $("#losses-party")?.scrollIntoView({ block: "nearest", behavior: "smooth" }); };
     el.addEventListener("click", (e) => { if (!e.target.closest("a")) pick(); });
     el.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); pick(); } });
   });
 }
+
+// Conflict | Situatie tabs in the news panel
+function setPanelTab(tab) {
+  state.panelTab = tab;
+  document.querySelectorAll("#panel [data-ptab]").forEach((b) => { const on = b.dataset.ptab === tab; b.classList.toggle("on", on); b.setAttribute("aria-selected", on); });
+  const conf = $("#panel-conf"), sit = $("#news-sit-panel");
+  if (conf) conf.hidden = tab !== "conflict";
+  if (sit) sit.hidden = tab !== "situation";
+  $("#panel").scrollTop = 0;
+  requestAnimationFrame(updateScrollHints);
+}
+$("#panel").addEventListener("click", (e) => { const b = e.target.closest("[data-ptab]"); if (b) setPanelTab(b.dataset.ptab); });
 
 /* ------------------------------------------------------ losses per party */
 // One plain table per source (like the original layout); no verification badges here.
@@ -638,14 +661,18 @@ async function renderMap() {
     const m = L.circleMarker([c.lat, c.lon], {
       radius: 7 + Math.min(14, Math.sqrt(c.count) * 2.2),
       color: COLORS[c.level] || "#999", weight: on ? 3 : 2, fillColor: COLORS[c.level] || "#999",
-      fillOpacity: sel && !on ? 0.15 : 0.45, opacity: sel && !on ? 0.4 : 1,
+      fillOpacity: on ? 0.08 : sel ? 0.15 : 0.45, opacity: sel && !on ? 0.4 : 1,
+      interactive: !on,   // the picked conflict's circle must not cover the aircraft, fires and reports below it
     }).addTo(map);
     m.bindTooltip(`${esc(c.name[state.lang])} · ${t("articles", c.count)}`);
     m.on("click", () => go(`#c=${c.key}`));
     markers[c.key] = m;
   }
   const legend = [];
-  if (!sel) { map.flyTo([28, 25], 2, { duration: 0.5 }); $("#map-legend").innerHTML = ""; return; }
+  if (!sel) {
+    if (typeof newsSituation === "function") newsSituation(false);
+    map.flyTo([28, 25], 2, { duration: 0.5 }); $("#map-legend").innerHTML = ""; return;
+  }
   const c = currentConflict();
   overlay = L.layerGroup().addTo(map);
   if (sel === "ukraine" && d.stats?.ukraine?.territory?.has_layer) {
@@ -659,21 +686,10 @@ async function renderMap() {
         `<span><i class="sw" style="background:#4fa3ff"></i>${t("map_lost")}</span>`);
     } catch { /* layer is optional */ }
   }
-  const weekAgo = Date.now() - 7 * 864e5;
-  const ids = byId();
-  let ev = 0;
-  for (const it of d.items) {
-    if (!it.conflicts.includes(sel) || new Date(it.published) < weekAgo) continue;
-    for (const p of it.places || []) {
-      if (p.type === "other") continue;
-      ev++;
-      L.circleMarker([p.lat, p.lon], { radius: 4, color: "#9a4f00", weight: 1, fillColor: "#ffb347", fillOpacity: 0.9 })
-        .bindPopup(`<b>${esc(p.name)}</b><br><a href="${esc(safeUrl(ids[it.id].link))}" target="_blank" rel="noopener">${esc(title(it))}</a>`)
-        .addTo(overlay);
-    }
-  }
-  if (ev) legend.push(`<span><i class="sw round" style="background:#ffb347"></i>${t("map_events")}</span>`);
   $("#map-legend").innerHTML = legend.join("");
+  // news and posts with a place, aircraft, fires, chokepoints and warnings of this conflict (situation.js)
+  if (typeof newsSituation === "function" && await newsSituation(true)) return;
+  if (state.conflict !== sel) return;
   map.flyTo([c.lat, c.lon], sel === "ukraine" ? 5.5 : 5, { duration: 0.6 });
 }
 
