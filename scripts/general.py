@@ -90,10 +90,11 @@ def gn_url(query, edition):
 
 def source_urls(country, src):
     """URLs to try for a source, in order (a country's own Google News edition, then the English one)."""
-    if src.get("feed"):
-        return [src["feed"]]
+    urls = [src["feed"]] if src.get("feed") else []
+    if not src.get("site") and not src.get("q"):
+        return urls
     q = f"site:{src['site']}" if src.get("site") else src["q"]
-    urls = [gn_url(q, country["gn"])]
+    urls.append(gn_url(q, country["gn"]))
     if country["gn"] != "US:en":
         urls.append(gn_url(q, "US:en"))
     return urls
@@ -199,7 +200,8 @@ def summarize(todo):
             if build._llm_disabled:
                 break
             continue
-        by_id = {r.get("id"): r for r in res.get("items", []) if isinstance(r, dict)}
+        rows = res if isinstance(res, list) else res.get("items", []) if isinstance(res, dict) else []
+        by_id = {r.get("id"): r for r in rows if isinstance(r, dict)}
         for it in chunk:
             r = by_id.get(it["id"])
             if not r or not all(r.get(k) for k in ("title_en", "title_nl")):
@@ -321,7 +323,7 @@ def developments(official, news_items, prev):
             if build._llm_disabled:
                 break
             continue
-        for c, v in (res.get("countries") or {}).items():
+        for c, v in ((res.get("countries") if isinstance(res, dict) else None) or {}).items():
             c = str(c).lower()
             if c in per and isinstance(v, dict) and v.get("en") and v.get("nl"):
                 out[c] = {"en": str(v["en"]).strip(), "nl": str(v["nl"]).strip(), "date": NOW.strftime("%Y-%m-%d")}

@@ -414,7 +414,8 @@ def summarize(items, prev):
             if _llm_disabled:
                 break
             continue
-        by_id = {r.get("id"): r for r in res.get("items", []) if isinstance(r, dict)}
+        rows = res if isinstance(res, list) else res.get("items", []) if isinstance(res, dict) else []
+        by_id = {r.get("id"): r for r in rows if isinstance(r, dict)}
         for it in chunk:
             r = by_id.get(it["id"])
             if r and all(r.get(k) for k in ("title_en", "title_nl", "tldr_en", "tldr_nl")):

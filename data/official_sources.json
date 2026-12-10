@@ -57,8 +57,8 @@
    "gn": "CZ:cs",
    "sources": [
     {
-     "name": "Ministerstvo obrany",
-     "site": "mocr.army.cz"
+     "name": "Armáda ČR / MO",
+     "site": "army.cz"
     }
    ]
   },
@@ -120,7 +120,8 @@
    "sources": [
     {
      "name": "BMVg",
-     "feed": "https://www.bmvg.de/service/rss/de/17680/feed"
+     "feed": "https://www.bmvg.de/service/rss/de/17680/feed",
+     "site": "bmvg.de"
     },
     {
      "name": "Bundeswehr",
@@ -153,8 +154,9 @@
    "gn": "US:en",
    "sources": [
     {
-     "name": "Landhelgisgæslan",
-     "site": "lhg.is"
+     "name": "IJsland (pers)",
+     "q": "Iceland Coast Guard defence NATO",
+     "official": false
     }
    ]
   },
@@ -193,8 +195,13 @@
    "gn": "FR:fr",
    "sources": [
     {
-     "name": "Défense Luxembourg",
-     "site": "defense.public.lu"
+     "name": "Armée luxembourgeoise",
+     "site": "armee.lu"
+    },
+    {
+     "name": "Luxemburg (pers)",
+     "q": "Luxembourg défense armée",
+     "official": false
     }
    ]
   },
@@ -203,8 +210,9 @@
    "gn": "US:en",
    "sources": [
     {
-     "name": "Ministarstvo odbrane",
-     "site": "mod.gov.me"
+     "name": "Montenegro (pers)",
+     "q": "Montenegro army defence ministry",
+     "official": false
     }
    ]
   },
@@ -259,10 +267,6 @@
     {
      "name": "Defesa Nacional",
      "site": "defesa.gov.pt"
-    },
-    {
-     "name": "EMGFA",
-     "site": "emgfa.pt"
     }
    ]
   },
@@ -281,8 +285,9 @@
    "gn": "SK:sk",
    "sources": [
     {
-     "name": "MO SR",
-     "site": "mosr.sk"
+     "name": "Slowakije (pers)",
+     "q": "Slovakia defence ministry army",
+     "official": false
     }
    ]
   },
@@ -365,12 +370,9 @@
    "gn": "US:en",
    "sources": [
     {
-     "name": "Минобороны России",
-     "site": "mil.ru"
-    },
-    {
-     "name": "Russian MoD",
-     "site": "eng.mil.ru"
+     "name": "Rusland (pers)",
+     "q": "Russian Defence Ministry",
+     "official": false
     }
    ]
   },
@@ -393,8 +395,9 @@
    "gn": "US:en",
    "sources": [
     {
-     "name": "Минобороны Беларуси",
-     "site": "mil.by"
+     "name": "Wit-Rusland (pers)",
+     "q": "Belarus defence ministry army",
+     "official": false
     }
    ]
   },
@@ -405,10 +408,6 @@
     {
      "name": "Ministry of National Defense PRC",
      "site": "eng.mod.gov.cn"
-    },
-    {
-     "name": "China Military Online",
-     "site": "81.cn"
     }
    ]
   },
@@ -457,8 +456,9 @@
    "gn": "PK:en",
    "sources": [
     {
-     "name": "ISPR",
-     "site": "ispr.gov.pk"
+     "name": "Pakistan (pers)",
+     "q": "ISPR Pakistan army",
+     "official": false
     }
    ]
   },
@@ -530,11 +530,12 @@
   },
   {
    "iso2": "ae",
-   "gn": "AE:ar",
+   "gn": "US:en",
    "sources": [
     {
-     "name": "وزارة الدفاع",
-     "site": "mod.gov.ae"
+     "name": "VAE (pers)",
+     "q": "UAE defence ministry armed forces",
+     "official": false
     }
    ]
   },
@@ -543,8 +544,9 @@
    "gn": "US:en",
    "sources": [
     {
-     "name": "Qatar Armed Forces",
-     "site": "mod.gov.qa"
+     "name": "Qatar (pers)",
+     "q": "Qatar armed forces defence",
+     "official": false
     }
    ]
   },
@@ -564,8 +566,9 @@
    "gn": "FR:fr",
    "sources": [
     {
-     "name": "MDN Algérie",
-     "site": "mdn.dz"
+     "name": "Algerije (pers)",
+     "q": "Algérie armée ANP défense",
+     "official": false
     }
    ]
   },
@@ -694,12 +697,13 @@
    "gn": "PH:en",
    "sources": [
     {
-     "name": "DND Philippines",
-     "site": "dnd.gov.ph"
-    },
-    {
      "name": "AFP",
      "site": "afp.mil.ph"
+    },
+    {
+     "name": "Filipijnen (pers)",
+     "q": "Philippines DND defense",
+     "official": false
     }
    ]
   },
@@ -761,8 +765,9 @@
    "gn": "US:en",
    "sources": [
     {
-     "name": "Bahrain Defence Force",
-     "site": "bdf.bh"
+     "name": "Bahrein (pers)",
+     "q": "Bahrain Defence Force",
+     "official": false
     }
    ]
   },
@@ -782,8 +787,9 @@
    "gn": "US:en",
    "sources": [
     {
-     "name": "Ministry of Defence Armenia",
-     "site": "mil.am"
+     "name": "Armenië (pers)",
+     "q": "Armenia defence ministry army",
+     "official": false
     }
    ]
   },
@@ -802,8 +808,9 @@
    "gn": "US:en",
    "sources": [
     {
-     "name": "Ministry of Defence Georgia",
-     "site": "mod.gov.ge"
+     "name": "Georgië (pers)",
+     "q": "Georgia defence ministry Tbilisi army",
+     "official": false
     }
    ]
   },
