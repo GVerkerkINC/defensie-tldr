@@ -3,16 +3,14 @@ name: Check official defence sources
 # Read-only test of the Algemeen view: fetches every official defence website in
 # data/official_sources.json once and prints which ones return news, then does a trial run of
 # scripts/general.py on the current news (a few AI summaries) and keeps the result as an artifact.
-# Nothing is deployed and the state branch is not changed. Runs by hand and when the sources change.
+# Nothing is deployed and the state branch is not changed. Runs by hand and when the source list
+# changes on a claude/ branch. The trial run uses some AI quota (about 4 requests).
 on:
   workflow_dispatch:
   push:
     branches: ["claude/**"]
     paths:
       - data/official_sources.json
-      - scripts/general.py
-      - scripts/gfields.py
-      - .github/workflows/general-check.yml
 
 permissions:
   contents: read
@@ -42,7 +40,7 @@ jobs:
           FREE_LLM_API_KEY: ${{ secrets.FREE_LLM_API_KEY }}
           FREE_LLM_API_MODELS: ${{ vars.FREE_LLM_API_MODELS }}
           GEMINI_MODELS: ${{ vars.GEMINI_MODELS }}
-          GENERAL_MAX_NEW: "20"
+          GENERAL_MAX_NEW: "10"
           FORCE: "true"
         run: |
           mkdir -p "$RUNNER_TEMP/state" site/data

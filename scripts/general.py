@@ -39,8 +39,8 @@ NEWS = ROOT / "site" / "data" / "news.json"
 
 NOW = datetime.now(timezone.utc)
 KEEP_DAYS = 30          # official articles kept for the country profile
-FRESH_DAYS = 10         # only articles newer than this are taken from the feeds
-PER_SOURCE = 12         # newest articles per source per run
+FRESH_DAYS = 7          # only articles newer than this are taken from the feeds
+PER_SOURCE = 8          # newest articles per source per run
 MAX_ITEMS = 1500
 MAX_NEW = int(os.environ.get("GENERAL_MAX_NEW", "40"))   # AI summaries per run
 BATCH = 10
@@ -403,7 +403,9 @@ def main():
     items = dedupe(items)[:MAX_ITEMS]
 
     new_ids = [it["id"] for it in items if it["id"] not in prev_items]
-    todo = [it for it in items if not it.get("ai")][:MAX_NEW]
+    # AI quota is shared with the news build: official sources first, newest first
+    todo = sorted((it for it in items if not it.get("ai")), key=lambda it: it["published"], reverse=True)
+    todo = sorted(todo, key=lambda it: it.get("official") is False)[:MAX_NEW]
     n_ai = summarize(todo) if todo else 0
     log(f"{len(new_ids)} new official articles, {n_ai} summarised, {len(todo) - n_ai} left without AI")
     for it in items:
