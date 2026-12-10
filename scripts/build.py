@@ -38,6 +38,7 @@ import losses  # noqa: E402
 import briefing  # noqa: E402  (parked: see BRIEFING below)
 import events  # noqa: E402
 import archive  # noqa: E402
+import gfields  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
@@ -332,7 +333,8 @@ SUMMARY_SYSTEM = (
     "{\"items\": [{\"id\": str, \"title_en\": str, \"title_nl\": str, \"tldr_en\": str, \"tldr_nl\": str, "
     "\"systems\": [str], \"places\": [{\"name\": str, \"lat\": number, \"lon\": number, "
     "\"type\": \"strike\"|\"fighting\"|\"other\"}], \"loss_claims\": [{\"party\": str, \"metric\": str, "
-    "\"value\": int, \"claimed_by\": str, \"scope\": \"total\"|\"incident\", \"since\": \"YYYY-MM-DD\"|null}]}]}. "
+    "\"value\": int, \"claimed_by\": str, \"scope\": \"total\"|\"incident\", \"since\": \"YYYY-MM-DD\"|null}], "
+    + gfields.SCHEMA + "}]}. "
     "Titles: concise English and Dutch translation of the headline (max 14 words). TLDR: 1-2 short sentences with "
     "the key facts (who, what, where, numbers, systems); if there is no text, base it on the title only and do not "
     "add facts. Use only facts in the given text; do not speculate. When the source type is 'state' or "
@@ -344,7 +346,7 @@ SUMMARY_SYSTEM = (
     "(metric one of killed, wounded, killed_or_wounded, captured, tanks, armoured_vehicles, artillery, aircraft, "
     "helicopters, drones, ships, air_defence), party = whose losses, claimed_by = who states the number, scope = 'total' only for a cumulative figure for the "
     "whole conflict or a stated long period (then since = its start date if stated), otherwise 'incident' (one attack, "
-    "one day or one battle); [] if none."
+    "one day or one battle); [] if none. " + gfields.RULES
 )
 
 HIGHLIGHTS_SYSTEM = (
@@ -396,8 +398,9 @@ def summarize(items, prev):
     for it in items:
         p = prev.get(it["id"])
         if p and p.get("ai"):
-            for k in ("title_en", "title_nl", "tldr_en", "tldr_nl", "sys_names", "places", "loss_claims"):
-                it[k] = p.get(k)
+            for k in ("title_en", "title_nl", "tldr_en", "tldr_nl", "sys_names", "places", "loss_claims", *gfields.KEYS):
+                if k in p:
+                    it[k] = p.get(k)
             it["ai"] = True
     todo = [it for it in items if not it.get("ai")][:MAX_NEW_SUMMARIES]
     for i in range(0, len(todo), BATCH):
@@ -411,7 +414,8 @@ def summarize(items, prev):
             if _llm_disabled:
                 break
             continue
-        by_id = {r.get("id"): r for r in res.get("items", []) if isinstance(r, dict)}
+        rows = res if isinstance(res, list) else res.get("items", []) if isinstance(res, dict) else []
+        by_id = {r.get("id"): r for r in rows if isinstance(r, dict)}
         for it in chunk:
             r = by_id.get(it["id"])
             if r and all(r.get(k) for k in ("title_en", "title_nl", "tldr_en", "tldr_nl")):
@@ -420,6 +424,7 @@ def summarize(items, prev):
                 it["sys_names"] = [str(x)[:60] for x in (r.get("systems") or []) if isinstance(x, str)][:8]
                 it["places"] = clean_places(r.get("places"))
                 it["loss_claims"] = clean_claims(r.get("loss_claims"))
+                it.update(gfields.clean(r))
                 it["ai"] = True
     for it in items:
         if not it.get("ai"):

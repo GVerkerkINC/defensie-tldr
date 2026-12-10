@@ -1,0 +1,588 @@
+{
+ "_note": "Words that tie an article to a country (lowercase, matched at word start; a trailing space means a whole word). Used when the AI gave no countries.",
+ "terms": {
+  "al": [
+   "albania",
+   "albanië",
+   "albanian",
+   "albanees",
+   "albanese",
+   "tirana"
+  ],
+  "be": [
+   "belgium",
+   "belgië",
+   "belgian",
+   "belgisch",
+   "belgische",
+   "brussels defence"
+  ],
+  "bg": [
+   "bulgaria",
+   "bulgarije",
+   "bulgarian",
+   "bulgaars",
+   "bulgaarse"
+  ],
+  "ca": [
+   "canada",
+   "canadian",
+   "canadees",
+   "canadese"
+  ],
+  "hr": [
+   "croatia",
+   "kroatië",
+   "croatian",
+   "kroatisch",
+   "kroatische"
+  ],
+  "cz": [
+   "czech",
+   "tsjechië",
+   "tsjechisch",
+   "tsjechische",
+   "czechia"
+  ],
+  "dk": [
+   "denmark",
+   "denemarken",
+   "danish",
+   "deens",
+   "deense"
+  ],
+  "ee": [
+   "estonia",
+   "estland",
+   "estonian",
+   "estisch",
+   "estse"
+  ],
+  "fi": [
+   "finland",
+   "finnish",
+   "fins",
+   "finse"
+  ],
+  "fr": [
+   "france",
+   "frankrijk",
+   "french",
+   "frans",
+   "franse"
+  ],
+  "de": [
+   "germany",
+   "duitsland",
+   "german",
+   "duits",
+   "duitse",
+   "bundeswehr"
+  ],
+  "gr": [
+   "greece",
+   "griekenland",
+   "greek",
+   "grieks",
+   "griekse"
+  ],
+  "hu": [
+   "hungary",
+   "hongarije",
+   "hungarian",
+   "hongaars",
+   "hongaarse"
+  ],
+  "is": [
+   "iceland",
+   "ijsland",
+   "icelandic",
+   "ijslands",
+   "ijslandse"
+  ],
+  "it": [
+   "italy",
+   "italië",
+   "italian",
+   "italiaans",
+   "italiaanse"
+  ],
+  "lv": [
+   "latvia",
+   "letland",
+   "latvian",
+   "lets",
+   "letse"
+  ],
+  "lt": [
+   "lithuania",
+   "litouwen",
+   "lithuanian",
+   "litouws",
+   "litouwse"
+  ],
+  "lu": [
+   "luxembourg",
+   "luxemburg",
+   "luxembourgish",
+   "luxemburgs",
+   "luxemburgse"
+  ],
+  "me": [
+   "montenegro",
+   "montenegrin",
+   "montenegrijns"
+  ],
+  "nl": [
+   "netherlands",
+   "nederland",
+   "dutch",
+   "nederlands",
+   "nederlandse",
+   "defensie.nl",
+   "koninklijke marine",
+   "koninklijke luchtmacht",
+   "koninklijke landmacht",
+   "marechaussee"
+  ],
+  "mk": [
+   "north macedonia",
+   "noord-macedonië",
+   "macedonian",
+   "macedonisch"
+  ],
+  "no": [
+   "norway",
+   "noorwegen",
+   "norwegian",
+   "noors",
+   "noorse"
+  ],
+  "pl": [
+   "poland",
+   "polen",
+   "polish",
+   "pools",
+   "poolse"
+  ],
+  "pt": [
+   "portugal",
+   "portuguese",
+   "portugees",
+   "portugese"
+  ],
+  "ro": [
+   "romania",
+   "roemenië",
+   "romanian",
+   "roemeens",
+   "roemeense"
+  ],
+  "sk": [
+   "slovakia",
+   "slowakije",
+   "slovak",
+   "slowaaks",
+   "slowaakse"
+  ],
+  "si": [
+   "slovenia",
+   "slovenië",
+   "slovenian",
+   "sloveens",
+   "sloveense"
+  ],
+  "es": [
+   "spain",
+   "spanje",
+   "spanish",
+   "spaans",
+   "spaanse"
+  ],
+  "se": [
+   "sweden",
+   "zweden",
+   "swedish",
+   "zweeds",
+   "zweedse"
+  ],
+  "tr": [
+   "turkey",
+   "türkiye",
+   "turkije",
+   "turkish",
+   "turks",
+   "turkse"
+  ],
+  "gb": [
+   "united kingdom",
+   "britain",
+   "british",
+   "brits",
+   "britse",
+   "verenigd koninkrijk",
+   "royal navy",
+   "royal air force",
+   "british army",
+   "ministry of defence uk"
+  ],
+  "us": [
+   "united states",
+   "u.s. ",
+   "us army",
+   "us navy",
+   "us air force",
+   "pentagon",
+   "american",
+   "amerikaans",
+   "amerikaanse",
+   "verenigde staten",
+   "usaf",
+   "usmc",
+   "marine corps"
+  ],
+  "ru": [
+   "russia",
+   "rusland",
+   "russian",
+   "russisch",
+   "russische",
+   "kremlin",
+   "kremlin"
+  ],
+  "ua": [
+   "ukraine",
+   "oekraïne",
+   "ukrainian",
+   "oekraïens",
+   "oekraïense",
+   "kyiv",
+   "kiev"
+  ],
+  "by": [
+   "belarus",
+   "wit-rusland",
+   "belarusian",
+   "wit-russisch",
+   "wit-russische"
+  ],
+  "cn": [
+   "china",
+   "chinese",
+   "pla ",
+   "people's liberation army",
+   "beijing"
+  ],
+  "ir": [
+   "iran",
+   "iranian",
+   "iraans",
+   "iraanse",
+   "irgc",
+   "tehran",
+   "teheran"
+  ],
+  "il": [
+   "israel",
+   "israël",
+   "israeli",
+   "israëlisch",
+   "israëlische",
+   "idf"
+  ],
+  "in": [
+   "india",
+   "indian",
+   "indiaas",
+   "indiase"
+  ],
+  "pk": [
+   "pakistan",
+   "pakistani",
+   "pakistaans",
+   "pakistaanse"
+  ],
+  "kp": [
+   "north korea",
+   "noord-korea",
+   "north korean",
+   "noord-koreaans",
+   "noord-koreaanse",
+   "pyongyang"
+  ],
+  "kr": [
+   "south korea",
+   "zuid-korea",
+   "south korean",
+   "zuid-koreaans",
+   "zuid-koreaanse",
+   "republic of korea",
+   "rok "
+  ],
+  "jp": [
+   "japan",
+   "japanese",
+   "japans",
+   "japanse",
+   "jsdf"
+  ],
+  "tw": [
+   "taiwan",
+   "taiwanese",
+   "taiwanees",
+   "taiwanese"
+  ],
+  "au": [
+   "australia",
+   "australië",
+   "australian",
+   "australisch",
+   "australische"
+  ],
+  "sa": [
+   "saudi",
+   "saoedi"
+  ],
+  "ae": [
+   "united arab emirates",
+   "uae",
+   "emirati",
+   "emiraten"
+  ],
+  "qa": [
+   "qatar",
+   "qatari",
+   "qatarees",
+   "katar"
+  ],
+  "eg": [
+   "egypt",
+   "egypte",
+   "egyptian",
+   "egyptisch",
+   "egyptische"
+  ],
+  "dz": [
+   "algeria",
+   "algerije",
+   "algerian",
+   "algerijns",
+   "algerijnse"
+  ],
+  "sy": [
+   "syria",
+   "syrië",
+   "syrian",
+   "syrisch",
+   "syrische"
+  ],
+  "lb": [
+   "lebanon",
+   "libanon",
+   "lebanese",
+   "libanees",
+   "libanese",
+   "hezbollah"
+  ],
+  "ye": [
+   "yemen",
+   "jemen",
+   "yemeni",
+   "jemenitisch",
+   "houthi"
+  ],
+  "sd": [
+   "sudan",
+   "soedan",
+   "sudanese",
+   "soedanees",
+   "soedanese"
+  ],
+  "ml": [
+   "mali",
+   "malian",
+   "malinees"
+  ],
+  "bf": [
+   "burkina faso",
+   "burkinabe"
+  ],
+  "ne": [
+   "niger ",
+   "nigerien",
+   "nigerees"
+  ],
+  "cd": [
+   "congo",
+   "dr congo",
+   "drc",
+   "congolese",
+   "congolees"
+  ],
+  "so": [
+   "somalia",
+   "somalië",
+   "somali",
+   "somalisch",
+   "al-shabaab"
+  ],
+  "ht": [
+   "haiti",
+   "haïti",
+   "haitian",
+   "haïtiaans"
+  ],
+  "ve": [
+   "venezuela",
+   "venezuelan",
+   "venezolaans",
+   "venezolaanse"
+  ],
+  "ph": [
+   "philippines",
+   "filipijnen",
+   "philippine",
+   "filipino",
+   "filipijns",
+   "filipijnse"
+  ],
+  "vn": [
+   "vietnam",
+   "vietnamese",
+   "vietnamees",
+   "vietnamese"
+  ],
+  "mm": [
+   "myanmar",
+   "burma",
+   "burmese",
+   "birma"
+  ],
+  "sg": [
+   "singapore",
+   "singaporean",
+   "singaporees",
+   "singaporese"
+  ],
+  "jo": [
+   "jordan",
+   "jordanië",
+   "jordanian",
+   "jordaans",
+   "jordaanse"
+  ],
+  "ma": [
+   "morocco",
+   "marokko",
+   "moroccan",
+   "marokkaans",
+   "marokkaanse"
+  ],
+  "bh": [
+   "bahrain",
+   "bahrein",
+   "bahraini"
+  ],
+  "kz": [
+   "kazakhstan",
+   "kazachstan",
+   "kazakh",
+   "kazachs"
+  ],
+  "am": [
+   "armenia",
+   "armenië",
+   "armenian",
+   "armeens",
+   "armeense"
+  ],
+  "az": [
+   "azerbaijan",
+   "azerbeidzjan",
+   "azerbaijani",
+   "azerbeidzjaans"
+  ],
+  "ge": [
+   "georgia ",
+   "georgië",
+   "georgian army",
+   "georgian defence",
+   "tbilisi"
+  ],
+  "ch": [
+   "switzerland",
+   "zwitserland",
+   "swiss",
+   "zwitsers",
+   "zwitserse"
+  ],
+  "at": [
+   "austria",
+   "oostenrijk",
+   "austrian",
+   "oostenrijks",
+   "oostenrijkse",
+   "bundesheer"
+  ],
+  "ie": [
+   "ireland",
+   "ierland",
+   "irish",
+   "iers",
+   "ierse"
+  ],
+  "nz": [
+   "new zealand",
+   "nieuw-zeeland",
+   "nzdf"
+  ],
+  "br": [
+   "brazil",
+   "brazilië",
+   "brazilian",
+   "braziliaans",
+   "braziliaanse"
+  ],
+  "za": [
+   "south africa",
+   "zuid-afrika",
+   "south african",
+   "zuid-afrikaans",
+   "zuid-afrikaanse"
+  ],
+  "id": [
+   "indonesia",
+   "indonesië",
+   "indonesian",
+   "indonesisch",
+   "indonesische"
+  ],
+  "my": [
+   "malaysia",
+   "maleisië",
+   "malaysian",
+   "maleisisch",
+   "maleisische"
+  ],
+  "th": [
+   "thailand",
+   "thai ",
+   "thais",
+   "thaise"
+  ],
+  "et": [
+   "ethiopia",
+   "ethiopië",
+   "ethiopian",
+   "ethiopisch",
+   "ethiopische"
+  ],
+  "rs": [
+   "serbia",
+   "servië",
+   "serbian",
+   "servisch",
+   "servische"
+  ]
+ }
+}

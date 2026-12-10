@@ -65,7 +65,7 @@ jobs:
           if git fetch --depth=1 origin state 2>/dev/null; then
             git archive FETCH_HEAD | tar -x -C "$RUNNER_TEMP/state" || true
             cp "$RUNNER_TEMP/state/news.json" "$RUNNER_TEMP/previous.json" || true
-            for f in news.json systems.json ukraine_territory.geojson situation.json signals.json events.json watch.json; do
+            for f in news.json systems.json ukraine_territory.geojson situation.json signals.json events.json watch.json general.json; do
               if [ -f "$RUNNER_TEMP/state/$f" ]; then cp "$RUNNER_TEMP/state/$f" site/data/; fi
             done
           else
@@ -101,6 +101,24 @@ jobs:
           REDDIT_CLIENT_ID: ${{ secrets.REDDIT_CLIENT_ID }}
           REDDIT_CLIENT_SECRET: ${{ secrets.REDDIT_CLIENT_SECRET }}
         run: python scripts/build.py
+
+      # Algemeen: defence news per country from the official defence websites (data/official_sources.json)
+      # and the news feeds above, with countries, kind of news, places, procurements and exercises.
+      - name: General defence news per country
+        id: general
+        if: inputs.news_only != true
+        continue-on-error: true
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          MISTRAL_API_KEY: ${{ secrets.MISTRAL_API_KEY }}
+          MISTRAL_MODELS: ${{ vars.MISTRAL_MODELS }}
+          FREE_LLM_API_URL: ${{ vars.FREE_LLM_API_URL }}
+          FREE_LLM_API_KEY: ${{ secrets.FREE_LLM_API_KEY }}
+          FREE_LLM_API_MODELS: ${{ vars.FREE_LLM_API_MODELS }}
+          GEMINI_MODELS: ${{ vars.GEMINI_MODELS }}
+          FORCE: ${{ github.event.schedule == '5 5 * * *' || inputs.daily == true }}
+        run: python scripts/general.py
 
       # Situatiebeeld: military aircraft (airplanes.live) and fires (NASA FIRMS, only with the
       # FIRMS_MAP_KEY secret) inside each conflict zone. Runs every hour, also when there is no news.
@@ -153,7 +171,7 @@ jobs:
       - name: Decide on deploy
         id: deploy_check
         run: |
-          if [ -f site/data/news.json ] && { [ "${{ steps.build.outputs.changed }}" = "true" ] || [ "${{ steps.situation.outputs.changed }}" = "true" ] || [ "${{ steps.watch.outputs.changed }}" = "true" ]; }; then
+          if [ -f site/data/news.json ] && { [ "${{ steps.build.outputs.changed }}" = "true" ] || [ "${{ steps.situation.outputs.changed }}" = "true" ] || [ "${{ steps.watch.outputs.changed }}" = "true" ] || [ "${{ steps.general.outputs.changed }}" = "true" ]; }; then
             echo "deploy=true" >> "$GITHUB_OUTPUT"
           else
             echo "deploy=false" >> "$GITHUB_OUTPUT"
@@ -206,7 +224,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           entries=""
           add() { if [ -f "$1" ]; then entries="$entries$(printf '100644 blob %s\t%s' "$(git hash-object -w "$1")" "$2")\n"; fi; }
-          for f in news.json systems.json ukraine_territory.geojson situation.json signals.json events.json watch.json; do add "site/data/$f" "$f"; done
+          for f in news.json systems.json ukraine_territory.geojson situation.json signals.json events.json watch.json general.json; do add "site/data/$f" "$f"; done
           add "$RUNNER_TEMP/state/situation_state.json" situation_state.json
           add "$RUNNER_TEMP/state/signals_state.json" signals_state.json
           tree=$(printf "$entries" | git mktree)
