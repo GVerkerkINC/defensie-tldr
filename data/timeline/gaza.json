@@ -72,5 +72,42 @@
     "source": "Al Jazeera"
    }
   ]
+ },
+ {
+  "date": "2026-12-10",
+  "count": 11,
+  "fighting": 11,
+  "top": [
+   {
+    "title_en": "Al-Quds University holds International Conference on Protecting Palestine: Preserving and Restoring Cultural Heritage",
+    "title_nl": "Al-Quds Universiteit organiseert Internationale Conferentie over Bescherming van Palestina: Behoud en Restauratie van Cultureel Erfgoed",
+    "link": "https://www.alquds.edu/ar/news-ar/staff-news-ar/87699/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A7%D9%84%D9%82%D8%AF%D8%B3-%D8%AA%D8%B9%D9%82%D8%AF-%D8%A7%D9%84%D9%85%D8%A4%D8%AA%D9%85%D8%B1-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A-%D8%AD%D9%85%D8%A7%D9%8A%D8%A9/",
+    "source": "alquds.edu"
+   },
+   {
+    "title_en": "Israel may strip Smotrich’s West Bank settlement powers; what’s next?",
+    "title_nl": "Israël kan Smotrich’s vestigingsbevoegdheden in de Westelijke Jordaanoever wegnemen; wat volgt?",
+    "link": "https://www.aljazeera.com/news/2026/12/9/israel-may-strip-smotrichs-west-bank-settlement-powers-whats-next?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Nobel laureate ‘almost’ certain Israeli leaders will face trial over Gaza",
+    "title_nl": "Nobelprijswinnaar ‘bijna’ zeker dat Israëlische leiders voor Gaza terechtkomen",
+    "link": "https://www.aljazeera.com/news/2026/12/9/nobel-laureate-almost-certain-israeli-leaders-will-face-trial-over-gaza?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Child among three killed in Israeli attacks on Gaza",
+    "title_nl": "Kind onder drie doden bij Israëlische aanvallen op Gaza",
+    "link": "https://www.aljazeera.com/news/2026/12/9/israeli-drone-attack-kills-two-in-gaza-as-storm-floods-displacement-camps?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Rights Groups Seek Dutch Probe Into Microsoft’s Role in Israeli Surveillance of Palestinians",
+    "title_nl": "Rechtengroepen vragen Nederlands onderzoek naar Microsoft’s rol in Israëlische surveillance van Palestijnen",
+    "link": "https://thedefensepost.com/2026/12/09/dutch-microsofts-israel-surveillance-palestinians/",
+    "source": "The Defense Post"
+   }
+  ]
  }
 ]

@@ -48,5 +48,30 @@
     "source": "NOS Buitenland"
    }
   ]
+ },
+ {
+  "date": "2026-12-10",
+  "count": 3,
+  "fighting": 3,
+  "top": [
+   {
+    "title_en": "US Secretary of State Rubio calls for immediate 90-day ceasefire in Sudan",
+    "title_nl": "US-secretaris van Staat Rubio roept op tot onmiddellijke 90‑daagse wapenstilstand in Soedan",
+    "link": "https://www.aljazeera.com/news/2026/12/10/us-secretary-of-state-rubio-calls-for-immediate-90-day-ceasefire-in-sudan?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "RSF warns 20-year low in journalist deaths hides growing global risks",
+    "title_nl": "RSF waarschuwt dat 20-jarig laagste aantal journalistensterfgevallen verborgen risico's verbergt",
+    "link": "https://www.aljazeera.com/news/2026/12/9/number-of-journalists-killed-worldwide-falls-but-progress-deceptive-rsf?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Worldwide journalist deaths at lowest level in years",
+    "title_nl": "Wereldwijd minder journalisten gedood dan in voorgaande jaren",
+    "link": "https://nos.nl/l/2643010",
+    "source": "NOS Buitenland"
+   }
+  ]
  }
 ]

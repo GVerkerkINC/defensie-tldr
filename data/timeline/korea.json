@@ -60,5 +60,42 @@
     "source": "TASS"
    }
   ]
+ },
+ {
+  "date": "2026-12-10",
+  "count": 8,
+  "fighting": 8,
+  "top": [
+   {
+    "title_en": "Norway Orders $51M of K9 Howitzer Simulators From Hanwha",
+    "title_nl": "Noorwegen bestelt $51 miljoen aan K9-houwitser-simulatoren van Hanwha",
+    "link": "https://thedefensepost.com/2026/12/09/norway-k9-howitzer-simulators/",
+    "source": "The Defense Post"
+   },
+   {
+    "title_en": "South Korea Orders $44M of Mine-Hunting Underwater Drones From LIG D&A",
+    "title_nl": "Zuid‑Korea bestelt $44 miljoen onderwater mijnenjagende drones",
+    "link": "https://thedefensepost.com/2026/12/09/south-korea-orders-mine-hunting-drones/",
+    "source": "The Defense Post"
+   },
+   {
+    "title_en": "Hanwha Teams With French Firms on Long-Range Rocket Artillery",
+    "title_nl": "Hanwha werkt samen met Franse bedrijven aan langeafstandsraketartillerie",
+    "link": "https://thedefensepost.com/2026/12/09/hanwha-french-firms-artillery/",
+    "source": "The Defense Post"
+   },
+   {
+    "title_en": "Japan uses fake pretexts trying to justify its militarization — Russian MFA",
+    "title_nl": "Japan gebruikt valse voorwendselen om militarisering te rechtvaardigen — Russische MFA",
+    "link": "https://tass.com/politics/2231941",
+    "source": "TASS"
+   },
+   {
+    "title_en": "North Korea launched two missiles, flying 530 km and 870 km, Japan says",
+    "title_nl": "Noord-Korea lanceert twee raketten, Japan meldt 530 km en 870 km",
+    "link": "https://tass.com/world/2231925",
+    "source": "TASS"
+   }
+  ]
  }
 ]

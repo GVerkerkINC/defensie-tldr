@@ -72,5 +72,42 @@
     "source": "UK Defence Journal"
    }
   ]
+ },
+ {
+  "date": "2026-12-10",
+  "count": 27,
+  "fighting": 27,
+  "top": [
+   {
+    "title_en": "Iran war live: Rubio says economic pressure against Iran will continue",
+    "title_nl": "Iran-oorlog live: Rubio zegt economische druk op Iran zal aanhouden",
+    "link": "https://www.aljazeera.com/news/liveblog/2026/12/10/iran-war-live-rubio-says-economic-pressure-against-iran-will-continue?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Russia escalates global tensions by deepening ties with American adversaries, Zelenskyy says",
+    "title_nl": "Rusland verhoogt wereldwijde spanningen door banden met Amerikaanse tegenstanders te verdiepen, zegt Zelenskyy",
+    "link": "https://www.defensenews.com/global/europe/2026/12/09/russia-escalates-global-tensions-by-deepening-ties-with-american-adversaries-zelenskyy-says/",
+    "source": "Defense News"
+   },
+   {
+    "title_en": "US House passes stopgap funding bill as government shutdown looms",
+    "title_nl": "Amerikaans Huis keurt noodwet goed terwijl shutdown dreigt",
+    "link": "https://www.aljazeera.com/news/2026/12/9/us-house-passes-stopgap-funding-bill-as-government-shutdown-looms?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Congress is putting Iran war and counter‑cartel oversight, and more, into law",
+    "title_nl": "Congres legt Iran‑oorlog en toezicht op drugskartels, en meer, vast in wet",
+    "link": "https://www.defenseone.com/threats/2026/12/congress-hegseth-iran-oversight/417661/",
+    "source": "Defense One"
+   },
+   {
+    "title_en": "Tanker caught fire after striking mine in Hormuz — Iran’s Navy",
+    "title_nl": "Tanker vlam vat na het raken van mijn in de Straat van Hormuz — Iraanse marine",
+    "link": "https://tass.com/world/2232075",
+    "source": "TASS"
+   }
+  ]
  }
 ]

@@ -29,5 +29,30 @@
     "source": "Vietnam.vn"
    }
   ]
+ },
+ {
+  "date": "2026-12-10",
+  "count": 3,
+  "fighting": 3,
+  "top": [
+   {
+    "title_en": "Sentimental Alex Eala draws huge crowd in Philippines tennis homecoming",
+    "title_nl": "Sentimentele Alex Eala trekt enorme menigte bij tennis thuiskomst op Filipijnen",
+    "link": "https://www.aljazeera.com/sports/2026/12/9/sentimental-alex-eala-draws-huge-crowd-in-philippines-tennis-homecoming?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Filipina tennis star draws crowds on return home",
+    "title_nl": "Filipijnse tennissuperster trekt menigte bij thuiskomst",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/9/filipina-tennis-star-draws-crowds-on-return-home?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "The Philippines aim for a South Korean defence model",
+    "title_nl": "De Filipijnen streven naar een Zuid-Koreaans defensiemodel",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOcTNWalJ6V0ZaR05KV2VFcTZIX1lZNHNjd0NTRi04Qm5kMkNCaldrbnRCdmZGbjBQS0t1TXFOTFFPZy1zd2QyNUlVU0M1alRUTVdLbnJNdnNjMGJKQ2FuaFRkRDJDMEpfclVaMWl3RmJTZHdpZC1Sa1hNYnJfQVNtVA?oc=5",
+    "source": "Vietnam.vn"
+   }
+  ]
  }
 ]

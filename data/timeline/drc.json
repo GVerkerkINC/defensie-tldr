@@ -72,5 +72,42 @@
     "source": "RFI Afrique"
    }
   ]
+ },
+ {
+  "date": "2026-12-10",
+  "count": 11,
+  "fighting": 11,
+  "top": [
+   {
+    "title_en": "UN concerned about new political dynamics in eastern DRC",
+    "title_nl": "VN bezorgd over nieuwe politieke dynamiek in oostelijk DRK",
+    "link": "https://www.rfi.fr/fr/afrique/20261210-l-onu-s-inqui%C3%A8te-de-la-nouvelle-dynamique-politique-%C3%A0-l-%C5%93uvre-dans-l-est-de-la-rdc",
+    "source": "RFI Afrique"
+   },
+   {
+    "title_en": "DRC: Washington suspends risk payments to health workers fighting Ebola",
+    "title_nl": "DRC: Washington stopt risico‑premies voor gezondheidswerkers tegen ebola",
+    "link": "https://www.rfi.fr/fr/afrique/20261210-rdc-washington-suspend-le-versement-des-primes-de-risque-vers%C3%A9es-aux-agents-de-sant%C3%A9-mobilis%C3%A9s-contre-ebola",
+    "source": "RFI Afrique"
+   },
+   {
+    "title_en": "WHO Calls for Six-Month Truce to Contain DR Congo Ebola Outbreak",
+    "title_nl": "WHO vraagt om zes‑maanden wapenstilstand om ebola‑uitbraak in DR Congo te beteugelen",
+    "link": "https://www.aljazeera.com/news/2026/12/10/who-calls-for-six-month-truce-to-contain-dr-congo-ebola-outbreak?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Alger et Brazzaville concrétisent leur collaboration dans les hydrocarbures",
+    "title_nl": "Algerije en Brazzaville realiseren samenwerking in de hydrocarburen",
+    "link": "https://www.rfi.fr/fr/afrique/20261210-alger-et-brazzaville-concr%C3%A9tisent-leur-collaboration-dans-les-hydrocarbures",
+    "source": "RFI Afrique"
+   },
+   {
+    "title_en": "Who are the foreign military contractors operating in eastern DRC?",
+    "title_nl": "Wie zijn de buitenlandse militaire aannemers die actief zijn in het oosten van de DRC?",
+    "link": "https://www.aljazeera.com/news/2026/12/10/who-are-the-foreign-military-contractors-operating-in-eastern-drc?traffic_source=rss",
+    "source": "Al Jazeera"
+   }
+  ]
  }
 ]

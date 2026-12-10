@@ -17,5 +17,24 @@
     "source": "Al Jazeera"
    }
   ]
+ },
+ {
+  "date": "2026-12-10",
+  "count": 2,
+  "fighting": 2,
+  "top": [
+   {
+    "title_en": "Fifth Round of US‑Backed Talks Begin in Venezuela but No Elections in Sight",
+    "title_nl": "Vijfde ronde van door de VS gesteunde gesprekken start in Venezuela, maar geen verkiezingen in zicht",
+    "link": "https://www.aljazeera.com/news/2026/12/10/fifth-round-of-us-backed-talks-begin-in-venezuela-but-no-elections-in-sight?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "What a US soldier’s Maduro betting trial could mean for prediction markets",
+    "title_nl": "Wat de proces van een Amerikaanse soldaat over Maduro-weddenschappen kan betekenen voor voorspellingsmarkten",
+    "link": "https://www.aljazeera.com/news/2026/12/9/what-a-us-soldiers-maduro-betting-trial-could-mean-for-prediction-markets?traffic_source=rss",
+    "source": "Al Jazeera"
+   }
+  ]
  }
 ]

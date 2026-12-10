@@ -48,5 +48,42 @@
     "source": "Al Jazeera"
    }
   ]
+ },
+ {
+  "date": "2026-12-10",
+  "count": 7,
+  "fighting": 7,
+  "top": [
+   {
+    "title_en": "Hezbollah Supporters Clash with Riot Police on Ninth Day of Protests",
+    "title_nl": "Hezbollah-aanhangers botsen met anti-rijdende politie op negende protestdag",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/aje-onl-nf_hezbollah-supporters-clash-with-riot-police-day-9-091226?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Hezbollah supporters block roads in latest protest in Beirut",
+    "title_nl": "Hezbollah‑ondersteuners blokkeren wegen in nieuwste protest in Beiroet",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/9/hezbollah-supporters-block-roads-in-latest-protest?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Hezbollah and Amal divided on antigovernment protests, but alliance remains",
+    "title_nl": "Hezbollah en Amal verdeeld over anti‑regeringsprotesten, maar alliantie blijft bestaan",
+    "link": "https://www.aljazeera.com/features/2026/12/9/hezbollah-and-amal-divided-on-anti-government-protests-but-alliance-remains?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Hezbollah v the Lebanese state: Key flashpoints since 2008",
+    "title_nl": "Hezbollah vs de Libanese staat: belangrijke brandpunten sinds 2008",
+    "link": "https://www.aljazeera.com/news/2026/12/9/hezbollah-v-the-lebanese-state-key-flashpoints-since-2008?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Beirut roads reopen after ninth and largest day of Hezbollah protests",
+    "title_nl": "Wegen in Beiroet heropend na grootste dag van Hezbollah-protesten",
+    "link": "https://www.aljazeera.com/news/2026/12/9/beirut-roads-reopen-after-ninth-and-largest-day-of-hezbollah-protests?traffic_source=rss",
+    "source": "Al Jazeera"
+   }
+  ]
  }
 ]

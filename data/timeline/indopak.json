@@ -72,5 +72,42 @@
     "source": "The Defense Post"
    }
   ]
+ },
+ {
+  "date": "2026-12-10",
+  "count": 41,
+  "fighting": 41,
+  "top": [
+   {
+    "title_en": "Reaping the whirlwind",
+    "title_nl": "De wervelwind oogsten",
+    "link": "https://www.dawn.com/news/2050212/reaping-the-whirlwind",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "Poverty is not a crime",
+    "title_nl": "Armoede is geen misdaad",
+    "link": "https://www.dawn.com/news/2050213/poverty-is-not-a-crime",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "Honda bike shortage fuels ‘on money’",
+    "title_nl": "Honda-fietstekort leidt tot ‘op geld’",
+    "link": "https://www.dawn.com/news/2050224/honda-bike-shortage-fuels-on-money",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "Honda bike shortage in Karachi fuels ‘on money’",
+    "title_nl": "Honda‑motortekort in Karachi leidt tot ‘op geld’",
+    "link": "https://www.dawn.com/news/2050224/honda-bike-shortage-in-karachi-fuels-on-money",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "Support staff form bulk of Pakistan’s missions abroad",
+    "title_nl": "Ondersteunend personeel vormt grootste deel van Pakistaanse missies in het buitenland",
+    "link": "https://www.dawn.com/news/2050229/support-staff-form-bulk-of-pakistans-missions-abroad",
+    "source": "Dawn"
+   }
+  ]
  }
 ]
