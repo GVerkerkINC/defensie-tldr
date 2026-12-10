@@ -2,7 +2,7 @@
 /* Situatiebeeld: military aircraft and fires per conflict zone (data/situation.json, hourly).
    Uses the helpers and state from app.js ($, t, esc, state, go, ...). */
 
-const SIT = { data: null, watch: null, loading: null, map: null, zoneLayer: null, itemLayer: null, show: { air: true, fires: true, ships: true, warn: true, key: false }, sel: null };
+const SIT = { data: null, watch: null, loading: null, map: null, zoneLayer: null, itemLayer: null, show: { posts: true, air: true, fires: true, ships: true, warn: true, key: false }, sel: null };
 const SIT_PALETTE = ["#e5534b", "#4fa3ff", "#e0a030", "#b07cff", "#2ec4b6", "#ff5fa2", "#9ccc65", "#ffd54f", "#8d6e63",
   "#26c6da", "#f06292", "#7986cb", "#aed581", "#ff8a65", "#4db6ac", "#ba68c8", "#90a4ae", "#dce775"];
 const ROLE_COLORS = { tanker: "#4fa3ff", awacs: "#b07cff", isr: "#2ec4b6", drone: "#ff5fa2", bomber: "#ff3b30",
@@ -121,7 +121,7 @@ function renderSitControls() {
     keys.map((k) => `<a class="chip ${sel === k ? "on" : ""}" href="#situatie?c=${esc(k)}"><i class="sit-sw" style="background:${sitColor(k)}"></i>${esc(sitName(k))} <small>${score(k)}</small></a>`).join("");
   const firesOk = D.sources?.fires?.ok;
   const box = (id, on, label, disabled) => `<label class="${disabled ? "off" : ""}"><input type="checkbox" data-sit="${id}" ${on && !disabled ? "checked" : ""} ${disabled ? "disabled" : ""}> ${label}</label>`;
-  $("#sit-layers").innerHTML = `<span>${t("sit_layers")}:</span>` + box("air", SIT.show.air, `✈ ${t("sit_aircraft")}`) +
+  $("#sit-layers").innerHTML = `<span>${t("sit_layers")}:</span>` + box("posts", SIT.show.posts, `📍 ${pt("layer")}`) + box("air", SIT.show.air, `✈ ${t("sit_aircraft")}`) +
     box("fires", SIT.show.fires, `🔥 ${t("sit_fires")}`, !firesOk) +
     box("ships", SIT.show.ships, `⚓ ${wt("ships")}`, !(SIT.watch?.chokepoints || []).length) +
     box("warn", SIT.show.warn, `⛔ ${wt("warn")}`, !(SIT.watch?.airspace || []).length && !(SIT.watch?.navwarnings || []).length) +
@@ -153,6 +153,7 @@ function initSitMap() {
   applyMapTheme();
   SIT.zoneLayer = L.layerGroup().addTo(SIT.map);
   SIT.itemLayer = L.layerGroup().addTo(SIT.map);
+  SIT.map.on("popupclose", (e) => e.popup.getElement()?.querySelectorAll("video").forEach((v) => { v.pause(); v._hls?.destroy(); }));
 }
 
 function planeIcon(p, color) {
@@ -219,6 +220,7 @@ function renderSitMap(fit) {
         .on("click", () => sitSelect("air", p)).addTo(SIT.itemLayer);
     });
   }
+  renderPostDots();
   renderSitLegend();
   if (fit) {
     const rings = sel ? [D.zones[sel]] : Object.values(D.zones || {});
@@ -231,6 +233,10 @@ function renderSitMap(fit) {
 
 function renderSitLegend() {
   const sel = state.sitConflict, L_ = [];
+  if (SIT.show.posts) {
+    L_.push(...Object.entries(SRC_COLORS).map(([k, c]) => `<span><i class="sw round" style="background:${c}"></i>${esc(k === "news" ? pt("news") : k)}</span>`),
+      `<span><i class="sw round" style="background:#fff;border:2px solid #8b98a6"></i>${esc(pt("open_leg"))}</span>`);
+  }
   if (SIT.show.air) {
     if (sel) KEY_ROLES.concat(["other"]).forEach((r) => L_.push(`<span><i class="sw round" style="background:${ROLE_COLORS[r]}"></i>${t("role_" + r)}</span>`));
     else L_.push(`<span>✈ ${t("sit_leg_all")}</span>`);
@@ -464,5 +470,149 @@ $("#sit-panel").addEventListener("click", (e) => {
   if (it) { const [kind, o] = SIT.list[+it.dataset.sitI]; sitSelect(kind, o); if (SIT.map) SIT.map.panTo([o.lat, o.lon]); }
 });
 $("#sit-panel").addEventListener("keydown", (e) => { if ((e.key === "Enter" || e.key === " ") && e.target.closest("[data-sit-i],[data-w-ship],[data-w-air],[data-w-nav]")) { e.preventDefault(); e.target.click(); } });
+
+/* ------------------------------------------------- berichten (news + posts) on the map
+   Dots for news articles and field posts that name a place (last 48 hours). Colour = source,
+   filled = confirmed, open = unconfirmed. The popup shows the summary and the image or video. */
+const POST_HOURS = 48;
+const SRC_COLORS = { news: "#2f6fdf", Reddit: "#e8338a", Telegram: "#12a5c4", Bluesky: "#8a5cf6" };
+const P_I18N = {
+  nl: { layer: "Berichten", news: "Nieuws", side_ua: "Oekraïense kant", side_ru: "Russische kant", side_neutral: "Neutraal",
+    side_flair: "volgens de flair van de subreddit", side_source: "volgens de bron", side_ai: "ingeschat door AI",
+    place_ai: "plaats volgens AI uit de tekst", place_names: "plaats herkend aan een plaatsnaam in de tekst", place_news: "plaats volgens AI uit het artikel",
+    read: "Lees artikel", play: "Afspelen", full: "Volledig scherm", show: "Toon beelden", open_leg: "open = onbevestigd",
+    no_sound: "Deze video speelt zonder geluid; open het origineel voor geluid." },
+  en: { layer: "Reports", news: "News", side_ua: "Ukrainian side", side_ru: "Russian side", side_neutral: "Neutral",
+    side_flair: "per the subreddit's flair", side_source: "per the source", side_ai: "assessed by AI",
+    place_ai: "place per AI from the text", place_names: "place recognised from a place name in the text", place_news: "place per AI from the article",
+    read: "Read article", play: "Play", full: "Full screen", show: "Show images", open_leg: "open = unconfirmed",
+    no_sound: "This video plays without sound; open the original for sound." },
+};
+const pt = (k) => P_I18N[state.lang][k];
+const AREA_RX = /\b(region|oblast|province|governorate|state|krai|district|raion|county|front)\b/i;
+
+function sitPosts() {
+  const sel = state.sitConflict, since = Date.now() - POST_HOURS * 3600e3, out = [];
+  for (const it of state.data?.items || []) {
+    if (Date.parse(it.published) < since || (sel && !it.conflicts.includes(sel))) continue;
+    (it.places || []).filter((p) => p.lat != null && p.type !== "other" && !AREA_RX.test(p.name)).slice(0, 2)
+      .forEach((p) => out.push({ src: "news", lat: p.lat, lon: p.lon, place: p, o: it, solid: true }));
+  }
+  for (const p of state.data?.field || []) {
+    if (!p.place || Date.parse(p.published) < since || (sel && p.conflict !== sel) || p.place.precision === "region") continue;
+    out.push({ src: p.platform, lat: p.place.lat, lon: p.place.lon, place: p.place, o: p, solid: ["official", "verified"].includes(p.status) });
+  }
+  // several reports on one spot: spread them in a small spiral so each dot stays clickable
+  const seen = {};
+  for (const d of out) {
+    const k = `${d.lat.toFixed(2)},${d.lon.toFixed(2)}`, i = seen[k] = (seen[k] ?? -1) + 1;
+    if (i) { d.lat += 0.035 * Math.sqrt(i) * Math.sin(i * 2.4); d.lon += 0.05 * Math.sqrt(i) * Math.cos(i * 2.4); }
+  }
+  return out;
+}
+
+function sideTile(p) {
+  if (!p.side) return "";
+  const how = pt("side_" + (p.side_by || "ai"));
+  return `<span class="side-tile side-${esc(p.side)}" title="${esc(how)}">${p.side === "ua" ? "🇺🇦 " : p.side === "ru" ? "🇷🇺 " : ""}${esc(pt("side_" + p.side))}</span>`;
+}
+
+function popMedia(img, m, graphic) {
+  let inner = "";
+  if (m?.youtube) {
+    inner = `<iframe src="https://www.youtube-nocookie.com/embed/${esc(m.youtube)}" title="YouTube" allow="fullscreen; picture-in-picture; encrypted-media" allowfullscreen loading="lazy"></iframe>`;
+  } else if (m?.hls || m?.mp4) {
+    inner = `<video playsinline preload="none" ${img ? `poster="${esc(safeUrl(img))}"` : ""} data-hls="${esc(m.hls || "")}" data-mp4="${esc(m.mp4 || "")}"></video>
+      <button class="pp-play" data-pp-play aria-label="${esc(pt("play"))}">▶</button>`;
+  } else if (img) {
+    inner = `<img src="${esc(safeUrl(img))}" alt="" referrerpolicy="no-referrer" onerror="this.parentNode.remove()">`;
+  } else return "";
+  return `<div class="pp-media${graphic ? " blurred" : ""}">${inner}
+    ${graphic ? `<button class="pp-reveal" data-pp-reveal>${esc(t("graphic_warn"))}<br><b>${esc(pt("show"))}</b></button>` : ""}
+    <button class="pp-full" data-pp-full title="${esc(pt("full"))}" aria-label="${esc(pt("full"))}">⛶</button></div>`;
+}
+
+function postPopup(d) {
+  const o = d.o, col = SRC_COLORS[d.src] || "#8b98a6";
+  const placeNote = d.src === "news" ? pt("place_news") : pt(d.place.by === "names" ? "place_names" : "place_ai");
+  if (d.src === "news") {
+    return `<div class="pp"><div class="pp-tiles"><span class="src-tile" style="background:${col}">${esc(pt("news"))} · ${esc(o.source || "")}</span></div>
+      <b class="pp-title">${esc(title(o))}</b>
+      ${o["tldr_" + state.lang] ? `<p>${esc(o["tldr_" + state.lang])}</p>` : ""}
+      ${popMedia(o.image, null, false)}
+      <p class="pp-meta">📍 ${esc(d.place.name)} <span title="${esc(placeNote)}">ⓘ</span> · ${ago(o.published)}</p>
+      <a href="${esc(safeUrl(o.link))}" target="_blank" rel="noopener">${esc(pt("read"))} ↗</a></div>`;
+  }
+  const st = o.status || "unverified";
+  const media = o.media || null;
+  return `<div class="pp"><div class="pp-tiles"><span class="src-tile" style="background:${col}">${esc(o.platform)} · ${esc(o.author || "")}</span>
+      ${sideTile(o)}<span class="ver ver-${esc(st)}">${t("v_" + st)}</span></div>
+    ${o["tldr_" + state.lang] ? `<p>${esc(o["tldr_" + state.lang])}</p>` : `<p>${esc((o.text || "").slice(0, 220))}</p>`}
+    ${popMedia((o.images || [])[0], media, o.graphic)}
+    ${media?.mp4 && !media.hls && o.platform === "Reddit" ? `<p class="pp-meta">${esc(pt("no_sound"))}</p>` : ""}
+    <p class="pp-meta">📍 ${esc(d.place.name)} <span title="${esc(placeNote)}">ⓘ</span> · ${o.published ? ago(o.published) : ""}</p>
+    <a href="${esc(safeUrl(o.url))}" target="_blank" rel="noopener">${t("view_original")} ${esc(o.platform)} ↗</a></div>`;
+}
+
+function renderPostDots() {
+  if (!SIT.show.posts) return;
+  if (!SIT.map.getPane("posts")) SIT.map.createPane("posts").style.zIndex = 620;
+  sitPosts().forEach((d) => {
+    const col = SRC_COLORS[d.src] || "#8b98a6";
+    L.circleMarker([d.lat, d.lon], { pane: "posts", radius: 6.5, weight: 2.5, color: col, fillColor: d.solid ? col : "#ffffff", fillOpacity: 0.95 })
+      .bindTooltip(`${esc(d.src === "news" ? `${pt("news")} · ${d.o.source || ""}` : d.src)} · ${esc(d.place.name)}`)
+      .bindPopup(() => postPopup(d), { maxWidth: 380, minWidth: 280, className: "post-pop", autoPanPadding: [20, 20] })
+      .addTo(SIT.itemLayer);
+  });
+}
+
+let hlsLoading = null;
+const loadHls = () => (hlsLoading = hlsLoading || new Promise((ok, fail) => {
+  const s = document.createElement("script");
+  s.src = "https://cdn.jsdelivr.net/npm/hls.js@1/dist/hls.min.js"; s.onload = () => ok(window.Hls); s.onerror = fail;
+  document.head.appendChild(s);
+}));
+
+async function startVideo(v) {
+  v.controls = true;
+  const hls = v.dataset.hls, mp4 = v.dataset.mp4;
+  const useMp4 = () => { if (mp4) { v.src = mp4; v.play().catch(() => {}); } };
+  if (hls && v.canPlayType("application/vnd.apple.mpegurl")) {
+    v.addEventListener("error", () => { if (mp4 && v.src !== mp4) useMp4(); }, { once: true });
+    v.src = hls; v.play().catch(() => {}); return;
+  }
+  if (hls) {
+    try {
+      const Hls = await loadHls();
+      if (Hls?.isSupported()) {
+        const h = new Hls();
+        h.on(Hls.Events.ERROR, (_, e) => { if (e.fatal) { h.destroy(); useMp4(); } });
+        h.loadSource(hls); h.attachMedia(v);
+        h.on(Hls.Events.MANIFEST_PARSED, () => v.play().catch(() => {}));
+        v._hls = h;
+        return;
+      }
+    } catch { /* hls.js could not load: fall back to mp4 */ }
+  }
+  useMp4();
+}
+
+function goFull(el) {
+  if (!el) return;
+  const f = el.requestFullscreen || el.webkitRequestFullscreen || el.webkitEnterFullscreen;
+  if (f) f.call(el);
+}
+
+document.addEventListener("click", (e) => {
+  const box = e.target.closest(".pp-media"); if (!box) return;
+  if (e.target.closest("[data-pp-reveal]")) { box.classList.remove("blurred"); e.target.closest("[data-pp-reveal]").remove(); return; }
+  const v = box.querySelector("video");
+  if (e.target.closest("[data-pp-play]")) { e.target.closest("[data-pp-play]").remove(); startVideo(v); return; }
+  if (e.target.closest("[data-pp-full]")) {
+    if (v && !v.src && !v._hls) { box.querySelector("[data-pp-play]")?.remove(); startVideo(v); }
+    goFull(v || box.querySelector("iframe") || box.querySelector("img"));
+  }
+});
+
 // the page may already be on #situatie when this script loads
 if (state.data && state.tab === "situation") renderSituation();

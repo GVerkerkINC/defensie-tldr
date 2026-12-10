@@ -12,10 +12,12 @@
  "telegram": [
   {"conflict": "ukraine", "channel": "DeepStateUA"}
  ],
- "_reddit": "Reddit: top posts of the last day. conflict null = map each post to a conflict by the conflict keywords. graphic: true = footage subreddit, only used when Reddit's own NSFW flag is available (JSON/OAuth), never via the RSS fallback. NSFW, spoiler and gore-flaired posts are always skipped.",
+ "_reddit": "Reddit: top posts of the last day. conflict null = map each post to a conflict by the conflict keywords. graphic: true = footage subreddit, only used when Reddit's own NSFW flag is available (JSON/OAuth), never via the RSS fallback. NSFW, spoiler and gore-flaired posts are always skipped. Side tile: 'UA POV'/'RU POV' flairs (r/UkraineRussiaReport) set the side; optional \"side\": \"ua\"|\"ru\" sets it for a whole subreddit; otherwise the AI check decides.",
  "reddit": [
   {"sub": "UkraineWarVideoReport", "conflict": "ukraine", "min_score": 1500, "graphic": true},
   {"sub": "UkrainianConflict", "conflict": "ukraine", "min_score": 300},
+  {"sub": "UkraineRussiaReport", "conflict": "ukraine", "min_score": 300, "graphic": true},
+  {"sub": "UkraineWarReports", "conflict": "ukraine", "min_score": 20, "graphic": true},
   {"sub": "CredibleDefense", "conflict": null, "min_score": 100},
   {"sub": "geopolitics", "conflict": null, "min_score": 150},
   {"sub": "CombatFootage", "conflict": null, "min_score": 1000, "graphic": true},
