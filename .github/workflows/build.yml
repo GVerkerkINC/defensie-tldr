@@ -79,6 +79,11 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          MISTRAL_API_KEY: ${{ secrets.MISTRAL_API_KEY }}
+          MISTRAL_MODELS: ${{ vars.MISTRAL_MODELS }}
+          FREE_LLM_API_URL: ${{ vars.FREE_LLM_API_URL }}
+          FREE_LLM_API_KEY: ${{ secrets.FREE_LLM_API_KEY }}
+          FREE_LLM_API_MODELS: ${{ vars.FREE_LLM_API_MODELS }}
           GEMINI_MODELS: ${{ vars.GEMINI_MODELS }}
           PREVIOUS_FILE: ${{ runner.temp }}/previous.json
           # one-time fallback for the first run: the old public site (before the move to the org)
