@@ -34,6 +34,7 @@ CURRENCY = {  # Wikidata currency item -> ISO code
     "Q81893": "UAH", "Q200294": "AED", "Q1104069": "CAD",
 }
 # Yahoo quotes some exchanges in the minor unit (pence, agorot): divide prices by 100
+NOW_YEAR = datetime.now(timezone.utc).year
 MINOR = {"GBp": "GBP", "GBX": "GBP", "ILA": "ILS", "ZAc": "ZAR"}
 
 
@@ -131,11 +132,12 @@ def wikidata(companies):
         if not e:
             continue
         row = {"qid": q}
+        # older figures are left out: Wikidata is often years behind (a value without a year is kept)
         emp = latest(e, "P1128")
-        if emp:
+        if emp and (emp["year"] is None or emp["year"] >= NOW_YEAR - 7):
             row["employees"] = {"n": emp["n"], "year": emp["year"]}
         rev = latest(e, "P2139")
-        if rev and rev.get("cur"):
+        if rev and rev.get("cur") and rev["year"] and rev["year"] >= NOW_YEAR - 4:
             row["revenue"] = rev
         out[cid] = row
     log(f"Wikidata: {len(out)} of {len(titles)} companies, {sum('employees' in r for r in out.values())} with employees, "
@@ -144,55 +146,91 @@ def wikidata(companies):
 
 
 # ------------------------------------------------------------------ Yahoo Finance
-def yahoo(tickers):
-    # a session cookie and a 'crumb' are needed for the quote endpoint
+YAHOO_HOSTS = ("query1.finance.yahoo.com", "query2.finance.yahoo.com")
+
+
+def yahoo_get(path):
+    """GET from Yahoo; on 'too many requests' wait and try the other host."""
+    last = None
+    for attempt in range(4):
+        host = YAHOO_HOSTS[attempt % 2]
+        try:
+            return fetch(f"https://{host}{path}", UA_WEB, tries=1)
+        except urllib.error.HTTPError as ex:
+            last = ex
+            if ex.code != 429:
+                raise
+            time.sleep(5 + 10 * attempt)
+    raise last
+
+
+def yahoo_crumb():
+    """A session cookie and a 'crumb' are needed for the quote endpoint (market value)."""
     try:
         fetch("https://fc.yahoo.com", UA_WEB, tries=1)
     except urllib.error.HTTPError:
         pass  # answers 404 but sets the cookie
-    crumb = fetch("https://query2.finance.yahoo.com/v1/test/getcrumb", UA_WEB).strip()
-    if not crumb or "<" in crumb:
-        raise RuntimeError("no crumb")
+    except urllib.error.URLError:
+        return None
+    try:
+        crumb = yahoo_get("/v1/test/getcrumb").strip()
+    except Exception as ex:  # noqa: BLE001
+        log(f"  Yahoo crumb: {ex}")
+        return None
+    return crumb if crumb and "<" not in crumb and len(crumb) < 40 else None
+
+
+def yahoo(tickers):
+    crumb = yahoo_crumb()
     quotes = {}
-    for i in range(0, len(tickers), 40):
-        res = fetch_json("https://query2.finance.yahoo.com/v7/finance/quote?" + urllib.parse.urlencode(
-            {"symbols": ",".join(tickers[i:i + 40]), "crumb": crumb}), UA_WEB)
-        for q in (res.get("quoteResponse") or {}).get("result") or []:
-            quotes[q["symbol"]] = q
+    if crumb:
+        for i in range(0, len(tickers), 40):
+            try:
+                res = json.loads(yahoo_get("/v7/finance/quote?" + urllib.parse.urlencode(
+                    {"symbols": ",".join(tickers[i:i + 40]), "crumb": crumb})))
+            except Exception as ex:  # noqa: BLE001
+                log(f"  Yahoo quote: {ex}")
+                break
+            for q in (res.get("quoteResponse") or {}).get("result") or []:
+                quotes[q["symbol"]] = q
+    log(f"Yahoo quotes (market value): {len(quotes)} of {len(tickers)}")
     out = {}
     for t in tickers:
-        q = quotes.get(t)
-        if not q:
-            log(f"  Yahoo: no quote for {t}")
-            continue
-        cur = q.get("currency") or ""
-        div = 100 if cur in MINOR else 1
-        cur = MINOR.get(cur, cur)
-        row = {"ticker": t, "exchange": q.get("fullExchangeName") or q.get("exchange"), "cur": cur,
-               "price": round(q["regularMarketPrice"] / div, 2) if q.get("regularMarketPrice") else None,
-               "cap": q.get("marketCap"),
-               "date": datetime.fromtimestamp(q.get("regularMarketTime") or time.time(), timezone.utc).strftime("%Y-%m-%d")}
-        # one year of monthly closes for the 1-year change and a small chart
+        q = quotes.get(t) or {}
+        # one year of monthly closes (price, 1-year change, small chart); this endpoint needs no crumb
+        meta, closes = {}, []
         try:
-            ch = fetch_json(f"https://query2.finance.yahoo.com/v8/finance/chart/{urllib.parse.quote(t)}?range=1y&interval=1mo", UA_WEB)
-            closes = [c for c in ch["chart"]["result"][0]["indicators"]["quote"][0]["close"] if c]
-            if len(closes) >= 6:
-                row["months"] = [round(c / div, 2) for c in closes]
-                last = row["price"] or row["months"][-1]
-                row["change_1y"] = round((last / row["months"][0] - 1) * 100, 1)
+            ch = json.loads(yahoo_get(f"/v8/finance/chart/{urllib.parse.quote(t)}?range=1y&interval=1mo"))
+            res = ch["chart"]["result"][0]
+            meta = res.get("meta") or {}
+            closes = [c for c in res["indicators"]["quote"][0]["close"] if c]
         except Exception as ex:  # noqa: BLE001
             log(f"  Yahoo chart {t}: {ex}")
-        time.sleep(0.5)
-        out[t] = row
+        time.sleep(1)
+        if not q and not closes:
+            continue
+        cur = q.get("currency") or meta.get("currency") or ""
+        div = 100 if cur in MINOR else 1
+        cur = MINOR.get(cur, cur)
+        price = q.get("regularMarketPrice") or meta.get("regularMarketPrice")
+        when = q.get("regularMarketTime") or meta.get("regularMarketTime") or time.time()
+        row = {"ticker": t, "exchange": q.get("fullExchangeName") or meta.get("fullExchangeName") or meta.get("exchangeName"),
+               "cur": cur, "price": round(price / div, 2) if price else None, "cap": q.get("marketCap"),
+               "date": datetime.fromtimestamp(when, timezone.utc).strftime("%Y-%m-%d")}
+        if len(closes) >= 6:
+            row["months"] = [round(c / div, 2) for c in closes]
+            row["change_1y"] = round(((row["price"] or row["months"][-1]) / row["months"][0] - 1) * 100, 1)
+        out[t] = {k: v for k, v in row.items() if v is not None}
     # market value in euros (Yahoo gives it in the currency of the quote; some London stocks come in pence)
-    curs = sorted({r["cur"] for r in out.values() if r.get("cur") and r["cur"] != "EUR"})
+    curs = sorted({r["cur"] for r in out.values() if r.get("cap") and r.get("cur") and r["cur"] != "EUR"})
     fx = {"EUR": 1.0}
-    if curs:
-        res = fetch_json("https://query2.finance.yahoo.com/v7/finance/quote?" + urllib.parse.urlencode(
-            {"symbols": ",".join(f"EUR{c}=X" for c in curs), "crumb": crumb}), UA_WEB)
-        for q in (res.get("quoteResponse") or {}).get("result") or []:
-            if q.get("regularMarketPrice"):
-                fx[q["symbol"][3:6]] = q["regularMarketPrice"]
+    for c in curs:
+        try:
+            ch = json.loads(yahoo_get(f"/v8/finance/chart/EUR{c}=X?range=5d&interval=1d"))
+            fx[c] = ch["chart"]["result"][0]["meta"]["regularMarketPrice"]
+        except Exception as ex:  # noqa: BLE001
+            log(f"  Yahoo rate EUR{c}: {ex}")
+        time.sleep(1)
     for r in out.values():
         cap, rate = r.get("cap"), fx.get(r.get("cur"))
         if cap and rate:
@@ -231,7 +269,7 @@ def main():
         # a source or a single company that failed today keeps the values of the previous run
         w = (wd or {}).get(cid) or {k: old[k] for k in ("employees", "revenue", "qid") if k in old}
         for k in ("employees", "revenue", "qid"):
-            if w.get(k):
+            if w.get(k) and k not in c:  # a figure kept by hand in data/companies.json wins
                 row[k] = w[k]
         if c.get("ticker"):
             m = (yq or {}).get(c["ticker"]) or old.get("market")

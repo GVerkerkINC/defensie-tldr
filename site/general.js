@@ -338,6 +338,7 @@ function genMap(fit) {
   GEN.pins = L.layerGroup().addTo(GEN.layer);
   genDrawPins();
   map.on("zoomend", genZoomPins);
+  if (typeof companyMapHook === "function") companyMapHook();
 
   if (fit) {
     // after the layer bar has changed the map's height (an animated flight would be cut off by the resize)
@@ -406,8 +407,10 @@ function genDrawPins() {
   if (GEN.show.places) {
     for (const p of D.places || []) {
       if (!inView(p)) continue;
-      bindCard(L.marker([p.lat, p.lon], { icon: pinIcon("#475569", PLACE_ICON[p.kind] || "•", false) })
-        .bindTooltip(`${esc(p.name)} · ${esc(t("g_kind_" + p.kind))}`), () => placePopup(p), { maxWidth: 320 }).addTo(GEN.pins);
+      const mk = L.marker([p.lat, p.lon], { icon: pinIcon("#475569", PLACE_ICON[p.kind] || "•", false) })
+        .bindTooltip(`${esc(p.name)} · ${esc(t("g_kind_" + p.kind))}`);
+      // a factory with a company profile (company.js) fills the right panel; other places open a card
+      (p.company && typeof companyPin === "function" ? companyPin(p, mk) : bindCard(mk, () => placePopup(p), { maxWidth: 320 })).addTo(GEN.pins);
     }
   }
   if (GEN.show.pins) {
