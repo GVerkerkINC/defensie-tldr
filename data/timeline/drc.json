@@ -112,9 +112,15 @@
  },
  {
   "date": "2026-12-11",
-  "count": 6,
-  "fighting": 6,
+  "count": 7,
+  "fighting": 7,
   "top": [
+   {
+    "title_en": "Ebola death toll rises sharply in eastern Congo",
+    "title_nl": "Eboladoden stijgen snel in Oost-Congo",
+    "link": "https://nos.nl/l/2643412",
+    "source": "NOS Buitenland"
+   },
    {
     "title_en": "DR Congo Ebola cases top 13,000 as insecurity plagues affected areas",
     "title_nl": "Ebola-gevallen in DR Congo overstijgen 13.000 te midden van onveiligheid",
@@ -137,12 +143,6 @@
     "title_en": "Boxing: Congolese Martin Bakole seeks comeback against Deontay Wilder",
     "title_nl": "Boksen: Congolees Martin Bakole zoekt comeback tegen Deontay Wilder",
     "link": "https://www.rfi.fr/fr/sports/20261211-boxe-le-congolais-martin-bakole-%C3%A0-la-relance-face-au-redoutable-deontay-wilder",
-    "source": "RFI Afrique"
-   },
-   {
-    "title_en": "FRN says it met Burundi’s President Ndayishimiye",
-    "title_nl": "FRN meldt ontmoeting met president Ndayishimiye van Burundi",
-    "link": "https://www.rfi.fr/fr/afrique/20261211-le-frn-annonce-avoir-%C3%A9t%C3%A9-re%C3%A7u-par-le-pr%C3%A9sident-burundais-%C3%A9variste-ndayishimiye",
     "source": "RFI Afrique"
    }
   ]

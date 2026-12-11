@@ -112,14 +112,20 @@
  },
  {
   "date": "2026-12-11",
-  "count": 27,
-  "fighting": 27,
+  "count": 28,
+  "fighting": 28,
   "top": [
    {
     "title_en": "Indian wrestler who led protests banned for six months, crushing comeback hopes",
     "title_nl": "Indiase worstelaar die protesten leidde zes maanden verbannen, waardoor comeback hoop verdwijnt",
     "link": "https://www.taipeitimes.com/News/sport/archives/2026/12/12/2003869332",
     "source": "Taipei Times"
+   },
+   {
+    "title_en": "Why India’s Modi visit to Canada is dividing the diaspora",
+    "title_nl": "Waarom Modi's bezoek aan Canada de diaspora verdeelt",
+    "link": "https://www.aljazeera.com/news/2026/12/11/why-indias-modi-visit-to-canada-is-dividing-the-diaspora?traffic_source=rss",
+    "source": "Al Jazeera"
    },
    {
     "title_en": "Ali twins strike double gold as Pakistan finish runners-up at Asian MMA Championships",
@@ -137,12 +143,6 @@
     "title_en": "Chinese doctors help Pakistani woman deliver twins after premature labour at Guangzhou airport: report",
     "title_nl": "Chinese arts helpen Pakistaanse vrouw bij bevalling van tweeling op Guangzhou luchthaven",
     "link": "https://www.dawn.com/news/2050582/chinese-doctors-help-pakistani-woman-deliver-twins-after-premature-labour-at-guangzhou-airport-report",
-    "source": "Dawn"
-   },
-   {
-    "title_en": "PPP irked after Khawaja Asif accuses party of 'blackmailing' govt",
-    "title_nl": "PPP geïrriteerd na beschuldiging van Khawaja Asif van 'chantage' van de regering",
-    "link": "https://www.dawn.com/news/2050575/ppp-irked-after-khawaja-asif-accuses-party-of-blackmailing-govt",
     "source": "Dawn"
    }
   ]

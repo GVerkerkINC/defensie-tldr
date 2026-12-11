@@ -112,9 +112,21 @@
  },
  {
   "date": "2026-12-11",
-  "count": 22,
-  "fighting": 22,
+  "count": 24,
+  "fighting": 24,
   "top": [
+   {
+    "title_en": "IRGC says downs three US Red Dragon attack drones",
+    "title_nl": "IRGC meldt drie Amerikaanse Red Dragon aanvalsdrones neergehaald",
+    "link": "https://tass.com/world/2233963",
+    "source": "TASS"
+   },
+   {
+    "title_en": "US Democrats push to block Iran war funding amid shutdown threat",
+    "title_nl": "Amerikaanse Democraten dringen aan op blokkering Iran-oorlogsfinanciering tijdens dreiging van shutdown",
+    "link": "https://www.aljazeera.com/news/2026/12/11/us-dems-make-last-minute-push-to-stop-iran-war-funding-in-shutdown-standoff?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
    {
     "title_en": "Can Ukraine win over Israel's new government?",
     "title_nl": "Kan Oekraïne het nieuwe Israëlische kabinet winnen?",
@@ -132,18 +144,6 @@
     "title_nl": "Iran kondigt 24‑maanden Hormuz‑verbod voor schepen die Israëlische havens aandoen aan",
     "link": "https://thedefensepost.com/2026/12/11/iran-isreali-port-hormuz-ban/",
     "source": "The Defense Post"
-   },
-   {
-    "title_en": "US redacts number of troops injured in Iranian attack on Kuwaiti base — newspaper",
-    "title_nl": "VS verbergt aantal gewonde troepen na Iraanse aanval op Koeweitse basis — krant",
-    "link": "https://tass.com/world/2233683",
-    "source": "TASS"
-   },
-   {
-    "title_en": "IRGC calls on CENTCOM head to show real footage from Strait of Hormuz",
-    "title_nl": "IRGC vraagt CENTCOM‑hoofd om echt beeld uit Straat van Hormuz te tonen",
-    "link": "https://tass.com/world/2233677",
-    "source": "TASS"
    }
   ]
  }

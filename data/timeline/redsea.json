@@ -88,9 +88,15 @@
  },
  {
   "date": "2026-12-11",
-  "count": 10,
-  "fighting": 10,
+  "count": 6,
+  "fighting": 6,
   "top": [
+   {
+    "title_en": "Saudi Arabia Is “Sweeping Everything” Off the Artillery Shell Marketplace, Ukrainian Arms Maker Warns",
+    "title_nl": "Saoedi-Arabië “veegt alles weg” van de artillerie‑schietmarkt, Oekraïense wapenfabrikant waarschuwt",
+    "link": "https://www.twz.com/news-features/saudi-arabia-is-sweeping-everything-off-the-artillery-shell-marketplace-ukrainian-arms-maker-warns",
+    "source": "The War Zone"
+   },
    {
     "title_en": "Fighting escalates in Yemen as Houthi restrictions on besieged Taiz tighten",
     "title_nl": "Gevechten escaleren in Jemen nu Houthi-beperkingen in belegerde Taiz verstrakken",
@@ -114,12 +120,6 @@
     "title_nl": "Saudi-Arabië besteedt miljarden aan defensie, maar Houthi‑aanvallen blijven doorgaan",
     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbHVpeHljbUxObUZSdHBuY2g3a0JYLUFVajJudndDSUJQSU5xa3VuQmVIUno2TFRjbnFIQzJqdWNOMk0wZGRKM2c3RVNaSWJvT1hkV0NDbnVyWlh0R0tlakpNVmFOSXBIOC1Lc2R5SGZVTk9GQVh4MXhwSzBrNU84TmtIMTdGR2o2Q01XdFRBMlotLXBuY1EtQ3JYU3ZBUXN6QnJxc1pXTWl4T0V3QXBJODZ0U0FVN005NWc?oc=5",
     "source": "NOS"
-   },
-   {
-    "title_en": "Saudi Arabia spends billions on defence but Houthi attacks keep hitting high‑rise targets",
-    "title_nl": "Saudi-Arabië geeft miljarden uit aan defensie, toch raken Houthi's hoge gebouwen",
-    "link": "https://nos.nl/l/2643231",
-    "source": "NOS Buitenland"
    }
   ]
  }
