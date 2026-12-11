@@ -59,6 +59,12 @@ Setup, once:
   - Results are kept for 30 days in Cloudflare's cache and in the browser, so opening an article again costs nothing. Dutch articles are not translated.
   - Paywalls are not bypassed: when a page has no readable text the card says so and points to the source. Google News links are first resolved to the real article.
   - The full text is only shown on request, behind the site password, and is not stored in the archive.
+- **Translated in advance (Claude Code):** most articles are translated before anyone opens them, so the 50-a-day limit above is only the fallback.
+  - `.github/workflows/vertalingen.yml` (hourly, :41) fetches the full text of up to 20 new articles (map articles first, then the other conflict news, then Algemeen; Google News links and paywalls are skipped) into `todo/<id>.json` on the data branch `claude/vertalingen` (`scripts/fulltext.py queue`).
+  - A **scheduled Claude Code task** (every 2 hours, in the owner's Claude account, no API key) follows `docs/vertaaltaak.md`: it translates up to 25 waiting articles with Claude Haiku 5.5 subagents and pushes `nl/<id>.json` to the same branch.
+  - Every build copies the translations to `site/data/fulltext/` (`scripts/fulltext.py publish`); `/api/fulltext` serves those first. The workflow also starts a deploy when new translations arrived in the last hour. Untranslated articles are dropped after 48 hours, translations after 14 days.
+- **📍 on a card** (the Android "my location" symbol): shown when the article has a dot on the news map. It opens the article's conflict, widens the time slider when the article is older than the period, zooms to the dot and opens its card. In Algemeen it goes to the article's pin.
+- **Cards on the map (computer):** the popup opens in the middle of the map field and is never taller than the map; longer text scrolls inside it.
 - **Time slider:** above the news map (and on the Situatiebeeld tab): 1 hour, 3, 6, 12, 24 hours, 2 or 7 days. It filters the dots on the map and the news list next to it; older dots are paler. ▶ Afspelen walks through the period hour by hour. Periods longer than news.json (about a day) are filled from the daily archive, which now also keeps each article's places and image.
 - **Phone:** cards from the map open as a sheet from the bottom (close with ✕, swiping down, tapping the map, the back button or Escape) instead of a popup.
 

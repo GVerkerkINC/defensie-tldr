@@ -417,7 +417,7 @@ function card(it, opts = {}) {
   return `<article class="card ${opts.compact ? "compact" : ""}">
     ${it.image && !opts.noImage ? `<img src="${esc(safeUrl(it.image))}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">` : ""}
     <div class="card-body">
-      <div class="meta"><span>${esc(it.source)}${stypeBadge(it)}</span><span>${ago(it.published)}</span></div>
+      <div class="meta"><span>${esc(it.source)}${stypeBadge(it)}</span><span class="meta-r">${typeof locBtn === "function" ? locBtn(it) : ""}${ago(it.published)}</span></div>
       <h3><a href="${esc(safeUrl(it.link))}" target="_blank" rel="noopener">${esc(title(it))}</a></h3>
       ${tldr(it) ? `<p class="tldr">${esc(tldr(it))}</p>` : ""}
       ${translated ? `<span class="orig">${t("origTitle")}: ${esc(it.title_orig)}</span>` : ""}
@@ -915,7 +915,7 @@ function renderArticleList() {
     (!A.conf || (r.conflicts || []).includes(A.conf)) &&
     (!q || [r.title_nl, r.title_en, r.tldr_nl, r.tldr_en, r.source].join(" ").toLowerCase().includes(q)));
   const rows = list.slice(0, A.shown).map((r) => `<article class="card compact"><div class="card-body">
-      <div class="meta"><span>${esc(r.source)}${stypeBadge(r)}</span><span>${fmtDate(r.published)} ${r.published.slice(11, 16)}</span></div>
+      <div class="meta"><span>${esc(r.source)}${stypeBadge(r)}</span><span class="meta-r">${typeof locBtn === "function" ? locBtn(r) : ""}${fmtDate(r.published)} ${r.published.slice(11, 16)}</span></div>
       <h3><a href="${esc(safeUrl(r.link))}" target="_blank" rel="noopener">${esc(r["title_" + state.lang] || r.title_en || r.title_nl)}</a></h3>
       ${tldr(r) ? `<p class="tldr">${esc(tldr(r))}</p>` : ""}
       ${typeof readBtns === "function" ? readBtns(r) : ""}

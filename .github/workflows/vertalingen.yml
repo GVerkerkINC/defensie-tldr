@@ -1,0 +1,72 @@
+name: Vertalingen (Lees meer)
+
+# Articles for "Lees meer" are translated in advance by a scheduled Claude Code task. This workflow
+# does the parts that need the open internet, which that task does not have:
+#  - every hour: fetch the full text of new articles into todo/ on the branch claude/vertalingen
+#  - when the Claude Code task added translations (nl/) in the last hour: deploy the site
+#    (the site also picks them up on every other deploy, which happens about every 15 minutes)
+# See scripts/fulltext.py and the README ("Lees meer: vertalingen vooraf").
+
+on:
+  schedule:
+    - cron: "41 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: vertalingen
+  cancel-in-progress: false
+
+jobs:
+  queue:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Fetch new articles
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          mkdir -p "$RUNNER_TEMP/data"
+          git fetch --depth=1 origin state
+          for f in news.json general.json; do git show "FETCH_HEAD:$f" > "$RUNNER_TEMP/data/$f" || true; done
+          if git fetch origin claude/vertalingen 2>/dev/null; then
+            git worktree add "$RUNNER_TEMP/vt" FETCH_HEAD
+          else
+            git worktree add --detach "$RUNNER_TEMP/vt"
+            (cd "$RUNNER_TEMP/vt" && git checkout --orphan vt-new && git rm -rfq . && mkdir -p todo nl && touch todo/.keep nl/.keep)
+          fi
+          python scripts/fulltext.py queue --data "$RUNNER_TEMP/data" --store "$RUNNER_TEMP/vt"
+          # new translations since the last run: deploy them now instead of with the next news update
+          fresh=$(python - "$RUNNER_TEMP/vt" <<'PY'
+          import json, sys, pathlib, datetime as d
+          cut = (d.datetime.now(d.timezone.utc) - d.timedelta(minutes=65)).strftime("%Y-%m-%dT%H:%M:%SZ")
+          n = 0
+          for p in pathlib.Path(sys.argv[1], "nl").glob("*.json"):
+              try: n += json.loads(p.read_text()).get("at", "") >= cut
+              except ValueError: pass
+          print(n)
+          PY
+          )
+          echo "translations in the last hour: $fresh"
+          if [ "$fresh" -gt 0 ]; then gh workflow run build.yml --repo "${{ github.repository }}" --ref main -f news_only=true -f fulltext=true || true; fi
+          cd "$RUNNER_TEMP/vt"
+          git add -A
+          if git diff --cached --quiet; then echo "nothing new"; exit 0; fi
+          git commit -qm "Articles to translate $(date -u +%FT%TZ)"
+          for i in 1 2 3 4; do
+            git push origin HEAD:refs/heads/claude/vertalingen && exit 0
+            # the Claude Code task pushed translations meanwhile: put this commit on top of them
+            git fetch origin claude/vertalingen && git rebase FETCH_HEAD || { git rebase --abort; exit 1; }
+            sleep 5
+          done
+          exit 1
+
