@@ -1,5 +1,5 @@
 {
- "_note": "Company profiles for the factory pins of the Algemeen map (data/places.json 'company'). Kept by hand; scripts/companies.py adds market value (Yahoo Finance), employees and revenue (Wikidata) every day and writes site/data/companies.json. sipri = SIPRI Top 100 (arms revenue and total revenue in US$ m, constant 2025 dollars; change = arms revenue change in %); update once a year in December. Products: built / order are estimates from public sources; '~' marks an estimate. sub = catalogue category (icon); sys = catalogue system (photo and link). status: prod, dev or ended. shares_m = approximate number of shares (millions) from the annual report: market value = share price x shares when the market value itself is not available.",
+ "_note": "Company profiles for the factory pins of the Algemeen map (data/places.json 'company'). Kept by hand; scripts/companies.py adds market value (Yahoo Finance), employees and revenue (Wikidata) every day and writes site/data/companies.json. sipri = SIPRI Top 100 (arms revenue and total revenue in US$ m, constant 2025 dollars; change = arms revenue change in %); update once a year in December. Products: built / order are estimates from public sources; '~' marks an estimate. sub = catalogue category (icon); sys = catalogue system (photo and link). status: prod, dev or ended.",
  "sipri_source": {
   "name": "SIPRI Top 100, 2025",
   "url": "https://www.sipri.org/publications/2026/sipri-fact-sheets/sipri-top-100-arms-producing-and-military-services-companies-2025",
@@ -48,8 +48,7 @@
      "type_en": "Light air defence missiles",
      "status": "prod"
     }
-   ],
-   "shares_m": 205.7
+   ]
   },
   "damen": {
    "name": "Damen Shipyards Group",
@@ -73,8 +72,7 @@
     "change": 3.8,
     "total": 4730,
     "share": 29
-   },
-   "shares_m": 1290
+   }
   },
   "herstal-group": {
    "name": "Herstal Group",
@@ -114,8 +112,7 @@
     "change": 1.2,
     "total": 37040,
     "share": 6.7
-   },
-   "shares_m": 622.5
+   }
   },
   "airbus": {
    "name": "Airbus",
@@ -130,8 +127,7 @@
     "change": 13,
     "total": 82820,
     "share": 19
-   },
-   "shares_m": 792
+   }
   },
   "general-dynamics": {
    "name": "General Dynamics",
@@ -146,8 +142,7 @@
     "change": 5.8,
     "total": 52550,
     "share": 70
-   },
-   "shares_m": 270
+   }
   },
   "hii": {
    "name": "HII (Huntington Ingalls)",
@@ -162,8 +157,7 @@
     "change": 4.9,
     "total": 12480,
     "share": 89
-   },
-   "shares_m": 39.2
+   }
   },
   "hanwha-group": {
    "name": "Hanwha Group",
@@ -488,8 +482,7 @@
      "type_en": "New main battle tank",
      "status": "dev"
     }
-   ],
-   "shares_m": 45.8
+   ]
   },
   "knds-de": {
    "name": "KNDS Deutschland",
@@ -598,8 +591,7 @@
      "type_en": "Electronic warfare",
      "status": "prod"
     }
-   ],
-   "shares_m": 115.5
+   ]
   },
   "diehl": {
    "name": "Diehl Defence",
@@ -677,8 +669,7 @@
      "status": "prod",
      "built": "~10"
     }
-   ],
-   "shares_m": 63.5
+   ]
   },
   "airbus-ds": {
    "name": "Airbus Defence and Space",
@@ -825,8 +816,7 @@
      "status": "ended",
      "built": "601"
     }
-   ],
-   "shares_m": 78.4
+   ]
   },
   "mbda": {
    "name": "MBDA",
@@ -922,8 +912,7 @@
      "type_en": "Reconnaissance drone",
      "status": "prod"
     }
-   ],
-   "shares_m": 417
+   ]
   },
   "knds-fr": {
    "name": "KNDS France (Nexter)",
@@ -1033,8 +1022,7 @@
      "status": "prod",
      "sys": "archer"
     }
-   ],
-   "shares_m": 3010
+   ]
   },
   "babcock": {
    "name": "Babcock International",
@@ -1070,8 +1058,7 @@
      "status": "ended",
      "built": "2"
     }
-   ],
-   "shares_m": 505
+   ]
   },
   "saab": {
    "name": "Saab",
@@ -1131,8 +1118,7 @@
      "type_en": "Air defence radar",
      "status": "prod"
     }
-   ],
-   "shares_m": 544
+   ]
   },
   "kockums": {
    "name": "Saab Kockums",
@@ -1272,8 +1258,7 @@
      "status": "prod",
      "built": "~20.000"
     }
-   ],
-   "shares_m": 880
+   ]
   },
   "nammo": {
    "name": "Nammo",
@@ -1495,8 +1480,7 @@
      "status": "prod",
      "sys": "eurofighter"
     }
-   ],
-   "shares_m": 578
+   ]
   },
   "fincantieri": {
    "name": "Fincantieri",
@@ -1543,8 +1527,7 @@
      "note_nl": "programma in 2025 ingekort",
      "note_en": "programme cut back in 2025"
     }
-   ],
-   "shares_m": 324
+   ]
   },
   "navantia": {
    "name": "Navantia",
@@ -1613,8 +1596,7 @@
      "status": "prod",
      "sys": "eurofighter"
     }
-   ],
-   "shares_m": 176.6
+   ]
   },
   "csg": {
    "name": "Czechoslovak Group (CSG)",
@@ -1743,8 +1725,7 @@
      "unit_nl": "batterijen",
      "unit_en": "batteries"
     }
-   ],
-   "shares_m": 233
+   ]
   },
   "rtx": {
    "name": "RTX (Raytheon)",
@@ -1800,8 +1781,7 @@
      "status": "prod",
      "countries": 40
     }
-   ],
-   "shares_m": 1340
+   ]
   },
   "northrop": {
    "name": "Northrop Grumman",
@@ -1846,8 +1826,7 @@
      "status": "prod",
      "countries": 3
     }
-   ],
-   "shares_m": 143
+   ]
   },
   "gd-eb": {
    "name": "General Dynamics Electric Boat",
@@ -1984,8 +1963,7 @@
      "type_en": "Next-generation fighter",
      "status": "dev"
     }
-   ],
-   "shares_m": 760
+   ]
   },
   "general-atomics": {
    "name": "General Atomics Aeronautical",
@@ -2104,8 +2082,7 @@
      "status": "prod",
      "order": "129"
     }
-   ],
-   "shares_m": 51.6
+   ]
   },
   "hyundai-rotem": {
    "name": "Hyundai Rotem",
@@ -2133,8 +2110,7 @@
      "built": "~450",
      "order": "~250"
     }
-   ],
-   "shares_m": 109
+   ]
   },
   "kai": {
    "name": "Korea Aerospace Industries",
@@ -2179,8 +2155,7 @@
      "status": "prod",
      "built": "~300"
     }
-   ],
-   "shares_m": 97.5
+   ]
   },
   "mhi": {
    "name": "Mitsubishi Heavy Industries",
@@ -2226,8 +2201,7 @@
      "status": "prod",
      "built": "~130"
     }
-   ],
-   "shares_m": 3370
+   ]
   },
   "iai": {
    "name": "Israel Aerospace Industries",
@@ -2377,8 +2351,7 @@
      "type_en": "Wheeled howitzer",
      "status": "prod"
     }
-   ],
-   "shares_m": 46.3
+   ]
   },
   "baykar": {
    "name": "Baykar",
@@ -2461,8 +2434,7 @@
      "type_en": "Layered air defence",
      "status": "dev"
     }
-   ],
-   "shares_m": 4560
+   ]
   },
   "embraer": {
    "name": "Embraer",
@@ -2493,8 +2465,7 @@
      "built": "~260",
      "countries": 20
     }
-   ],
-   "shares_m": 735
+   ]
   },
   "hal": {
    "name": "Hindustan Aeronautics",
@@ -2547,8 +2518,7 @@
      "status": "prod",
      "order": "~156"
     }
-   ],
-   "shares_m": 669
+   ]
   },
   "austal": {
    "name": "Austal",
@@ -2574,8 +2544,7 @@
      "status": "prod",
      "built": "~15"
     }
-   ],
-   "shares_m": 470
+   ]
   },
   "asc": {
    "name": "ASC (Australian Submarine Corporation)",

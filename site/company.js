@@ -77,8 +77,9 @@ function coSpark(vals) {
 function coTiles(c) {
   const tiles = [], m = c.market, s = c.sipri;
   if (m?.cap_eur) {
+    const src = [m.exchange, m.ticker, t("co_price_of", fmtDate(m.date))].filter(Boolean);
     tiles.push(`<div><b>${coEur(m.cap_eur)} ${coChange(m.change_1y)}</b><small>${t("co_cap")}${m.change_1y != null ? ` · ${t("co_cap_1y")}` : ""}</small>
-      ${coSpark(m.months)}<small class="co-src">${esc(m.exchange || "")} · ${esc(m.ticker)} · ${t("co_price_of", fmtDate(m.date))}</small></div>`);
+      ${coSpark(m.months)}<small class="co-src">${src.map(esc).join(" · ")}</small></div>`);
   }
   if (s?.total) {
     tiles.push(`<div><b>${coUsdM(s.total)}</b><small>${t("co_rev", s.year)}</small><small class="co-src">SIPRI</small></div>`);
