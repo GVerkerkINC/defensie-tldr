@@ -109,5 +109,42 @@
     "source": "RFI Afrique"
    }
   ]
+ },
+ {
+  "date": "2026-12-11",
+  "count": 11,
+  "fighting": 11,
+  "top": [
+   {
+    "title_en": "FRN says it met Burundi’s President Ndayishimiye",
+    "title_nl": "FRN meldt ontmoeting met president Ndayishimiye van Burundi",
+    "link": "https://www.rfi.fr/fr/afrique/20261211-le-frn-annonce-avoir-%C3%A9t%C3%A9-re%C3%A7u-par-le-pr%C3%A9sident-burundais-%C3%A9variste-ndayishimiye",
+    "source": "RFI Afrique"
+   },
+   {
+    "title_en": "Rwanda skeptical about FDLR dismantling in DRC",
+    "title_nl": "Rwanda sceptisch over ontmanteling van FDLR in DRC",
+    "link": "https://www.rfi.fr/fr/afrique/20261211-les-autorit%C3%A9s-rwandaises-sceptiques-sur-le-d%C3%A9mant%C3%A8lement-des-fdlr-en-rdc",
+    "source": "RFI Afrique"
+   },
+   {
+    "title_en": "US urges UN to pull Rwandan forces from Congo and stop drone strikes",
+    "title_nl": "VS dringt bij VN aan op terugtrekking van Rwandese troepen uit Congo en stop droneaanvallen",
+    "link": "https://www.rfi.fr/fr/afrique/20261210-%C3%A0-l-onu-les-%C3%A9tats-unis-haussent-le-ton-contre-la-rdc-et-le-rwanda",
+    "source": "RFI Afrique"
+   },
+   {
+    "title_en": "Kabila-Led Rebels Say Burundi Pledged Neutrality in Congo War",
+    "title_nl": "Kabila‑rebellen zeggen dat Burundi neutraliteit beloofde in Congo‑oorlog",
+    "link": "https://thedefensepost.com/2026/12/10/burundi-neutrality-congo-war/",
+    "source": "The Defense Post"
+   },
+   {
+    "title_en": "Rwanda’s Foreign Minister: from global sports to migrant return hubs",
+    "title_nl": "Rwandese minister van Buitenlandse Zaken: van wereldsport tot migranten‑terugkeerpunt",
+    "link": "https://www.aljazeera.com/video/on-the-record/2026/12/10/rwandas-foreign-minister-from-global-sports-to-migrant-return-hubs?traffic_source=rss",
+    "source": "Al Jazeera"
+   }
+  ]
  }
 ]

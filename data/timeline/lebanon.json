@@ -85,5 +85,42 @@
     "source": "Al Jazeera"
    }
   ]
+ },
+ {
+  "date": "2026-12-11",
+  "count": 9,
+  "fighting": 9,
+  "top": [
+   {
+    "title_en": "Salman Rushdi attacker gets 10 more years for aiding Hezbollah",
+    "title_nl": "Aanvaller Salman Rushdi krijgt 10 jaar extra voor steun aan Hezbollah",
+    "link": "https://www.aljazeera.com/news/2026/12/11/salman-rushdi-attacker-gets-10-more-years-for-aiding-hezbollah?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "US ends temporary legal status for Lebanon despite ongoing Israeli invasion",
+    "title_nl": "VS beëindigt tijdelijke legale status voor Libanon ondanks voortdurende Israëlische invasie",
+    "link": "https://www.aljazeera.com/news/2026/12/10/us-ends-temporary-legal-status-for-lebanon-despite-ongoing-israeli-invasion?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "US, Israel, Lebanon discuss monitoring mechanism for pilot zones — agency",
+    "title_nl": "VS, Israël, Libanon bespreken monitoringsmechanisme voor pilotzones — agentschap",
+    "link": "https://tass.com/world/2233241",
+    "source": "TASS"
+   },
+   {
+    "title_en": "Vote on Israel's new government: Which voices can Netanyahu count on",
+    "title_nl": "Stemming over Israëls nieuwe regering: op welke stemmen kan Netanyahu rekenen",
+    "link": "https://taz.de/Abstimmung-ueber-Israels-neue-Regierung/!6237688/",
+    "source": "taz.de"
+   },
+   {
+    "title_en": "Hezbollah supporters protest in Beirut against government",
+    "title_nl": "Hezbollah-aanhangers protesteren in Beiroet tegen regering",
+    "link": "https://www.aljazeera.com/news/liveblog/2026/12/10/lebanon-protests-live-hezbollah-supporters-take-to-the-streets-of-beirut?traffic_source=rss",
+    "source": "Al Jazeera"
+   }
+  ]
  }
 ]

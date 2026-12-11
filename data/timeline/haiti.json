@@ -29,5 +29,18 @@
     "source": "Al Jazeera"
    }
   ]
+ },
+ {
+  "date": "2026-12-11",
+  "count": 1,
+  "fighting": 1,
+  "top": [
+   {
+    "title_en": "Haiti Intensifies Attack on Gangs",
+    "title_nl": "Haïti versterkt aanval op bendeleden",
+    "link": "https://www.taipeitimes.com/News/world/archives/2026/12/11/2003869285",
+    "source": "Taipei Times"
+   }
+  ]
  }
 ]

@@ -42,5 +42,24 @@
     "source": "Al Jazeera"
    }
   ]
+ },
+ {
+  "date": "2026-12-11",
+  "count": 2,
+  "fighting": 2,
+  "top": [
+   {
+    "title_en": "Why won’t the Bank of England return $4 bn of Venezuelan gold?",
+    "title_nl": "Waarom geeft de Bank of England $4 mrd Venezolaanse goud niet terug?",
+    "link": "https://www.aljazeera.com/news/2026/12/10/why-wont-the-bank-of-england-give-back-4bn-of-venezuelan-gold?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Fifth Round of US‑Backed Talks Begin in Venezuela but No Elections in Sight",
+    "title_nl": "Vijfde ronde van door de VS gesteunde gesprekken start in Venezuela, maar geen verkiezingen in zicht",
+    "link": "https://www.aljazeera.com/news/2026/12/10/fifth-round-of-us-backed-talks-begin-in-venezuela-but-no-elections-in-sight?traffic_source=rss",
+    "source": "Al Jazeera"
+   }
+  ]
  }
 ]

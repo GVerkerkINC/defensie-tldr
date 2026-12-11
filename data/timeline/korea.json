@@ -97,5 +97,42 @@
     "source": "The Defense Post"
    }
   ]
+ },
+ {
+  "date": "2026-12-11",
+  "count": 10,
+  "fighting": 10,
+  "top": [
+   {
+    "title_en": "US, South Korea agree to resume nuclear submarine and fuel talks",
+    "title_nl": "VS en Zuid-Korea stemmen in met hervatting van onderhandelingen over kernonderzeeërs en brandstof",
+    "link": "https://www.aljazeera.com/news/2026/12/11/us-south-korea-agree-to-resume-nuclear-submarine-and-fuel-talks?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "South Korea parliament votes to impeach Supreme Court chief justice",
+    "title_nl": "Zuid-Korea parlement stemt voor afzetting van opperrechter van het Hooggerechtshof",
+    "link": "https://www.aljazeera.com/news/2026/12/10/south-korea-parliament-votes-to-impeach-supreme-court-chief-justice?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "DPRK will not abandon nuclear weapons under any circumstances — Kim Yo Jong",
+    "title_nl": "DPRK zal onder geen enkele omstandigheid nucleaire wapens opgeven — Kim Yo Jong",
+    "link": "https://tass.com/world/2232895",
+    "source": "TASS"
+   },
+   {
+    "title_en": "North Korea Fires Missiles for Second Straight Day",
+    "title_nl": "Noord-Korea vuurt tweede opeenvolgende dag raketten af",
+    "link": "https://thedefensepost.com/2026/12/10/north-korea-missiles-second-day/",
+    "source": "The Defense Post"
+   },
+   {
+    "title_en": "US, South Korea to Expand Seoul’s Conventional Role in Nuclear Deterrence",
+    "title_nl": "VS en Zuid‑Korea breiden conventionele rol van Seoul in nucleaire afschrikking uit",
+    "link": "https://thedefensepost.com/2026/12/10/us-south-korea-nuclear-deterrence/",
+    "source": "The Defense Post"
+   }
+  ]
  }
 ]

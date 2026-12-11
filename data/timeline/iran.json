@@ -109,5 +109,42 @@
     "source": "Al Jazeera"
    }
   ]
+ },
+ {
+  "date": "2026-12-11",
+  "count": 19,
+  "fighting": 19,
+  "top": [
+   {
+    "title_en": "US House votes again to end war on Iran, with support of four Republicans",
+    "title_nl": "Amerikaans Huis van Afgevaardigden stemt opnieuw om oorlog tegen Iran te beëindigen, met steun van vier Republikeinen",
+    "link": "https://www.aljazeera.com/news/2026/12/11/us-house-votes-again-to-end-war-on-iran-with-support-of-four-republicans?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Iranian provinces close schools and universities to save energy",
+    "title_nl": "Iranese provincies sluiten scholen en universiteiten om energie te besparen",
+    "link": "https://www.dawn.com/news/2050468/iranian-provinces-close-schools-universities-to-save-energy",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "Iran war live: Tehran closes some schools to save energy amid shortages",
+    "title_nl": "Iran oorlog live: Teheran sluit enkele scholen om energie te besparen tijdens tekorten",
+    "link": "https://www.aljazeera.com/news/liveblog/2026/12/11/iran-war-live-tehran-closes-some-schools-to-save-energy-as-shortages-hit?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "F-16 loss may have involved radar lock by another US fighter",
+    "title_nl": "F-16 verlies mogelijk veroorzaakt door radarlocking door andere VS‑jager",
+    "link": "https://www.twz.com/air/f-16-loss-over-may-have-involved-radar-lock-by-another-us-fighter",
+    "source": "The War Zone"
+   },
+   {
+    "title_en": "IRGC reports seizure of another US underwater drone",
+    "title_nl": "IRGC meldt inbeslagname van nog een Amerikaanse onderwaterdrone",
+    "link": "https://tass.com/world/2233317",
+    "source": "TASS"
+   }
+  ]
  }
 ]

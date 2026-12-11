@@ -109,5 +109,42 @@
     "source": "Al Jazeera"
    }
   ]
+ },
+ {
+  "date": "2026-12-11",
+  "count": 169,
+  "fighting": 169,
+  "top": [
+   {
+    "title_en": "Macron and Zelensky to launch ballistic missile defence coalition in Paris",
+    "title_nl": "Macron en Zelensky starten ballistische raketafweergemeenschap in Parijs",
+    "link": "https://kyivindependent.com/macron-to-convene-ballistic-missile-defense-coalition-in-paris/",
+    "source": "Kyiv Independent"
+   },
+   {
+    "title_en": "Meloni says Ukraine’s drone strike on Benghazi crosses red line",
+    "title_nl": "Meloni: Oekraïense drone-aanval op Benghazi overschrijdt rode lijn",
+    "link": "https://tass.com/world/2233361",
+    "source": "TASS"
+   },
+   {
+    "title_en": "‘We call the shots’: SpaceX can’t limit Pentagon’s service, Space Command says",
+    "title_nl": "‘Wij bepalen’: SpaceX kan Pentagon‑dienst niet beperken, zegt Space Command",
+    "link": "https://www.defenseone.com/business/2026/12/we-call-shots-spacex-cant-limit-pentagons-service-space-command-nom-says/417725/",
+    "source": "Defense One"
+   },
+   {
+    "title_en": "Control over Zelyonaya Dolina could worsen situation for Ukrainian army near Pokrovskoye",
+    "title_nl": "Controle over Zelyonaya Dolina kan situatie voor Oekraïense troepen bij Pokrovskoye verslechteren",
+    "link": "https://tass.com/politics/2233343",
+    "source": "TASS"
+   },
+   {
+    "title_en": "Zaporizhzhia Nuclear Power Plant loses external power again, four days after repairs completed",
+    "title_nl": "Zaporizhzhia kerncentrale verliest opnieuw externe stroom, vier dagen na reparaties",
+    "link": "https://kyivindependent.com/zaporizhzhia-nuclear-power-plant-loses-external-power-again-four-days-after-repairs-completed/",
+    "source": "Kyiv Independent"
+   }
+  ]
  }
 ]
