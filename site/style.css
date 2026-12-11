@@ -500,8 +500,6 @@ h1 .st { font-size: .7rem; margin-left: 6px; }
 .leaflet-popup-scrolled { border: 0; }
 
 /* ------------------------------------------- bottom sheet for map cards on a phone (reader.js) */
-.sheet-back { position: fixed; inset: 0; background: rgba(0,0,0,.18); z-index: 1990; opacity: 0; pointer-events: none; transition: opacity .2s; }
-.sheet-back.on { opacity: 1; pointer-events: auto; }
 .sheet { position: fixed; left: 0; right: 0; bottom: 0; z-index: 2000; background: var(--panel); color: var(--text); border-top: 1px solid var(--line);
   border-radius: 16px 16px 0 0; box-shadow: 0 -8px 24px rgba(0,0,0,.5); max-height: 58vh; display: flex; flex-direction: column;
   transform: translateY(105%); transition: transform .25s ease, max-height .25s ease; padding-bottom: env(safe-area-inset-bottom); }
@@ -517,3 +515,6 @@ h1 .st { font-size: .7rem; margin-left: 6px; }
 /* keep Leaflet's controls (z-index 1000) inside the map, below the sticky header and the sheet */
 #map, #sit-map { isolation: isolate; }
 .leaflet-container path.leaflet-interactive:focus { outline: none; }
+/* the pin whose card is open in the sheet (phone) */
+.leaflet-marker-icon.is-picked { z-index: 9999 !important; filter: drop-shadow(0 0 1px #fff) drop-shadow(0 0 1px #fff) drop-shadow(0 0 8px #4c8dff) drop-shadow(0 0 8px #4c8dff); }
+.leaflet-marker-icon.is-picked .g-pin-in, .leaflet-marker-icon.is-picked > span { border-color: #fff !important; border-width: 3px; }
