@@ -10,25 +10,25 @@
 
 Object.assign(I18N.nl, {
   co_back: (n) => `← ${n}`, co_overview: "Overzicht", co_loading: "Bedrijfsgegevens laden…", co_none: "Geen bedrijfsgegevens gevonden.",
-  co_cap: "Beurswaarde", co_cap_1y: "1 jaar", co_price_of: (d) => `koers van ${d}`,
+  co_cap: "Beurswaarde", co_cap_1y: "1 jaar", co_cap_est: "koers × aantal aandelen", co_price_of: (d) => `koers van ${d}`,
   co_rev: (y) => `Omzet ${y}`, co_arms: (y) => `Defensie-omzet ${y}`, co_arms_chg: "groei t.o.v. vorig jaar", co_share: (p) => `${p}% van de omzet`,
   co_emp: "Medewerkers", co_parent: (n) => `Moederbedrijf: ${n}`, co_rank: (r, y) => `SIPRI Top 100: nr. ${r} (${y})`,
   co_founded: (y) => `opgericht ${y}`, co_sys: "Wapensystemen", co_built: "geleverd", co_built_ended: "gebouwd", co_order: "besteld / in productie",
   co_ended: "uit productie", co_dev: "in ontwikkeling", co_countries: (n) => `${n} landen`, co_news: "In het nieuws",
   co_leg_built: "geleverd", co_leg_order: "besteld of in productie", co_est: "~ = schatting uit openbare bronnen",
-  co_src: "Bronnen", co_src_sipri: "SIPRI Top 100 (defensie-omzet en omzet in constante dollars van 2025)", co_src_yahoo: "beurskoers Yahoo Finance",
+  co_src: "Bronnen", co_src_sipri: "SIPRI Top 100 (defensie-omzet en omzet in constante dollars van 2025)", co_src_yahoo: "beurskoers Yahoo Finance of Alpha Vantage",
   co_src_wd: "Wikidata (medewerkers)", co_src_counts: "aantallen: Wikipedia, Wikidata, nieuws",
   co_wiki: "Wikipedia ↗", co_private: "niet beursgenoteerd", co_open: "Bedrijfsprofiel →",
 });
 Object.assign(I18N.en, {
   co_back: (n) => `← ${n}`, co_overview: "Overview", co_loading: "Loading company data…", co_none: "No company data found.",
-  co_cap: "Market value", co_cap_1y: "1 year", co_price_of: (d) => `price of ${d}`,
+  co_cap: "Market value", co_cap_1y: "1 year", co_cap_est: "price × number of shares", co_price_of: (d) => `price of ${d}`,
   co_rev: (y) => `Revenue ${y}`, co_arms: (y) => `Arms revenue ${y}`, co_arms_chg: "growth on the year before", co_share: (p) => `${p}% of revenue`,
   co_emp: "Employees", co_parent: (n) => `Parent company: ${n}`, co_rank: (r, y) => `SIPRI Top 100: no. ${r} (${y})`,
   co_founded: (y) => `founded ${y}`, co_sys: "Weapon systems", co_built: "delivered", co_built_ended: "built", co_order: "ordered / in production",
   co_ended: "out of production", co_dev: "in development", co_countries: (n) => `${n} countries`, co_news: "In the news",
   co_leg_built: "delivered", co_leg_order: "ordered or in production", co_est: "~ = estimate from public sources",
-  co_src: "Sources", co_src_sipri: "SIPRI Top 100 (arms revenue and revenue in constant 2025 dollars)", co_src_yahoo: "share price Yahoo Finance",
+  co_src: "Sources", co_src_sipri: "SIPRI Top 100 (arms revenue and revenue in constant 2025 dollars)", co_src_yahoo: "share price Yahoo Finance or Alpha Vantage",
   co_src_wd: "Wikidata (employees)", co_src_counts: "numbers: Wikipedia, Wikidata, news",
   co_wiki: "Wikipedia ↗", co_private: "not listed", co_open: "Company profile →",
 });
@@ -77,8 +77,8 @@ function coSpark(vals) {
 function coTiles(c) {
   const tiles = [], m = c.market, s = c.sipri;
   if (m?.cap_eur) {
-    const src = [m.exchange, m.ticker, t("co_price_of", fmtDate(m.date))].filter(Boolean);
-    tiles.push(`<div><b>${coEur(m.cap_eur)} ${coChange(m.change_1y)}</b><small>${t("co_cap")}${m.change_1y != null ? ` · ${t("co_cap_1y")}` : ""}</small>
+    const src = [m.exchange, m.ticker, t("co_price_of", fmtDate(m.date)), m.cap_est ? t("co_cap_est") : ""].filter(Boolean);
+    tiles.push(`<div><b>${m.cap_est ? "~" : ""}${coEur(m.cap_eur)} ${coChange(m.change_1y)}</b><small>${t("co_cap")}${m.change_1y != null ? ` · ${t("co_cap_1y")}` : ""}</small>
       ${coSpark(m.months)}<small class="co-src">${src.map(esc).join(" · ")}</small></div>`);
   }
   if (s?.total) {

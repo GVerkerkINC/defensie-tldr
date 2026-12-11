@@ -4,7 +4,8 @@
 Starts from data/companies.json (kept by hand: owner, parent, SIPRI Top 100 figures, products with estimated
 numbers built and on order) and adds, per company:
 - market value in euros, share price, exchange and one year of monthly closes (Yahoo Finance: free but unofficial,
-  and it often refuses GitHub's servers with 'too many requests'; then the previous values are kept);
+  and it often refuses GitHub's servers with 'too many requests'; then Alpha Vantage with the free key in the
+  secret ALPHAVANTAGE_API_KEY, a share price only, so market value = price x shares_m from data/companies.json);
 - employees and total revenue with their year (Wikidata, via the English Wikipedia title).
 
 Every part is optional: when a source fails, the values of the previous run are kept.
@@ -12,6 +13,7 @@ Runs daily in .github/workflows/companies.yml. Read-only test: python scripts/co
 """
 import http.cookiejar
 import json
+import os
 import re
 import sys
 import time
@@ -234,6 +236,85 @@ def yahoo(tickers):
     return out
 
 
+# Alpha Vantage (free key, 25 requests a day): monthly closes when Yahoo refuses. A free key gives no market
+# value, so that is share price x the number of shares in data/companies.json (marked as an estimate).
+# Each run updates the tickers with the oldest price first, so every company is updated every two days or so.
+AV_KEY = os.environ.get("ALPHAVANTAGE_API_KEY", "").strip()
+AV_BUDGET = 22  # requests per run (the free key allows 25 a day)
+AV_SUFFIX = {"": "", "DE": ".DEX", "L": ".LON", "PA": ".PAR", "MI": ".MIL", "MC": ".MCE", "AS": ".AMS", "ST": ".STO",
+             "OL": ".OSL", "T": ".TYO", "KS": ".KRX", "IS": ".IST", "SA": ".SAO", "NS": ".NSE", "AX": ".AX"}
+AV_CUR = {"": "USD", "DE": "EUR", "L": "GBX", "PA": "EUR", "MI": "EUR", "MC": "EUR", "AS": "EUR", "ST": "SEK", "OL": "NOK",
+          "T": "JPY", "KS": "KRW", "IS": "TRY", "SA": "BRL", "NS": "INR", "AX": "AUD"}
+
+
+class AVLimit(Exception):
+    pass
+
+
+def av_call(**params):
+    res = fetch_json("https://www.alphavantage.co/query?" + urllib.parse.urlencode({**params, "apikey": AV_KEY}))
+    note = res.get("Note") or res.get("Information")
+    if note and len(res) == 1:
+        raise AVLimit(note[:120])
+    time.sleep(13)  # at most 5 requests a minute
+    return res
+
+
+def av_search(name, t):
+    """Find the Alpha Vantage symbol of a ticker whose suffix guess did not work."""
+    base = t.partition(".")[0]
+    res = av_call(function="SYMBOL_SEARCH", keywords=name.split(" (")[0])
+    for m in res.get("bestMatches") or []:
+        if m.get("1. symbol", "").split(".")[0].upper() == base.upper():
+            return m["1. symbol"], m.get("8. currency")
+    return None, None
+
+
+def alphavantage(tickers, names, prev_m):
+    out, used = {}, 0
+    today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    # oldest price first; a ticker that found nothing waits its turn like the others
+    order = sorted(tickers, key=lambda t: max((prev_m.get(t) or {}).get("date", ""), (prev_m.get(t) or {}).get("av_fail", "")))
+    for t in order:
+        if used >= AV_BUDGET:
+            break
+        base, _, suf = t.partition(".")
+        sym = (prev_m.get(t) or {}).get("av") or (base + AV_SUFFIX[suf] if suf in AV_SUFFIX else None)
+        cur = (prev_m.get(t) or {}).get("av_cur") or AV_CUR.get(suf)
+        try:
+            series = {}
+            if sym:
+                res = av_call(function="TIME_SERIES_MONTHLY", symbol=sym)
+                used += 1
+                series = res.get("Monthly Time Series") or {}
+            if not series and used < AV_BUDGET - 1:  # guess failed: look the symbol up once
+                sym, cur2 = av_search(names[t], t)
+                used += 1
+                cur = cur2 or cur
+                if sym:
+                    res = av_call(function="TIME_SERIES_MONTHLY", symbol=sym)
+                    used += 1
+                    series = res.get("Monthly Time Series") or {}
+        except AVLimit as ex:
+            log(f"  Alpha Vantage limit reached: {ex}")
+            break
+        except Exception as ex:  # noqa: BLE001
+            log(f"  Alpha Vantage {t}: {ex}")
+            continue
+        if not series:
+            log(f"  Alpha Vantage: nothing for {t}")
+            out[t] = {**(prev_m.get(t) or {"ticker": t}), "av_fail": today}
+            continue
+        rows = sorted((d, float(v["4. close"])) for d, v in series.items())[-13:]
+        div = 100 if cur in ("GBX", "GBp") else 1
+        cur = "GBP" if cur in ("GBX", "GBp") else cur
+        months = [round(v / div, 2) for _, v in rows]
+        out[t] = {"ticker": t, "av": sym, "av_cur": cur if div == 1 else "GBX", "cur": cur, "date": rows[-1][0],
+                  "price": months[-1], "months": months, "change_1y": round((months[-1] / months[0] - 1) * 100, 1)}
+    log(f"Alpha Vantage: {sum('av_fail' not in r for r in out.values())} tickers updated with {used} requests")
+    return out
+
+
 def fx_rates(curs):
     """Euro rates (units of a currency per euro) from the ECB (free, daily)."""
     text = fetch("https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml", UA_BOT)
@@ -260,7 +341,18 @@ def main():
     except Exception as ex:  # noqa: BLE001
         log(f"Yahoo failed: {ex}")
         yq = {}
-    # market value in euros (ECB rates)
+    missing = [t for t in tickers if t not in yq]
+    if missing and AV_KEY:
+        prev_m = {c["market"]["ticker"]: c["market"] for c in prev_c.values() if c.get("market")}
+        names = {c["ticker"]: c["name"] for c in companies.values() if c.get("ticker")}
+        try:
+            yq.update(alphavantage(missing, names, prev_m))
+        except Exception as ex:  # noqa: BLE001
+            log(f"Alpha Vantage failed: {ex}")
+    elif missing:
+        log("no ALPHAVANTAGE_API_KEY: market values only from Yahoo")
+    # market value in euros (ECB rates): Yahoo's, else share price x number of shares
+    shares = {c["ticker"]: c["shares_m"] * 1e6 for c in companies.values() if c.get("ticker") and c.get("shares_m")}
     try:
         fx = fx_rates({r["cur"] for r in yq.values() if r.get("cur")})
     except Exception as ex:  # noqa: BLE001
@@ -275,6 +367,9 @@ def main():
             if r["cur"] == "GBP" and eur > 5e12:  # a London market value in pence
                 eur /= 100
             r["cap_eur"] = round(eur)
+        elif r.get("price") and t in shares:
+            r["cap_eur"] = round(r["price"] * shares[t] / rate)
+            r["cap_est"] = True
     yq = yq or None
 
     out_c = {}
