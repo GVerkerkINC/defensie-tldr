@@ -18,7 +18,7 @@ Object.assign(I18N.nl, {
   co_leg_built: "geleverd", co_leg_order: "besteld of in productie", co_est: "~ = schatting uit openbare bronnen",
   co_src: "Bronnen", co_src_sipri: "SIPRI Top 100 (defensie-omzet en omzet in constante dollars van 2025)", co_src_yahoo: "beurskoers Yahoo Finance",
   co_src_wd: "Wikidata (medewerkers)", co_src_counts: "aantallen: Wikipedia, Wikidata, nieuws",
-  co_wiki: "Wikipedia ↗", co_private: "niet beursgenoteerd",
+  co_wiki: "Wikipedia ↗", co_private: "niet beursgenoteerd", co_open: "Bedrijfsprofiel →",
 });
 Object.assign(I18N.en, {
   co_back: (n) => `← ${n}`, co_overview: "Overview", co_loading: "Loading company data…", co_none: "No company data found.",
@@ -30,7 +30,7 @@ Object.assign(I18N.en, {
   co_leg_built: "delivered", co_leg_order: "ordered or in production", co_est: "~ = estimate from public sources",
   co_src: "Sources", co_src_sipri: "SIPRI Top 100 (arms revenue and revenue in constant 2025 dollars)", co_src_yahoo: "share price Yahoo Finance",
   co_src_wd: "Wikidata (employees)", co_src_counts: "numbers: Wikipedia, Wikidata, news",
-  co_wiki: "Wikipedia ↗", co_private: "not listed",
+  co_wiki: "Wikipedia ↗", co_private: "not listed", co_open: "Company profile →",
 });
 
 const COMP = { data: null, loading: null, sel: null, marker: null };
@@ -204,6 +204,26 @@ function companyPin(p, marker) {
   if (COMP.sel?.place.name === p.name) { marker.once("add", () => coMark(marker)); }
   return marker;
 }
+
+// An article pin on the same spot as a factory covers its pin: its card links to the company profile
+function factoryAt(place) {
+  const near = (p) => Math.abs(p.lat - place.lat) < 0.02 && Math.abs(p.lon - place.lon) < 0.02;
+  return (GEN.data?.places || []).find((p) => p.company && (p.name === place.name || near(p))) || null;
+}
+function companyLink(place) {
+  const f = factoryAt(place);
+  return f ? `<p><a class="chip" href="#" data-co-open="${esc(f.name)}">🏭 ${esc(t("co_open"))}</a></p>` : "";
+}
+document.addEventListener("click", (e) => {
+  const a = e.target.closest("[data-co-open]"); if (!a) return;
+  e.preventDefault();
+  const f = (GEN.data?.places || []).find((p) => p.name === a.dataset.coOpen); if (!f) return;
+  if (typeof closeSheet === "function") closeSheet(true);
+  if (!GEN.show.places) { GEN.show.places = true; localStorage.setItem("genLayers", JSON.stringify(GEN.show)); genLayersBar(); genDrawPins(); }
+  let mk = null;
+  GEN.pins?.eachLayer((l) => { if (!mk && l.getLatLng && l.getTooltip && (l.getTooltip()?.getContent() || "").startsWith(f.name)) mk = l; });
+  if (mk) openCompany(f, mk);
+});
 
 $("#panel").addEventListener("click", (e) => {
   if (!e.target.closest("[data-co-back]")) return;

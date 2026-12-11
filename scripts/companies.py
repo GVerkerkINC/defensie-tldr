@@ -3,8 +3,9 @@
 
 Starts from data/companies.json (kept by hand: owner, parent, SIPRI Top 100 figures, products with estimated
 numbers built and on order) and adds, per company:
-- market value, share price, currency, exchange and one year of monthly closes (Yahoo Finance; free but
-  unofficial, so it can stop working one day), plus the market value in euros;
+- share price, currency, exchange and one year of monthly closes (Yahoo Finance, free but unofficial; when Yahoo
+  refuses, as it often does for GitHub's servers, Stooq's free CSV downloads), and the market value in euros
+  (Yahoo's, else share price x the number of shares in data/companies.json; euro rates from the ECB);
 - employees and total revenue with their year (Wikidata, via the English Wikipedia title).
 
 Every part is optional: when a source fails, the values of the previous run are kept.
@@ -229,26 +230,56 @@ def yahoo(tickers):
             row["months"] = [round(c / div, 2) for c in closes]
             row["change_1y"] = round(((row["price"] or row["months"][-1]) / row["months"][0] - 1) * 100, 1)
         out[t] = {k: v for k, v in row.items() if v is not None}
-    # market value in euros (Yahoo gives it in the currency of the quote; some London stocks come in pence)
-    curs = sorted({r["cur"] for r in out.values() if r.get("cap") and r.get("cur") and r["cur"] != "EUR"})
-    fx = {"EUR": 1.0}
-    for c in curs:
-        try:
-            ch = json.loads(yahoo_get(f"/v8/finance/chart/EUR{c}=X?range=5d&interval=1d"))
-            fx[c] = ch["chart"]["result"][0]["meta"]["regularMarketPrice"]
-        except Exception as ex:  # noqa: BLE001
-            log(f"  Yahoo rate EUR{c}: {ex}")
-        time.sleep(1)
-    for r in out.values():
-        cap, rate = r.get("cap"), fx.get(r.get("cur"))
-        if cap and rate:
-            eur = cap / rate
-            # a market value in pence is 100x too large: check it against the price in pounds
-            if r["cur"] == "GBP" and eur > 5e12:
-                eur /= 100
-            r["cap_eur"] = round(eur)
-    log(f"Yahoo: {len(out)} of {len(tickers)} tickers, {sum('cap_eur' in r for r in out.values())} with a market value in euros")
+    log(f"Yahoo: {len(out)} of {len(tickers)} tickers, {sum('cap' in r for r in out.values())} with a market value")
     return out
+
+
+# Stooq (free CSV downloads, no key): monthly closes when Yahoo refuses. Ticker suffix -> (Stooq suffix, currency)
+STOOQ = {"": ("us", "USD"), "DE": ("de", "EUR"), "L": ("uk", "GBP"), "T": ("jp", "JPY"), "PA": ("fr", "EUR"),
+         "MI": ("it", "EUR"), "MC": ("es", "EUR"), "AS": ("nl", "EUR"), "ST": ("se", "SEK"), "OL": ("no", "NOK"),
+         "KS": ("kr", "KRW"), "IS": ("tr", "TRY"), "SA": ("br", "BRL"), "NS": ("in", "INR"), "AX": ("au", "AUD")}
+
+
+def stooq_monthly(t):
+    base, _, suf = t.partition(".")
+    if suf not in STOOQ:
+        return None
+    sym = f"{base.lower()}.{STOOQ[suf][0]}"
+    text = fetch(f"https://stooq.com/q/d/l/?s={urllib.parse.quote(sym)}&i=m", UA_WEB, tries=2)
+    rows = [r.split(",") for r in text.strip().splitlines()[1:]]
+    rows = [(r[0], float(r[4])) for r in rows if len(r) >= 5 and r[4] not in ("", "null")]
+    if len(rows) < 6:
+        return None
+    rows = rows[-13:]
+    cur = STOOQ[suf][1]
+    div = 100 if cur == "GBP" and rows[-1][1] > 500 else 1  # London prices in pence
+    return {"ticker": t, "exchange": "Stooq", "cur": cur, "date": rows[-1][0], "price": round(rows[-1][1] / div, 2),
+            "months": [round(v / div, 2) for _, v in rows]}
+
+
+def stooq(tickers):
+    out = {}
+    for t in tickers:
+        try:
+            row = stooq_monthly(t)
+        except Exception as ex:  # noqa: BLE001
+            log(f"  Stooq {t}: {ex}")
+            row = None
+        if row:
+            row["change_1y"] = round((row["months"][-1] / row["months"][0] - 1) * 100, 1)
+            out[t] = row
+        time.sleep(1)
+    log(f"Stooq: {len(out)} of {len(tickers)} tickers")
+    return out
+
+
+def fx_rates(curs):
+    """Euro rates (units of a currency per euro) from the ECB (free, daily)."""
+    text = fetch("https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml", UA_BOT)
+    import re
+    rates = {m.group(1): float(m.group(2)) for m in re.finditer(r"currency='([A-Z]{3})' rate='([0-9.]+)'", text)}
+    rates["EUR"] = 1.0
+    return {c: rates[c] for c in curs if c in rates}
 
 
 def main():
@@ -268,7 +299,30 @@ def main():
         yq = yahoo(tickers)
     except Exception as ex:  # noqa: BLE001
         log(f"Yahoo failed: {ex}")
-        yq = None
+        yq = {}
+    missing = [t for t in tickers if t not in yq]
+    if missing:
+        yq.update(stooq(missing))
+    # market value: from Yahoo, else share price x number of shares (data/companies.json), in euros (ECB rates)
+    shares = {c["ticker"]: c["shares_m"] * 1e6 for c in companies.values() if c.get("ticker") and c.get("shares_m")}
+    try:
+        fx = fx_rates({r["cur"] for r in yq.values() if r.get("cur")})
+    except Exception as ex:  # noqa: BLE001
+        log(f"ECB rates failed: {ex}")
+        fx = {"EUR": 1.0}
+    for t, r in yq.items():
+        rate = fx.get(r.get("cur"))
+        if not rate:
+            continue
+        if r.get("cap"):
+            eur = r.pop("cap") / rate
+            if r["cur"] == "GBP" and eur > 5e12:  # a London market value in pence
+                eur /= 100
+            r["cap_eur"] = round(eur)
+        elif r.get("price") and t in shares:
+            r["cap_eur"] = round(r["price"] * shares[t] / rate)
+            r["cap_est"] = True
+    yq = yq or None
 
     out_c = {}
     for cid, c in companies.items():
