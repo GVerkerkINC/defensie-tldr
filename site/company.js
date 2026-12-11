@@ -18,7 +18,7 @@ Object.assign(I18N.nl, {
   co_leg_built: "geleverd", co_leg_order: "besteld of in productie", co_est: "~ = schatting uit openbare bronnen",
   co_src: "Bronnen", co_src_sipri: "SIPRI Top 100 (defensie-omzet en omzet in constante dollars van 2025)", co_src_yahoo: "beurskoers Yahoo Finance",
   co_src_wd: "Wikidata (medewerkers)", co_src_counts: "aantallen: Wikipedia, Wikidata, nieuws",
-  co_site: "Vestiging", co_wiki: "Wikipedia ↗", co_private: "niet beursgenoteerd",
+  co_wiki: "Wikipedia ↗", co_private: "niet beursgenoteerd",
 });
 Object.assign(I18N.en, {
   co_back: (n) => `← ${n}`, co_overview: "Overview", co_loading: "Loading company data…", co_none: "No company data found.",
@@ -30,13 +30,13 @@ Object.assign(I18N.en, {
   co_leg_built: "delivered", co_leg_order: "ordered or in production", co_est: "~ = estimate from public sources",
   co_src: "Sources", co_src_sipri: "SIPRI Top 100 (arms revenue and revenue in constant 2025 dollars)", co_src_yahoo: "share price Yahoo Finance",
   co_src_wd: "Wikidata (employees)", co_src_counts: "numbers: Wikipedia, Wikidata, news",
-  co_site: "Site", co_wiki: "Wikipedia ↗", co_private: "not listed",
+  co_wiki: "Wikipedia ↗", co_private: "not listed",
 });
 
 const COMP = { data: null, loading: null, sel: null, marker: null };
 // extra silhouettes for products that are not in the catalogue groups (same 64x48 box as SILHOUETTE in app.js)
 const CO_SIL = {
-  radar_ew: "M30 40h4V26h-4z M22 42h20v3H22z M12 8c8 2 16 10 18 18l4-2C32 14 22 5 13 3z M14 2l-2 6 22 18 3-3z",
+  radar_ew: "M29 30h6v10h-6z M20 40h24v4H20z M10 6c14 0 26 10 26 24h-4C32 18 22 10 10 10z M14 14l16 14-2 2-16-14z M8 4h6v8H8z",
   helicopter: "M6 10h52v3H6z M30 13h4v5h-4z M14 22c0-4 6-6 14-6h8c6 0 8 3 8 7v4c0 3-3 5-8 5H24c-6 0-10-4-10-10z M44 24h16v3H44z M57 18h3v10h-3z M20 36h20v2H20z",
   submarine: "M6 26c0-5 8-8 22-8h14c10 0 16 3 16 8s-6 8-16 8H28C14 34 6 31 6 26z M30 12h10v8H30z M58 22l4-4v16l-4-4z",
   arms: "M4 22h40v5H4z M44 20h14v3H44z M12 27h6l-2 12h-6z M28 27h4v6h-4z M2 20h4v10H2z",
@@ -96,10 +96,11 @@ function coTiles(c) {
 }
 
 function coIcon(p) {
+  // the photo of a catalogue system, over a silhouette of its kind (shown when there is no photo or it fails)
   const s = p.sys && (state.systems?.systems || []).find((x) => x.id === p.sys);
-  if (s?.image?.thumb) return `<span class="co-ico"><img src="${esc(safeUrl(s.image.thumb))}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></span>`;
   const path = CO_SIL[p.sub] || (typeof SILHOUETTE !== "undefined" && typeof sysGroupOf === "function" && state.systems ? SILHOUETTE[sysGroupOf(p.sub)] : null) || CO_SIL.arms;
-  return `<span class="co-ico sil-ico"><svg viewBox="0 0 64 48" aria-hidden="true"><path d="${path}" fill="currentColor"/></svg></span>`;
+  return `<span class="co-ico"><svg viewBox="0 0 64 48" aria-hidden="true"><path d="${path}" fill="currentColor"/></svg>${s?.image?.thumb
+    ? `<img src="${esc(safeUrl(s.image.thumb))}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">` : ""}</span>`;
 }
 
 function coProduct(p) {
@@ -145,7 +146,7 @@ function companyHtml(place) {
   return `<div class="co-prof">
     <a class="co-back" href="#" data-co-back>${esc(t("co_back", back))}</a>
     <div class="co-head"><span class="co-logo" aria-hidden="true">${esc(c.name.replace(/^[^A-Za-zÀ-ž]+/, "").slice(0, 1))}</span>
-      <div><h3>${gFlag(place.iso2)} ${esc(c.name)}</h3><div class="muted small">🏭 ${esc(coL(c, "about"))} · ${t("co_site")}: ${esc(place.name)}</div></div></div>
+      <div><h3>${gFlag(place.iso2)} ${esc(c.name)}</h3><div class="muted small">🏭 ${esc(coL(c, "about"))} · 📍 ${esc(place.name.includes(", ") ? place.name.split(", ").pop() : place.name)}</div></div></div>
     <div class="g-prof-head co-chips">${chips}</div>
     ${ownTiles}
     ${parent ? `<h4 class="co-h co-parent-h">${esc(t("co_parent", parent.name))}${parent.market ? ` <span class="muted small">${esc(parent.market.exchange || "")} · ${esc(parent.market.ticker)}</span>` : ""}</h4>

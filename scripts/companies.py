@@ -149,18 +149,26 @@ def wikidata(companies):
 YAHOO_HOSTS = ("query1.finance.yahoo.com", "query2.finance.yahoo.com")
 
 
+YAHOO_BLOCKED = {"n": 0}  # requests in a row refused with 'too many requests'
+
+
 def yahoo_get(path):
-    """GET from Yahoo; on 'too many requests' wait and try the other host."""
+    """GET from Yahoo; on 'too many requests' wait once and try the other host. After a few refusals in a
+    row Yahoo is skipped for this run (it then blocks the runner's address for a while)."""
+    if YAHOO_BLOCKED["n"] >= 4:
+        raise RuntimeError("Yahoo skipped: too many requests")
     last = None
-    for attempt in range(4):
-        host = YAHOO_HOSTS[attempt % 2]
+    for attempt in range(2):
         try:
-            return fetch(f"https://{host}{path}", UA_WEB, tries=1)
+            body = fetch(f"https://{YAHOO_HOSTS[attempt]}{path}", UA_WEB, tries=1)
+            YAHOO_BLOCKED["n"] = 0
+            return body
         except urllib.error.HTTPError as ex:
             last = ex
             if ex.code != 429:
                 raise
-            time.sleep(5 + 10 * attempt)
+            YAHOO_BLOCKED["n"] += 1
+            time.sleep(4)
     raise last
 
 
