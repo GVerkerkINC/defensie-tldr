@@ -212,24 +212,30 @@ def update_images(systems):
     todo = [s for s in systems if not images.get(s["id"])]
     if not todo:
         return
-    try:
-        res = api("https://en.wikipedia.org/w/api.php", action="query", prop="pageimages", redirects=1,
-                  titles="|".join(s["wiki"] for s in todo), piprop="name", pilicense="any")
-    except Exception as ex:  # noqa: BLE001
-        log(f"image lookup failed: {ex}")
-        return
-    q = res["query"]
-    alias = {}
-    for k in ("normalized", "redirects"):
-        for x in q.get(k, []):
-            alias[x["from"]] = x["to"]
+    # The API takes at most 50 titles per request: look them up in batches.
+    alias, pages = {}, []
+    for i in range(0, len(todo), 50):
+        try:
+            res = api("https://en.wikipedia.org/w/api.php", action="query", prop="pageimages", redirects=1,
+                      titles="|".join(s["wiki"] for s in todo[i:i + 50]), piprop="name", pilicense="any")
+        except Exception as ex:  # noqa: BLE001
+            log(f"image lookup failed: {ex}")
+            return
+        q = res.get("query")
+        if not q:
+            log(f"image lookup failed: {res.get('error') or res}")
+            return
+        for k in ("normalized", "redirects"):
+            for x in q.get(k, []):
+                alias[x["from"]] = x["to"]
+        pages += q.get("pages", [])
 
     def final(title):
         seen = 0
         while title in alias and seen < 5:
             title, seen = alias[title], seen + 1
         return title
-    page_img = {p["title"]: p.get("pageimage") for p in q["pages"]}
+    page_img = {p["title"]: p.get("pageimage") for p in pages}
     for s in todo:
         name = page_img.get(final(s["wiki"].replace("_", " "))) or page_img.get(final(s["wiki"]))
         try:
