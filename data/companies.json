@@ -1,0 +1,2900 @@
+{
+ "_note": "Company profiles for the factory pins of the Algemeen map (data/places.json 'company'). Kept by hand; scripts/companies.py adds market value (Yahoo Finance), employees and revenue (Wikidata) every day and writes site/data/companies.json. sipri = SIPRI Top 100 (arms revenue and total revenue in US$ m, constant 2025 dollars; change = arms revenue change in %); update once a year in December. Products: built / order are estimates from public sources; '~' marks an estimate. sub = catalogue category (icon); sys = catalogue system (photo and link). status: prod, dev or ended.",
+ "sipri_source": {
+  "name": "SIPRI Top 100, 2025",
+  "url": "https://www.sipri.org/publications/2026/sipri-fact-sheets/sipri-top-100-arms-producing-and-military-services-companies-2025",
+  "published": "2026-12-07"
+ },
+ "companies": {
+  "thales": {
+   "name": "Thales Groep",
+   "wiki": "Thales_Group",
+   "about_nl": "Defensie-elektronica, lucht- en ruimtevaart, cyber",
+   "about_en": "Defence electronics, aerospace, cyber",
+   "ticker": "HO.PA",
+   "sipri": {
+    "year": 2025,
+    "rank": 14,
+    "arms": 13800,
+    "change": 10,
+    "total": 24970,
+    "share": 55
+   },
+   "founded": "1893",
+   "url": "https://www.thalesgroup.com",
+   "products": [
+    {
+     "name": "Ground Master 400",
+     "sub": "radar_ew",
+     "type_nl": "Langeafstands-luchtverdedigingsradar",
+     "type_en": "Long-range air defence radar",
+     "status": "prod",
+     "built": "~50"
+    },
+    {
+     "name": "SAMP/T NG (radar)",
+     "sub": "sam",
+     "type_nl": "Radar en vuurleiding voor SAMP/T",
+     "type_en": "Radar and fire control for SAMP/T",
+     "status": "prod",
+     "sys": "samp-t",
+     "note_nl": "samen met MBDA (Eurosam)",
+     "note_en": "with MBDA (Eurosam)"
+    },
+    {
+     "name": "Starstreak / LMM",
+     "sub": "missiles",
+     "type_nl": "Lichte luchtdoelraketten",
+     "type_en": "Light air defence missiles",
+     "status": "prod"
+    }
+   ]
+  },
+  "damen": {
+   "name": "Damen Shipyards Group",
+   "wiki": "Damen_Group",
+   "about_nl": "Scheepsbouw, familiebedrijf",
+   "about_en": "Shipbuilding, family-owned",
+   "owner_nl": "familie Damen (privé)",
+   "owner_en": "Damen family (private)",
+   "founded": "1927"
+  },
+  "melrose": {
+   "name": "Melrose Industries (GKN Aerospace)",
+   "wiki": "Melrose_Industries",
+   "about_nl": "Vliegtuigonderdelen en motoren",
+   "about_en": "Aircraft structures and engine parts",
+   "ticker": "MRO.L",
+   "sipri": {
+    "year": 2025,
+    "rank": 92,
+    "arms": 1370,
+    "change": 3.8,
+    "total": 4730,
+    "share": 29
+   }
+  },
+  "herstal-group": {
+   "name": "Herstal Group",
+   "wiki": "Herstal_Group",
+   "about_nl": "Handvuurwapens en munitie",
+   "about_en": "Small arms and ammunition",
+   "owner_nl": "Waals Gewest (staat)",
+   "owner_en": "Walloon Region (state)"
+  },
+  "knds": {
+   "name": "KNDS",
+   "wiki": "KNDS",
+   "about_nl": "Pantservoertuigen en artillerie (Frans-Duits)",
+   "about_en": "Armoured vehicles and artillery (Franco-German)",
+   "owner_nl": "Franse staat 50%, familie Wegmann 50%",
+   "owner_en": "French state 50%, Wegmann family 50%",
+   "sipri": {
+    "year": 2025,
+    "rank": 41,
+    "arms": 4970,
+    "change": 14,
+    "total": 4970,
+    "share": 100
+   },
+   "founded": "2015"
+  },
+  "thyssenkrupp": {
+   "name": "thyssenkrupp",
+   "wiki": "Thyssenkrupp",
+   "about_nl": "Staal, industrie en marinebouw",
+   "about_en": "Steel, industry and naval shipbuilding",
+   "ticker": "TKA.DE",
+   "sipri": {
+    "year": 2025,
+    "rank": 65,
+    "arms": 2470,
+    "change": 1.2,
+    "total": 37040,
+    "share": 6.7
+   }
+  },
+  "airbus": {
+   "name": "Airbus",
+   "wiki": "Airbus",
+   "about_nl": "Vliegtuigen, helikopters, defensie en ruimtevaart",
+   "about_en": "Aircraft, helicopters, defence and space",
+   "ticker": "AIR.PA",
+   "sipri": {
+    "year": 2025,
+    "rank": 11,
+    "arms": 16070,
+    "change": 13,
+    "total": 82820,
+    "share": 19
+   }
+  },
+  "general-dynamics": {
+   "name": "General Dynamics",
+   "wiki": "General_Dynamics",
+   "about_nl": "Onderzeeboten, tanks, IT",
+   "about_en": "Submarines, tanks, IT",
+   "ticker": "GD",
+   "sipri": {
+    "year": 2025,
+    "rank": 6,
+    "arms": 36560,
+    "change": 5.8,
+    "total": 52550,
+    "share": 70
+   }
+  },
+  "hii": {
+   "name": "HII (Huntington Ingalls)",
+   "wiki": "Huntington_Ingalls_Industries",
+   "about_nl": "Grootste Amerikaanse marinewerf",
+   "about_en": "Largest US naval shipbuilder",
+   "ticker": "HII",
+   "sipri": {
+    "year": 2025,
+    "rank": 17,
+    "arms": 11080,
+    "change": 4.9,
+    "total": 12480,
+    "share": 89
+   }
+  },
+  "hanwha-group": {
+   "name": "Hanwha Group",
+   "wiki": "Hanwha_Group",
+   "about_nl": "Zuid-Koreaans conglomeraat",
+   "about_en": "South Korean conglomerate",
+   "sipri": {
+    "year": 2025,
+    "rank": 20,
+    "arms": 9190,
+    "change": 18,
+    "total": 68900,
+    "share": 13
+   }
+  },
+  "rostec": {
+   "name": "Rostec",
+   "wiki": "Rostec",
+   "about_nl": "Russisch staatsconglomeraat voor defensie",
+   "about_en": "Russian state defence conglomerate",
+   "owner_nl": "Russische staat",
+   "owner_en": "Russian state",
+   "sipri": {
+    "year": 2025,
+    "rank": 3,
+    "arms": 40320,
+    "change": 24,
+    "total": 53680,
+    "share": 75
+   }
+  },
+  "usc": {
+   "name": "United Shipbuilding Corporation",
+   "wiki": "United_Shipbuilding_Corporation",
+   "about_nl": "Russische staatswerven",
+   "about_en": "Russian state shipyards",
+   "owner_nl": "Russische staat",
+   "owner_en": "Russian state",
+   "sipri": {
+    "year": 2025,
+    "rank": 39,
+    "arms": 5200,
+    "change": 4.6,
+    "total": 6260,
+    "share": 83
+   }
+  },
+  "cssc": {
+   "name": "CSSC",
+   "wiki": "China_State_Shipbuilding_Corporation",
+   "about_nl": "Chinese staatsscheepsbouw",
+   "about_en": "Chinese state shipbuilder",
+   "owner_nl": "Chinese staat",
+   "owner_en": "Chinese state",
+   "sipri": {
+    "year": 2025,
+    "rank": 15,
+    "arms": 13060,
+    "change": 5.8,
+    "total": 50620,
+    "share": 26
+   }
+  },
+  "thales-nl": {
+   "name": "Thales Nederland",
+   "wiki": "Thales_Nederland",
+   "about_nl": "Radar, sonar en communicatie",
+   "about_en": "Radar, sonar and communications",
+   "parent": "thales",
+   "owner_nl": "100% dochter van Thales Groep",
+   "owner_en": "wholly owned by Thales Group",
+   "founded": "1922",
+   "url": "https://www.thalesgroup.com/en/countries/europe/netherlands",
+   "products": [
+    {
+     "name": "SMART-L (MM)",
+     "sub": "radar_ew",
+     "type_nl": "Langeafstandsradar voor schepen en land",
+     "type_en": "Long-range radar, naval and land",
+     "status": "prod",
+     "sys": "smart-l",
+     "built": "~25",
+     "order": "~15",
+     "countries": 9
+    },
+    {
+     "name": "APAR (Block 2)",
+     "sub": "radar_ew",
+     "type_nl": "Multifunctionele vuurleidingsradar",
+     "type_en": "Multi-function fire control radar",
+     "status": "prod",
+     "built": "10",
+     "order": "~6",
+     "note_nl": "Block 2 voor nieuwe Nederlandse en Duitse fregatten",
+     "note_en": "Block 2 for new Dutch and German frigates"
+    },
+    {
+     "name": "Ground Master 200 MM/C",
+     "sub": "radar_ew",
+     "type_nl": "Mobiele luchtverdedigingsradar",
+     "type_en": "Mobile air defence radar",
+     "status": "prod",
+     "built": "~60",
+     "order": "~20"
+    },
+    {
+     "name": "NS50 / NS100 / NS200",
+     "sub": "radar_ew",
+     "type_nl": "Middelgrote marineradar",
+     "type_en": "Medium naval radar",
+     "status": "prod",
+     "built": "~40"
+    },
+    {
+     "name": "Goalkeeper",
+     "sub": "sam",
+     "type_nl": "Nabijheidsverdediging voor schepen",
+     "type_en": "Ship close-in weapon system",
+     "status": "ended",
+     "built": "~70"
+    }
+   ]
+  },
+  "damen-naval": {
+   "name": "Damen Naval",
+   "wiki": "Damen_Schelde_Naval_Shipbuilding",
+   "about_nl": "Marineschepen (fregatten, patrouilleschepen)",
+   "about_en": "Naval ships (frigates, patrol vessels)",
+   "parent": "damen",
+   "owner_nl": "dochter van Damen Shipyards Group",
+   "owner_en": "part of Damen Shipyards Group",
+   "founded": "1875",
+   "products": [
+    {
+     "name": "De Zeven Provinciën-klasse",
+     "sub": "surface",
+     "type_nl": "Luchtverdedigingsfregat",
+     "type_en": "Air defence frigate",
+     "status": "ended",
+     "sys": "de-zeven-provincien",
+     "built": "4"
+    },
+    {
+     "name": "ASW-fregat",
+     "sub": "surface",
+     "type_nl": "Anti-onderzeebootfregat (NL en BE)",
+     "type_en": "Anti-submarine frigate (NL and BE)",
+     "status": "prod",
+     "order": "4"
+    },
+    {
+     "name": "F126 (Niedersachsen-klasse)",
+     "sub": "surface",
+     "type_nl": "Fregat voor Duitsland",
+     "type_en": "Frigate for Germany",
+     "status": "prod",
+     "order": "~6",
+     "note_nl": "vertraagd; Duitsland zocht in 2025 hulp bij NVL/Rheinmetall",
+     "note_en": "delayed; Germany brought in NVL/Rheinmetall in 2025"
+    },
+    {
+     "name": "Holland-klasse",
+     "sub": "other_ship",
+     "type_nl": "Oceaangaand patrouilleschip",
+     "type_en": "Offshore patrol vessel",
+     "status": "ended",
+     "built": "4"
+    }
+   ]
+  },
+  "gkn-fokker": {
+   "name": "GKN Fokker",
+   "wiki": "GKN_Aerospace",
+   "about_nl": "Vliegtuigonderdelen, bekabeling en landingsgestellen",
+   "about_en": "Aircraft structures, wiring and landing gear",
+   "parent": "melrose",
+   "owner_nl": "onderdeel van GKN Aerospace (Melrose Industries)",
+   "owner_en": "part of GKN Aerospace (Melrose Industries)",
+   "founded": "1919",
+   "products": [
+    {
+     "name": "F-35-onderdelen",
+     "sub": "fighter",
+     "type_nl": "Kabelbomen, deuren en landingsgestellen",
+     "type_en": "Wiring, doors and landing gear",
+     "status": "prod",
+     "sys": "f-35"
+    },
+    {
+     "name": "NH90-onderdelen",
+     "sub": "helicopter",
+     "type_nl": "Kabelbomen en staartdelen",
+     "type_en": "Wiring and tail parts",
+     "status": "prod",
+     "sys": "nh90"
+    }
+   ]
+  },
+  "fn-herstal": {
+   "name": "FN Herstal",
+   "wiki": "FN_Herstal",
+   "about_nl": "Handvuurwapens en munitie",
+   "about_en": "Small arms and ammunition",
+   "parent": "herstal-group",
+   "owner_nl": "dochter van Herstal Group (Waals Gewest)",
+   "owner_en": "part of Herstal Group (Walloon Region)",
+   "founded": "1889",
+   "products": [
+    {
+     "name": "FN MAG",
+     "sub": "arms",
+     "type_nl": "Algemeen mitrailleur",
+     "type_en": "General-purpose machine gun",
+     "status": "prod",
+     "built": "~200.000",
+     "countries": 80
+    },
+    {
+     "name": "FN Minimi",
+     "sub": "arms",
+     "type_nl": "Licht mitrailleur",
+     "type_en": "Light machine gun",
+     "status": "prod",
+     "countries": 50
+    },
+    {
+     "name": "FN SCAR",
+     "sub": "arms",
+     "type_nl": "Aanvalsgeweer",
+     "type_en": "Assault rifle",
+     "status": "prod",
+     "countries": 30
+    }
+   ]
+  },
+  "john-cockerill": {
+   "name": "John Cockerill Defense",
+   "wiki": "John_Cockerill_(company)",
+   "about_nl": "Geschuttorens voor pantservoertuigen",
+   "about_en": "Gun turrets for armoured vehicles",
+   "owner_nl": "John Cockerill-groep (privé)",
+   "owner_en": "John Cockerill group (private)",
+   "founded": "1817",
+   "products": [
+    {
+     "name": "Cockerill 3000-serie",
+     "sub": "afv",
+     "type_nl": "Geschuttoren 25 tot 105 mm",
+     "type_en": "Turret, 25 to 105 mm",
+     "status": "prod",
+     "note_nl": "o.a. Indonesië, Saoedi-Arabië",
+     "note_en": "incl. Indonesia, Saudi Arabia"
+    },
+    {
+     "name": "Cockerill 1000-serie",
+     "sub": "afv",
+     "type_nl": "Lichte geschuttoren",
+     "type_en": "Light turret",
+     "status": "prod"
+    }
+   ]
+  },
+  "rheinmetall": {
+   "name": "Rheinmetall",
+   "wiki": "Rheinmetall",
+   "about_nl": "Munitie, pantservoertuigen, luchtverdediging",
+   "about_en": "Ammunition, armoured vehicles, air defence",
+   "ticker": "RHM.DE",
+   "sipri": {
+    "year": 2025,
+    "rank": 16,
+    "arms": 11210,
+    "change": 28,
+    "total": 11210,
+    "share": 100
+   },
+   "founded": "1889",
+   "products": [
+    {
+     "name": "Lynx",
+     "sub": "afv",
+     "type_nl": "Infanteriegevechtsvoertuig",
+     "type_en": "Infantry fighting vehicle",
+     "status": "prod",
+     "sys": "lynx",
+     "built": "~70",
+     "order": "~250"
+    },
+    {
+     "name": "Boxer",
+     "sub": "afv",
+     "type_nl": "Wielpantser (met KNDS)",
+     "type_en": "Wheeled armour (with KNDS)",
+     "status": "prod",
+     "sys": "boxer",
+     "built": "~800",
+     "order": "~1.000"
+    },
+    {
+     "name": "Skynex",
+     "sub": "sam",
+     "type_nl": "Luchtverdediging met 35 mm-kanon",
+     "type_en": "35 mm gun air defence",
+     "status": "prod",
+     "sys": "skynex",
+     "built": "~10",
+     "order": "~20"
+    },
+    {
+     "name": "155 mm-granaten",
+     "sub": "artillery",
+     "type_nl": "Artilleriemunitie",
+     "type_en": "Artillery shells",
+     "status": "prod",
+     "note_nl": "~700.000 per jaar (2025), doel ~1,1 mln",
+     "note_en": "~700,000 a year (2025), target ~1.1m"
+    },
+    {
+     "name": "KF51 Panther",
+     "sub": "mbt",
+     "type_nl": "Nieuwe gevechtstank",
+     "type_en": "New main battle tank",
+     "status": "dev"
+    }
+   ]
+  },
+  "knds-de": {
+   "name": "KNDS Deutschland",
+   "wiki": "Krauss-Maffei_Wegmann",
+   "about_nl": "Tanks, artillerie en wielpantser",
+   "about_en": "Tanks, artillery and wheeled armour",
+   "parent": "knds",
+   "owner_nl": "dochter van KNDS",
+   "owner_en": "part of KNDS",
+   "founded": "1838",
+   "products": [
+    {
+     "name": "Leopard 2",
+     "sub": "mbt",
+     "type_nl": "Gevechtstank",
+     "type_en": "Main battle tank",
+     "status": "prod",
+     "sys": "leopard-2",
+     "built": "~3.600",
+     "order": "~300"
+    },
+    {
+     "name": "PzH 2000",
+     "sub": "artillery",
+     "type_nl": "Pantserhouwitser",
+     "type_en": "Self-propelled howitzer",
+     "status": "prod",
+     "sys": "pzh-2000",
+     "built": "~400",
+     "order": "~100"
+    },
+    {
+     "name": "RCH 155",
+     "sub": "artillery",
+     "type_nl": "Houwitser op wielen",
+     "type_en": "Wheeled howitzer",
+     "status": "prod",
+     "sys": "rch-155",
+     "built": "~10",
+     "order": "~200"
+    },
+    {
+     "name": "Boxer",
+     "sub": "afv",
+     "type_nl": "Wielpantser (met Rheinmetall)",
+     "type_en": "Wheeled armour (with Rheinmetall)",
+     "status": "prod",
+     "sys": "boxer"
+    },
+    {
+     "name": "Gepard",
+     "sub": "sam",
+     "type_nl": "Luchtdoeltank",
+     "type_en": "Anti-aircraft tank",
+     "status": "ended",
+     "sys": "gepard",
+     "built": "~570"
+    },
+    {
+     "name": "Dingo 2",
+     "sub": "light",
+     "type_nl": "Beschermd patrouillevoertuig",
+     "type_en": "Protected patrol vehicle",
+     "status": "prod",
+     "built": "~1.000"
+    }
+   ]
+  },
+  "hensoldt": {
+   "name": "Hensoldt",
+   "wiki": "Hensoldt",
+   "about_nl": "Radar, optronica en elektronische oorlogvoering",
+   "about_en": "Radar, optronics and electronic warfare",
+   "ticker": "HAG.DE",
+   "sipri": {
+    "year": 2025,
+    "rank": 64,
+    "arms": 2560,
+    "change": 7.6,
+    "total": 2770,
+    "share": 92
+   },
+   "founded": "2017",
+   "products": [
+    {
+     "name": "TRML-4D",
+     "sub": "radar_ew",
+     "type_nl": "Luchtverdedigingsradar (o.a. IRIS-T SLM)",
+     "type_en": "Air defence radar (incl. IRIS-T SLM)",
+     "status": "prod",
+     "built": "~40",
+     "order": "~50"
+    },
+    {
+     "name": "TRS-4D",
+     "sub": "radar_ew",
+     "type_nl": "Marineradar",
+     "type_en": "Naval radar",
+     "status": "prod",
+     "built": "~30"
+    },
+    {
+     "name": "Kalætron",
+     "sub": "radar_ew",
+     "type_nl": "Elektronische oorlogvoering",
+     "type_en": "Electronic warfare",
+     "status": "prod"
+    }
+   ]
+  },
+  "diehl": {
+   "name": "Diehl Defence",
+   "wiki": "Diehl_Defence",
+   "about_nl": "Raketten en luchtverdediging",
+   "about_en": "Missiles and air defence",
+   "owner_nl": "familiebedrijf Diehl (privé)",
+   "owner_en": "Diehl family (private)",
+   "sipri": {
+    "year": 2025,
+    "rank": 60,
+    "arms": 2790,
+    "change": 23,
+    "total": 6120,
+    "share": 46
+   },
+   "founded": "1902",
+   "products": [
+    {
+     "name": "IRIS-T SLM",
+     "sub": "sam",
+     "type_nl": "Middellange luchtverdediging",
+     "type_en": "Medium-range air defence",
+     "status": "prod",
+     "sys": "iris-t-slm",
+     "built": "~15",
+     "order": "~50",
+     "unit_nl": "batterijen",
+     "unit_en": "batteries"
+    },
+    {
+     "name": "IRIS-T",
+     "sub": "missiles",
+     "type_nl": "Lucht-luchtraket",
+     "type_en": "Air-to-air missile",
+     "status": "prod",
+     "built": "~5.000",
+     "countries": 12
+    }
+   ]
+  },
+  "tkms": {
+   "name": "TKMS",
+   "wiki": "ThyssenKrupp_Marine_Systems",
+   "about_nl": "Onderzeeboten en fregatten",
+   "about_en": "Submarines and frigates",
+   "ticker": "TKMS.DE",
+   "parent": "thyssenkrupp",
+   "owner_nl": "beursgenoteerd sinds okt 2025; thyssenkrupp houdt de meerderheid",
+   "owner_en": "listed since Oct 2025; thyssenkrupp keeps a majority",
+   "products": [
+    {
+     "name": "Type 212 / 212CD",
+     "sub": "submarine",
+     "type_nl": "Onderzeeboot",
+     "type_en": "Submarine",
+     "status": "prod",
+     "sys": "type-212",
+     "built": "10",
+     "order": "~12"
+    },
+    {
+     "name": "Type 214",
+     "sub": "submarine",
+     "type_nl": "Exportonderzeeboot",
+     "type_en": "Export submarine",
+     "status": "prod",
+     "built": "~15"
+    },
+    {
+     "name": "MEKO A-200",
+     "sub": "surface",
+     "type_nl": "Fregat",
+     "type_en": "Frigate",
+     "status": "prod",
+     "built": "~10"
+    }
+   ]
+  },
+  "airbus-ds": {
+   "name": "Airbus Defence and Space",
+   "wiki": "Airbus_Defence_and_Space",
+   "about_nl": "Militaire vliegtuigen, drones en satellieten",
+   "about_en": "Military aircraft, drones and satellites",
+   "parent": "airbus",
+   "owner_nl": "divisie van Airbus",
+   "owner_en": "division of Airbus",
+   "products": [
+    {
+     "name": "Eurofighter Typhoon",
+     "sub": "fighter",
+     "type_nl": "Gevechtsvliegtuig (consortium)",
+     "type_en": "Combat aircraft (consortium)",
+     "status": "prod",
+     "sys": "eurofighter",
+     "built": "~600",
+     "order": "~120"
+    },
+    {
+     "name": "A400M",
+     "sub": "support_aircraft",
+     "type_nl": "Transportvliegtuig",
+     "type_en": "Transport aircraft",
+     "status": "prod",
+     "sys": "a400m",
+     "built": "~130",
+     "order": "~45"
+    },
+    {
+     "name": "A330 MRTT",
+     "sub": "support_aircraft",
+     "type_nl": "Tank- en transportvliegtuig",
+     "type_en": "Tanker-transport",
+     "status": "prod",
+     "built": "~70"
+    },
+    {
+     "name": "Eurodrone",
+     "sub": "uav",
+     "type_nl": "Middelgrote drone",
+     "type_en": "Medium-altitude drone",
+     "status": "dev"
+    }
+   ]
+  },
+  "naval-group": {
+   "name": "Naval Group",
+   "wiki": "Naval_Group",
+   "about_nl": "Fregatten en onderzeeboten",
+   "about_en": "Frigates and submarines",
+   "owner_nl": "Franse staat ~62%, Thales ~35%",
+   "owner_en": "French state ~62%, Thales ~35%",
+   "sipri": {
+    "year": 2025,
+    "rank": 38,
+    "arms": 5230,
+    "change": 6.3,
+    "total": 5280,
+    "share": 99
+   },
+   "founded": "1631",
+   "products": [
+    {
+     "name": "FREMM",
+     "sub": "surface",
+     "type_nl": "Fregat (Franse versie)",
+     "type_en": "Frigate (French version)",
+     "status": "ended",
+     "sys": "fremm",
+     "built": "10"
+    },
+    {
+     "name": "Orka-klasse",
+     "sub": "submarine",
+     "type_nl": "Onderzeeboot voor Nederland",
+     "type_en": "Submarine for the Netherlands",
+     "status": "prod",
+     "sys": "orka",
+     "order": "4"
+    },
+    {
+     "name": "Suffren-klasse",
+     "sub": "submarine",
+     "type_nl": "Nucleaire aanvalsonderzeeboot",
+     "type_en": "Nuclear attack submarine",
+     "status": "prod",
+     "built": "~4",
+     "order": "~2"
+    },
+    {
+     "name": "FDI",
+     "sub": "surface",
+     "type_nl": "Fregat",
+     "type_en": "Frigate",
+     "status": "prod",
+     "built": "~2",
+     "order": "~7"
+    },
+    {
+     "name": "Scorpène",
+     "sub": "submarine",
+     "type_nl": "Exportonderzeeboot",
+     "type_en": "Export submarine",
+     "status": "prod",
+     "built": "~15",
+     "order": "~6"
+    }
+   ]
+  },
+  "dassault": {
+   "name": "Dassault Aviation",
+   "wiki": "Dassault_Aviation",
+   "about_nl": "Gevechtsvliegtuigen en zakenjets",
+   "about_en": "Combat aircraft and business jets",
+   "ticker": "AM.PA",
+   "sipri": {
+    "year": 2025,
+    "rank": 37,
+    "arms": 5240,
+    "change": 16,
+    "total": 8370,
+    "share": 63
+   },
+   "founded": "1929",
+   "products": [
+    {
+     "name": "Rafale",
+     "sub": "fighter",
+     "type_nl": "Gevechtsvliegtuig",
+     "type_en": "Combat aircraft",
+     "status": "prod",
+     "sys": "rafale",
+     "built": "~300",
+     "order": "~220",
+     "countries": 9
+    },
+    {
+     "name": "Mirage 2000",
+     "sub": "fighter",
+     "type_nl": "Gevechtsvliegtuig",
+     "type_en": "Combat aircraft",
+     "status": "ended",
+     "built": "601"
+    }
+   ]
+  },
+  "mbda": {
+   "name": "MBDA",
+   "wiki": "MBDA",
+   "about_nl": "Raketten (Frans-Brits-Italiaans)",
+   "about_en": "Missiles (Franco-British-Italian)",
+   "owner_nl": "Airbus 37,5%, BAE Systems 37,5%, Leonardo 25%",
+   "owner_en": "Airbus 37.5%, BAE Systems 37.5%, Leonardo 25%",
+   "sipri": {
+    "year": 2025,
+    "rank": 30,
+    "arms": 6450,
+    "change": 16,
+    "total": 6520,
+    "share": 99
+   },
+   "founded": "2001",
+   "products": [
+    {
+     "name": "Storm Shadow / SCALP",
+     "sub": "cruise",
+     "type_nl": "Kruisvluchtwapen",
+     "type_en": "Cruise missile",
+     "status": "prod",
+     "sys": "storm-shadow",
+     "built": "~3.000"
+    },
+    {
+     "name": "SAMP/T (Aster)",
+     "sub": "sam",
+     "type_nl": "Luchtverdediging (met Thales)",
+     "type_en": "Air defence (with Thales)",
+     "status": "prod",
+     "sys": "samp-t",
+     "built": "~15",
+     "order": "~20",
+     "unit_nl": "batterijen",
+     "unit_en": "batteries"
+    },
+    {
+     "name": "Meteor",
+     "sub": "missiles",
+     "type_nl": "Lucht-luchtraket",
+     "type_en": "Air-to-air missile",
+     "status": "prod",
+     "countries": 8
+    },
+    {
+     "name": "Brimstone",
+     "sub": "missiles",
+     "type_nl": "Precisieraket",
+     "type_en": "Precision missile",
+     "status": "prod"
+    }
+   ]
+  },
+  "safran": {
+   "name": "Safran",
+   "wiki": "Safran",
+   "about_nl": "Vliegtuigmotoren, elektronica en precisiewapens",
+   "about_en": "Aircraft engines, electronics and precision weapons",
+   "ticker": "SAF.PA",
+   "sipri": {
+    "year": 2025,
+    "rank": 31,
+    "arms": 6430,
+    "change": 15,
+    "total": 35340,
+    "share": 18
+   },
+   "founded": "2005",
+   "products": [
+    {
+     "name": "M88",
+     "sub": "fighter",
+     "type_nl": "Motor van de Rafale",
+     "type_en": "Rafale engine",
+     "status": "prod"
+    },
+    {
+     "name": "AASM Hammer",
+     "sub": "missiles",
+     "type_nl": "Geleide bom",
+     "type_en": "Guided bomb",
+     "status": "prod",
+     "note_nl": "~1.200 per jaar (doel 2025)",
+     "note_en": "~1,200 a year (2025 target)"
+    },
+    {
+     "name": "Patroller",
+     "sub": "uav",
+     "type_nl": "Verkenningsdrone",
+     "type_en": "Reconnaissance drone",
+     "status": "prod"
+    }
+   ]
+  },
+  "knds-fr": {
+   "name": "KNDS France (Nexter)",
+   "wiki": "Nexter_Systems",
+   "about_nl": "Artillerie, pantservoertuigen en munitie",
+   "about_en": "Artillery, armoured vehicles and ammunition",
+   "parent": "knds",
+   "owner_nl": "dochter van KNDS",
+   "owner_en": "part of KNDS",
+   "founded": "1990",
+   "products": [
+    {
+     "name": "CAESAR",
+     "sub": "artillery",
+     "type_nl": "Houwitser op wielen",
+     "type_en": "Wheeled howitzer",
+     "status": "prod",
+     "sys": "caesar",
+     "built": "~350",
+     "order": "~150"
+    },
+    {
+     "name": "Leclerc",
+     "sub": "mbt",
+     "type_nl": "Gevechtstank",
+     "type_en": "Main battle tank",
+     "status": "ended",
+     "built": "~860"
+    },
+    {
+     "name": "VBCI",
+     "sub": "afv",
+     "type_nl": "Infanteriegevechtsvoertuig",
+     "type_en": "Infantry fighting vehicle",
+     "status": "prod",
+     "built": "~630"
+    }
+   ]
+  },
+  "bae": {
+   "name": "BAE Systems",
+   "wiki": "BAE_Systems",
+   "about_nl": "Onderzeeboten, fregatten, vliegtuigen, artillerie",
+   "about_en": "Submarines, frigates, aircraft, artillery",
+   "ticker": "BA.L",
+   "sipri": {
+    "year": 2025,
+    "rank": 4,
+    "arms": 37700,
+    "change": 4.7,
+    "total": 39360,
+    "share": 96
+   },
+   "founded": "1999",
+   "products": [
+    {
+     "name": "Type 26",
+     "sub": "surface",
+     "type_nl": "Anti-onderzeebootfregat",
+     "type_en": "Anti-submarine frigate",
+     "status": "prod",
+     "sys": "type-26",
+     "built": "~1",
+     "order": "~35",
+     "note_nl": "VK, Australië, Canada en Noorwegen",
+     "note_en": "UK, Australia, Canada and Norway"
+    },
+    {
+     "name": "Astute-klasse",
+     "sub": "submarine",
+     "type_nl": "Nucleaire aanvalsonderzeeboot",
+     "type_en": "Nuclear attack submarine",
+     "status": "prod",
+     "built": "~6",
+     "order": "1"
+    },
+    {
+     "name": "Dreadnought-klasse",
+     "sub": "submarine",
+     "type_nl": "Kernwapenonderzeeboot",
+     "type_en": "Ballistic missile submarine",
+     "status": "prod",
+     "order": "4"
+    },
+    {
+     "name": "M777",
+     "sub": "artillery",
+     "type_nl": "Lichte houwitser",
+     "type_en": "Light howitzer",
+     "status": "prod",
+     "sys": "m777",
+     "built": "~1.300"
+    },
+    {
+     "name": "CV90",
+     "sub": "afv",
+     "type_nl": "Infanteriegevechtsvoertuig (Hägglunds)",
+     "type_en": "Infantry fighting vehicle (Hägglunds)",
+     "status": "prod",
+     "sys": "cv90"
+    },
+    {
+     "name": "Archer",
+     "sub": "artillery",
+     "type_nl": "Houwitser op wielen (Bofors)",
+     "type_en": "Wheeled howitzer (Bofors)",
+     "status": "prod",
+     "sys": "archer"
+    }
+   ]
+  },
+  "babcock": {
+   "name": "Babcock International",
+   "wiki": "Babcock_International",
+   "about_nl": "Marinebouw en onderhoud",
+   "about_en": "Naval shipbuilding and support",
+   "ticker": "BAB.L",
+   "sipri": {
+    "year": 2025,
+    "rank": 40,
+    "arms": 5030,
+    "change": 3.1,
+    "total": 6820,
+    "share": 74
+   },
+   "founded": "1891",
+   "products": [
+    {
+     "name": "Type 31 (Arrowhead 140)",
+     "sub": "surface",
+     "type_nl": "Fregat",
+     "type_en": "Frigate",
+     "status": "prod",
+     "order": "~10",
+     "note_nl": "VK 5, Polen 3, Indonesië 2",
+     "note_en": "UK 5, Poland 3, Indonesia 2"
+    },
+    {
+     "name": "Queen Elizabeth-klasse",
+     "sub": "surface",
+     "type_nl": "Vliegdekschip (eindassemblage)",
+     "type_en": "Aircraft carrier (final assembly)",
+     "status": "ended",
+     "built": "2"
+    }
+   ]
+  },
+  "saab": {
+   "name": "Saab",
+   "wiki": "Saab_AB",
+   "about_nl": "Gevechtsvliegtuigen, raketten, radar",
+   "about_en": "Combat aircraft, missiles, radar",
+   "ticker": "SAAB-B.ST",
+   "sipri": {
+    "year": 2025,
+    "rank": 25,
+    "arms": 7500,
+    "change": 23,
+    "total": 8060,
+    "share": 93
+   },
+   "founded": "1937",
+   "products": [
+    {
+     "name": "Gripen",
+     "sub": "fighter",
+     "type_nl": "Gevechtsvliegtuig",
+     "type_en": "Combat aircraft",
+     "status": "prod",
+     "sys": "gripen",
+     "built": "~290",
+     "order": "~100"
+    },
+    {
+     "name": "NLAW",
+     "sub": "antitank",
+     "type_nl": "Antitankwapen",
+     "type_en": "Anti-tank weapon",
+     "status": "prod",
+     "sys": "nlaw"
+    },
+    {
+     "name": "Carl Gustaf",
+     "sub": "antitank",
+     "type_nl": "Terugstootloos wapen",
+     "type_en": "Recoilless weapon",
+     "status": "prod",
+     "countries": 40
+    },
+    {
+     "name": "GlobalEye",
+     "sub": "support_aircraft",
+     "type_nl": "Radarvliegtuig",
+     "type_en": "Airborne early warning",
+     "status": "prod",
+     "built": "~6",
+     "order": "~6"
+    },
+    {
+     "name": "Giraffe",
+     "sub": "radar_ew",
+     "type_nl": "Luchtverdedigingsradar",
+     "type_en": "Air defence radar",
+     "status": "prod"
+    }
+   ]
+  },
+  "kockums": {
+   "name": "Saab Kockums",
+   "wiki": "Kockums",
+   "about_nl": "Onderzeeboten en korvetten",
+   "about_en": "Submarines and corvettes",
+   "parent": "saab",
+   "owner_nl": "dochter van Saab",
+   "owner_en": "part of Saab",
+   "founded": "1840",
+   "products": [
+    {
+     "name": "A26 (Blekinge-klasse)",
+     "sub": "submarine",
+     "type_nl": "Onderzeeboot",
+     "type_en": "Submarine",
+     "status": "prod",
+     "order": "2"
+    },
+    {
+     "name": "Gotland-klasse",
+     "sub": "submarine",
+     "type_nl": "Onderzeeboot",
+     "type_en": "Submarine",
+     "status": "ended",
+     "built": "3"
+    },
+    {
+     "name": "Visby-klasse",
+     "sub": "surface",
+     "type_nl": "Stealthkorvet",
+     "type_en": "Stealth corvette",
+     "status": "ended",
+     "built": "5"
+    }
+   ]
+  },
+  "bae-hagglunds": {
+   "name": "BAE Systems Hägglunds",
+   "wiki": "BAE_Systems_Hägglunds",
+   "about_nl": "Rupsvoertuigen",
+   "about_en": "Tracked vehicles",
+   "parent": "bae",
+   "owner_nl": "dochter van BAE Systems",
+   "owner_en": "part of BAE Systems",
+   "founded": "1899",
+   "products": [
+    {
+     "name": "CV90",
+     "sub": "afv",
+     "type_nl": "Infanteriegevechtsvoertuig",
+     "type_en": "Infantry fighting vehicle",
+     "status": "prod",
+     "sys": "cv90",
+     "built": "~1.400",
+     "order": "~500",
+     "countries": 10
+    },
+    {
+     "name": "BvS10 / Beowulf",
+     "sub": "light",
+     "type_nl": "Amfibisch rupsvoertuig",
+     "type_en": "Amphibious tracked vehicle",
+     "status": "prod",
+     "built": "~1.000"
+    }
+   ]
+  },
+  "bofors": {
+   "name": "BAE Systems Bofors",
+   "wiki": "Bofors",
+   "about_nl": "Artillerie en scheepskanonnen",
+   "about_en": "Artillery and naval guns",
+   "parent": "bae",
+   "owner_nl": "dochter van BAE Systems",
+   "owner_en": "part of BAE Systems",
+   "founded": "1646",
+   "products": [
+    {
+     "name": "Archer",
+     "sub": "artillery",
+     "type_nl": "Houwitser op wielen",
+     "type_en": "Wheeled howitzer",
+     "status": "prod",
+     "sys": "archer",
+     "built": "~60",
+     "order": "~100"
+    },
+    {
+     "name": "Bofors 40 Mk4 / 57 Mk3",
+     "sub": "surface",
+     "type_nl": "Scheepskanon",
+     "type_en": "Naval gun",
+     "status": "prod"
+    }
+   ]
+  },
+  "kongsberg": {
+   "name": "Kongsberg Gruppen",
+   "wiki": "Kongsberg_Gruppen",
+   "about_nl": "Raketten, luchtverdediging en wapenstations",
+   "about_en": "Missiles, air defence and weapon stations",
+   "ticker": "KOG.OL",
+   "sipri": {
+    "year": 2025,
+    "rank": 66,
+    "arms": 2440,
+    "change": 30,
+    "total": 5640,
+    "share": 43
+   },
+   "founded": "1814",
+   "products": [
+    {
+     "name": "NASAMS",
+     "sub": "sam",
+     "type_nl": "Luchtverdediging (met RTX)",
+     "type_en": "Air defence (with RTX)",
+     "status": "prod",
+     "sys": "nasams",
+     "countries": 13
+    },
+    {
+     "name": "NSM / JSM",
+     "sub": "cruise",
+     "type_nl": "Antischip- en kruisvluchtraket",
+     "type_en": "Anti-ship and cruise missile",
+     "status": "prod",
+     "sys": "nsm",
+     "countries": 14
+    },
+    {
+     "name": "Protector",
+     "sub": "afv",
+     "type_nl": "Op afstand bediend wapenstation",
+     "type_en": "Remote weapon station",
+     "status": "prod",
+     "built": "~20.000"
+    }
+   ]
+  },
+  "nammo": {
+   "name": "Nammo",
+   "wiki": "Nammo",
+   "about_nl": "Munitie en raketmotoren",
+   "about_en": "Ammunition and rocket motors",
+   "owner_nl": "Noorse staat 50%, Patria 50%",
+   "owner_en": "Norwegian state 50%, Patria 50%",
+   "sipri": {
+    "year": 2025,
+    "rank": 100,
+    "arms": 1150,
+    "change": 34,
+    "total": 1390,
+    "share": 83
+   },
+   "founded": "1998",
+   "products": [
+    {
+     "name": "155 mm-granaten",
+     "sub": "artillery",
+     "type_nl": "Artilleriemunitie",
+     "type_en": "Artillery shells",
+     "status": "prod"
+    },
+    {
+     "name": "M72 LAW",
+     "sub": "antitank",
+     "type_nl": "Lichte antitankraket",
+     "type_en": "Light anti-tank rocket",
+     "status": "prod"
+    },
+    {
+     "name": "Raketmotoren",
+     "sub": "missiles",
+     "type_nl": "Motoren voor AMRAAM en ESSM",
+     "type_en": "Motors for AMRAAM and ESSM",
+     "status": "prod"
+    }
+   ]
+  },
+  "patria": {
+   "name": "Patria",
+   "wiki": "Patria_(company)",
+   "about_nl": "Pantservoertuigen en mortieren",
+   "about_en": "Armoured vehicles and mortars",
+   "owner_nl": "Finse staat 50,1%, Kongsberg 49,9%",
+   "owner_en": "Finnish state 50.1%, Kongsberg 49.9%",
+   "sipri": {
+    "year": 2025,
+    "rank": 98,
+    "arms": 1180,
+    "change": 36,
+    "total": 1230,
+    "share": 96
+   },
+   "founded": "1997",
+   "products": [
+    {
+     "name": "Patria AMV",
+     "sub": "afv",
+     "type_nl": "Wielpantser 8x8",
+     "type_en": "8x8 wheeled armour",
+     "status": "prod",
+     "sys": "patria-amv",
+     "built": "~2.000"
+    },
+    {
+     "name": "Patria 6x6",
+     "sub": "afv",
+     "type_nl": "Wielpantser 6x6",
+     "type_en": "6x6 wheeled armour",
+     "status": "prod",
+     "order": "~1.000",
+     "note_nl": "Finland, Letland, Zweden, Duitsland en anderen",
+     "note_en": "Finland, Latvia, Sweden, Germany and others"
+    },
+    {
+     "name": "NEMO",
+     "sub": "artillery",
+     "type_nl": "Mortiertoren",
+     "type_en": "Mortar turret",
+     "status": "prod"
+    }
+   ]
+  },
+  "pgz": {
+   "name": "PGZ (Polska Grupa Zbrojeniowa)",
+   "wiki": "Polska_Grupa_Zbrojeniowa",
+   "about_nl": "Poolse staatsdefensiegroep (Radom: Łucznik)",
+   "about_en": "Polish state defence group (Radom: Łucznik)",
+   "owner_nl": "Poolse staat",
+   "owner_en": "Polish state",
+   "sipri": {
+    "year": 2025,
+    "rank": 47,
+    "arms": 4310,
+    "change": 29,
+    "total": 4790,
+    "share": 90
+   },
+   "founded": "2014",
+   "products": [
+    {
+     "name": "Piorun",
+     "sub": "sam",
+     "type_nl": "Draagbare luchtdoelraket",
+     "type_en": "Man-portable air defence missile",
+     "status": "prod",
+     "countries": 8
+    },
+    {
+     "name": "Grot",
+     "sub": "arms",
+     "type_nl": "Aanvalsgeweer (Łucznik, Radom)",
+     "type_en": "Assault rifle (Łucznik, Radom)",
+     "status": "prod"
+    },
+    {
+     "name": "Rosomak",
+     "sub": "afv",
+     "type_nl": "Wielpantser (licentie Patria AMV)",
+     "type_en": "Wheeled armour (Patria AMV licence)",
+     "status": "prod",
+     "sys": "patria-amv",
+     "built": "~1.000"
+    },
+    {
+     "name": "Krab",
+     "sub": "artillery",
+     "type_nl": "Pantserhouwitser (HSW)",
+     "type_en": "Self-propelled howitzer (HSW)",
+     "status": "prod"
+    }
+   ]
+  },
+  "hsw": {
+   "name": "Huta Stalowa Wola",
+   "wiki": "Huta_Stalowa_Wola",
+   "about_nl": "Artillerie en rupsvoertuigen",
+   "about_en": "Artillery and tracked vehicles",
+   "parent": "pgz",
+   "owner_nl": "dochter van PGZ",
+   "owner_en": "part of PGZ",
+   "founded": "1938",
+   "products": [
+    {
+     "name": "Krab",
+     "sub": "artillery",
+     "type_nl": "Pantserhouwitser",
+     "type_en": "Self-propelled howitzer",
+     "status": "prod",
+     "built": "~180",
+     "order": "~150"
+    },
+    {
+     "name": "Borsuk",
+     "sub": "afv",
+     "type_nl": "Infanteriegevechtsvoertuig",
+     "type_en": "Infantry fighting vehicle",
+     "status": "prod",
+     "built": "~20",
+     "order": "~110"
+    },
+    {
+     "name": "Rak",
+     "sub": "artillery",
+     "type_nl": "Mortier op voertuig",
+     "type_en": "Self-propelled mortar",
+     "status": "prod",
+     "built": "~120"
+    }
+   ]
+  },
+  "leonardo": {
+   "name": "Leonardo",
+   "wiki": "Leonardo_S.p.A.",
+   "about_nl": "Helikopters, vliegtuigen, elektronica",
+   "about_en": "Helicopters, aircraft, electronics",
+   "ticker": "LDO.MI",
+   "sipri": {
+    "year": 2025,
+    "rank": 12,
+    "arms": 15620,
+    "change": 6.5,
+    "total": 22000,
+    "share": 71
+   },
+   "founded": "1948",
+   "products": [
+    {
+     "name": "AW101",
+     "sub": "helicopter",
+     "type_nl": "Zware helikopter",
+     "type_en": "Heavy helicopter",
+     "status": "prod",
+     "built": "~200"
+    },
+    {
+     "name": "AW149",
+     "sub": "helicopter",
+     "type_nl": "Middelzware helikopter",
+     "type_en": "Medium helicopter",
+     "status": "prod"
+    },
+    {
+     "name": "M-346",
+     "sub": "support_aircraft",
+     "type_nl": "Trainer en licht gevechtsvliegtuig",
+     "type_en": "Trainer and light combat aircraft",
+     "status": "prod",
+     "built": "~100"
+    },
+    {
+     "name": "Eurofighter (Italiaans deel)",
+     "sub": "fighter",
+     "type_nl": "Gevechtsvliegtuig (consortium)",
+     "type_en": "Combat aircraft (consortium)",
+     "status": "prod",
+     "sys": "eurofighter"
+    }
+   ]
+  },
+  "fincantieri": {
+   "name": "Fincantieri",
+   "wiki": "Fincantieri",
+   "about_nl": "Marineschepen en cruiseschepen",
+   "about_en": "Naval ships and cruise ships",
+   "ticker": "FCT.MI",
+   "sipri": {
+    "year": 2025,
+    "rank": 51,
+    "arms": 3850,
+    "change": 21,
+    "total": 10370,
+    "share": 37
+   },
+   "founded": "1959",
+   "products": [
+    {
+     "name": "FREMM (Italiaanse versie)",
+     "sub": "surface",
+     "type_nl": "Fregat",
+     "type_en": "Frigate",
+     "status": "prod",
+     "sys": "fremm",
+     "built": "~10",
+     "order": "~2"
+    },
+    {
+     "name": "Thaon di Revel-klasse",
+     "sub": "surface",
+     "type_nl": "Patrouillefregat",
+     "type_en": "Offshore patrol frigate",
+     "status": "prod",
+     "built": "~6",
+     "order": "~1"
+    },
+    {
+     "name": "Constellation-klasse",
+     "sub": "surface",
+     "type_nl": "Fregat voor de VS (Marinette)",
+     "type_en": "Frigate for the US (Marinette)",
+     "status": "prod",
+     "order": "~2",
+     "note_nl": "programma in 2025 ingekort",
+     "note_en": "programme cut back in 2025"
+    }
+   ]
+  },
+  "navantia": {
+   "name": "Navantia",
+   "wiki": "Navantia",
+   "about_nl": "Marineschepen en onderzeeboten",
+   "about_en": "Naval ships and submarines",
+   "owner_nl": "Spaanse staat (SEPI)",
+   "owner_en": "Spanish state (SEPI)",
+   "sipri": {
+    "year": 2025,
+    "rank": 83,
+    "arms": 1700,
+    "change": 26,
+    "total": 2230,
+    "share": 76
+   },
+   "founded": "2005",
+   "products": [
+    {
+     "name": "F-110",
+     "sub": "surface",
+     "type_nl": "Fregat",
+     "type_en": "Frigate",
+     "status": "prod",
+     "order": "5"
+    },
+    {
+     "name": "S-80 Plus",
+     "sub": "submarine",
+     "type_nl": "Onderzeeboot",
+     "type_en": "Submarine",
+     "status": "prod",
+     "built": "~1",
+     "order": "~3"
+    },
+    {
+     "name": "Álvaro de Bazán (F-100)",
+     "sub": "surface",
+     "type_nl": "Luchtverdedigingsfregat",
+     "type_en": "Air defence frigate",
+     "status": "ended",
+     "built": "5"
+    }
+   ]
+  },
+  "indra": {
+   "name": "Indra",
+   "wiki": "Indra_Sistemas",
+   "about_nl": "Radar, simulatie en elektronische oorlogvoering",
+   "about_en": "Radar, simulation and electronic warfare",
+   "ticker": "IDR.MC",
+   "founded": "1993",
+   "products": [
+    {
+     "name": "Lanza 3D",
+     "sub": "radar_ew",
+     "type_nl": "Langeafstandsradar",
+     "type_en": "Long-range radar",
+     "status": "prod"
+    },
+    {
+     "name": "Eurofighter-elektronica",
+     "sub": "fighter",
+     "type_nl": "Avionica (Spaans deel)",
+     "type_en": "Avionics (Spanish share)",
+     "status": "prod",
+     "sys": "eurofighter"
+    }
+   ]
+  },
+  "csg": {
+   "name": "Czechoslovak Group (CSG)",
+   "wiki": "Czechoslovak_Group",
+   "about_nl": "Munitie, voertuigen (Tatra) en reparatie",
+   "about_en": "Ammunition, vehicles (Tatra) and repair",
+   "ticker": "CSG.AS",
+   "sipri": {
+    "year": 2025,
+    "rank": 34,
+    "arms": 6080,
+    "change": 54,
+    "total": 7600,
+    "share": 80
+   },
+   "founded": "1995",
+   "products": [
+    {
+     "name": "155 mm-granaten",
+     "sub": "artillery",
+     "type_nl": "Artilleriemunitie",
+     "type_en": "Artillery shells",
+     "status": "prod",
+     "note_nl": "o.a. coördinator van het Tsjechische munitie-initiatief voor Oekraïne",
+     "note_en": "incl. coordinator of the Czech ammunition initiative for Ukraine"
+    },
+    {
+     "name": "Tatra-vrachtwagens",
+     "sub": "light",
+     "type_nl": "Militaire vrachtwagens",
+     "type_en": "Military trucks",
+     "status": "prod"
+    },
+    {
+     "name": "DITA / Zuzana",
+     "sub": "artillery",
+     "type_nl": "Houwitser op wielen",
+     "type_en": "Wheeled howitzer",
+     "status": "prod"
+    }
+   ]
+  },
+  "lockheed": {
+   "name": "Lockheed Martin",
+   "wiki": "Lockheed_Martin",
+   "about_nl": "Grootste defensiebedrijf ter wereld",
+   "about_en": "World's largest defence company",
+   "ticker": "LMT",
+   "sipri": {
+    "year": 2025,
+    "rank": 1,
+    "arms": 68290,
+    "change": 2.8,
+    "total": 75050,
+    "share": 91
+   },
+   "founded": "1995",
+   "products": [
+    {
+     "name": "F-35",
+     "sub": "fighter",
+     "type_nl": "Stealth-gevechtsvliegtuig",
+     "type_en": "Stealth combat aircraft",
+     "status": "prod",
+     "sys": "f-35",
+     "built": "~1.200",
+     "order": "~2.300",
+     "countries": 19,
+     "note_nl": "besteld = nog te leveren volgens programmaplanning",
+     "note_en": "ordered = still to deliver under the programme plan"
+    },
+    {
+     "name": "HIMARS",
+     "sub": "rocket",
+     "type_nl": "Raketartillerie op wielen",
+     "type_en": "Wheeled rocket artillery",
+     "status": "prod",
+     "sys": "himars",
+     "built": "~700"
+    },
+    {
+     "name": "M270",
+     "sub": "rocket",
+     "type_nl": "Raketartillerie op rupsen",
+     "type_en": "Tracked rocket artillery",
+     "status": "ended",
+     "sys": "m270",
+     "built": "~1.600"
+    },
+    {
+     "name": "ATACMS",
+     "sub": "ballistic",
+     "type_nl": "Ballistische raket",
+     "type_en": "Ballistic missile",
+     "status": "ended",
+     "sys": "atacms",
+     "built": "~4.000"
+    },
+    {
+     "name": "PrSM",
+     "sub": "ballistic",
+     "type_nl": "Opvolger van ATACMS",
+     "type_en": "ATACMS successor",
+     "status": "prod",
+     "sys": "prsm",
+     "note_nl": "~400 per jaar",
+     "note_en": "~400 a year"
+    },
+    {
+     "name": "PAC-3 MSE",
+     "sub": "sam",
+     "type_nl": "Onderscheppingsraket voor Patriot",
+     "type_en": "Patriot interceptor",
+     "status": "prod",
+     "note_nl": "~600 per jaar (2025)",
+     "note_en": "~600 a year (2025)"
+    },
+    {
+     "name": "THAAD",
+     "sub": "sam",
+     "type_nl": "Raketverdediging",
+     "type_en": "Missile defence",
+     "status": "prod",
+     "sys": "thaad",
+     "built": "~9",
+     "unit_nl": "batterijen",
+     "unit_en": "batteries"
+    }
+   ]
+  },
+  "rtx": {
+   "name": "RTX (Raytheon)",
+   "wiki": "RTX_Corporation",
+   "about_nl": "Raketten, luchtverdediging, motoren (Pratt & Whitney)",
+   "about_en": "Missiles, air defence, engines (Pratt & Whitney)",
+   "ticker": "RTX",
+   "sipri": {
+    "year": 2025,
+    "rank": 2,
+    "arms": 46070,
+    "change": 2.9,
+    "total": 88600,
+    "share": 52
+   },
+   "founded": "1922",
+   "products": [
+    {
+     "name": "Tomahawk",
+     "sub": "cruise",
+     "type_nl": "Kruisvluchtwapen",
+     "type_en": "Cruise missile",
+     "status": "prod",
+     "sys": "tomahawk",
+     "built": "~9.000"
+    },
+    {
+     "name": "Javelin",
+     "sub": "antitank",
+     "type_nl": "Antitankraket (met Lockheed)",
+     "type_en": "Anti-tank missile (with Lockheed)",
+     "status": "prod",
+     "sys": "javelin",
+     "built": "~50.000"
+    },
+    {
+     "name": "Patriot",
+     "sub": "sam",
+     "type_nl": "Luchtverdediging",
+     "type_en": "Air defence",
+     "status": "prod",
+     "sys": "patriot",
+     "built": "~250",
+     "countries": 19,
+     "unit_nl": "vuureenheden",
+     "unit_en": "fire units"
+    },
+    {
+     "name": "AMRAAM",
+     "sub": "missiles",
+     "type_nl": "Lucht-luchtraket",
+     "type_en": "Air-to-air missile",
+     "status": "prod",
+     "countries": 40
+    }
+   ]
+  },
+  "northrop": {
+   "name": "Northrop Grumman",
+   "wiki": "Northrop_Grumman",
+   "about_nl": "Bommenwerpers, ruimtevaart, raketmotoren",
+   "about_en": "Bombers, space, rocket motors",
+   "ticker": "NOC",
+   "sipri": {
+    "year": 2025,
+    "rank": 5,
+    "arms": 37180,
+    "change": -4.4,
+    "total": 41950,
+    "share": 89
+   },
+   "founded": "1994",
+   "products": [
+    {
+     "name": "B-21 Raider",
+     "sub": "fighter",
+     "type_nl": "Stealth-bommenwerper",
+     "type_en": "Stealth bomber",
+     "status": "prod",
+     "sys": "b-21",
+     "built": "~2",
+     "order": "~100",
+     "note_nl": "besteld = gepland aantal",
+     "note_en": "ordered = planned number"
+    },
+    {
+     "name": "Sentinel",
+     "sub": "ballistic",
+     "type_nl": "Nieuwe intercontinentale raket",
+     "type_en": "New intercontinental missile",
+     "status": "dev"
+    },
+    {
+     "name": "IBCS",
+     "sub": "sam",
+     "type_nl": "Commandosysteem luchtverdediging",
+     "type_en": "Air defence command system",
+     "status": "prod",
+     "countries": 3
+    }
+   ]
+  },
+  "gd-eb": {
+   "name": "General Dynamics Electric Boat",
+   "wiki": "Electric_Boat",
+   "about_nl": "Onderzeeboten",
+   "about_en": "Submarines",
+   "parent": "general-dynamics",
+   "owner_nl": "dochter van General Dynamics",
+   "owner_en": "part of General Dynamics",
+   "founded": "1899",
+   "products": [
+    {
+     "name": "Virginia-klasse",
+     "sub": "submarine",
+     "type_nl": "Nucleaire aanvalsonderzeeboot",
+     "type_en": "Nuclear attack submarine",
+     "status": "prod",
+     "sys": "virginia",
+     "built": "~24",
+     "order": "~15",
+     "note_nl": "samen met Newport News",
+     "note_en": "with Newport News"
+    },
+    {
+     "name": "Columbia-klasse",
+     "sub": "submarine",
+     "type_nl": "Kernwapenonderzeeboot",
+     "type_en": "Ballistic missile submarine",
+     "status": "prod",
+     "order": "~2",
+     "note_nl": "12 gepland",
+     "note_en": "12 planned"
+    }
+   ]
+  },
+  "newport-news": {
+   "name": "Newport News Shipbuilding",
+   "wiki": "Newport_News_Shipbuilding",
+   "about_nl": "Vliegdekschepen en onderzeeboten",
+   "about_en": "Aircraft carriers and submarines",
+   "parent": "hii",
+   "owner_nl": "dochter van HII",
+   "owner_en": "part of HII",
+   "founded": "1886",
+   "products": [
+    {
+     "name": "Ford-klasse",
+     "sub": "surface",
+     "type_nl": "Nucleair vliegdekschip",
+     "type_en": "Nuclear aircraft carrier",
+     "status": "prod",
+     "built": "1",
+     "order": "3"
+    },
+    {
+     "name": "Virginia-klasse",
+     "sub": "submarine",
+     "type_nl": "Nucleaire aanvalsonderzeeboot",
+     "type_en": "Nuclear attack submarine",
+     "status": "prod",
+     "sys": "virginia",
+     "note_nl": "samen met Electric Boat",
+     "note_en": "with Electric Boat"
+    }
+   ]
+  },
+  "boeing": {
+   "name": "Boeing",
+   "wiki": "Boeing",
+   "about_nl": "Vliegtuigen, helikopters, ruimtevaart",
+   "about_en": "Aircraft, helicopters, space",
+   "ticker": "BA",
+   "sipri": {
+    "year": 2025,
+    "rank": 7,
+    "arms": 34170,
+    "change": 8.9,
+    "total": 89460,
+    "share": 38
+   },
+   "founded": "1916",
+   "products": [
+    {
+     "name": "F-15 / F-15EX",
+     "sub": "fighter",
+     "type_nl": "Gevechtsvliegtuig",
+     "type_en": "Combat aircraft",
+     "status": "prod",
+     "sys": "f-15",
+     "built": "~1.700"
+    },
+    {
+     "name": "F/A-18 Super Hornet",
+     "sub": "fighter",
+     "type_nl": "Gevechtsvliegtuig voor vliegdekschepen",
+     "type_en": "Carrier combat aircraft",
+     "status": "ended",
+     "sys": "f-18",
+     "built": "~650",
+     "note_nl": "laatste leveringen ~2027",
+     "note_en": "last deliveries ~2027"
+    },
+    {
+     "name": "AH-64 Apache",
+     "sub": "helicopter",
+     "type_nl": "Gevechtshelikopter",
+     "type_en": "Attack helicopter",
+     "status": "prod",
+     "sys": "ah-64",
+     "built": "~2.700"
+    },
+    {
+     "name": "CH-47 Chinook",
+     "sub": "helicopter",
+     "type_nl": "Zware transporthelikopter",
+     "type_en": "Heavy transport helicopter",
+     "status": "prod",
+     "sys": "ch-47",
+     "built": "~1.200"
+    },
+    {
+     "name": "P-8 Poseidon",
+     "sub": "support_aircraft",
+     "type_nl": "Maritiem patrouillevliegtuig",
+     "type_en": "Maritime patrol aircraft",
+     "status": "prod",
+     "sys": "p-8",
+     "built": "~180"
+    },
+    {
+     "name": "F-47",
+     "sub": "fighter",
+     "type_nl": "Volgende generatie gevechtsvliegtuig",
+     "type_en": "Next-generation fighter",
+     "status": "dev"
+    }
+   ]
+  },
+  "general-atomics": {
+   "name": "General Atomics Aeronautical",
+   "wiki": "General_Atomics_Aeronautical_Systems",
+   "about_nl": "Drones",
+   "about_en": "Drones",
+   "owner_nl": "privébedrijf (familie Blue)",
+   "owner_en": "private (Blue family)",
+   "founded": "1992",
+   "products": [
+    {
+     "name": "MQ-9 Reaper",
+     "sub": "uav",
+     "type_nl": "Gewapende drone",
+     "type_en": "Armed drone",
+     "status": "prod",
+     "sys": "mq-9",
+     "built": "~400",
+     "countries": 12
+    },
+    {
+     "name": "MQ-1C Gray Eagle",
+     "sub": "uav",
+     "type_nl": "Gewapende drone",
+     "type_en": "Armed drone",
+     "status": "prod",
+     "built": "~200"
+    },
+    {
+     "name": "YFQ-42A",
+     "sub": "uav",
+     "type_nl": "Onbemande begeleider voor jachtvliegtuigen",
+     "type_en": "Collaborative combat aircraft",
+     "status": "dev"
+    }
+   ]
+  },
+  "anduril": {
+   "name": "Anduril Industries",
+   "wiki": "Anduril_Industries",
+   "about_nl": "Drones, autonome systemen en software",
+   "about_en": "Drones, autonomous systems and software",
+   "owner_nl": "privébedrijf (durfkapitaal)",
+   "owner_en": "private (venture-backed)",
+   "sipri": {
+    "year": 2025,
+    "rank": 80,
+    "arms": 1980,
+    "change": 115,
+    "total": 2200,
+    "share": 90
+   },
+   "founded": "2017",
+   "products": [
+    {
+     "name": "Altius / Ghost",
+     "sub": "uav",
+     "type_nl": "Kleine drones",
+     "type_en": "Small drones",
+     "status": "prod"
+    },
+    {
+     "name": "Roadrunner",
+     "sub": "sam",
+     "type_nl": "Herbruikbare onderschepper",
+     "type_en": "Reusable interceptor",
+     "status": "prod"
+    },
+    {
+     "name": "YFQ-44A Fury",
+     "sub": "uav",
+     "type_nl": "Onbemande begeleider voor jachtvliegtuigen",
+     "type_en": "Collaborative combat aircraft",
+     "status": "dev"
+    }
+   ]
+  },
+  "hanwha-aero": {
+   "name": "Hanwha Aerospace",
+   "wiki": "Hanwha_Aerospace",
+   "about_nl": "Artillerie, pantservoertuigen en motoren",
+   "about_en": "Artillery, armoured vehicles and engines",
+   "ticker": "012450.KS",
+   "parent": "hanwha-group",
+   "owner_nl": "onderdeel van Hanwha Group",
+   "owner_en": "part of Hanwha Group",
+   "founded": "1977",
+   "products": [
+    {
+     "name": "K9 Thunder",
+     "sub": "artillery",
+     "type_nl": "Pantserhouwitser",
+     "type_en": "Self-propelled howitzer",
+     "status": "prod",
+     "sys": "k9-thunder",
+     "built": "~1.800",
+     "order": "~300",
+     "countries": 10
+    },
+    {
+     "name": "Chunmoo",
+     "sub": "rocket",
+     "type_nl": "Raketartillerie",
+     "type_en": "Rocket artillery",
+     "status": "prod",
+     "sys": "chunmoo",
+     "order": "~290",
+     "note_nl": "vooral Polen (Homar-K)",
+     "note_en": "mainly Poland (Homar-K)"
+    },
+    {
+     "name": "Redback",
+     "sub": "afv",
+     "type_nl": "Infanteriegevechtsvoertuig",
+     "type_en": "Infantry fighting vehicle",
+     "status": "prod",
+     "order": "129"
+    }
+   ]
+  },
+  "hyundai-rotem": {
+   "name": "Hyundai Rotem",
+   "wiki": "Hyundai_Rotem",
+   "about_nl": "Tanks en treinen",
+   "about_en": "Tanks and trains",
+   "ticker": "064350.KS",
+   "sipri": {
+    "year": 2025,
+    "rank": 72,
+    "arms": 2260,
+    "change": 34,
+    "total": 4110,
+    "share": 55
+   },
+   "founded": "1999",
+   "products": [
+    {
+     "name": "K2 Black Panther",
+     "sub": "mbt",
+     "type_nl": "Gevechtstank",
+     "type_en": "Main battle tank",
+     "status": "prod",
+     "sys": "k2-black-panther",
+     "built": "~450",
+     "order": "~250"
+    }
+   ]
+  },
+  "kai": {
+   "name": "Korea Aerospace Industries",
+   "wiki": "Korea_Aerospace_Industries",
+   "about_nl": "Gevechtsvliegtuigen en helikopters",
+   "about_en": "Combat aircraft and helicopters",
+   "ticker": "047810.KS",
+   "sipri": {
+    "year": 2025,
+    "rank": 81,
+    "arms": 1850,
+    "change": -6.6,
+    "total": 2550,
+    "share": 73
+   },
+   "founded": "1999",
+   "products": [
+    {
+     "name": "KF-21 Boramae",
+     "sub": "fighter",
+     "type_nl": "Gevechtsvliegtuig",
+     "type_en": "Combat aircraft",
+     "status": "prod",
+     "sys": "kf-21",
+     "built": "~6",
+     "order": "~40"
+    },
+    {
+     "name": "FA-50",
+     "sub": "fighter",
+     "type_nl": "Licht gevechtsvliegtuig",
+     "type_en": "Light combat aircraft",
+     "status": "prod",
+     "built": "~200",
+     "order": "~70"
+    },
+    {
+     "name": "Surion",
+     "sub": "helicopter",
+     "type_nl": "Transporthelikopter",
+     "type_en": "Transport helicopter",
+     "status": "prod",
+     "built": "~300"
+    }
+   ]
+  },
+  "mhi": {
+   "name": "Mitsubishi Heavy Industries",
+   "wiki": "Mitsubishi_Heavy_Industries",
+   "about_nl": "Schepen, onderzeeboten, raketten, tanks",
+   "about_en": "Ships, submarines, missiles, tanks",
+   "ticker": "7011.T",
+   "sipri": {
+    "year": 2025,
+    "rank": 28,
+    "arms": 7190,
+    "change": 37,
+    "total": 33240,
+    "share": 22
+   },
+   "founded": "1884",
+   "products": [
+    {
+     "name": "Mogami-klasse",
+     "sub": "surface",
+     "type_nl": "Fregat",
+     "type_en": "Frigate",
+     "status": "prod",
+     "built": "~9",
+     "order": "~3",
+     "note_nl": "Australië koos in 2025 een verbeterde versie",
+     "note_en": "Australia picked an upgraded version in 2025"
+    },
+    {
+     "name": "Taigei-klasse",
+     "sub": "submarine",
+     "type_nl": "Onderzeeboot",
+     "type_en": "Submarine",
+     "status": "prod",
+     "built": "~4",
+     "order": "~3"
+    },
+    {
+     "name": "Type 10",
+     "sub": "mbt",
+     "type_nl": "Gevechtstank",
+     "type_en": "Main battle tank",
+     "status": "prod",
+     "built": "~130"
+    }
+   ]
+  },
+  "iai": {
+   "name": "Israel Aerospace Industries",
+   "wiki": "Israel_Aerospace_Industries",
+   "about_nl": "Drones, raketverdediging, satellieten",
+   "about_en": "Drones, missile defence, satellites",
+   "owner_nl": "Israëlische staat",
+   "owner_en": "Israeli state",
+   "sipri": {
+    "year": 2025,
+    "rank": 32,
+    "arms": 6410,
+    "change": 11,
+    "total": 7380,
+    "share": 87
+   },
+   "founded": "1953",
+   "products": [
+    {
+     "name": "Arrow 3",
+     "sub": "sam",
+     "type_nl": "Raketverdediging (met Boeing)",
+     "type_en": "Missile defence (with Boeing)",
+     "status": "prod",
+     "sys": "arrow",
+     "note_nl": "ook besteld door Duitsland",
+     "note_en": "also ordered by Germany"
+    },
+    {
+     "name": "Heron",
+     "sub": "uav",
+     "type_nl": "Verkenningsdrone",
+     "type_en": "Reconnaissance drone",
+     "status": "prod",
+     "sys": "heron",
+     "countries": 20
+    },
+    {
+     "name": "Barak MX",
+     "sub": "sam",
+     "type_nl": "Luchtverdediging",
+     "type_en": "Air defence",
+     "status": "prod"
+    },
+    {
+     "name": "Harop",
+     "sub": "loitering",
+     "type_nl": "Kamikazedrone",
+     "type_en": "Loitering munition",
+     "status": "prod"
+    }
+   ]
+  },
+  "rafael": {
+   "name": "Rafael",
+   "wiki": "Rafael_Advanced_Defense_Systems",
+   "about_nl": "Luchtverdediging en raketten",
+   "about_en": "Air defence and missiles",
+   "owner_nl": "Israëlische staat",
+   "owner_en": "Israeli state",
+   "sipri": {
+    "year": 2025,
+    "rank": 33,
+    "arms": 6150,
+    "change": 18,
+    "total": 6280,
+    "share": 98
+   },
+   "founded": "1948",
+   "products": [
+    {
+     "name": "Iron Dome",
+     "sub": "sam",
+     "type_nl": "Korteafstands-raketverdediging",
+     "type_en": "Short-range rocket defence",
+     "status": "prod",
+     "sys": "iron-dome"
+    },
+    {
+     "name": "David's Sling",
+     "sub": "sam",
+     "type_nl": "Middellange raketverdediging",
+     "type_en": "Medium-range missile defence",
+     "status": "prod",
+     "sys": "davids-sling",
+     "note_nl": "ook besteld door Finland",
+     "note_en": "also ordered by Finland"
+    },
+    {
+     "name": "Spike",
+     "sub": "antitank",
+     "type_nl": "Antitankraket",
+     "type_en": "Anti-tank missile",
+     "status": "prod",
+     "sys": "spike",
+     "built": "~40.000",
+     "countries": 40
+    },
+    {
+     "name": "Trophy",
+     "sub": "afv",
+     "type_nl": "Actieve bescherming voor tanks",
+     "type_en": "Tank active protection",
+     "status": "prod"
+    }
+   ]
+  },
+  "elbit": {
+   "name": "Elbit Systems",
+   "wiki": "Elbit_Systems",
+   "about_nl": "Drones, artillerie en elektronica",
+   "about_en": "Drones, artillery and electronics",
+   "ticker": "ESLT",
+   "sipri": {
+    "year": 2025,
+    "rank": 26,
+    "arms": 7410,
+    "change": 6.8,
+    "total": 7920,
+    "share": 94
+   },
+   "founded": "1966",
+   "products": [
+    {
+     "name": "PULS",
+     "sub": "rocket",
+     "type_nl": "Raketartillerie",
+     "type_en": "Rocket artillery",
+     "status": "prod",
+     "sys": "puls",
+     "order": "~80",
+     "note_nl": "o.a. Nederland, Denemarken, Spanje, Duitsland, Griekenland",
+     "note_en": "incl. Netherlands, Denmark, Spain, Germany, Greece"
+    },
+    {
+     "name": "Hermes 900 / 450",
+     "sub": "uav",
+     "type_nl": "Verkenningsdrone",
+     "type_en": "Reconnaissance drone",
+     "status": "prod",
+     "countries": 20
+    },
+    {
+     "name": "ATMOS",
+     "sub": "artillery",
+     "type_nl": "Houwitser op wielen",
+     "type_en": "Wheeled howitzer",
+     "status": "prod"
+    }
+   ]
+  },
+  "baykar": {
+   "name": "Baykar",
+   "wiki": "Baykar",
+   "about_nl": "Drones",
+   "about_en": "Drones",
+   "owner_nl": "familie Bayraktar (privé)",
+   "owner_en": "Bayraktar family (private)",
+   "sipri": {
+    "year": 2025,
+    "rank": 68,
+    "arms": 2380,
+    "change": 12,
+    "total": 2500,
+    "share": 95
+   },
+   "founded": "1984",
+   "products": [
+    {
+     "name": "Bayraktar TB2",
+     "sub": "uav",
+     "type_nl": "Gewapende drone",
+     "type_en": "Armed drone",
+     "status": "prod",
+     "sys": "tb2",
+     "countries": 35
+    },
+    {
+     "name": "Akıncı",
+     "sub": "uav",
+     "type_nl": "Zware gewapende drone",
+     "type_en": "Heavy armed drone",
+     "status": "prod",
+     "sys": "akinci",
+     "countries": 10
+    },
+    {
+     "name": "Kızılelma",
+     "sub": "uav",
+     "type_nl": "Onbemand gevechtsvliegtuig",
+     "type_en": "Unmanned combat aircraft",
+     "status": "dev"
+    }
+   ]
+  },
+  "aselsan": {
+   "name": "Aselsan",
+   "wiki": "Aselsan",
+   "about_nl": "Radar, elektronica en luchtverdediging",
+   "about_en": "Radar, electronics and air defence",
+   "ticker": "ASELS.IS",
+   "sipri": {
+    "year": 2025,
+    "rank": 45,
+    "arms": 4330,
+    "change": 11,
+    "total": 4560,
+    "share": 95
+   },
+   "founded": "1975",
+   "products": [
+    {
+     "name": "Hisar / Siper",
+     "sub": "sam",
+     "type_nl": "Luchtverdediging",
+     "type_en": "Air defence",
+     "status": "prod"
+    },
+    {
+     "name": "Korkut",
+     "sub": "sam",
+     "type_nl": "Luchtdoelkanon",
+     "type_en": "Anti-aircraft gun",
+     "status": "prod"
+    },
+    {
+     "name": "Steel Dome",
+     "sub": "sam",
+     "type_nl": "Gelaagde luchtverdediging",
+     "type_en": "Layered air defence",
+     "status": "dev"
+    }
+   ]
+  },
+  "embraer": {
+   "name": "Embraer",
+   "wiki": "Embraer",
+   "about_nl": "Transport- en lichte gevechtsvliegtuigen",
+   "about_en": "Transport and light combat aircraft",
+   "ticker": "EMBR3.SA",
+   "founded": "1969",
+   "products": [
+    {
+     "name": "C-390 Millennium",
+     "sub": "support_aircraft",
+     "type_nl": "Transportvliegtuig",
+     "type_en": "Transport aircraft",
+     "status": "prod",
+     "sys": "c-390",
+     "built": "~12",
+     "order": "~45",
+     "note_nl": "o.a. 5 voor Nederland",
+     "note_en": "incl. 5 for the Netherlands"
+    },
+    {
+     "name": "A-29 Super Tucano",
+     "sub": "support_aircraft",
+     "type_nl": "Licht aanvalsvliegtuig",
+     "type_en": "Light attack aircraft",
+     "status": "prod",
+     "built": "~260",
+     "countries": 20
+    }
+   ]
+  },
+  "hal": {
+   "name": "Hindustan Aeronautics",
+   "wiki": "Hindustan_Aeronautics",
+   "about_nl": "Indiase staatsvliegtuigbouw",
+   "about_en": "Indian state aircraft maker",
+   "ticker": "HAL.NS",
+   "owner_nl": "Indiase staat ~72%",
+   "owner_en": "Indian state ~72%",
+   "sipri": {
+    "year": 2025,
+    "rank": 48,
+    "arms": 4010,
+    "change": 6.6,
+    "total": 4220,
+    "share": 95
+   },
+   "founded": "1940",
+   "products": [
+    {
+     "name": "Tejas",
+     "sub": "fighter",
+     "type_nl": "Licht gevechtsvliegtuig",
+     "type_en": "Light combat aircraft",
+     "status": "prod",
+     "built": "~40",
+     "order": "~180"
+    },
+    {
+     "name": "Su-30MKI (licentie)",
+     "sub": "fighter",
+     "type_nl": "Gevechtsvliegtuig",
+     "type_en": "Combat aircraft",
+     "status": "prod",
+     "built": "~220"
+    },
+    {
+     "name": "Dhruv",
+     "sub": "helicopter",
+     "type_nl": "Lichte helikopter",
+     "type_en": "Light helicopter",
+     "status": "prod",
+     "built": "~400"
+    },
+    {
+     "name": "Prachand",
+     "sub": "helicopter",
+     "type_nl": "Gevechtshelikopter",
+     "type_en": "Attack helicopter",
+     "status": "prod",
+     "order": "~156"
+    }
+   ]
+  },
+  "austal": {
+   "name": "Austal",
+   "wiki": "Austal",
+   "about_nl": "Snelle marineschepen",
+   "about_en": "Fast naval ships",
+   "ticker": "ASB.AX",
+   "founded": "1988",
+   "products": [
+    {
+     "name": "Independence-klasse",
+     "sub": "surface",
+     "type_nl": "Littoral Combat Ship (VS)",
+     "type_en": "Littoral Combat Ship (US)",
+     "status": "ended",
+     "built": "19"
+    },
+    {
+     "name": "Expeditionary Fast Transport",
+     "sub": "other_ship",
+     "type_nl": "Snel transportschip",
+     "type_en": "Fast transport ship",
+     "status": "prod",
+     "built": "~15"
+    }
+   ]
+  },
+  "asc": {
+   "name": "ASC (Australian Submarine Corporation)",
+   "wiki": "ASC_Pty_Ltd",
+   "about_nl": "Onderzeeboten bouwen en onderhouden",
+   "about_en": "Submarine building and support",
+   "owner_nl": "Australische staat",
+   "owner_en": "Australian state",
+   "founded": "1985",
+   "products": [
+    {
+     "name": "Collins-klasse",
+     "sub": "submarine",
+     "type_nl": "Onderzeeboot (bouw en onderhoud)",
+     "type_en": "Submarine (build and support)",
+     "status": "prod",
+     "built": "6"
+    },
+    {
+     "name": "SSN-AUKUS",
+     "sub": "submarine",
+     "type_nl": "Nucleaire aanvalsonderzeeboot",
+     "type_en": "Nuclear attack submarine",
+     "status": "dev"
+    }
+   ]
+  },
+  "rosoboronexport": {
+   "name": "Rosoboronexport",
+   "wiki": "Rosoboronexport",
+   "about_nl": "Russische staatswapenexporteur",
+   "about_en": "Russian state arms exporter",
+   "parent": "rostec",
+   "owner_nl": "dochter van Rostec",
+   "owner_en": "part of Rostec",
+   "founded": "2000",
+   "products": [
+    {
+     "name": "S-400",
+     "sub": "sam",
+     "type_nl": "Langeafstands-luchtverdediging",
+     "type_en": "Long-range air defence",
+     "status": "prod",
+     "sys": "s-400",
+     "countries": 5
+    },
+    {
+     "name": "Su-35",
+     "sub": "fighter",
+     "type_nl": "Gevechtsvliegtuig",
+     "type_en": "Combat aircraft",
+     "status": "prod",
+     "sys": "su-35",
+     "built": "~150"
+    },
+    {
+     "name": "Pantsir",
+     "sub": "sam",
+     "type_nl": "Korteafstands-luchtverdediging",
+     "type_en": "Short-range air defence",
+     "status": "prod",
+     "sys": "pantsir",
+     "countries": 10
+    }
+   ]
+  },
+  "uvz": {
+   "name": "Uralvagonzavod",
+   "wiki": "Uralvagonzavod",
+   "about_nl": "Tanks",
+   "about_en": "Tanks",
+   "parent": "rostec",
+   "owner_nl": "dochter van Rostec",
+   "owner_en": "part of Rostec",
+   "founded": "1936",
+   "products": [
+    {
+     "name": "T-90M",
+     "sub": "mbt",
+     "type_nl": "Gevechtstank",
+     "type_en": "Main battle tank",
+     "status": "prod",
+     "sys": "t-90",
+     "note_nl": "~200–300 per jaar (schatting)",
+     "note_en": "~200–300 a year (estimate)"
+    },
+    {
+     "name": "T-72",
+     "sub": "mbt",
+     "type_nl": "Gevechtstank (nu vooral modernisering)",
+     "type_en": "Main battle tank (now mostly upgrades)",
+     "status": "ended",
+     "sys": "t-72",
+     "built": "~25.000"
+    }
+   ]
+  },
+  "sevmash": {
+   "name": "Sevmash",
+   "wiki": "Sevmash",
+   "about_nl": "Nucleaire onderzeeboten",
+   "about_en": "Nuclear submarines",
+   "parent": "usc",
+   "owner_nl": "dochter van United Shipbuilding Corporation",
+   "owner_en": "part of United Shipbuilding Corporation",
+   "founded": "1939",
+   "products": [
+    {
+     "name": "Borei-klasse",
+     "sub": "submarine",
+     "type_nl": "Kernwapenonderzeeboot",
+     "type_en": "Ballistic missile submarine",
+     "status": "prod",
+     "built": "8",
+     "order": "~2"
+    },
+    {
+     "name": "Yasen-klasse",
+     "sub": "submarine",
+     "type_nl": "Nucleaire aanvalsonderzeeboot",
+     "type_en": "Nuclear attack submarine",
+     "status": "prod",
+     "built": "~5",
+     "order": "~4"
+    }
+   ]
+  },
+  "alabuga": {
+   "name": "Alabuga (Shahed-productie)",
+   "wiki": "Alabuga_Special_Economic_Zone",
+   "about_nl": "Fabriek voor Geran/Shahed-drones",
+   "about_en": "Plant for Geran/Shahed drones",
+   "owner_nl": "Russische staat (speciale economische zone)",
+   "owner_en": "Russian state (special economic zone)",
+   "products": [
+    {
+     "name": "Geran-2 (Shahed-136)",
+     "sub": "loitering",
+     "type_nl": "Kamikazedrone",
+     "type_en": "Loitering munition",
+     "status": "prod",
+     "sys": "shahed-136",
+     "note_nl": "~2.500 per maand (schatting 2025)",
+     "note_en": "~2,500 a month (2025 estimate)"
+    }
+   ]
+  },
+  "avic": {
+   "name": "AVIC",
+   "wiki": "Aviation_Industry_Corporation_of_China",
+   "about_nl": "Chinese staatsvliegtuigbouw",
+   "about_en": "Chinese state aircraft maker",
+   "owner_nl": "Chinese staat",
+   "owner_en": "Chinese state",
+   "sipri": {
+    "year": 2025,
+    "rank": 8,
+    "arms": 21270,
+    "change": 4.6,
+    "total": 85080,
+    "share": 25
+   },
+   "founded": "2008",
+   "products": [
+    {
+     "name": "J-20",
+     "sub": "fighter",
+     "type_nl": "Stealth-gevechtsvliegtuig",
+     "type_en": "Stealth combat aircraft",
+     "status": "prod",
+     "sys": "j-20",
+     "built": "~300"
+    },
+    {
+     "name": "J-10C",
+     "sub": "fighter",
+     "type_nl": "Gevechtsvliegtuig",
+     "type_en": "Combat aircraft",
+     "status": "prod",
+     "built": "~600"
+    },
+    {
+     "name": "Y-20",
+     "sub": "support_aircraft",
+     "type_nl": "Transportvliegtuig",
+     "type_en": "Transport aircraft",
+     "status": "prod",
+     "built": "~100"
+    },
+    {
+     "name": "Wing Loong",
+     "sub": "uav",
+     "type_nl": "Gewapende drone",
+     "type_en": "Armed drone",
+     "status": "prod",
+     "countries": 10
+    }
+   ]
+  },
+  "shenyang": {
+   "name": "Shenyang Aircraft",
+   "wiki": "Shenyang_Aircraft_Corporation",
+   "about_nl": "Gevechtsvliegtuigen",
+   "about_en": "Combat aircraft",
+   "parent": "avic",
+   "owner_nl": "dochter van AVIC",
+   "owner_en": "part of AVIC",
+   "founded": "1951",
+   "products": [
+    {
+     "name": "J-16",
+     "sub": "fighter",
+     "type_nl": "Gevechtsvliegtuig",
+     "type_en": "Combat aircraft",
+     "status": "prod",
+     "built": "~300"
+    },
+    {
+     "name": "J-15",
+     "sub": "fighter",
+     "type_nl": "Gevechtsvliegtuig voor vliegdekschepen",
+     "type_en": "Carrier combat aircraft",
+     "status": "prod",
+     "built": "~70"
+    },
+    {
+     "name": "J-35",
+     "sub": "fighter",
+     "type_nl": "Stealth-gevechtsvliegtuig",
+     "type_en": "Stealth combat aircraft",
+     "status": "dev"
+    }
+   ]
+  },
+  "jiangnan": {
+   "name": "Jiangnan Shipyard",
+   "wiki": "Jiangnan_Shipyard",
+   "about_nl": "Marineschepen en vliegdekschepen",
+   "about_en": "Warships and aircraft carriers",
+   "parent": "cssc",
+   "owner_nl": "dochter van CSSC",
+   "owner_en": "part of CSSC",
+   "founded": "1865",
+   "products": [
+    {
+     "name": "Type 055",
+     "sub": "surface",
+     "type_nl": "Kruiser / grote torpedobootjager",
+     "type_en": "Cruiser / large destroyer",
+     "status": "prod",
+     "sys": "type-055",
+     "built": "~8",
+     "note_nl": "samen met Dalian",
+     "note_en": "with Dalian"
+    },
+    {
+     "name": "Type 052D",
+     "sub": "surface",
+     "type_nl": "Torpedobootjager",
+     "type_en": "Destroyer",
+     "status": "prod",
+     "built": "~30",
+     "note_nl": "samen met Dalian",
+     "note_en": "with Dalian"
+    },
+    {
+     "name": "Fujian",
+     "sub": "surface",
+     "type_nl": "Vliegdekschip",
+     "type_en": "Aircraft carrier",
+     "status": "prod",
+     "built": "1"
+    }
+   ]
+  },
+  "ukroboronprom": {
+   "name": "Ukrainian Defense Industry (Ukroboronprom)",
+   "wiki": "Ukroboronprom",
+   "about_nl": "Oekraïense staatsdefensie-industrie",
+   "about_en": "Ukrainian state defence industry",
+   "owner_nl": "Oekraïense staat",
+   "owner_en": "Ukrainian state",
+   "sipri": {
+    "year": 2025,
+    "rank": 46,
+    "arms": 4320,
+    "change": 31,
+    "total": 4320,
+    "share": 100
+   },
+   "founded": "2010",
+   "products": [
+    {
+     "name": "Neptune",
+     "sub": "cruise",
+     "type_nl": "Kruisvluchtwapen",
+     "type_en": "Cruise missile",
+     "status": "prod",
+     "sys": "neptune"
+    },
+    {
+     "name": "Bohdana",
+     "sub": "artillery",
+     "type_nl": "Houwitser op wielen",
+     "type_en": "Wheeled howitzer",
+     "status": "prod",
+     "note_nl": "~20 per maand (2025)",
+     "note_en": "~20 a month (2025)"
+    },
+    {
+     "name": "Stugna-P",
+     "sub": "antitank",
+     "type_nl": "Antitankraket",
+     "type_en": "Anti-tank missile",
+     "status": "prod"
+    }
+   ]
+  },
+  "edge": {
+   "name": "EDGE Group",
+   "wiki": "EDGE_Group",
+   "about_nl": "Raketten, drones en munitie",
+   "about_en": "Missiles, drones and ammunition",
+   "owner_nl": "Emiraatse staat",
+   "owner_en": "UAE state",
+   "sipri": {
+    "year": 2025,
+    "rank": 43,
+    "arms": 4510,
+    "change": 11,
+    "total": 5060,
+    "share": 89
+   },
+   "founded": "2019",
+   "products": [
+    {
+     "name": "Hunter / Reach-S",
+     "sub": "loitering",
+     "type_nl": "Zwermdrones en kamikazedrones",
+     "type_en": "Swarm and loitering drones",
+     "status": "prod"
+    },
+    {
+     "name": "Al Tariq",
+     "sub": "missiles",
+     "type_nl": "Geleide bom",
+     "type_en": "Guided bomb",
+     "status": "prod"
+    }
+   ]
+  }
+ }
+}

@@ -1,5 +1,5 @@
 {
- "_note": "Defence industry, bases and headquarters: a map layer in the Algemeen view, and places for articles that name one (alias = lowercase text in the title or text). Approximate coordinates (town level). systems = catalogue systems (data/systems.json) made by that company, shown in the pin's card.",
+ "_note": "Defence industry, bases and headquarters: a map layer in the Algemeen view, and places for articles that name one (alias = lowercase text in the title or text). Approximate coordinates (town level). systems = catalogue systems (data/systems.json) made by that company, shown in the pin's card. company = profile in data/companies.json, shown in the right panel when the pin is clicked.",
  "places": [
   {
    "name": "Thales Nederland, Hengelo",
@@ -14,7 +14,8 @@
    ],
    "systems": [
     "smart-l"
-   ]
+   ],
+   "company": "thales-nl"
   },
   {
    "name": "Damen Naval, Vlissingen",
@@ -29,7 +30,8 @@
    ],
    "systems": [
     "de-zeven-provincien"
-   ]
+   ],
+   "company": "damen-naval"
   },
   {
    "name": "Fokker / GKN Aerospace, Papendrecht",
@@ -41,7 +43,8 @@
     "gkn fokker",
     "fokker techniek",
     "papendrecht"
-   ]
+   ],
+   "company": "gkn-fokker"
   },
   {
    "name": "Marinebasis Den Helder",
@@ -211,7 +214,8 @@
    "aliases": [
     "fn herstal",
     "herstal"
-   ]
+   ],
+   "company": "fn-herstal"
   },
   {
    "name": "John Cockerill Defense, Seraing",
@@ -221,7 +225,8 @@
    "lon": 5.5,
    "aliases": [
     "john cockerill"
-   ]
+   ],
+   "company": "john-cockerill"
   },
   {
    "name": "Rheinmetall, Düsseldorf",
@@ -236,7 +241,8 @@
     "lynx",
     "boxer",
     "skynex"
-   ]
+   ],
+   "company": "rheinmetall"
   },
   {
    "name": "Rheinmetall Unterlüß",
@@ -250,7 +256,8 @@
    ],
    "systems": [
     "lynx"
-   ]
+   ],
+   "company": "rheinmetall"
   },
   {
    "name": "KNDS Deutschland, München",
@@ -269,7 +276,8 @@
     "rch-155",
     "boxer",
     "gepard"
-   ]
+   ],
+   "company": "knds-de"
   },
   {
    "name": "Hensoldt, Taufkirchen",
@@ -279,7 +287,8 @@
    "lon": 11.61,
    "aliases": [
     "hensoldt"
-   ]
+   ],
+   "company": "hensoldt"
   },
   {
    "name": "Diehl Defence, Überlingen",
@@ -293,7 +302,8 @@
    ],
    "systems": [
     "iris-t-slm"
-   ]
+   ],
+   "company": "diehl"
   },
   {
    "name": "TKMS, Kiel",
@@ -307,7 +317,8 @@
    ],
    "systems": [
     "type-212"
-   ]
+   ],
+   "company": "tkms"
   },
   {
    "name": "Airbus Defence and Space, Manching",
@@ -321,7 +332,8 @@
    ],
    "systems": [
     "eurofighter"
-   ]
+   ],
+   "company": "airbus-ds"
   },
   {
    "name": "Ramstein Air Base",
@@ -356,7 +368,8 @@
    "systems": [
     "samp-t",
     "smart-l"
-   ]
+   ],
+   "company": "thales"
   },
   {
    "name": "Naval Group, Lorient",
@@ -370,7 +383,8 @@
    "systems": [
     "fremm",
     "orka"
-   ]
+   ],
+   "company": "naval-group"
   },
   {
    "name": "Dassault Aviation, Mérignac",
@@ -384,7 +398,8 @@
    ],
    "systems": [
     "rafale"
-   ]
+   ],
+   "company": "dassault"
   },
   {
    "name": "MBDA, Le Plessis-Robinson",
@@ -398,7 +413,8 @@
    "systems": [
     "storm-shadow",
     "samp-t"
-   ]
+   ],
+   "company": "mbda"
   },
   {
    "name": "Safran, Paris",
@@ -408,7 +424,8 @@
    "lon": 2.29,
    "aliases": [
     "safran"
-   ]
+   ],
+   "company": "safran"
   },
   {
    "name": "KNDS France (Nexter), Versailles",
@@ -422,7 +439,8 @@
    ],
    "systems": [
     "caesar"
-   ]
+   ],
+   "company": "knds-fr"
   },
   {
    "name": "Toulon naval base",
@@ -443,7 +461,8 @@
    "aliases": [
     "barrow-in-furness",
     "barrow"
-   ]
+   ],
+   "company": "bae"
   },
   {
    "name": "BAE Systems, Glasgow (Govan)",
@@ -458,7 +477,8 @@
    ],
    "systems": [
     "type-26"
-   ]
+   ],
+   "company": "bae"
   },
   {
    "name": "Babcock, Rosyth",
@@ -469,7 +489,8 @@
    "aliases": [
     "rosyth",
     "babcock"
-   ]
+   ],
+   "company": "babcock"
   },
   {
    "name": "HMNB Clyde, Faslane",
@@ -536,7 +557,8 @@
    "systems": [
     "gripen",
     "nlaw"
-   ]
+   ],
+   "company": "saab"
   },
   {
    "name": "Kockums, Karlskrona",
@@ -547,7 +569,8 @@
    "aliases": [
     "kockums",
     "karlskrona"
-   ]
+   ],
+   "company": "kockums"
   },
   {
    "name": "BAE Systems Hägglunds, Örnsköldsvik",
@@ -562,7 +585,8 @@
    ],
    "systems": [
     "cv90"
-   ]
+   ],
+   "company": "bae-hagglunds"
   },
   {
    "name": "Bofors, Karlskoga",
@@ -576,7 +600,8 @@
    ],
    "systems": [
     "archer"
-   ]
+   ],
+   "company": "bofors"
   },
   {
    "name": "Kongsberg, Kongsberg",
@@ -590,7 +615,8 @@
    "systems": [
     "nasams",
     "nsm"
-   ]
+   ],
+   "company": "kongsberg"
   },
   {
    "name": "Nammo, Raufoss",
@@ -601,7 +627,8 @@
    "aliases": [
     "nammo",
     "raufoss"
-   ]
+   ],
+   "company": "nammo"
   },
   {
    "name": "Patria, Hämeenlinna",
@@ -614,7 +641,8 @@
    ],
    "systems": [
     "patria-amv"
-   ]
+   ],
+   "company": "patria"
   },
   {
    "name": "PGZ, Radom",
@@ -625,7 +653,8 @@
    "aliases": [
     "pgz",
     "polska grupa zbrojeniowa"
-   ]
+   ],
+   "company": "pgz"
   },
   {
    "name": "Huta Stalowa Wola",
@@ -636,7 +665,8 @@
    "aliases": [
     "huta stalowa wola",
     "stalowa wola"
-   ]
+   ],
+   "company": "hsw"
   },
   {
    "name": "Rzeszów (logistiek hub Oekraïne)",
@@ -657,7 +687,8 @@
    "lon": 12.48,
    "aliases": [
     "leonardo"
-   ]
+   ],
+   "company": "leonardo"
   },
   {
    "name": "Fincantieri, Trieste",
@@ -670,7 +701,8 @@
    ],
    "systems": [
     "fremm"
-   ]
+   ],
+   "company": "fincantieri"
   },
   {
    "name": "Navantia, Ferrol",
@@ -681,7 +713,8 @@
    "aliases": [
     "navantia",
     "ferrol"
-   ]
+   ],
+   "company": "navantia"
   },
   {
    "name": "Indra, Madrid",
@@ -691,7 +724,8 @@
    "lon": -3.62,
    "aliases": [
     "indra"
-   ]
+   ],
+   "company": "indra"
   },
   {
    "name": "Rota naval base",
@@ -712,7 +746,8 @@
    "aliases": [
     "czechoslovak group",
     "csg"
-   ]
+   ],
+   "company": "csg"
   },
   {
    "name": "Lockheed Martin, Fort Worth",
@@ -727,7 +762,8 @@
    ],
    "systems": [
     "f-35"
-   ]
+   ],
+   "company": "lockheed"
   },
   {
    "name": "Lockheed Martin Missiles, Camden",
@@ -743,7 +779,8 @@
     "atacms",
     "prsm",
     "m270"
-   ]
+   ],
+   "company": "lockheed"
   },
   {
    "name": "RTX / Raytheon, Tucson",
@@ -758,7 +795,8 @@
    "systems": [
     "tomahawk",
     "javelin"
-   ]
+   ],
+   "company": "rtx"
   },
   {
    "name": "Northrop Grumman, Palmdale",
@@ -772,7 +810,8 @@
    ],
    "systems": [
     "b-21"
-   ]
+   ],
+   "company": "northrop"
   },
   {
    "name": "General Dynamics Electric Boat, Groton",
@@ -786,7 +825,8 @@
    ],
    "systems": [
     "virginia"
-   ]
+   ],
+   "company": "gd-eb"
   },
   {
    "name": "Newport News Shipbuilding",
@@ -800,7 +840,8 @@
    ],
    "systems": [
     "virginia"
-   ]
+   ],
+   "company": "newport-news"
   },
   {
    "name": "Boeing Defense, St. Louis",
@@ -815,7 +856,8 @@
    "systems": [
     "f-15",
     "f-18"
-   ]
+   ],
+   "company": "boeing"
   },
   {
    "name": "General Atomics, San Diego",
@@ -828,7 +870,8 @@
    ],
    "systems": [
     "mq-9"
-   ]
+   ],
+   "company": "general-atomics"
   },
   {
    "name": "Anduril, Costa Mesa",
@@ -838,7 +881,8 @@
    "lon": -117.87,
    "aliases": [
     "anduril"
-   ]
+   ],
+   "company": "anduril"
   },
   {
    "name": "Pentagon, Arlington",
@@ -894,7 +938,8 @@
    "systems": [
     "k9-thunder",
     "chunmoo"
-   ]
+   ],
+   "company": "hanwha-aero"
   },
   {
    "name": "Hyundai Rotem, Changwon",
@@ -908,7 +953,8 @@
    ],
    "systems": [
     "k2-black-panther"
-   ]
+   ],
+   "company": "hyundai-rotem"
   },
   {
    "name": "KAI, Sacheon",
@@ -923,7 +969,8 @@
    ],
    "systems": [
     "kf-21"
-   ]
+   ],
+   "company": "kai"
   },
   {
    "name": "Mitsubishi Heavy Industries, Nagoya",
@@ -934,7 +981,8 @@
    "aliases": [
     "mitsubishi heavy",
     "mhi"
-   ]
+   ],
+   "company": "mhi"
   },
   {
    "name": "Yokosuka",
@@ -970,7 +1018,8 @@
    "systems": [
     "heron",
     "arrow"
-   ]
+   ],
+   "company": "iai"
   },
   {
    "name": "Rafael, Haifa",
@@ -986,7 +1035,8 @@
     "iron-dome",
     "davids-sling",
     "spike"
-   ]
+   ],
+   "company": "rafael"
   },
   {
    "name": "Elbit Systems, Haifa",
@@ -999,7 +1049,8 @@
    ],
    "systems": [
     "puls"
-   ]
+   ],
+   "company": "elbit"
   },
   {
    "name": "Baykar, Istanbul",
@@ -1014,7 +1065,8 @@
    "systems": [
     "tb2",
     "akinci"
-   ]
+   ],
+   "company": "baykar"
   },
   {
    "name": "Aselsan, Ankara",
@@ -1024,7 +1076,8 @@
    "lon": 32.86,
    "aliases": [
     "aselsan"
-   ]
+   ],
+   "company": "aselsan"
   },
   {
    "name": "Embraer, São José dos Campos",
@@ -1037,7 +1090,8 @@
    ],
    "systems": [
     "c-390"
-   ]
+   ],
+   "company": "embraer"
   },
   {
    "name": "HAL, Bengaluru",
@@ -1048,7 +1102,8 @@
    "aliases": [
     "hindustan aeronautics",
     "hal tejas"
-   ]
+   ],
+   "company": "hal"
   },
   {
    "name": "Austal, Henderson",
@@ -1058,7 +1113,8 @@
    "lon": 115.77,
    "aliases": [
     "austal"
-   ]
+   ],
+   "company": "austal"
   },
   {
    "name": "ASC, Osborne (Adelaide)",
@@ -1070,7 +1126,8 @@
     "osborne",
     "adelaide shipyard",
     "aukus submarine"
-   ]
+   ],
+   "company": "asc"
   },
   {
    "name": "Rosoboronexport, Moskou",
@@ -1081,7 +1138,8 @@
    "aliases": [
     "rosoboronexport",
     "rostec"
-   ]
+   ],
+   "company": "rosoboronexport"
   },
   {
    "name": "Uralvagonzavod, Nizjni Tagil",
@@ -1096,7 +1154,8 @@
    "systems": [
     "t-90",
     "t-72"
-   ]
+   ],
+   "company": "uvz"
   },
   {
    "name": "Sevmash, Severodvinsk",
@@ -1107,7 +1166,8 @@
    "aliases": [
     "sevmash",
     "severodvinsk"
-   ]
+   ],
+   "company": "sevmash"
   },
   {
    "name": "Alabuga (Shahed-productie)",
@@ -1121,7 +1181,8 @@
    ],
    "systems": [
     "shahed-136"
-   ]
+   ],
+   "company": "alabuga"
   },
   {
    "name": "Kaliningrad",
@@ -1156,7 +1217,8 @@
    ],
    "systems": [
     "j-20"
-   ]
+   ],
+   "company": "avic"
   },
   {
    "name": "Shenyang Aircraft",
@@ -1167,7 +1229,8 @@
    "aliases": [
     "shenyang aircraft",
     "j-35"
-   ]
+   ],
+   "company": "shenyang"
   },
   {
    "name": "CSSC Jiangnan Shipyard, Shanghai",
@@ -1181,7 +1244,8 @@
    ],
    "systems": [
     "type-055"
-   ]
+   ],
+   "company": "jiangnan"
   },
   {
    "name": "Zhuhai Airshow",
@@ -1205,7 +1269,8 @@
    ],
    "systems": [
     "neptune"
-   ]
+   ],
+   "company": "ukroboronprom"
   },
   {
    "name": "Edge Group, Abu Dhabi",
@@ -1215,7 +1280,8 @@
    "lon": 54.38,
    "aliases": [
     "edge group"
-   ]
+   ],
+   "company": "edge"
   },
   {
    "name": "Changi Naval Base",

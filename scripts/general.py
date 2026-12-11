@@ -439,7 +439,8 @@ def main():
         "sources": sorted(status, key=lambda s: (s["iso2"], s["name"])),
         "sites": site_links(sources),
         "places": [{**{k: p[k] for k in ("name", "kind", "iso2", "lat", "lon")},
-                    **({"systems": p["systems"]} if p.get("systems") else {})}
+                    **({"systems": p["systems"]} if p.get("systems") else {}),
+                    **({"company": p["company"]} if p.get("company") else {})}
                    for p in json.loads((DATA / "places.json").read_text(encoding="utf-8"))["places"]],
     }
     changed = FORCE or bool(new_ids) or n_ai > 0 or out["developments"] != prev.get("developments") \
