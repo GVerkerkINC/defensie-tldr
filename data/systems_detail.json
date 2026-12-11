@@ -15545,5 +15545,2170 @@
   "generated": "2026-12-11",
   "source": "Wikipedia (CC BY-SA), summarised with AI",
   "v": 2
+ },
+ "chunmoo": {
+  "type_en": "Self-propelled multiple launch rocket system",
+  "type_nl": "Zelfrijdend meervoudig raketlanceersysteem",
+  "manufacturer": "Doosan DST (Hanwha Defense / Hanwha Aerospace)",
+  "in_service": "2015–present",
+  "role_en": "The K239 Chunmoo is a self-propelled multiple launch rocket system developed to counter hostile artillery threats and replace the aging K136 Kooryong. It provides flexible, long-range fire support using guided and unguided artillery rockets as well as tactical ballistic missiles. Today, it is deployed with frontline artillery brigades and marine units to deliver precision strikes against wide-area targets and fortified bunkers.",
+  "role_nl": "De K239 Chunmoo is een zelfrijdend meervoudig raketlanceersysteem dat is ontwikkeld om vijandelijke artilleriebedreigingen te pareren en de verouderde K136 Kooryong te vervangen. Het biedt flexibele vuursteun over lange afstanden met zowel geleide als ongeleide artillerieraketten en tactische ballistische raketten. Tegenwoordig wordt het ingezet door artilleriebrigades en marinierseenheden voor precisieaanvallen op doelen over een groot oppervlak en versterkte bunkers.",
+  "specs": [
+   {
+    "label_en": "Crew",
+    "label_nl": "Bemanning",
+    "value": "3"
+   },
+   {
+    "label_en": "Chassis",
+    "label_nl": "Chassis",
+    "value": "K239L 8×8 truck chassis"
+   },
+   {
+    "label_en": "Firing rate",
+    "label_nl": "Vuursnelheid",
+    "value": "6 rockets in 30 seconds / 12 rockets in 1 minute"
+   },
+   {
+    "label_en": "Reload time",
+    "label_nl": "Herlaadtijd",
+    "value": "7 minutes for 2 rocket pods"
+   },
+   {
+    "label_en": "Maximum gradient",
+    "label_nl": "Maximale helling",
+    "value": "60% (20 degrees)"
+   }
+  ],
+  "subsystems": [
+   {
+    "group": "weapons",
+    "name": "Twin Rocket Launcher Pods",
+    "desc_en": "A flexible launcher assembly capable of carrying two rocket pods, allowing two different munition types to be loaded simultaneously.",
+    "desc_nl": "Een flexibele lanceerinstallatie die twee raketcontainers kan dragen, waardoor twee verschillende munitietypen gelijktijdig geladen kunnen worden.",
+    "details": [
+     {
+      "label_en": "Capacity",
+      "label_nl": "Capaciteit",
+      "value": "2 pods"
+     },
+     {
+      "label_en": "Firing rate",
+      "label_nl": "Vuursnelheid",
+      "value": "6 rockets in 30 seconds, 12 in 1 minute"
+     },
+     {
+      "label_en": "Reload time",
+      "label_nl": "Herlaadtijd",
+      "value": "7 minutes"
+     }
+    ]
+   },
+   {
+    "group": "weapons",
+    "name": "CGR-080 239 mm Guided Rocket",
+    "desc_en": "A precision-guided rocket designed for long-range strikes against area targets or fortified positions.",
+    "desc_nl": "Een precisiegeleide raket ontworpen voor langeafstandsaanvallen op gebiedsdoelen of versterkte posities.",
+    "details": [
+     {
+      "label_en": "Length",
+      "label_nl": "Lengte",
+      "value": "3.96 m"
+     },
+     {
+      "label_en": "Maximum range",
+      "label_nl": "Maximaal bereik",
+      "value": "80 km"
+     },
+     {
+      "label_en": "Guidance",
+      "label_nl": "Geleiding",
+      "value": "GPS-aided INS"
+     },
+     {
+      "label_en": "Warhead options",
+      "label_nl": "Oorlogskopopties",
+      "value": "High explosive penetrator (bunker buster) or cluster bomb (300 bomblets)"
+     }
+    ]
+   },
+   {
+    "group": "weapons",
+    "name": "KM26A2 230 mm Rocket",
+    "desc_en": "An unguided DPICM artillery rocket based on the M26 rocket used by the M270 MLRS.",
+    "desc_nl": "Een ongeleide DPICM-artillerieraket gebaseerd op de M26-raket van het M270 MLRS-systeem.",
+    "details": [
+     {
+      "label_en": "Calibre",
+      "label_nl": "Kaliber",
+      "value": "230 mm"
+     },
+     {
+      "label_en": "Maximum range",
+      "label_nl": "Maximaal bereik",
+      "value": "45 km"
+     },
+     {
+      "label_en": "Pod capacity",
+      "label_nl": "Containercapaciteit",
+      "value": "6 rockets (12 total)"
+     }
+    ]
+   },
+   {
+    "group": "weapons",
+    "name": "K33 131 mm Rocket",
+    "desc_en": "An unguided rocket legacy munition previously used on the K136 Kooryong system.",
+    "desc_nl": "Een ongeleide raketmunitie die voorheen werd gebruikt op het K136 Kooryong-systeem.",
+    "details": [
+     {
+      "label_en": "Calibre",
+      "label_nl": "Kaliber",
+      "value": "131 mm"
+     },
+     {
+      "label_en": "Maximum range",
+      "label_nl": "Maximaal bereik",
+      "value": "36 km"
+     },
+     {
+      "label_en": "Pod capacity",
+      "label_nl": "Containercapaciteit",
+      "value": "20 rockets (40 total)"
+     }
+    ]
+   },
+   {
+    "group": "weapons",
+    "name": "CTM-290 and CTM-X Tactical Ballistic Missiles",
+    "desc_en": "Long-range tactical ballistic missiles offered for extended precision strike capabilities.",
+    "desc_nl": "Langeafstands tactische ballistische raketten aangeboden voor verhoogde precisieaanvalscapaciteiten.",
+    "details": [
+     {
+      "label_en": "CTM-290 strike range",
+      "label_nl": "CTM-290 bereik",
+      "value": "Exceeding 300 km"
+     },
+     {
+      "label_en": "CTM-X strike range",
+      "label_nl": "CTM-X bereik",
+      "value": "Exceeding 500 km"
+     }
+    ]
+   },
+   {
+    "group": "protection",
+    "name": "Armored Crew Cab",
+    "desc_en": "An armored cabin providing ballistic, fragmentation, and environmental protection for the crew.",
+    "desc_nl": "Een gepantserde cabine die ballistische bescherming, scherfwerendheid en omgevingsbescherming biedt aan de bemanning.",
+    "details": [
+     {
+      "label_en": "Crew capacity",
+      "label_nl": "Bemanningscapaciteit",
+      "value": "3 persons"
+     },
+     {
+      "label_en": "Ballistic protection",
+      "label_nl": "Ballistische bescherming",
+      "value": "Small arms fire and artillery shell splinters"
+     },
+     {
+      "label_en": "NBC protection",
+      "label_nl": "CBRN-bescherming",
+      "value": "Yes"
+     }
+    ]
+   },
+   {
+    "group": "propulsion",
+    "name": "K239L 8×8 Chassis and Mobility Package",
+    "desc_en": "A heavy-duty 8×8 wheeled chassis designed to ensure tactical off-road and slope-climbing mobility.",
+    "desc_nl": "Een zwaar 8×8-wielchassis ontworpen om tactische terrein- en hellingvaardigheid te waarborgen.",
+    "details": [
+     {
+      "label_en": "Drive configuration",
+      "label_nl": "Aandrijving",
+      "value": "8×8"
+     },
+     {
+      "label_en": "Climbing capability",
+      "label_nl": "Klimvermogen",
+      "value": "60% slopes (20 degrees)"
+     },
+     {
+      "label_en": "Mobility features",
+      "label_nl": "Mobiliteitsvoorzieningen",
+      "value": "ABS, Run-flat tires, CTIS"
+     }
+    ]
+   },
+   {
+    "group": "other",
+    "name": "K239T Ammunition Support Vehicle (ASV)",
+    "desc_en": "A dedicated resupply companion vehicle based on the same 8×8 chassis to transport and handle reload pods.",
+    "desc_nl": "Een specifiek bevoorradingsvoertuig op hetzelfde 8×8-chassis voor het transport en beheer van herlaadcontainers.",
+    "details": [
+     {
+      "label_en": "Chassis",
+      "label_nl": "Chassis",
+      "value": "8×8 truck chassis"
+     },
+     {
+      "label_en": "Capacity",
+      "label_nl": "Capaciteit",
+      "value": "4 reload pods"
+     }
+    ]
+   }
+  ],
+  "strengths_en": [
+   "High ammunition flexibility allowing simultaneous loading of two different pod types, from 131 mm rockets to tactical ballistic missiles.",
+   "Rapid fire and reload cycle, delivering 12 rockets in one minute and reloading two pods in seven minutes.",
+   "Bunker-busting and wide-area suppression capability with GPS/INS-guided 239 mm rockets reaching out to 80 km.",
+   "Armored cab providing protection against small arms, artillery shell fragments, and NBC threats."
+  ],
+  "strengths_nl": [
+   "Hoge munitieflexibiliteit doordat gelijktijdig twee verschillende containertypen kunnen worden geladen, van 131mm-raketten tot tactische ballistische raketten.",
+   "Snelle vuur- en herlaadcyclus met de mogelijkheid om 12 raketten in één minuut af te vuren en twee containers in zeven minuten te herladen.",
+   "Capaciteit voor bunkerdoorboring en oppervlaktebestrijding met GPS/INS-geleide 239mm-raketten tot een afstand van 80 km.",
+   "Gepantserde cabine die bescherming biedt tegen handvuurwapens, artilleriegranaatsplinters en CBRN-dreigingen."
+  ],
+  "weaknesses_en": [
+   "Incompatible with older 130 mm rockets (such as K30, K37, and K38) from the predecessor K136 Kooryong system.",
+   "Large vehicle dimensions prevent air transport via C-130 aircraft without disassembly.",
+   "Logistically dependent on specialized K239T ammunition support vehicles for pod replenishment."
+  ],
+  "weaknesses_nl": [
+   "Niet compatibel met oudere 130mm-raketten (zoals de K30, K37 en K38) van het voorgaande K136 Kooryong-systeem.",
+   "Grote voertuigafmetingen verhinderen luchttransport met C-130-transportvliegtuigen zonder demontage.",
+   "Logistiek afhankelijk van gespecialiseerde K239T-munitieondersteuningsvoertuigen voor de aanvoer van raketcontainers."
+  ],
+  "operators": [
+   {
+    "iso2": "pl",
+    "country_en": "Poland",
+    "country_nl": "Polen",
+    "quantity": "290",
+    "year": 2023,
+    "status": "current"
+   },
+   {
+    "iso2": "sa",
+    "country_en": "Saudi Arabia",
+    "country_nl": "Saoedi-Arabië",
+    "quantity": "36",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "kr",
+    "country_en": "South Korea",
+    "country_nl": "Zuid-Korea",
+    "quantity": "218",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "ae",
+    "country_en": "United Arab Emirates",
+    "country_nl": "Verenigde Arabische Emiraten",
+    "quantity": "12",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "hr",
+    "country_en": "Croatia",
+    "country_nl": "Kroatië",
+    "quantity": "18",
+    "year": null,
+    "status": "ordered"
+   },
+   {
+    "iso2": "ee",
+    "country_en": "Estonia",
+    "country_nl": "Estland",
+    "quantity": "9",
+    "year": 2025,
+    "status": "ordered"
+   },
+   {
+    "iso2": "no",
+    "country_en": "Norway",
+    "country_nl": "Noorwegen",
+    "quantity": "16",
+    "year": 2026,
+    "status": "ordered"
+   }
+  ],
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Hanwha_CTM-290_missile_at_IDEX_2025.jpg/960px-Hanwha_CTM-290_missile_at_IDEX_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Hanwha_CTM-290_missile_at_IDEX_2025.jpg",
+   "artist": "Mztourist",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "wiki_url": "https://en.wikipedia.org/wiki/K239_Chunmoo",
+  "generated": "2026-12-11",
+  "source": "Wikipedia (CC BY-SA), summarised with AI",
+  "v": 2
+ },
+ "davids-sling": {
+  "type_en": "Medium- to long-range air and missile defense system",
+  "type_nl": "Lucht- en raketverdedigingssysteem voor de middel- tot lange afstand",
+  "manufacturer": "Rafael Advanced Defense Systems / Raytheon",
+  "in_service": "2017–present",
+  "role_en": "David's Sling is an Israel Defense Forces missile defense system designed to intercept enemy planes, drones, tactical ballistic missiles, medium- to long-range rockets, and cruise missiles. It serves as part of the second tier of Israel's multi-tiered theater missile defense system alongside Iron Dome, Arrow 2, Arrow 3, and Iron Beam. The system is intended to replace the MIM-23 Hawk and MIM-104 Patriot in Israeli service.",
+  "role_nl": "David's Sling is een raketverdedigingssysteem van de Israëlische krijgsmacht, ontworpen voor het onderscheppen van vijandelijke vliegtuigen, drones, tactische ballistische raketten, middellange- tot langeafstandsraketten en kruisvluchtwapens. Het fungeert als de tweede laag van Israëls gelaagde raketafweersysteem naast Iron Dome, Arrow 2, Arrow 3 en Iron Beam. Het systeem is bedoeld om de MIM-23 Hawk en MIM-104 Patriot in het Israëlische arsenaal te vervangen.",
+  "specs": [
+   {
+    "label_en": "Target launch range",
+    "label_nl": "Bereik van doellancering",
+    "value": "40 to 300 km (25 to 190 mi)"
+   },
+   {
+    "label_en": "Operational status date",
+    "label_nl": "Datum operationele status",
+    "value": "April 2017"
+   }
+  ],
+  "subsystems": [
+   {
+    "group": "sensors",
+    "name": "Elta EL/M-2084",
+    "desc_en": "Active electronically scanned array multi-mode radar used for target tracking.",
+    "desc_nl": "Actieve elektronisch gescande multi-mode radar (AESA) die wordt gebruikt voor het volgen van doelen.",
+    "details": [
+     {
+      "label_en": "Radar type",
+      "label_nl": "Radartype",
+      "value": "Active electronically scanned array (AESA) multi-mode radar"
+     }
+    ]
+   },
+   {
+    "group": "sensors",
+    "name": "Dual CCD/IR seekers",
+    "desc_en": "On-board seekers designed to distinguish between decoys and the actual warhead of an incoming missile.",
+    "desc_nl": "Boordzoekers ontworpen om onderscheid te maken tussen lokmiddelen en de daadwerkelijke kernkop van een inkomende raket.",
+    "details": [
+     {
+      "label_en": "Sensor type",
+      "label_nl": "Sensortype",
+      "value": "Dual CCD/IR"
+     }
+    ]
+   },
+   {
+    "group": "weapons",
+    "name": "Stunner missile",
+    "desc_en": "A multi-stage interceptor designed to intercept low-altitude tactical ballistic missiles, featuring an asymmetrical kill vehicle with advanced steering.",
+    "desc_nl": "Een meertraps-onderscheppingsraket ontworpen om tactische ballistische raketten op lage hoogte te onderscheppen, voorzien van een asymmetrisch 'kill vehicle' met geavanceerde besturing.",
+    "details": [
+     {
+      "label_en": "Target types",
+      "label_nl": "Doeltypes",
+      "value": "Tactical ballistic missiles (e.g. Iskander, DF-15)"
+     },
+     {
+      "label_en": "Steering",
+      "label_nl": "Besturing",
+      "value": "Advanced steering for super-maneuverability"
+     }
+    ]
+   },
+   {
+    "group": "propulsion",
+    "name": "Interceptor propulsion system",
+    "desc_en": "Multi-stage propulsion comprising a solid-fuel rocket motor booster and a pulse motor for the terminal phase.",
+    "desc_nl": "Meertraps voortstuwingssysteem bestaande uit een raketmotorbooster met vaste brandstof en een pulsmotor voor de eindfase.",
+    "details": [
+     {
+      "label_en": "Booster",
+      "label_nl": "Booster",
+      "value": "Solid-fuel rocket motor booster"
+     },
+     {
+      "label_en": "Terminal phase motor",
+      "label_nl": "Motor voor eindfase",
+      "value": "Three-pulse motor"
+     }
+    ]
+   }
+  ],
+  "strengths_en": [
+   "Capable of engaging a wide spectrum of threats, including tactical ballistic missiles, cruise missiles, drones, aircraft, and rockets.",
+   "Dual CCD/IR seekers provide the ability to distinguish between decoys and real missile warheads.",
+   "Three-pulse motor and advanced steering deliver super-maneuverability during the terminal kill-stage.",
+   "Proven operational combat record intercepting incoming rockets, surface-to-air missiles, and ballistic missiles."
+  ],
+  "strengths_nl": [
+   "In staat om een breed spectrum aan dreigingen te bestrijden, waaronder tactische ballistische raketten, kruisvluchtwapens, drones, vliegtuigen en raketten.",
+   "Dankzij dubbele CCD/IR-zoekers kan het systeem onderscheid maken tussen lokmiddelen en echte kernkoppen.",
+   "Driepuls-motor en geavanceerde besturing zorgen voor superieure wendbaarheid tijdens de eindfase van het onderscheppen.",
+   "Bewezen gevechtservaring met succesvolle onderscheppingen van raketten, grond-luchtraketten en ballistische raketten."
+  ],
+  "weaknesses_en": [
+   "Vulnerability to technology compromise if an unexploded interceptor is recovered by adversaries, as occurred in Syria in 2018.",
+   "Risk of interceptor expenditure against threats that ultimately do not cross the border, demonstrated during its 2018 combat debut."
+  ],
+  "weaknesses_nl": [
+   "Gevoelig voor het in handen vallen van technologie bij tegenstanders wanneer een blindganger wordt geborgen, zoals gebeurde in Syrië in 2018.",
+   "Risico op het inzetten van dure interceptors tegen dreigingen die uiteindelijk de grens niet overschrijden, zoals bleek tijdens het gevechtsdebuut in 2018."
+  ],
+  "operators": [
+   {
+    "iso2": "il",
+    "country_en": "Israel",
+    "country_nl": "Israël",
+    "quantity": null,
+    "year": 2017,
+    "status": "current"
+   },
+   {
+    "iso2": "fi",
+    "country_en": "Finland",
+    "country_nl": "Finland",
+    "quantity": null,
+    "year": 2025,
+    "status": "ordered"
+   },
+   {
+    "iso2": "gr",
+    "country_en": "Greece",
+    "country_nl": "Griekenland",
+    "quantity": null,
+    "year": null,
+    "status": "ordered"
+   }
+  ],
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/David-Sling-0001.jpg/960px-David-Sling-0001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:David-Sling-0001.jpg",
+   "artist": "United States Missile Defense Agency",
+   "license": "Public domain",
+   "license_url": null
+  },
+  "wiki_url": "https://en.wikipedia.org/wiki/David%27s_Sling",
+  "generated": "2026-12-11",
+  "source": "Wikipedia (CC BY-SA), summarised with AI",
+  "v": 2
+ },
+ "gepard": {
+  "type_en": "Self-propelled anti-aircraft gun",
+  "type_nl": "Zelfrijdend luchtdoelgeschut",
+  "manufacturer": "Krauss-Maffei",
+  "in_service": "1970s-present",
+  "role_en": "The Gepard is an all-weather-capable self-propelled anti-aircraft gun designed to protect ground forces and critical infrastructure from aerial threats. Based on a modified Leopard 1 tank hull, it integrates powerful search and tracking radars with twin 35 mm autocannons to engage low-flying aircraft and helicopters. Today, it is widely utilized in modern combat, such as in the Russo-Ukrainian War, where it has proven exceptionally effective at shooting down drones.",
+  "role_nl": "De Gepard is een all-weather zelfrijdend luchtdoelgeschut dat ontworpen is om grondtroepen en kritieke infrastructuur te beschermen tegen luchtdreigingen. Gebaseerd op een aangepaste romp van de Leopard 1-tank, combineert het krachtige zoek- en volgradars met dubbele 35 mm snelvuurkanonnen om laagvliegende vliegtuigen en helikopters te bestrijden. Vandaag de dag wordt het veel gebruikt in moderne gevechten, zoals in de Russisch-Oekraïense Oorlog, waar het buitengewoon effectief is gebleken in het neerhalen van drones.",
+  "specs": [
+   {
+    "label_en": "Main armament",
+    "label_nl": "Hoofdbewapening",
+    "value": "Twin 35 mm Oerlikon KDA autocannons"
+   },
+   {
+    "label_en": "Engine power",
+    "label_nl": "Motorvermogen",
+    "value": "610 kW (830 PS)"
+   },
+   {
+    "label_en": "Search radar range",
+    "label_nl": "Bereik zoekradar",
+    "value": "15 km"
+   },
+   {
+    "label_en": "Fuel capacity",
+    "label_nl": "Brandstof capaciteit",
+    "value": "985 liters"
+   },
+   {
+    "label_en": "Weight of main engine",
+    "label_nl": "Gewicht van hoofdmotor",
+    "value": "37.4-liter 10-cylinder"
+   }
+  ],
+  "subsystems": [
+   {
+    "group": "sensors",
+    "name": "Siemens MPDR 12 S-band search radar",
+    "desc_en": "Installed on a swing arm on the rear of the turret, providing hemispherical detection.",
+    "desc_nl": "Geïnstalleerd op een zwenkarm aan de achterkant van de koepel, zorgt voor hemisferische detectie.",
+    "details": [
+     {
+      "label_en": "Band",
+      "label_nl": "Band",
+      "value": "S-band"
+     },
+     {
+      "label_en": "Range",
+      "label_nl": "Bereik",
+      "value": "15 km"
+     }
+    ]
+   },
+   {
+    "group": "sensors",
+    "name": "Ku band tracking radar",
+    "desc_en": "Mounted at the front of the turret between the guns to track targets.",
+    "desc_nl": "Gemonteerd aan de voorkant van de koepel tussen de kanonnen om doelen te volgen.",
+    "details": [
+     {
+      "label_en": "Band",
+      "label_nl": "Band",
+      "value": "Ku band"
+     },
+     {
+      "label_en": "Range",
+      "label_nl": "Bereik",
+      "value": "15 km"
+     }
+    ]
+   },
+   {
+    "group": "sensors",
+    "name": "Optical sighting system",
+    "desc_en": "Provides passive target acquisition and engagement using stabilized periscopes.",
+    "desc_nl": "Biedt passieve doelwaarneming en -bestrijding met behulp van gestabiliseerde periscopen.",
+    "details": [
+     {
+      "label_en": "Magnification",
+      "label_nl": "Vergroting",
+      "value": "1.5x and 6x"
+     }
+    ]
+   },
+   {
+    "group": "weapons",
+    "name": "Oerlikon KDA autocannons",
+    "desc_en": "A pair of 35 mm autocannons carried in a fully rotating turret.",
+    "desc_nl": "Een paar 35 mm snelvuurkanonnen gedragen in een volledig roterende koepel.",
+    "details": [
+     {
+      "label_en": "Calibre",
+      "label_nl": "Kaliber",
+      "value": "35 mm"
+     }
+    ]
+   },
+   {
+    "group": "propulsion",
+    "name": "MB 838 CaM 500 multi-fuel engine",
+    "desc_en": "A 37.4-liter 10-cylinder multi-fuel engine with two mechanical superchargers.",
+    "desc_nl": "Een 37,4-liter 10-cilinder multifuelmotor met twee mechanische superchargers.",
+    "details": [
+     {
+      "label_en": "Power",
+      "label_nl": "Vermogen",
+      "value": "610 kW at 2200 RPM"
+     }
+    ]
+   },
+   {
+    "group": "propulsion",
+    "name": "ZF Friedrichshafen 4 HP-250 gearbox",
+    "desc_en": "Gearbox taken directly from the Leopard 1 main battle tank.",
+    "desc_nl": "Versnellingsbak rechtstreeks overgenomen van de Leopard 1 gevechtstank.",
+    "details": []
+   },
+   {
+    "group": "propulsion",
+    "name": "Daimler-Benz OM 314 auxiliary engine",
+    "desc_en": "A 4-cylinder diesel auxiliary engine for the energy supply system.",
+    "desc_nl": "Een 4-cilinder diesel hulpmotor voor het energievoorzieningssysteem.",
+    "details": [
+     {
+      "label_en": "Power",
+      "label_nl": "Vermogen",
+      "value": "66 kW"
+     },
+     {
+      "label_en": "Capacity",
+      "label_nl": "Capaciteit",
+      "value": "3.8 liter"
+     }
+    ]
+   }
+  ],
+  "strengths_en": [
+   "All-weather capability with advanced search and tracking radar systems",
+   "High mobility based on the proven Leopard 1 tank chassis",
+   "Highly effective in modern combat against drones and low-flying threats",
+   "Dual-gun setup providing high rate of fire"
+  ],
+  "strengths_nl": [
+   "All-weather inzetbaarheid met geavanceerde zoek- en volgradarsystemen",
+   "Hoge mobiliteit gebaseerd op het bewezen Leopard 1-tankonderstel",
+   "Uiterst effectief in moderne gevechten tegen drones en laagvliegende dreigingen",
+   "Dubbele kanonopstelling met een hoge vuursnelheid"
+  ],
+  "weaknesses_en": [
+   "Significantly more expensive than standard tanks (about three times the price of a normal Leopard 1)",
+   "Auxiliary engine consumes considerable fuel depending on operational status",
+   "Phased out by original operators like Germany prior to recent conflicts"
+  ],
+  "weaknesses_nl": [
+   "Aanzienlijk duurder dan standaard tanks (ongeveer driemaal de prijs van een normale Leopard 1)",
+   "Hulpmotor verbruikt aanzienlijk wat brandstof afhankelijk van de operationele status",
+   "Uitgefaseerd door oorspronkelijke gebruikers zoals Duitsland voorafgaand aan recente conflicten"
+  ],
+  "operators": [
+   {
+    "iso2": "de",
+    "country_en": "Germany",
+    "country_nl": "Duitsland",
+    "quantity": null,
+    "year": null,
+    "status": "former"
+   },
+   {
+    "iso2": "be",
+    "country_en": "Belgium",
+    "country_nl": "België",
+    "quantity": "55",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "nl",
+    "country_en": "Netherlands",
+    "country_nl": "Nederland",
+    "quantity": "95",
+    "year": null,
+    "status": "current"
+   }
+  ],
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/010_FZD_030.jpg/960px-010_FZD_030.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:010_FZD_030.jpg",
+   "artist": "Maverikkk",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "wiki_url": "https://en.wikipedia.org/wiki/Flakpanzer_Gepard",
+  "generated": "2026-12-11",
+  "source": "Wikipedia (CC BY-SA), summarised with AI",
+  "v": 2
+ },
+ "a400m": {
+  "type_en": "Military transport aircraft",
+  "type_nl": "Militair transportvliegtuig",
+  "manufacturer": "Airbus Defence and Space",
+  "in_service": "2013–present",
+  "role_en": "The A400M Atlas is a four-engine tactical airlifter with strategic capabilities, positioned between the C-130 and C-17. It is designed to transport heavy military payloads and vehicles over long ranges and can operate from short, soft, and rough landing strips. Additionally, it is used for paratroop dropping, medical evacuation, and aerial refueling.",
+  "role_nl": "De A400M Atlas is een viermotorig tactisch transportvliegtuig met strategische capaciteiten, gesitueerd tussen de C-130 en de C-17. Het is ontworpen om zware militaire ladingen en voertuigen over lange afstanden te vervoeren en kan opereren vanaf korte, zachte en onverharde landingsbanen. Daarnaast wordt het toestel ingezet voor het droppen van parachutisten, medische evacuaties en bijtanken in de lucht.",
+  "specs": [
+   {
+    "label_en": "Maximum payload",
+    "label_nl": "Maximale lading",
+    "value": "37,000 kg (37 tonnes)"
+   },
+   {
+    "label_en": "Maximum takeoff weight",
+    "label_nl": "Maximaal startgewicht",
+    "value": "141,000 kg"
+   },
+   {
+    "label_en": "Cruise speed",
+    "label_nl": "Kruissnelheid",
+    "value": "781 km/h (Mach 0.72 max)"
+   },
+   {
+    "label_en": "Range at max payload",
+    "label_nl": "Bereik bij max. lading",
+    "value": "3,300 km"
+   },
+   {
+    "label_en": "Ferry range",
+    "label_nl": "Overbrengingsbereik",
+    "value": "8,700 km"
+   },
+   {
+    "label_en": "Service ceiling",
+    "label_nl": "Dienstplafond",
+    "value": "12,200 m"
+   }
+  ],
+  "subsystems": [
+   {
+    "group": "propulsion",
+    "name": "Europrop TP400-D6",
+    "desc_en": "Turboprop engines that provide the aircraft with tactical airlift and high-speed cruise capabilities.",
+    "desc_nl": "Turbopropmotoren die het vliegtuig voorzien van tactische transport- en hogesnelheidscapaciteiten.",
+    "details": [
+     {
+      "label_en": "Power output",
+      "label_nl": "Vermogen",
+      "value": "8,200 kW (11,000 hp) each"
+     },
+     {
+      "label_en": "Configuration",
+      "label_nl": "Configuratie",
+      "value": "4 engines"
+     }
+    ]
+   },
+   {
+    "group": "propulsion",
+    "name": "Ratier-Figeac propellers",
+    "desc_en": "Variable pitch propellers with feathering and reversing capabilities for short-field operations.",
+    "desc_nl": "Propellers met verstelbare spoed, vaanstand en omkeerbare stuwkracht voor korte landingsbanen.",
+    "details": [
+     {
+      "label_en": "Number of blades",
+      "label_nl": "Aantal bladen",
+      "value": "8-bladed"
+     },
+     {
+      "label_en": "Diameter",
+      "label_nl": "Diameter",
+      "value": "5.3 m"
+     }
+    ]
+   },
+   {
+    "group": "protection",
+    "name": "J-MUSIC DIRCM",
+    "desc_en": "Directed Infrared Countermeasure system integrated into the Defensive Aids Sub-System to counter infrared-guided missiles.",
+    "desc_nl": "Gericht infrarood-tegenmaatregelensysteem geïntegreerd in het zelfbeschermingssysteem tegen infraroodgeleide raketten.",
+    "details": [
+     {
+      "label_en": "Technology basis",
+      "label_nl": "Technologiebasis",
+      "value": "Elbit Systems J-MUSIC"
+     },
+     {
+      "label_en": "Supplier",
+      "label_nl": "Leverancier",
+      "value": "Diehl Defence GmbH & Co. KG"
+     }
+    ]
+   },
+   {
+    "group": "protection",
+    "name": "Armouring kit",
+    "desc_en": "Modular protective armouring deployed to protect the aircraft and crew in active combat zones.",
+    "desc_nl": "Modulair pantserpakket ingezet om het toestel en de bemanning te beschermen in actieve oorlogsgebieden.",
+    "details": []
+   },
+   {
+    "group": "other",
+    "name": "Fly-by-wire flight control system",
+    "desc_en": "Flight control system using sidestick controllers and flight envelope protection, derived from commercial Airbus designs.",
+    "desc_nl": "Fly-by-wire besturingssysteem met sidesticks en vluchtgrensbescherming, afgeleid van commerciële Airbus-ontwerpen.",
+    "details": [
+     {
+      "label_en": "Cockpit type",
+      "label_nl": "Type cockpit",
+      "value": "Full glass cockpit"
+     }
+    ]
+   },
+   {
+    "group": "other",
+    "name": "Hydraulic and electrical actuation system",
+    "desc_en": "Dual-channel hydraulic channels supplemented by electrical and hybrid actuators to provide dissimilar redundancy against battle damage.",
+    "desc_nl": "Dubbel hydraulisch circuit aangevuld met elektrische en hybride actuatoren voor ongelijke redundantie tegen gevechtsschade.",
+    "details": [
+     {
+      "label_en": "Hydraulic pressure",
+      "label_nl": "Hydraulische druk",
+      "value": "20.7 MPa (3,000 psi)"
+     },
+     {
+      "label_en": "Hydraulic channels",
+      "label_nl": "Hydraulische circuits",
+      "value": "Dual channels"
+     }
+    ]
+   },
+   {
+    "group": "other",
+    "name": "Hose-and-drogue refuelling system",
+    "desc_en": "Optional equipment that allows the transport aircraft to conduct aerial refuelling of allied aircraft.",
+    "desc_nl": "Optionele uitrusting waarmee het transportvliegtuig andere geallieerde toestellen in de lucht kan bijtanken.",
+    "details": []
+   }
+  ],
+  "strengths_en": [
+   "High payload capacity of up to 37 tonnes, bridging the gap between tactical and strategic airlifters.",
+   "Capable of operating from short, soft, and rough landing strips (tactical takeoff distance of 980 m and landing of 770 m).",
+   "High structural survivability through dissimilar actuator redundancy and extensive use of composite materials.",
+   "Broad multi-role mission capability, including cargo, troop transport, paratroop drops, aeromedical evacuation, and aerial refueling."
+  ],
+  "strengths_nl": [
+   "Hoge laadcapaciteit van maximaal 37 ton, waarmee het de kloof overbrugt tussen tactische en strategische transportvliegtuigen.",
+   "Geschikt voor operaties vanaf korte, zachte en ruwe landingsbanen (tactische startbaanlengte van 980 m en landingsbaanlengte van 770 m).",
+   "Hoge overlevingskansen door ongelijke redundantie in actuatoren en uitgebreid gebruik van composietmaterialen.",
+   "Brede multi-inzetbaarheid, waaronder vracht, troepentransport, parachutespringen, medische evacuaties en bijtanken in de lucht."
+  ],
+  "weaknesses_en": [
+   "Early development was hampered by significant programme delays and severe cost overruns.",
+   "Difficulty finding secondary buyers for surplus aircraft, leading Germany to abandon plans to sell off 13 units.",
+   "Lack of interest from partner nations caused the cancellation of proposed multinational unit initiatives, such as the Lechfeld airlift wing."
+  ],
+  "weaknesses_nl": [
+   "Vroege ontwikkeling werd gehinderd door aanzienlijke programmavertragingen en zware kostenoverschrijdingen.",
+   "Moeite met het vinden van kopers voor overtollige toestellen, waardoor Duitsland plannen om 13 stuks door te verkopen moest staken.",
+   "Gebrek aan belangstelling van partnerlanden leidde tot het annuleren van multinationale initiatieven, zoals de transportvleugel op Lechfeld."
+  ],
+  "operators": [
+   {
+    "iso2": "fr",
+    "country_en": "France",
+    "country_nl": "Frankrijk",
+    "quantity": "14",
+    "year": 2018,
+    "status": "current"
+   },
+   {
+    "iso2": "gb",
+    "country_en": "United Kingdom",
+    "country_nl": "Verenigd Koninkrijk",
+    "quantity": "4",
+    "year": 2015,
+    "status": "current"
+   },
+   {
+    "iso2": "de",
+    "country_en": "Germany",
+    "country_nl": "Duitsland",
+    "quantity": "53",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "be",
+    "country_en": "Belgium",
+    "country_nl": "België",
+    "quantity": null,
+    "year": 2021,
+    "status": "current"
+   },
+   {
+    "iso2": "es",
+    "country_en": "Spain",
+    "country_nl": "Spanje",
+    "quantity": null,
+    "year": 2021,
+    "status": "current"
+   },
+   {
+    "iso2": "tr",
+    "country_en": "Turkey",
+    "country_nl": "Turkije",
+    "quantity": null,
+    "year": 2021,
+    "status": "current"
+   }
+  ],
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/German_Air_Force_Airbus_A400M_%28out_cropped%29.jpg/960px-German_Air_Force_Airbus_A400M_%28out_cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:German_Air_Force_Airbus_A400M_(out_cropped).jpg",
+   "artist": "Peng Chen",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "wiki_url": "https://en.wikipedia.org/wiki/Airbus_A400M_Atlas",
+  "generated": "2026-12-11",
+  "source": "Wikipedia (CC BY-SA), summarised with AI",
+  "v": 2
+ },
+ "uh-60": {
+  "type_en": "Medium-lift military utility helicopter",
+  "type_nl": "Middelzware militaire utiliteitshelikopter",
+  "manufacturer": "Sikorsky Aircraft",
+  "in_service": "1979–present",
+  "role_en": "The UH-60 Black Hawk is designed for tactical transport of troops, electronic warfare, and aeromedical evacuation missions. It is capable of moving an 11-man combat squad, airlifting cargo internally or externally, and repositioning artillery pieces such as a 105 mm howitzer. In active service globally, it performs air assault, VIP transport, search and rescue, and armed combat support missions.",
+  "role_nl": "De UH-60 Black Hawk is ontworpen voor tactisch troepentransport, elektronische oorlogsvoering en medische evacuaties. Het toestel kan een gevechtseenheid van 11 man vervoeren, vracht intern of extern inhijsen, en artilleriestukken zoals een 105mm-houwitser verplaatsen. In actieve dienst wereldwijd voert de helikopter luchtmobiele operaties, VIP-transport, opsporing en redding, en bewapende ondersteuningsmissies uit.",
+  "specs": [
+   {
+    "label_en": "Maximum speed",
+    "label_nl": "Maximale snelheid",
+    "value": "159 kn (294 km/h)"
+   },
+   {
+    "label_en": "Combat range",
+    "label_nl": "Gevechtsbereik",
+    "value": "320 nmi (590 km)"
+   },
+   {
+    "label_en": "Ferry range",
+    "label_nl": "Overbrengingsbereik",
+    "value": "1,199 nmi (2,221 km) with ESSS and external tanks"
+   },
+   {
+    "label_en": "Maximum takeoff weight",
+    "label_nl": "Maximaal startgewicht",
+    "value": "22,000 lb (9,979 kg)"
+   },
+   {
+    "label_en": "External sling load",
+    "label_nl": "Externe hijscapaciteit",
+    "value": "9,000 lb (4,100 kg)"
+   },
+   {
+    "label_en": "Service ceiling",
+    "label_nl": "Dienstplafond",
+    "value": "19,000 ft (5,800 m)"
+   }
+  ],
+  "subsystems": [
+   {
+    "group": "propulsion",
+    "name": "General Electric T700 turboshaft engines",
+    "desc_en": "Twin turboshaft engines powering the main and tail rotors, providing lift and operational flight performance.",
+    "desc_nl": "Twee turboshaft-motoren die de hoofd- en staartrotor aandrijven voor draagkracht en vliegprestaties.",
+    "details": [
+     {
+      "label_en": "Engine model",
+      "label_nl": "Motormodel",
+      "value": "2 × General Electric T700-GE-701C/D"
+     },
+     {
+      "label_en": "Power output",
+      "label_nl": "Vermogen",
+      "value": "1,902 shp (1,418 kW) each (max 2,000 shp / 1,500 kW on -701D)"
+     }
+    ]
+   },
+   {
+    "group": "propulsion",
+    "name": "Four-blade rotor system",
+    "desc_en": "Fully articulated four-blade main rotor with elastomeric bearings, accompanied by a canted tail rotor with a rigid crossbeam.",
+    "desc_nl": "Volledig scharnierende vierbladige hoofdrotor met elastomeerlagers, gecombineerd met een schuin geplaatste staartrotor met een stijve dwarsbalk.",
+    "details": [
+     {
+      "label_en": "Main rotor diameter",
+      "label_nl": "Hoofdrotordiameter",
+      "value": "53 ft 8 in (16.36 m)"
+     },
+     {
+      "label_en": "Main rotor area",
+      "label_nl": "Hoofdrotoroppervlak",
+      "value": "2,260 sq ft (210 m2)"
+     }
+    ]
+   },
+   {
+    "group": "weapons",
+    "name": "Door and cabin armament",
+    "desc_en": "Crew-served machine guns mounted in door or window positions for defensive firepower and suppressing fire.",
+    "desc_nl": "Boordwapens bediend door bemanningsleden in de deur- of raamposities voor zelfverdediging en dekkingsvuur.",
+    "details": [
+     {
+      "label_en": "Available guns",
+      "label_nl": "Beschikbare boordwapens",
+      "value": "2 × 7.62 mm M240, 2 × 7.62 mm M134 minigun, or 2 × 12.7 mm GAU-19"
+     }
+    ]
+   },
+   {
+    "group": "weapons",
+    "name": "External Stores Support System (ESSS)",
+    "desc_en": "Stub wing mounts fitted to the fuselage providing hardpoints to carry fuel tanks or heavy offensive munitions.",
+    "desc_nl": "Stompvleugels gemonteerd op de romp met ophangpunten voor extra brandstoftanks of zware aanvalsbewapening.",
+    "details": [
+     {
+      "label_en": "Hardpoints",
+      "label_nl": "Wapengeleidingspunten",
+      "value": "4 (2 per wing)"
+     },
+     {
+      "label_en": "Armament payload capacity",
+      "label_nl": "Wapenlaadvermogen",
+      "value": "10,000 lb (4,500 kg)"
+     },
+     {
+      "label_en": "Rocket pods",
+      "label_nl": "Raketwerpers",
+      "value": "70 mm Hydra 70 in 7-tube (M260) or 19-tube (M261) pods"
+     },
+     {
+      "label_en": "Missiles",
+      "label_nl": "Geleide wapens",
+      "value": "Up to 4× AGM-114 Hellfire or 2× AIM-92 Stinger per hardpoint"
+     }
+    ]
+   },
+   {
+    "group": "sensors",
+    "name": "Global Positioning System (GPS) and Avionics",
+    "desc_en": "Electronic suite that supplies navigation, flight positioning, and situational awareness to improve mission survivability.",
+    "desc_nl": "Elektronische suite die navigatie, positiebepaling en situationeel bewustzijn levert om de overlevingskansen te vergroten.",
+    "details": [
+     {
+      "label_en": "Navigation system",
+      "label_nl": "Navigatiesysteem",
+      "value": "Global Positioning System (GPS)"
+     }
+    ]
+   },
+   {
+    "group": "other",
+    "name": "Integrated Vehicle Health Management System (IVHMS)",
+    "desc_en": "Onboard computer system fitted on the UH-60M for monitoring vehicle mechanical health and operational status.",
+    "desc_nl": "Boordcomputersysteem op de UH-60M voor het monitoren van de mechanische gezondheid en de operationele status.",
+    "details": [
+     {
+      "label_en": "Equipped variant",
+      "label_nl": "Uitgeruste variant",
+      "value": "UH-60M"
+     }
+    ]
+   },
+   {
+    "group": "protection",
+    "name": "Crashworthy External Fuel System (CEFS)",
+    "desc_en": "Upgraded external fuel carriage system that integrates crash-resistant tanks and self-sealing fuel lines.",
+    "desc_nl": "Gemoderniseerd extern brandstofsysteem met crashbestendige tanks en zelfdichtende brandstofleidingen.",
+    "details": [
+     {
+      "label_en": "Tank configuration",
+      "label_nl": "Tankconfiguratie",
+      "value": "Up to four 200 US gal (760 L) crashworthy tanks"
+     },
+     {
+      "label_en": "Fuel lines",
+      "label_nl": "Brandstofleidingen",
+      "value": "Self-sealing"
+     }
+    ]
+   },
+   {
+    "group": "weapons",
+    "name": "VOLCANO Minefield Dispersal System",
+    "desc_en": "Specialized dispersal system designed to rapidly deploy minefields from the helicopter.",
+    "desc_nl": "Gespecialiseerd verspreidingssysteem ontworpen om snel mijnenvelden vanuit de helikopter te leggen.",
+    "details": [
+     {
+      "label_en": "System type",
+      "label_nl": "Systeemtype",
+      "value": "Minefield dispersal system"
+     }
+    ]
+   }
+  ],
+  "strengths_en": [
+   "High multi-mission versatility, supporting tactical troop transport, medical evacuation, electronic warfare, and heavy cargo lifting.",
+   "Low profile design engineered specifically to allow strategic airlift inside C-130 Hercules transport aircraft with minimal disassembly.",
+   "Substantial external load capacity, capable of slinging up to 9,000 lb (4,100 kg) or mounting 10,000 lb of weapons and fuel via ESSS.",
+   "Wide global adoption with service in 35 countries as of 2024 and continuous modernization through glass cockpit and improved engine programs."
+  ],
+  "strengths_nl": [
+   "Hoge inzetbaarheid voor meerdere missies, zoals troepentransport, medische evacuaties, elektronische oorlogsvoering en extern vrachtvervoer.",
+   "Laag rompprofiel dat specifiek is ontworpen voor strategisch luchttransport in C-130 Hercules-vliegtuigen na beperkte demontage.",
+   "Aanzienlijke externe laadcapaciteit tot 4.100 kg aan de hijshaak of 4.500 kg aan bewapening en brandstof via het ESSS-vleugelsysteem.",
+   "Brede wereldwijde verspreiding met dienst in 35 landen per 2024 en voortdurende modernisering via glazen cockpits en sterkere motoren."
+  ],
+  "weaknesses_en": [
+   "Carrying four full external fuel tanks on the ESSS stub wings obstructs the field of fire for door-mounted defensive guns.",
+   "Varying unit costs depending on equipment fit, ranging from $5.9 million for standard models up to $10.2 million for specialized variants."
+  ],
+  "weaknesses_nl": [
+   "Het meevoeren van vier externe brandstoftanks aan de ESSS-vleugels belemmert het schootsveld van de boordwapens in de cabinedeuren.",
+   "Variërende stukskosten afhankelijk van uitrustingsniveau, oplopend van 5,9 miljoen dollar voor standaardmodellen tot 10,2 miljoen dollar voor gespecialiseerde versies."
+  ],
+  "operators": [
+   {
+    "iso2": "af",
+    "country_en": "Afghanistan",
+    "country_nl": "Afghanistan",
+    "quantity": null,
+    "year": 2021,
+    "status": "current"
+   },
+   {
+    "iso2": "al",
+    "country_en": "Albania",
+    "country_nl": "Albanië",
+    "quantity": "2",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "ar",
+    "country_en": "Argentina",
+    "country_nl": "Argentinië",
+    "quantity": "2",
+    "year": 2026,
+    "status": "ordered"
+   },
+   {
+    "iso2": "au",
+    "country_en": "Australia",
+    "country_nl": "Australië",
+    "quantity": "15",
+    "year": 2025,
+    "status": "current"
+   },
+   {
+    "iso2": "at",
+    "country_en": "Austria",
+    "country_nl": "Oostenrijk",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "bh",
+    "country_en": "Bahrain",
+    "country_nl": "Bahrein",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "br",
+    "country_en": "Brazil",
+    "country_nl": "Brazilië",
+    "quantity": "26",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "bn",
+    "country_en": "Brunei",
+    "country_nl": "Brunei",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "ca",
+    "country_en": "Canada",
+    "country_nl": "Canada",
+    "quantity": "2",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "cl",
+    "country_en": "Chile",
+    "country_nl": "Chili",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "cn",
+    "country_en": "China",
+    "country_nl": "China",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "co",
+    "country_en": "Colombia",
+    "country_nl": "Colombia",
+    "quantity": "36",
+    "year": 2013,
+    "status": "current"
+   },
+   {
+    "iso2": "hr",
+    "country_en": "Croatia",
+    "country_nl": "Kroatië",
+    "quantity": "4",
+    "year": 2024,
+    "status": "current"
+   },
+   {
+    "iso2": "eg",
+    "country_en": "Egypt",
+    "country_nl": "Egypte",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "gr",
+    "country_en": "Greece",
+    "country_nl": "Griekenland",
+    "quantity": "35",
+    "year": 2024,
+    "status": "ordered"
+   },
+   {
+    "iso2": "id",
+    "country_en": "Indonesia",
+    "country_nl": "Indonesië",
+    "quantity": "22",
+    "year": 2023,
+    "status": "ordered"
+   },
+   {
+    "iso2": "il",
+    "country_en": "Israel",
+    "country_nl": "Israël",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "jp",
+    "country_en": "Japan",
+    "country_nl": "Japan",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "jo",
+    "country_en": "Jordan",
+    "country_nl": "Jordanië",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "xk",
+    "country_en": "Kosovo",
+    "country_nl": "Kosovo",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "lv",
+    "country_en": "Latvia",
+    "country_nl": "Letland",
+    "quantity": "2",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "lt",
+    "country_en": "Lithuania",
+    "country_nl": "Litouwen",
+    "quantity": "2",
+    "year": 2025,
+    "status": "current"
+   },
+   {
+    "iso2": "my",
+    "country_en": "Malaysia",
+    "country_nl": "Maleisië",
+    "quantity": "2",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "mx",
+    "country_en": "Mexico",
+    "country_nl": "Mexico",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "ma",
+    "country_en": "Morocco",
+    "country_nl": "Marokko",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "no",
+    "country_en": "Norway",
+    "country_nl": "Noorwegen",
+    "quantity": "36",
+    "year": null,
+    "status": "ordered"
+   },
+   {
+    "iso2": "ph",
+    "country_en": "Philippines",
+    "country_nl": "Filipijnen",
+    "quantity": "47",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "pl",
+    "country_en": "Poland",
+    "country_nl": "Polen",
+    "quantity": "4",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "pt",
+    "country_en": "Portugal",
+    "country_nl": "Portugal",
+    "quantity": "16",
+    "year": null,
+    "status": "ordered"
+   },
+   {
+    "iso2": "sa",
+    "country_en": "Saudi Arabia",
+    "country_nl": "Saoedi-Arabië",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "kr",
+    "country_en": "South Korea",
+    "country_nl": "Zuid-Korea",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "sk",
+    "country_en": "Slovakia",
+    "country_nl": "Slowakije",
+    "quantity": "11",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "se",
+    "country_en": "Sweden",
+    "country_nl": "Zweden",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "tw",
+    "country_en": "Taiwan",
+    "country_nl": "Taiwan",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "th",
+    "country_en": "Thailand",
+    "country_nl": "Thailand",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "tn",
+    "country_en": "Tunisia",
+    "country_nl": "Tunesië",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "tr",
+    "country_en": "Turkey",
+    "country_nl": "Turkije",
+    "quantity": "6",
+    "year": null,
+    "status": "ordered"
+   },
+   {
+    "iso2": "us",
+    "country_en": "United States",
+    "country_nl": "Verenigde Staten",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   }
+  ],
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/National-Guard-UH-60-Black-Hawk-operations-at-Fort-McCoy.jpg/960px-National-Guard-UH-60-Black-Hawk-operations-at-Fort-McCoy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:National-Guard-UH-60-Black-Hawk-operations-at-Fort-McCoy.jpg",
+   "artist": "147th Aviation Regiment",
+   "license": "Public domain",
+   "license_url": null
+  },
+  "wiki_url": "https://en.wikipedia.org/wiki/Sikorsky_UH-60_Black_Hawk",
+  "generated": "2026-12-11",
+  "source": "Wikipedia (CC BY-SA), summarised with AI",
+  "v": 2
+ },
+ "mi-8": {
+  "type_en": "Medium twin-turbine helicopter",
+  "type_nl": "Middelzware tweemotorige turbinehelikopter",
+  "manufacturer": "Mil / TsAGI",
+  "in_service": "1967–present",
+  "role_en": "The Mi-8 / Mi-17 family is primarily employed as a medium transport helicopter for carrying personnel, stretchers, or cargo. In addition to transport duties, the platform is configured to serve as an armed gunship, an airborne command post, and a reconnaissance platform. It remains one of the most widely operated military rotorcraft families globally, with production continuing in Russia.",
+  "role_nl": "De Mi-8 / Mi-17-familie wordt voornamelijk ingezet als middelzware transporthelikopter voor het vervoeren van personeel, brancards of vracht. Naast transporttaken kan het toestel fungeren als bewapende gevechtshelikopter, vliegende commandopost en verkenningsplatform. Het behoort wereldwijd tot de meest ingezette militaire helikopterfamilies, waarbij de productie in Rusland nog altijd voortduurt.",
+  "specs": [
+   {
+    "label_en": "Maximum speed",
+    "label_nl": "Topsnelheid",
+    "value": "250 km/h (160 mph, 130 kn)"
+   },
+   {
+    "label_en": "Cruise speed",
+    "label_nl": "Kruissnelheid",
+    "value": "240 km/h (150 mph, 130 kn)"
+   },
+   {
+    "label_en": "Range",
+    "label_nl": "Bereik",
+    "value": "495 km (ferry range: 960 km)"
+   },
+   {
+    "label_en": "Service ceiling",
+    "label_nl": "Dienstplafond",
+    "value": "5,000 m (16,000 ft)"
+   },
+   {
+    "label_en": "Max takeoff weight",
+    "label_nl": "Maximaal startgewicht",
+    "value": "13,000 kg (28,660 lb)"
+   },
+   {
+    "label_en": "Payload capacity",
+    "label_nl": "Laadvermogen",
+    "value": "24 passengers or 12 stretchers or 4,000 kg"
+   }
+  ],
+  "subsystems": [
+   {
+    "group": "propulsion",
+    "name": "Klimov TV3-117MT",
+    "desc_en": "Twin turboshaft engines that power the main rotor gearbox and drive the aircraft.",
+    "desc_nl": "Twee turboshaftmotoren die de hoofdrotor en de aandrijving van het toestel verzorgen.",
+    "details": [
+     {
+      "label_en": "Power output",
+      "label_nl": "Vermogen",
+      "value": "2 × 1,454 kW (1,950 hp)"
+     },
+     {
+      "label_en": "Engine type",
+      "label_nl": "Motortype",
+      "value": "Turboshaft"
+     }
+    ]
+   },
+   {
+    "group": "weapons",
+    "name": "External hardpoints",
+    "desc_en": "Six external weapon stations designed to carry unguided rockets, guided anti-tank missiles, or bombs.",
+    "desc_nl": "Zes externe wapenophangpunten voor het meevoeren van ongeleide raketten, geleide antitankraketten of bommen.",
+    "details": [
+     {
+      "label_en": "Total capacity",
+      "label_nl": "Totale capaciteit",
+      "value": "4,000 kg (8,818 lb)"
+     },
+     {
+      "label_en": "Hardpoints",
+      "label_nl": "Ophangpunten",
+      "value": "6"
+     },
+     {
+      "label_en": "Compatible rockets",
+      "label_nl": "Compatibele raketten",
+      "value": "57 mm S-5 rockets"
+     },
+     {
+      "label_en": "Anti-tank missiles",
+      "label_nl": "Antitankraketten",
+      "value": "9M17 Phalanga ATGMs"
+     }
+    ]
+   },
+   {
+    "group": "weapons",
+    "name": "Side-mounted machine guns",
+    "desc_en": "Pintle-mounted defensive guns installed at the side doors or openings.",
+    "desc_nl": "Defensieve machinegeweren gemonteerd aan de zijdeuren of zijopeningen.",
+    "details": [
+     {
+      "label_en": "Type",
+      "label_nl": "Type",
+      "value": "PK machine gun"
+     },
+     {
+      "label_en": "Quantity",
+      "label_nl": "Aantal",
+      "value": "1 or 2"
+     }
+    ]
+   }
+  ],
+  "strengths_en": [
+   "High multi-role adaptability (transport, airborne command post, armed gunship, reconnaissance)",
+   "Significant cargo and troop capacity (up to 4,000 kg payload, 24 troops, or 12 stretchers)",
+   "Massive production base and global ubiquity (over 17,000 units produced for more than 50 nations)",
+   "Heavy external weapon payload of up to 4,000 kg across six hardpoints"
+  ],
+  "strengths_nl": [
+   "Hoge veelzijdigheid in rollen (transport, vliegende commandopost, bewapend platform, verkenning)",
+   "Aanzienlijke transportcapaciteit (tot 4.000 kg lading, 24 manschappen of 12 brancards)",
+   "Enorme productie- en verspreidingsschaal (meer dan 17.000 eenheden gebouwd voor ruim 50 landen)",
+   "Groot extern wapenlaadvermogen tot 4.000 kg verdeeld over zes ophangpunten"
+  ],
+  "weaknesses_en": [
+   "Relatively modest operational combat radius without ferry tanks (495 km standard range)",
+   "Moderate flight speeds with a maximum speed of 250 km/h",
+   "Operational ceiling limited to 5,000 m"
+  ],
+  "weaknesses_nl": [
+   "Relatief beperkt standaard vliegbereik zonder extra tanks (495 km)",
+   "Matige vliegsnelheden met een maximumsnelheid van 250 km/u",
+   "Dienstplafond beperkt tot 5.000 m"
+  ],
+  "operators": [
+   {
+    "iso2": "al",
+    "country_en": "Albania",
+    "country_nl": "Albanië",
+    "quantity": null,
+    "year": null,
+    "status": "former"
+   },
+   {
+    "iso2": "bd",
+    "country_en": "Bangladesh",
+    "country_nl": "Bangladesh",
+    "quantity": null,
+    "year": null,
+    "status": "former"
+   },
+   {
+    "iso2": "bj",
+    "country_en": "Benin",
+    "country_nl": "Benin",
+    "quantity": null,
+    "year": null,
+    "status": "former"
+   },
+   {
+    "iso2": "cs",
+    "country_en": "Serbia and Montenegro",
+    "country_nl": "Servië en Montenegro",
+    "quantity": null,
+    "year": null,
+    "status": "former"
+   },
+   {
+    "iso2": "hr",
+    "country_en": "Croatia",
+    "country_nl": "Kroatië",
+    "quantity": null,
+    "year": null,
+    "status": "former"
+   },
+   {
+    "iso2": "dd",
+    "country_en": "East Germany",
+    "country_nl": "Oost-Duitsland",
+    "quantity": null,
+    "year": null,
+    "status": "former"
+   },
+   {
+    "iso2": "fi",
+    "country_en": "Finland",
+    "country_nl": "Finland",
+    "quantity": null,
+    "year": null,
+    "status": "former"
+   },
+   {
+    "iso2": "de",
+    "country_en": "Germany",
+    "country_nl": "Duitsland",
+    "quantity": null,
+    "year": null,
+    "status": "former"
+   },
+   {
+    "iso2": "gy",
+    "country_en": "Guyana",
+    "country_nl": "Guyana",
+    "quantity": null,
+    "year": null,
+    "status": "former"
+   },
+   {
+    "iso2": "lv",
+    "country_en": "Latvia",
+    "country_nl": "Letland",
+    "quantity": null,
+    "year": null,
+    "status": "former"
+   },
+   {
+    "iso2": "pk",
+    "country_en": "Pakistan",
+    "country_nl": "Pakistan",
+    "quantity": null,
+    "year": null,
+    "status": "former"
+   },
+   {
+    "iso2": "py",
+    "country_en": "Paraguay",
+    "country_nl": "Paraguay",
+    "quantity": null,
+    "year": null,
+    "status": "former"
+   },
+   {
+    "iso2": "ro",
+    "country_en": "Romania",
+    "country_nl": "Roemenië",
+    "quantity": null,
+    "year": null,
+    "status": "former"
+   },
+   {
+    "iso2": "sk",
+    "country_en": "Slovakia",
+    "country_nl": "Slowakije",
+    "quantity": null,
+    "year": null,
+    "status": "former"
+   },
+   {
+    "iso2": "so",
+    "country_en": "Somalia",
+    "country_nl": "Somalië",
+    "quantity": null,
+    "year": null,
+    "status": "former"
+   },
+   {
+    "iso2": "su",
+    "country_en": "Soviet Union",
+    "country_nl": "Sovjet-Unie",
+    "quantity": null,
+    "year": null,
+    "status": "former"
+   },
+   {
+    "iso2": "sy",
+    "country_en": "Syria",
+    "country_nl": "Syrië",
+    "quantity": null,
+    "year": null,
+    "status": "former"
+   },
+   {
+    "iso2": "yu",
+    "country_en": "Yugoslavia",
+    "country_nl": "Joegoslavië",
+    "quantity": null,
+    "year": null,
+    "status": "former"
+   }
+  ],
+  "image": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Mil_Mi-8P%2C_Baltic_Airlines_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Mil_Mi-8P,_Baltic_Airlines_(cropped).jpg",
+   "artist": "Igor Dvurekov",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0"
+  },
+  "wiki_url": "https://en.wikipedia.org/wiki/Mil_Mi-8",
+  "generated": "2026-12-11",
+  "source": "Wikipedia (CC BY-SA), summarised with AI",
+  "v": 2
+ },
+ "akinci": {
+  "type_en": "High-altitude long-endurance unmanned combat aerial vehicle",
+  "type_nl": "Onbemand gevechtsvliegtuig voor grote hoogten en lange vluchtduur (HALE UCAV)",
+  "manufacturer": "Baykar",
+  "in_service": "2021-present",
+  "role_en": "The Bayraktar Akıncı is a heavy, twin-engine unmanned combat aerial vehicle designed for multirole strike, reconnaissance, and air-to-air engagements. It is employed by several armed forces for precision ground strikes, air-to-air drone interdiction, and maritime torpedo delivery. The platform also routinely conducts intelligence, surveillance, reconnaissance (ISR), and humanitarian disaster support missions.",
+  "role_nl": "De Bayraktar Akıncı is een zwaar, tweemotorig onbemand gevechtsvliegtuig ontworpen voor veelzijdige precisieaanvallen, verkenning en lucht-luchtgevechten. Het toestel wordt door diverse krijgsmachten ingezet voor precisiebombardementen, het onderscheppen van andere drones en de inzet van torpedo's. Daarnaast voert het platform regelmatig verkennings-, bewakings- (ISR) en humanitaire rampenbestrijdingsmissies uit.",
+  "specs": [
+   {
+    "label_en": "Maximum takeoff weight",
+    "label_nl": "Maximaal startgewicht",
+    "value": "6,000 kg"
+   },
+   {
+    "label_en": "Payload capacity",
+    "label_nl": "Nuttig laadvermogen",
+    "value": "1,500 kg (over 1,500 kg / 3,307 lb)"
+   },
+   {
+    "label_en": "Wingspan",
+    "label_nl": "Spanwijdte",
+    "value": "20 m"
+   },
+   {
+    "label_en": "Maximum speed",
+    "label_nl": "Maximale snelheid",
+    "value": "361 km/h"
+   },
+   {
+    "label_en": "Range",
+    "label_nl": "Bereik",
+    "value": "7,500 km"
+   },
+   {
+    "label_en": "Service ceiling",
+    "label_nl": "Dienstplafond",
+    "value": "13,716 m (45,000 ft)"
+   }
+  ],
+  "subsystems": [
+   {
+    "group": "sensors",
+    "name": "Aselsan MURAD 100-A",
+    "desc_en": "Active electronically scanned array (AESA) radar system providing search and tracking capabilities.",
+    "desc_nl": "Actief elektronisch gescand phased-array (AESA) radarsysteem voor zoek- en volgfunctionaliteiten.",
+    "details": [
+     {
+      "label_en": "Type",
+      "label_nl": "Type",
+      "value": "AESA radar"
+     }
+    ]
+   },
+   {
+    "group": "sensors",
+    "name": "Radar Suite",
+    "desc_en": "Integrated radar array that includes synthetic-aperture, air-to-air, and collision avoidance capabilities.",
+    "desc_nl": "Geïntegreerde radarset met synthetische apertuur, lucht-lucht- en botsingsvermijdingsfunctionaliteiten.",
+    "details": [
+     {
+      "label_en": "Capabilities",
+      "label_nl": "Capaciteiten",
+      "value": "Air-to-air radar, collision avoidance radar, advanced synthetic-aperture radar"
+     }
+    ]
+   },
+   {
+    "group": "sensors",
+    "name": "Electro-Optical Reconnaissance System",
+    "desc_en": "Targeting and surveillance optical payload options mounted to detect, track, and designate targets.",
+    "desc_nl": "Optische richt- en verkenningssystemen voor het detecteren, volgen en aanwijzen van doelen.",
+    "details": [
+     {
+      "label_en": "Payload options",
+      "label_nl": "Laadvermogen-opties",
+      "value": "Aselsan ASELFLIR 600, Aselsan ASELFLIR 500, or Aselsan CATS"
+     }
+    ]
+   },
+   {
+    "group": "weapons",
+    "name": "Armament Hardpoints",
+    "desc_en": "External mounting stations capable of carrying a wide variety of missiles, guided bombs, loitering munitions, and torpedoes.",
+    "desc_nl": "Externe ophangpunten geschikt voor het meevoeren van een breed scala aan raketten, geleide bommen, rondhangende munitie en torpedo's.",
+    "details": [
+     {
+      "label_en": "Number of hardpoints",
+      "label_nl": "Aantal ophangpunten",
+      "value": "8"
+     },
+     {
+      "label_en": "Carried torpedo",
+      "label_nl": "Meegevoerde torpedo",
+      "value": "Roketsan Orka"
+     }
+    ]
+   },
+   {
+    "group": "protection",
+    "name": "Electronic Warfare Suite",
+    "desc_en": "Integrated onboard protection systems designed to detect hostile signals and counter electronic threats.",
+    "desc_nl": "Geïntegreerde elektronische oorlogvoeringssystemen aan boord om vijandelijke signalen te detecteren en tegenmaatregelen te bieden.",
+    "details": [
+     {
+      "label_en": "System types",
+      "label_nl": "Systeemtypen",
+      "value": "Electronic support and ECM systems"
+     }
+    ]
+   },
+   {
+    "group": "communications",
+    "name": "Dual Satellite Communication System",
+    "desc_en": "Satellite communication link supporting beyond-line-of-sight control and data transmission.",
+    "desc_nl": "Satellietcommunicatieverbinding die besturing en gegevensoverdracht voorbij de zichtlijn ondersteunt.",
+    "details": [
+     {
+      "label_en": "Type",
+      "label_nl": "Type",
+      "value": "Dual satellite communication systems"
+     }
+    ]
+   },
+   {
+    "group": "propulsion",
+    "name": "AI-450T Turboprop Engines (Variant A)",
+    "desc_en": "Dual turboprop engines powering the Akıncı-A baseline model.",
+    "desc_nl": "Dubbele turbopropmotoren die de Akıncı-A basisvariant aandrijven.",
+    "details": [
+     {
+      "label_en": "Manufacturer / Model",
+      "label_nl": "Fabrikant / Model",
+      "value": "2 × Ivchenko-Progress Motor Sich AI-450T"
+     },
+     {
+      "label_en": "Power output",
+      "label_nl": "Vermogen",
+      "value": "340 kW (450 hp) each"
+     }
+    ]
+   },
+   {
+    "group": "propulsion",
+    "name": "PT6A Turboprop Engines (Variants B & C)",
+    "desc_en": "High-output turboprop engines providing increased performance for higher-tier variants.",
+    "desc_nl": "Krachtige turbopropmotoren die zorgen voor betere prestaties op zwaardere varianten.",
+    "details": [
+     {
+      "label_en": "B Variant model & power",
+      "label_nl": "B-variant model en vermogen",
+      "value": "2 × PT6A-135A, 560 kW (750 hp) each"
+     },
+     {
+      "label_en": "C Variant model & power",
+      "label_nl": "C-variant model en vermogen",
+      "value": "2 × Pratt & Whitney Canada PT6, 630 kW (850 hp) each"
+     },
+     {
+      "label_en": "Propeller type",
+      "label_nl": "Propellertype",
+      "value": "5-bladed composite constant-speed propeller"
+     }
+    ]
+   }
+  ],
+  "strengths_en": [
+   "Versatile multirole armament compatibility, including air-to-air missiles, cruise missiles, glide bombs, and torpedoes.",
+   "Proven air-to-air combat capability with confirmed kills against other fixed-wing UCAVs.",
+   "Long endurance of 24+ hours and high operating ceiling up to 13,716 m (45,000 ft).",
+   "High payload capacity of over 1,500 kg on a 6,000 kg airframe."
+  ],
+  "strengths_nl": [
+   "Veelzijdige inzetbaarheid van bewapening, inclusief lucht-luchtraketten, kruisvluchtwapens, glijbommen en torpedo's.",
+   "Bewezen capaciteit in lucht-luchtgevechten met bevestigde neerhalingen van andere vastevleugel-UCAV's.",
+   "Lange vluchtduur van meer dan 24 uur en een hoog dienstplafond tot 13.716 m (45.000 ft).",
+   "Grote laadcapaciteit van meer dan 1.500 kg op een casco van 6.000 kg."
+  ],
+  "weaknesses_en": [
+   "Vulnerable to surface-to-air and air defence systems, with combat losses recorded in Algeria, Iraq, Libya, and Yemen.",
+   "Relatively low cruising speed of 280 km/h compared to manned combat aircraft.",
+   "Susceptible to friendly-fire or adversary drone-on-drone engagements, as demonstrated by losses in Sudan."
+  ],
+  "weaknesses_nl": [
+   "Kwetsbaar voor luchtverdedigingssystemen en luchtdoelraketten, getuige gevechtsverliezen in Algerije, Irak, Libië en Jemen.",
+   "Relatief lage kruissnelheid van 280 km/u in vergelijking met bemande gevechtsvliegtuigen.",
+   "Gevoelig voor uitschakeling door vijandelijke drones of onderscheppingen, zoals gebleken tijdens incidenten in Soedan."
+  ],
+  "operators": [
+   {
+    "iso2": "tr",
+    "country_en": "Turkey",
+    "country_nl": "Turkije",
+    "quantity": "18+ operational (8+ Land Forces, 6+ Air Force, 3 Gendarmerie, 1 MIT)",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "az",
+    "country_en": "Azerbaijan",
+    "country_nl": "Azerbeidzjan",
+    "quantity": "3",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "bf",
+    "country_en": "Burkina Faso",
+    "country_nl": "Burkina Faso",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "et",
+    "country_en": "Ethiopia",
+    "country_nl": "Ethiopië",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "ly",
+    "country_en": "Libya",
+    "country_nl": "Libië",
+    "quantity": "At least 1",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "ma",
+    "country_en": "Morocco",
+    "country_nl": "Marokko",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "pk",
+    "country_en": "Pakistan",
+    "country_nl": "Pakistan",
+    "quantity": "6-7",
+    "year": 2023,
+    "status": "current"
+   },
+   {
+    "iso2": "so",
+    "country_en": "Somalia",
+    "country_nl": "Somalië",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "ae",
+    "country_en": "United Arab Emirates",
+    "country_nl": "Verenigde Arabische Emiraten",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "sa",
+    "country_en": "Saudi Arabia",
+    "country_nl": "Saoedi-Arabië",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "sd",
+    "country_en": "Sudan",
+    "country_nl": "Soedan",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "ml",
+    "country_en": "Mali",
+    "country_nl": "Mali",
+    "quantity": "4 (2 delivered in 2024, 2 in 2026)",
+    "year": 2026,
+    "status": "current"
+   },
+   {
+    "iso2": "kg",
+    "country_en": "Kyrgyzstan",
+    "country_nl": "Kirgizië",
+    "quantity": null,
+    "year": null,
+    "status": "ordered"
+   },
+   {
+    "iso2": "id",
+    "country_en": "Indonesia",
+    "country_nl": "Indonesië",
+    "quantity": "9",
+    "year": 2025,
+    "status": "ordered"
+   }
+  ],
+  "image": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Bayraktar_Ak%C4%B1nc%C4%B1_of_the_Azerbaijani_Air_Force.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Bayraktar_Ak%C4%B1nc%C4%B1_of_the_Azerbaijani_Air_Force.jpg",
+   "artist": "Press Service of the President of the Republic of Azerbaijan",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "wiki_url": "https://en.wikipedia.org/wiki/Baykar_Bayraktar_Ak%C4%B1nc%C4%B1",
+  "generated": "2026-12-11",
+  "source": "Wikipedia (CC BY-SA), summarised with AI",
+  "v": 2
+ },
+ "orlan-10": {
+  "type_en": "Reconnaissance unmanned aerial vehicle",
+  "type_nl": "Verkenningsonbemand luchtvaartuig",
+  "manufacturer": "Special Technology Center (STC)",
+  "in_service": "2010–present",
+  "role_en": "The Orlan-10 is a reconnaissance unmanned aerial vehicle developed for the Russian Armed Forces. Drones are usually deployed in groups of two or three, where the first is used for reconnaissance, the second for electronic warfare, and the third as a data relay. It provides the operator with a sufficient view of the battlefield to identify targets.",
+  "role_nl": "De Orlan-10 is een onbemand verkenningsluchtuig ontwikkeld voor de Russische strijdkrachten. Drones worden meestal ingezet in groepen van twee of drie, waarbij de eerste wordt gebruikt voor verkenning, de tweede voor elektronische oorlogsvoering en de derde als datarelais. Het biedt de operator voldoende zicht op het slagveld om doelen te identificeren.",
+  "specs": [
+   {
+    "label_en": "Max takeoff weight",
+    "label_nl": "Max. startgewicht",
+    "value": "15 kg"
+   },
+   {
+    "label_en": "Capacity",
+    "label_nl": "Laadvermogen",
+    "value": "6 kg payload"
+   },
+   {
+    "label_en": "Maximum speed",
+    "label_nl": "Maximumsnelheid",
+    "value": "150 km/h"
+   },
+   {
+    "label_en": "Combat range",
+    "label_nl": "Gevechtsbereik",
+    "value": "110 km"
+   },
+   {
+    "label_en": "Endurance",
+    "label_nl": "Uithoudingsvermogen",
+    "value": "16 hours"
+   },
+   {
+    "label_en": "Service ceiling",
+    "label_nl": "Plafond",
+    "value": "5,000 m"
+   }
+  ],
+  "subsystems": [
+   {
+    "group": "propulsion",
+    "name": "Saito Manufacturing FA-62B",
+    "desc_en": "Single-cylinder four-stroke glow fuel piston engine providing propulsion.",
+    "desc_nl": "Enkelcilinder viertakt gloeibandzuigermotor die voor voortstuwing zorgt.",
+    "details": [
+     {
+      "label_en": "Power",
+      "label_nl": "Vermogen",
+      "value": "0.71 kW"
+     }
+    ]
+   },
+   {
+    "group": "sensors",
+    "name": "Optical and Thermal Imaging Payload",
+    "desc_en": "Includes digital SLR and infrared cameras for optical and thermal imaging.",
+    "desc_nl": "Bevat digitale spiegelreflex- en infraroodcamera's voor optische en thermische beeldvorming.",
+    "details": [
+     {
+      "label_en": "Optical camera",
+      "label_nl": "Optische camera",
+      "value": "Canon EOS 750D/EOS 800D digital SLR camera with EF 85mm f/1.8 USM lens"
+     },
+     {
+      "label_en": "Thermal camera",
+      "label_nl": "Thermische camera",
+      "value": "TM2005016-F19 Lynred PICO640gen2 infrared camera"
+     }
+    ]
+   }
+  ],
+  "strengths_en": [
+   "Cheap and simple to operate",
+   "Composite fuselage reduces radar signature",
+   "Designed to be awkward to destroy by flying too high for short-range air defences",
+   "High endurance of up to 16 hours"
+  ],
+  "strengths_nl": [
+   "Goedkoop en eenvoudig te bedienen",
+   "Composiet romp vermindert de radarsignatuur",
+   "Ontworpen om moeilijk te vernietigen door te hoog te vliegen voor luchtverdediging voor de korte afstanden",
+   "Groot uithoudingsvermogen tot 16 uur"
+  ],
+  "weaknesses_en": [
+   "Vulnerable to long-range air defences if targeted",
+   "Relies on foreign microchips which can be impacted by sanctions"
+  ],
+  "weaknesses_nl": [
+   "Kwetsbaar voor luchtverdediging voor de lange afstand indien aangevallen",
+   "Afhankelijk van buitenlandse microchips die door sancties kunnen worden getroffen"
+  ],
+  "operators": [
+   {
+    "iso2": "am",
+    "country_en": "Armenia",
+    "country_nl": "Armenië",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "by",
+    "country_en": "Belarus",
+    "country_nl": "Wit-Rusland",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "cn",
+    "country_en": "China",
+    "country_nl": "China",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "kz",
+    "country_en": "Kazakhstan",
+    "country_nl": "Kazachstan",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "kg",
+    "country_en": "Kyrgyzstan",
+    "country_nl": "Kirgizië",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "mm",
+    "country_en": "Myanmar",
+    "country_nl": "Myanmar",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "ru",
+    "country_en": "Russia",
+    "country_nl": "Rusland",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "sy",
+    "country_en": "Syria",
+    "country_nl": "Syrië",
+    "quantity": null,
+    "year": null,
+    "status": "former"
+   },
+   {
+    "iso2": "uz",
+    "country_en": "Uzbekistan",
+    "country_nl": "Oezbekistan",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "ve",
+    "country_en": "Venezuela",
+    "country_nl": "Venezuela",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   }
+  ],
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Orlan-10_UAV_Army-2022_2022-08-20_2475.jpg/960px-Orlan-10_UAV_Army-2022_2022-08-20_2475.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Orlan-10_UAV_Army-2022_2022-08-20_2475.jpg",
+   "artist": "Mike1979 Russia",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "wiki_url": "https://en.wikipedia.org/wiki/STC_Orlan-10",
+  "generated": "2026-12-11",
+  "source": "Wikipedia (CC BY-SA), summarised with AI",
+  "v": 2
  }
 }
