@@ -119,6 +119,7 @@ async function renderSituation() {
   V.sel = null;
   initSitMap();
   renderSitControls();
+  renderTimeBars(); tLoadDays(() => timeApply(false));
   renderSitStatus();
   renderSitMap(true);
   renderSitPanel();
@@ -189,7 +190,7 @@ async function newsSituation(fit) {
     if (window.ResizeObserver) new ResizeObserver(() => map.invalidateSize()).observe($("#map"));
   }
   const bar = $("#news-layers");
-  const clear = () => { v.zoneLayer.clearLayers(); v.itemLayer.clearLayers(); bar.hidden = true; $("#news-sit-legend").innerHTML = ""; $(".col-map").classList.remove("with-layers"); };
+  const clear = () => { v.zoneLayer.clearLayers(); v.itemLayer.clearLayers(); v.postLayer?.clearLayers(); TIME.count.news.map = null; bar.hidden = true; $("#news-sit-legend").innerHTML = ""; $(".col-map").classList.remove("with-layers"); };
   if (!key) { clear(); v.for = null; return false; }
   await sitLoad();
   if (state.tab !== "news" || state.conflict !== key) return false;
@@ -232,7 +233,7 @@ function warnIcon(glyph, color, on) {
 function renderSitMap(fit) {
   const m = V.map; if (!m) return;
   const D = SIT.data, sel = V.conf();
-  V.zoneLayer.clearLayers(); V.itemLayer.clearLayers();
+  V.zoneLayer.clearLayers(); V.itemLayer.clearLayers(); V.postLayer?.clearLayers();
   for (const [k, ring] of Object.entries(D.zones || {})) {
     if (sel && k !== sel) continue;
     L.polygon(ringLL(ring), { color: sitColor(k), weight: sel ? 2 : 1.2, dashArray: "4 4", fillOpacity: sel ? 0.04 : 0.07, interactive: !sel })
@@ -282,6 +283,7 @@ function renderSitMap(fit) {
   }
   renderPostDots();
   renderSitLegend();
+  renderTimeBars();
   if (fit) {
     const rings = sel ? [D.zones[sel]] : Object.values(D.zones || {});
     // chokepoints just outside the zone (Bosporus) are included; far-away ones (Cape of Good Hope) are not
@@ -557,9 +559,9 @@ $("#panel").addEventListener("click", (e) => { if (e.target.closest("#news-sit-p
 $("#panel").addEventListener("keydown", (e) => { if (e.target.closest("#news-sit-panel")) onSitPanelKey(e); });
 
 /* ------------------------------------------------- berichten (news + posts) on the map
-   Dots for news articles and field posts that name a place (last 48 hours). Colour = source,
-   filled = confirmed, open = unconfirmed. The popup shows the summary and the image or video. */
-const POST_HOURS = 48;
+   Dots for news articles and field posts that name a place, in the period of the time slider (reader.js).
+   Colour = source, filled = confirmed, open = unconfirmed, paler = older. The card (popup, or a sheet
+   from the bottom on a phone) shows the summary, the image or video, and "Lees meer" / "Extern artikel". */
 const SRC_COLORS = { news: "#2f6fdf", Reddit: "#e8338a", Telegram: "#12a5c4", Bluesky: "#8a5cf6" };
 const P_I18N = {
   nl: { layer: "Berichten", news: "Nieuws", side_ua: "Oekraïense kant", side_ru: "Russische kant", side_neutral: "Neutraal",
@@ -577,15 +579,15 @@ const pt = (k) => P_I18N[state.lang][k];
 const AREA_RX = /\b(region|oblast|province|governorate|state|krai|district|raion|county|front)\b/i;
 
 function sitPosts() {
-  const sel = V.conf(), since = Date.now() - POST_HOURS * 3600e3, out = [];
-  for (const it of state.data?.items || []) {
-    if (Date.parse(it.published) < since || (sel && !it.conflicts.includes(sel))) continue;
+  const sel = V.conf(), out = [];
+  for (const it of timeItems()) {
+    if (!inWindow(it.published) || (sel && !(it.conflicts || []).includes(sel))) continue;
     (it.places || []).filter((p) => p.lat != null && p.type !== "other" && !AREA_RX.test(p.name)).slice(0, 2)
-      .forEach((p) => out.push({ src: "news", lat: p.lat, lon: p.lon, place: p, o: it, solid: true }));
+      .forEach((p) => out.push({ src: "news", lat: p.lat, lon: p.lon, place: p, o: it, solid: true, fade: ageFade(it.published) }));
   }
   for (const p of state.data?.field || []) {
-    if (!p.place || Date.parse(p.published) < since || (sel && p.conflict !== sel) || p.place.precision === "region") continue;
-    out.push({ src: p.platform, lat: p.place.lat, lon: p.place.lon, place: p.place, o: p, solid: ["official", "verified"].includes(p.status) });
+    if (!p.place || !p.published || !inWindow(p.published) || (sel && p.conflict !== sel) || p.place.precision === "region") continue;
+    out.push({ src: p.platform, lat: p.place.lat, lon: p.place.lon, place: p.place, o: p, solid: ["official", "verified"].includes(p.status), fade: ageFade(p.published) });
   }
   // several reports on one spot: spread them in a small spiral so each dot stays clickable
   const seen = {};
@@ -626,7 +628,7 @@ function postPopup(d) {
       ${o["tldr_" + state.lang] ? `<p>${esc(o["tldr_" + state.lang])}</p>` : ""}
       ${popMedia(o.image, null, false)}
       <p class="pp-meta">📍 ${esc(d.place.name)} <span title="${esc(placeNote)}">ⓘ</span> · ${ago(o.published)}</p>
-      <a href="${esc(safeUrl(o.link))}" target="_blank" rel="noopener">${esc(pt("read"))} ↗</a></div>`;
+      ${readBtns(o)}</div>`;
   }
   const st = o.status || "unverified";
   const media = o.media || null;
@@ -640,15 +642,25 @@ function postPopup(d) {
 }
 
 function renderPostDots() {
-  if (!SIT.show.posts) return;
+  if (!V.postLayer) V.postLayer = L.layerGroup().addTo(V.map);
+  V.postLayer.clearLayers();
+  if (!SIT.show.posts) { TIME.count[V.id].map = null; return; }
   if (!V.map.getPane("posts")) V.map.createPane("posts").style.zIndex = 620;
-  sitPosts().forEach((d) => {
-    const col = SRC_COLORS[d.src] || "#8b98a6";
-    L.circleMarker([d.lat, d.lon], { pane: "posts", radius: 6.5, weight: 2.5, color: col, fillColor: d.solid ? col : "#ffffff", fillOpacity: 0.95 })
-      .bindTooltip(`${esc(d.src === "news" ? `${pt("news")} · ${d.o.source || ""}` : d.src)} · ${esc(d.place.name)}`)
-      .bindPopup(() => postPopup(d), { maxWidth: 380, minWidth: 280, className: "post-pop", autoPanPadding: [20, 20] })
-      .addTo(V.itemLayer);
+  const posts = sitPosts();
+  TIME.count[V.id].map = posts.length;
+  posts.forEach((d) => {
+    const col = SRC_COLORS[d.src] || "#8b98a6", f = d.fade ?? 1;
+    const m = L.circleMarker([d.lat, d.lon], { pane: "posts", radius: 6.5, weight: 2.5, color: col, opacity: Math.max(0.35, f), fillColor: d.solid ? col : "#ffffff", fillOpacity: 0.95 * f })
+      .bindTooltip(`${esc(d.src === "news" ? `${pt("news")} · ${d.o.source || ""}` : d.src)} · ${esc(d.place.name)} · ${esc(ago(d.o.published))}`);
+    bindCard(m, () => postPopup(d), { maxWidth: 380, minWidth: 280, className: "post-pop", autoPanPadding: [20, 20] });
+    m.addTo(V.postLayer);
   });
+}
+// only the report dots (time slider, ▶ Afspelen); the other layers stay as they are
+function redrawPosts() {
+  if (!V.map) return;
+  renderPostDots();
+  renderSitLegend();
 }
 
 let hlsLoading = null;

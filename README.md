@@ -52,6 +52,16 @@ Setup, once:
 - Stored in `site/data/events.json` (kept on the `state` branch, a daily copy in `data/state/events.json`), for 400 days. Status changes (ceasefire, dormant, ended) come from news.json.
 - Shown on the news page under the map (`site/timeline.js`): a time axis per conflict (7 days, 30 days or everything) and the list of events; with a conflict selected, only that conflict.
 
+## Reading articles and the time slider
+
+- **Lees meer / Extern artikel:** every news card (news list, Algemeen, archive and the cards on the map) has two buttons under the summary. "Lees meer" opens the full article, translated into the site language, inside the same card; "Extern artikel" opens the source.
+  - `functions/api/fulltext.js` (Cloudflare Pages Function, only on the Cloudflare site) looks the article up by id in the site's own data, fetches the page, takes the article text (structured data first, otherwise the paragraphs), and translates it with **Cloudflare Workers AI** (binding `AI` in `wrangler.toml`; model `mistral-small-3.1-24b-instruct`, fallback `llama-3.1-8b-instruct-fp8-fast`). Workers AI has its own free daily allowance (10,000 neurons, roughly 50 articles), separate from the Groq/Gemini keys that write the summaries, and the function stops at 50 translations a day.
+  - Results are kept for 30 days in Cloudflare's cache and in the browser, so opening an article again costs nothing. Dutch articles are not translated.
+  - Paywalls are not bypassed: when a page has no readable text the card says so and points to the source. Google News links are first resolved to the real article.
+  - The full text is only shown on request, behind the site password, and is not stored in the archive.
+- **Time slider:** above the news map (and on the Situatiebeeld tab): 1 hour, 3, 6, 12, 24 hours, 2 or 7 days. It filters the dots on the map and the news list next to it; older dots are paler. ▶ Afspelen walks through the period hour by hour. Periods longer than news.json (about a day) are filled from the daily archive, which now also keeps each article's places and image.
+- **Phone:** cards from the map open as a sheet from the bottom (close with ✕, swiping down, tapping the map, the back button or Escape) instead of a popup.
+
 ## Algemeen (defence news per country)
 
 The news map has a **Conflict | Algemeen** switch (`#algemeen`, `#algemeen/nl`). Conflict is the default. In Algemeen the left column shows defence news (official defence websites first, then the press), the map a bubble per country (size = articles in the last 7 days, colour = most common kind of news) and pins on places named in articles, and the right column an overview or the profile of the clicked country: figures from the Landen tab, recent developments (AI), procurements, exercises, weapon systems, conflicts and a comparison with another country.

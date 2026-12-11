@@ -2,7 +2,7 @@
 
 The news page only shows the newest 500 articles (about a day and a half), so older articles would
 otherwise disappear for good. Each build merges the current articles into
-site/data/archive/YYYY-MM-DD.json (compact: titles, summaries, link, source, conflicts, categories)
+site/data/archive/YYYY-MM-DD.json (compact: titles, summaries, link, image, places, source, conflicts, categories)
 and writes site/data/archive/index.json with the number of articles per day.
 
 Storage: the files live on the `state` branch between runs; the daily run also commits finished
@@ -11,12 +11,18 @@ days to data/archive in the repository, so the archive survives if the state bra
 import json
 from pathlib import Path
 
-FIELDS = ("id", "published", "source", "stype", "lang", "link", "cats", "conflicts", "countries", "topic",
+FIELDS = ("id", "published", "source", "stype", "lang", "link", "image", "cats", "conflicts", "countries", "topic",
           "title_nl", "title_en", "tldr_nl", "tldr_en", "systems")
+PLACE_KEYS = ("name", "lat", "lon", "type")
 
 
 def compact(it):
     rec = {k: it[k] for k in FIELDS if it.get(k)}
+    # places with coordinates, so the news map's time slider can show older days (at most 2, as on the map)
+    places = [{k: p[k] for k in PLACE_KEYS if p.get(k) is not None} for p in (it.get("places") or [])
+              if isinstance(p, dict) and p.get("lat") is not None and p.get("lon") is not None][:2]
+    if places:
+        rec["places"] = places
     if not rec.get("title_en") and it.get("title_orig"):
         rec["title_en"] = it["title_orig"]
     return rec

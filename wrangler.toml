@@ -1,0 +1,9 @@
+# Cloudflare Pages settings for the site (deployed with `wrangler pages deploy site` from build.yml).
+# The Workers AI binding is used by functions/api/fulltext.js ("Lees meer": translate an article on request).
+# Workers AI has its own free daily allowance, separate from the Groq/Gemini keys used for the summaries.
+name = "defensie-tldr"
+pages_build_output_dir = "site"
+compatibility_date = "2026-12-01"
+
+[ai]
+binding = "AI"

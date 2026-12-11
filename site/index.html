@@ -69,6 +69,7 @@
       </div>
       <div class="col-map">
         <div id="news-layers" class="sit-layers" hidden></div>
+        <div id="time-bar" class="time-bar" hidden></div>
         <div id="map"></div>
         <div class="map-legend"><span id="map-legend" class="map-legend-part"></span><span id="news-sit-legend" class="map-legend-part"></span></div>
       </div>
@@ -110,6 +111,7 @@
     <div id="sit-layers" class="sit-layers"></div>
     <section class="sit-top">
       <div class="sit-map-col">
+        <div id="sit-time" class="time-bar" hidden></div>
         <div id="sit-map"></div>
         <div id="sit-legend" class="map-legend"></div>
       </div>
@@ -178,6 +180,7 @@
 
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
   <script src="app.js?v=dev"></script>
+  <script src="reader.js?v=dev"></script>
   <script src="situation.js?v=dev"></script>
   <script src="countries.js?v=dev"></script>
   <script src="signals.js?v=dev"></script>
