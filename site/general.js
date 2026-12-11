@@ -338,6 +338,7 @@ function genMap(fit) {
   GEN.pins = L.layerGroup().addTo(GEN.layer);
   genDrawPins();
   map.on("zoomend", genZoomPins);
+  if (typeof companyMapHook === "function") companyMapHook();
 
   if (fit) {
     // after the layer bar has changed the map's height (an animated flight would be cut off by the resize)
@@ -406,8 +407,10 @@ function genDrawPins() {
   if (GEN.show.places) {
     for (const p of D.places || []) {
       if (!inView(p)) continue;
-      bindCard(L.marker([p.lat, p.lon], { icon: pinIcon("#475569", PLACE_ICON[p.kind] || "•", false) })
-        .bindTooltip(`${esc(p.name)} · ${esc(t("g_kind_" + p.kind))}`), () => placePopup(p), { maxWidth: 320 }).addTo(GEN.pins);
+      const mk = L.marker([p.lat, p.lon], { icon: pinIcon("#475569", PLACE_ICON[p.kind] || "•", false) })
+        .bindTooltip(`${esc(p.name)} · ${esc(t("g_kind_" + p.kind))}`);
+      // a factory with a company profile (company.js) fills the right panel; other places open a card
+      (p.company && typeof companyPin === "function" ? companyPin(p, mk) : bindCard(mk, () => placePopup(p), { maxWidth: 320 })).addTo(GEN.pins);
     }
   }
   if (GEN.show.pins) {
@@ -422,7 +425,7 @@ function genDrawPins() {
       if (iso && !inView({ ...place, iso2: null })) continue;
       const col = TOPIC_COLORS[items[0].topic] || TOPIC_COLORS.other;
       const pin = bindCard(L.marker([place.lat, place.lon], { icon: pinIcon(col, items.length > 1 ? String(items.length) : "", false), zIndexOffset: 400 })
-        .bindTooltip(`📍 ${esc(place.name)} · ${t("g_articles", items.length)}`), `<div class="g-pop"><b>📍 ${esc(place.name)}</b>${items.slice(0, 5).map((it) => `<p>${topicTag(it.topic)} <a href="${esc(safeUrl(it.link))}" target="_blank" rel="noopener">${esc(gTitle(it))}</a><br><span class="muted small">${esc(it.source)} · ${ago(it.published)}</span></p>`).join("")}${popSysChips([...new Set(items.flatMap((it) => it.systems || []))], "g_pop_sys")}</div>`, { maxWidth: 320 })
+        .bindTooltip(`📍 ${esc(place.name)} · ${t("g_articles", items.length)}`), `<div class="g-pop"><b>📍 ${esc(place.name)}</b>${items.slice(0, 5).map((it) => `<p>${topicTag(it.topic)} <a href="${esc(safeUrl(it.link))}" target="_blank" rel="noopener">${esc(gTitle(it))}</a><br><span class="muted small">${esc(it.source)} · ${ago(it.published)}</span></p>`).join("")}${popSysChips([...new Set(items.flatMap((it) => it.systems || []))], "g_pop_sys")}${typeof companyLink === "function" ? companyLink(place) : ""}</div>`, { maxWidth: 320 })
         .addTo(GEN.pins);
       pin._gkey = `${place.lat.toFixed(2)},${place.lon.toFixed(2)}`;
     }
