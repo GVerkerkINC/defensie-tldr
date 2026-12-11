@@ -32,9 +32,15 @@
  },
  {
   "date": "2026-12-11",
-  "count": 1,
-  "fighting": 1,
+  "count": 2,
+  "fighting": 2,
   "top": [
+   {
+    "title_en": "Battle against armed gangs leaves Haitian neighbourhood under siege",
+    "title_nl": "Gevecht tegen gewapende bendes legt Haïtiaanse wijk onder belegering",
+    "link": "https://www.aljazeera.com/news/2026/12/11/battle-against-armed-gangs-leaves-haitian-neighbourhood-under-siege?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
    {
     "title_en": "Haiti Intensifies Attack on Gangs",
     "title_nl": "Haïti versterkt aanval op bendeleden",

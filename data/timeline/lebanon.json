@@ -88,9 +88,21 @@
  },
  {
   "date": "2026-12-11",
-  "count": 9,
-  "fighting": 9,
+  "count": 5,
+  "fighting": 5,
   "top": [
+   {
+    "title_en": "Walking a fine line: Hezbollah and government positions harden in Lebanon",
+    "title_nl": "Op een smalle koord: Hezbollah en regering verharden standpunten in Libanon",
+    "link": "https://www.aljazeera.com/news/2026/12/11/hezbollah-government-lebanon-positions-harden?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Lebanese army launches flares as pro‑Hezbollah protests enter 10th day",
+    "title_nl": "Libanese leger vuurt fakkels terwijl pro‑Hezbollah protesten 10e dag bereiken",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/aje-onl-nf_lebanese-army-launch-flares-pro-hezbollah-protests-111226?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
    {
     "title_en": "Salman Rushdi attacker gets 10 more years for aiding Hezbollah",
     "title_nl": "Aanvaller Salman Rushdi krijgt 10 jaar extra voor steun aan Hezbollah",
@@ -108,18 +120,6 @@
     "title_nl": "VS, Israël, Libanon bespreken monitoringsmechanisme voor pilotzones — agentschap",
     "link": "https://tass.com/world/2233241",
     "source": "TASS"
-   },
-   {
-    "title_en": "Vote on Israel's new government: Which voices can Netanyahu count on",
-    "title_nl": "Stemming over Israëls nieuwe regering: op welke stemmen kan Netanyahu rekenen",
-    "link": "https://taz.de/Abstimmung-ueber-Israels-neue-Regierung/!6237688/",
-    "source": "taz.de"
-   },
-   {
-    "title_en": "Hezbollah supporters protest in Beirut against government",
-    "title_nl": "Hezbollah-aanhangers protesteren in Beiroet tegen regering",
-    "link": "https://www.aljazeera.com/news/liveblog/2026/12/10/lebanon-protests-live-hezbollah-supporters-take-to-the-streets-of-beirut?traffic_source=rss",
-    "source": "Al Jazeera"
    }
   ]
  }

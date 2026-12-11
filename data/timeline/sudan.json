@@ -76,25 +76,37 @@
  },
  {
   "date": "2026-12-11",
-  "count": 3,
-  "fighting": 3,
+  "count": 6,
+  "fighting": 6,
   "top": [
    {
-    "title_en": "Rare glimpse into Sudanese city Al-Fasher after massacre: 'Open-air prison'",
-    "title_nl": "Zeldzaam kijkje in Sudanese stad Al-Fasher na bloedbad: 'Openluchtgevangenis'",
-    "link": "https://nos.nl/l/2643216",
-    "source": "NOS Buitenland"
+    "title_en": "Work resumes to unearth medieval church in Sudan",
+    "title_nl": "Werk hervat om middeleeuwse kerk in Soedan op te graven",
+    "link": "https://www.taipeitimes.com/News/world/archives/2026/12/12/2003869351",
+    "source": "Taipei Times"
    },
    {
-    "title_en": "Several Areas of South Sudan Face Risk of Famine in 2027: Hunger Monitor",
-    "title_nl": "Diverse gebieden in Zuid‑Soedan lopen risico op hongersnood in 2027: Hongermonitor",
-    "link": "https://www.aljazeera.com/news/2026/12/10/several-areas-of-south-sudan-face-risk-of-famine-in-2027-hunger-monitor?traffic_source=rss",
+    "title_en": "IMF Board to Review Pakistan's Loan Programs",
+    "title_nl": "IMF-raad bespreekt leningsprogramma's van Pakistan",
+    "link": "https://www.dawn.com/news/2050589/imf-board-to-take-up-pakistans-loan-programmes",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "Sections of huge medieval church unearthed in Sudan",
+    "title_nl": "Delen van enorme middeleeuwse kerk opgegraven in Soedan",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/sections-of-huge-medieval-church-are-unearthed-in-sudan?traffic_source=rss",
     "source": "Al Jazeera"
    },
    {
-    "title_en": "US Secretary of State Rubio calls for immediate 90-day ceasefire in Sudan",
-    "title_nl": "US-secretaris van Staat Rubio roept op tot onmiddellijke 90‑daagse wapenstilstand in Soedan",
-    "link": "https://www.aljazeera.com/news/2026/12/10/us-secretary-of-state-rubio-calls-for-immediate-90-day-ceasefire-in-sudan?traffic_source=rss",
+    "title_en": "Sudan Army Chief Rejects Any Truce Imposed From Outside",
+    "title_nl": "Hoofd van het Soedanese leger wijst elke door buitenaf opgelegde wapenstilstand af",
+    "link": "https://thedefensepost.com/2026/12/11/sudan-truce-imposed-outside/",
+    "source": "The Defense Post"
+   },
+   {
+    "title_en": "Sudanese refugees return to Chad as West Darfur war escalates",
+    "title_nl": "Sudanese vluchtelingen zoeken opnieuw toevlucht in Tsjaad door escalatie in West‑Darfur",
+    "link": "https://www.aljazeera.com/features/2026/12/11/sudanese-find-refuge-in-chad-again-as-war-upturns-west-darfur?traffic_source=rss",
     "source": "Al Jazeera"
    }
   ]

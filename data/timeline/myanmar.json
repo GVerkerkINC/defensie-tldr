@@ -52,13 +52,37 @@
  },
  {
   "date": "2026-12-11",
-  "count": 1,
-  "fighting": 1,
+  "count": 6,
+  "fighting": 6,
   "top": [
    {
-    "title_en": "Myanmar Regime Rejects UN Push to Enforce Genocide Ruling as ‘Propaganda’",
-    "title_nl": "Myanmar‑regime wijst VN‑drang tot handhaving genocide‑uitspraken af als ‘propaganda’",
-    "link": "https://www.irrawaddy.com/news/myanmars-crisis-the-world/myanmar-regime-rejects-un-push-to-enforce-genocide-ruling-as-propaganda.html",
+    "title_en": "Min Aung Hlaing Calls for Corruption‑Free Myanmar as Graft Worsens",
+    "title_nl": "Min Aung Hlaing roept op tot corruptievrij Myanmar terwijl omkoping toeneemt",
+    "link": "https://www.irrawaddy.com/news/burma/min-aung-hlaing-calls-for-corruption-free-myanmar-as-graft-worsens-under-his-rule.html",
+    "source": "The Irrawaddy"
+   },
+   {
+    "title_en": "Myanmar Regime Outpost Falls as Battle Rages Around Chinese Pipelines",
+    "title_nl": "Regimemanschap in Myanmar valt terwijl gevechten rond Chinese pijpleidingen woeden",
+    "link": "https://www.irrawaddy.com/news/war-against-the-junta/myanmar-regime-outpost-falls-as-battle-rages-around-chinese-pipelines.html",
+    "source": "The Irrawaddy"
+   },
+   {
+    "title_en": "Scammers penetrate Myanmar military enclave, China backs regime",
+    "title_nl": "Oplichters dringen binnen in militaire enclaves Myanmar, China steunt regime",
+    "link": "https://www.irrawaddy.com/news/china-briefing/scammers-penetrate-military-enclave-china-and-india-covet-kachins-riches-and-more.html",
+    "source": "The Irrawaddy"
+   },
+   {
+    "title_en": "Myanmar regime intensifies crackdown on illegal Thai imports",
+    "title_nl": "Myanmar-regime versterkt optreden tegen illegale Thaise importen",
+    "link": "https://www.irrawaddy.com/news/burma/myanmar-regime-intensifies-crackdown-on-illegal-imports-from-thailand.html",
+    "source": "The Irrawaddy"
+   },
+   {
+    "title_en": "Myanmar Regime Grants Oil Licenses in War-Torn Anyar Belt",
+    "title_nl": "Myanmar-regime verstrekt olielicenties in oorlogsgewoeste Anyar-regio",
+    "link": "https://www.irrawaddy.com/business/myanmar-regime-grants-oil-licenses-in-war-torn-anyar-belt.html",
     "source": "The Irrawaddy"
    }
   ]

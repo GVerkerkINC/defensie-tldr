@@ -94,38 +94,38 @@
  },
  {
   "date": "2026-12-11",
-  "count": 5,
-  "fighting": 5,
+  "count": 6,
+  "fighting": 6,
   "top": [
+   {
+    "title_en": "Ali twins strike double gold as Pakistan finish runners-up at Asian MMA Championships",
+    "title_nl": "Tweeling Ali wint dubbel goud terwijl Pakistan tweede wordt op Aziatische MMA-kampioenschappen",
+    "link": "https://www.dawn.com/news/2050600/ali-twins-strike-double-gold-as-pakistan-finish-runners-up-at-asian-mma-championships",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "West African traditional markets threatened by large supermarkets?",
+    "title_nl": "Traditionele markten in West-Afrika onder druk door grote supermarkten?",
+    "link": "https://www.france24.com/fr/afrique/20261211-afrique-ouest-grandes-surfaces-danger-marches-traditionnels",
+    "source": "France 24 Afrique"
+   },
+   {
+    "title_en": "Amnesty International demands release of Malian influencer",
+    "title_nl": "Amnesty International eist vrijlating van Malinese influencer",
+    "link": "https://www.france24.com/fr/vid%C3%A9o/20261211-mali-amnesty-international-demande-la-lib%C3%A9ration-de-rose-la-vie-ch%C3%A8re",
+    "source": "France 24 Afrique"
+   },
+   {
+    "title_en": "Front page: In Mali, Mountaga Tall celebrates his 70th birthday in prison",
+    "title_nl": "Voorpagina: In Mali viert Mountaga Tall zijn 70e verjaardag in de gevangenis",
+    "link": "https://www.rfi.fr/fr/podcasts/revue-de-presse-afrique/20261211-%C3%A0-la-une-au-mali-ma%C3%AEtre-mountaga-tall-f%C3%AAte-son-70e-anniversaire-en-prison",
+    "source": "RFI Afrique"
+   },
    {
     "title_en": "Mali: EU cooperation with AES seen as a boost to coup plotters, says CFR opposition",
     "title_nl": "Mali: EU‑samenwerking met AES gezien als steun voor couppogingen, zegt CFR‑oppositie",
     "link": "https://www.rfi.fr/fr/afrique/20261211-mali-relancer-la-coop%C3%A9ration-europ%C3%A9enne-avec-l-aes-serait-une-prime-aux-putschistes-selon-les-opposants-de-la-cfr",
     "source": "RFI Afrique"
-   },
-   {
-    "title_en": "Mali: Lawyer Mountaga Tall Celebrates 70th Birthday in Secret State Security Cell",
-    "title_nl": "Mali: advocaat Mountaga Tall viert 70e verjaardag in geheime staatsveiligheidscel",
-    "link": "https://www.rfi.fr/fr/afrique/20261210-mali-l-avocat-mountaga-tall-passe-l-anniversaire-de-ses-70-ans-dans-une-cellule-secr%C3%A8te-de-la-s%C3%A9curit%C3%A9-d-%C3%A9tat",
-    "source": "RFI Afrique"
-   },
-   {
-    "title_en": "SC denounces nepotism and favouritism in appointments to state departments",
-    "title_nl": "Hooggerechtshof veroordeelt nepotisme en vriendjespolitiek bij benoemingen",
-    "link": "https://www.dawn.com/news/2050332/sc-denounces-nepotism-and-favouritism-in-appointments-to-state-departments",
-    "source": "Dawn"
-   },
-   {
-    "title_en": "EU‑AES relations: Europe wants to steer its African policy differently",
-    "title_nl": "EU‑AES‑relaties: Europa wil Afrikaans beleid anders inrichten",
-    "link": "https://www.rfi.fr/fr/podcasts/le-grand-invit%C3%A9-afrique/20261210-relations-ue-aes-l-europe-veut-orienter-sa-politique-africaine-de-mani%C3%A8re-diff%C3%A9rente",
-    "source": "RFI Afrique"
-   },
-   {
-    "title_en": "N-Cert warns of Microsoft Exchange spoofing flaw",
-    "title_nl": "N-Cert waarschuwt voor Microsoft Exchange-spoofingfout",
-    "link": "https://www.dawn.com/news/2050232/n-cert-warns-of-microsoft-exchange-spoofing-flaw",
-    "source": "Dawn"
    }
   ]
  }
