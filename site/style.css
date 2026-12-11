@@ -208,8 +208,11 @@ table.stats td:not(:first-child) { text-align: right; font-variant-numeric: tabu
 }
 @media (max-width: 760px) {
   .top-inner { flex-wrap: wrap; gap: 8px; }
-  .tabs { order: 3; width: 100%; margin-left: 0; }
-  .tabs a { flex: 1; text-align: center; }
+  /* the five tabs scroll sideways instead of making the whole page wider than the phone
+     (a wider page zooms out and pushes fixed elements such as the article sheet off screen) */
+  .tabs { order: 3; width: 100%; margin-left: 0; overflow-x: auto; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+  .tabs::-webkit-scrollbar { display: none; }
+  .tabs a { flex: 1 0 auto; text-align: center; white-space: nowrap; padding: 8px 12px; }
   .updated, .tagline { display: none; }
   .conf-top { grid-template-columns: 1fr; }
   .panel-box { grid-row: 2; }
@@ -452,3 +455,64 @@ h1 .st { font-size: .7rem; margin-left: 6px; }
 .ptabs button.on { background: var(--text); color: var(--bg, #0f1419); border-color: var(--text); font-weight: 600; }
 #news-sit-panel > .sit-act-line { margin: 0 0 4px; }
 #news-sit-panel h3:first-of-type { margin-top: 10px; }
+
+/* ------------------------------------------- time slider above the news map (reader.js) */
+.time-bar { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 6px 12px 4px; margin: 0 0 6px; font-size: .8rem; color: var(--muted); }
+.tb-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.tb-txt b { color: var(--text); font-weight: 600; }
+.tb-play { font: inherit; font-size: .78rem; padding: 2px 10px; border-radius: 999px; border: 1px solid var(--line); background: var(--panel-2); color: var(--text); cursor: pointer; white-space: nowrap; }
+.tb-play[aria-pressed="true"] { border-color: #4c8dff; color: #7fb0ff; }
+.tb-range { -webkit-appearance: none; appearance: none; width: 100%; height: 22px; margin: 2px 0 0; background: transparent; cursor: pointer; --p: 50%; }
+.tb-range::-webkit-slider-runnable-track { height: 6px; border-radius: 3px; background: linear-gradient(90deg, #4c8dff var(--p), var(--line) var(--p)); }
+.tb-range::-moz-range-track { height: 6px; border-radius: 3px; background: var(--line); }
+.tb-range::-moz-range-progress { height: 6px; border-radius: 3px; background: #4c8dff; }
+.tb-range::-webkit-slider-thumb { -webkit-appearance: none; width: 20px; height: 20px; margin-top: -7px; border-radius: 50%; background: #fff; border: 3px solid #4c8dff; }
+.tb-range::-moz-range-thumb { width: 14px; height: 14px; border-radius: 50%; background: #fff; border: 3px solid #4c8dff; }
+.tb-ticks { display: flex; justify-content: space-between; margin: 0 -4px; }
+.tb-ticks button { font: inherit; font-size: .72rem; background: none; border: 0; color: var(--muted); padding: 2px 4px; cursor: pointer; min-width: 30px; }
+.tb-ticks button.on { color: var(--text); font-weight: 700; }
+#sit-time { margin-bottom: 8px; }
+@media (min-width: 1151px) {
+  .col-map.with-time { display: flex; flex-direction: column; height: var(--top-h); }
+  .col-map.with-time #map { flex: 1 1 auto; height: auto; min-height: 300px; }
+}
+
+/* ------------------------------------------- Lees meer / Extern artikel (reader.js) */
+.rd { margin-top: 4px; }
+.rd-btns { display: flex; gap: 8px; flex-wrap: wrap; }
+.rd-btns > * { flex: 1 1 0; min-width: 120px; text-align: center; font: inherit; font-size: .82rem; font-weight: 600; padding: 6px 10px; border-radius: 8px; cursor: pointer; text-decoration: none; line-height: 1.3; }
+.rd-more { background: #4c8dff; color: #fff; border: 1px solid #4c8dff; }
+.rd-more[aria-expanded="true"] { background: transparent; color: #7fb0ff; }
+.rd-ext { border: 1px solid #4c8dff; color: #7fb0ff !important; background: transparent; }
+.rd-more:hover, .rd-ext:hover { filter: brightness(1.15); }
+.rd-full { border-top: 1px solid var(--line); margin: 4px 0 10px; padding-top: 8px; }
+.rd-label { display: inline-block; background: var(--panel-2); color: var(--muted); font-size: .72rem; padding: 1px 7px; border-radius: 4px; margin: 0 0 6px; }
+.rd-text p { margin: 0 0 9px; font-size: .9rem; line-height: 1.55; }
+.rd-note { font-size: .75rem; color: var(--muted); margin: 4px 0; }
+.rd-err { background: #3a2a12; border: 1px solid #7a5a1e; color: #f3d79a; border-radius: 6px; padding: 8px 10px; font-size: .82rem; margin: 0; }
+.rd-skel i { display: block; height: 10px; border-radius: 4px; margin: 8px 0; background: linear-gradient(90deg, var(--line), var(--panel-2), var(--line)); background-size: 200% 100%; animation: rd-shimmer 1.2s infinite linear; }
+.rd-skel i:nth-child(2) { width: 88%; } .rd-skel i:nth-child(3) { width: 94%; } .rd-skel i:nth-child(4) { width: 60%; }
+@keyframes rd-shimmer { to { background-position: -200% 0; } }
+.pp .rd-btns { margin-top: 8px; }
+/* larger close button on map popups */
+.leaflet-container a.leaflet-popup-close-button { width: 30px; height: 30px; font: 22px/28px Tahoma, Verdana, sans-serif; top: 2px; right: 2px; }
+.post-pop .leaflet-popup-content { margin-right: 26px; }
+.leaflet-popup-scrolled { border: 0; }
+
+/* ------------------------------------------- bottom sheet for map cards on a phone (reader.js) */
+.sheet-back { position: fixed; inset: 0; background: rgba(0,0,0,.18); z-index: 1990; opacity: 0; pointer-events: none; transition: opacity .2s; }
+.sheet-back.on { opacity: 1; pointer-events: auto; }
+.sheet { position: fixed; left: 0; right: 0; bottom: 0; z-index: 2000; background: var(--panel); color: var(--text); border-top: 1px solid var(--line);
+  border-radius: 16px 16px 0 0; box-shadow: 0 -8px 24px rgba(0,0,0,.5); max-height: 58vh; display: flex; flex-direction: column;
+  transform: translateY(105%); transition: transform .25s ease, max-height .25s ease; padding-bottom: env(safe-area-inset-bottom); }
+.sheet.on { transform: translateY(0); }
+.sheet.tall { max-height: 92vh; }
+.sheet-grab { padding: 8px 0 6px; touch-action: none; flex: none; }
+.sheet-handle { display: block; width: 44px; height: 5px; border-radius: 3px; background: #4a5561; margin: 0 auto; }
+.sheet-x { position: absolute; right: 10px; top: 8px; width: 38px; height: 38px; border-radius: 50%; border: 0; background: var(--panel-2); color: var(--text); font-size: 18px; cursor: pointer; z-index: 2; }
+.sheet-body { overflow-y: auto; padding: 2px 16px 16px; font-size: .9rem; overscroll-behavior: contain; }
+.sheet-body .pp-tiles { padding-right: 44px; }
+.sheet-body .g-pop { padding-right: 40px; }
+.sheet-body .pp-media img, .sheet-body .pp-media video { max-height: 30vh; }
+/* keep Leaflet's controls (z-index 1000) inside the map, below the sticky header and the sheet */
+#map, #sit-map { isolation: isolate; }

@@ -421,6 +421,7 @@ function card(it, opts = {}) {
       <h3><a href="${esc(safeUrl(it.link))}" target="_blank" rel="noopener">${esc(title(it))}</a></h3>
       ${tldr(it) ? `<p class="tldr">${esc(tldr(it))}</p>` : ""}
       ${translated ? `<span class="orig">${t("origTitle")}: ${esc(it.title_orig)}</span>` : ""}
+      ${typeof readBtns === "function" ? readBtns(it) : ""}
       <div class="tags">
         ${it.conflicts.map((k) => `<a class="tag conflict-tag" href="#c=${esc(k)}">${esc(confName[k] || k)}</a>`).join("")}
         ${(it.systems || []).slice(0, 3).map((k) => `<a class="tag sys-tag" href="#systeem/${esc(k)}">${esc(sysName(k))}</a>`).join("")}
@@ -441,15 +442,17 @@ function renderNewsPage() {
   $("#conf-heading").innerHTML = c ? `<i class="dot ${esc(c.level)}"></i>${esc(c.name[state.lang])} ${badge(c)}` : esc(t("world"));
   if (c && state.partyFor !== c.key) { state.party = 0; state.partyFor = c.key; }
   $("#conf-reset").hidden = !c;
+  if (typeof renderTimeBars === "function") { tLoadDays(() => timeApply(true)); }
   renderConflictNews(); renderPanel(); requestAnimationFrame(updateScrollHints); renderMap(); renderConflictList(); renderHighlights(); renderField(); renderFilters(); renderNews();
 }
 const currentConflict = () => state.data.conflicts.find((c) => c.key === state.conflict) || null;
 const stOf = (c) => c.review ? "review" : (c.status?.status || "active");
 const badge = (c) => `<span class="st st-${esc(stOf(c))}" ${c.review ? `data-tip="${esc(t("review_note"))}" tabindex="0"` : ""}>${t("st_" + stOf(c))}</span>`;
 
-function rankedFor(key) {
+function rankedFor(key) { return rankedFrom(state.data.items, key); }
+function rankedFrom(list, key) {
   const hl = new Set((state.data.digest?.highlights || []).map((h) => h.id));
-  return state.data.items
+  return list
     .filter((it) => !key || it.conflicts.includes(key))
     .map((it) => ({ it, score: (hl.has(it.id) ? 30 : 0) + (it.ai ? 2 : 0) + (it.image ? 1 : 0) - (Date.now() - new Date(it.published)) / 3.6e6 / 6 }))
     .sort((a, b) => b.score - a.score).map((x) => x.it);
@@ -459,7 +462,11 @@ function renderConflictNews() {
   // One scrollable column: the 2 most important articles as full cards, then the rest newest first,
   // then related articles (systems used in this conflict).
   const key = state.conflict;
-  const ranked = rankedFor(key);
+  // the time slider above the map (reader.js) also filters this list
+  const timed = typeof inWindow === "function";
+  const pool = timed ? timeItems().filter((it) => inWindow(it.published)) : null;
+  const ranked = timed ? rankedFrom(pool, key) : rankedFor(key);
+  if (timed) { TIME.count.news.list = ranked.length; renderTimeBars(); }
   const top = ranked.slice(0, 2);
   const rest = ranked.slice(2).sort((a, b) => b.published.localeCompare(a.published));
   let related = [];
@@ -911,6 +918,7 @@ function renderArticleList() {
       <div class="meta"><span>${esc(r.source)}${stypeBadge(r)}</span><span>${fmtDate(r.published)} ${r.published.slice(11, 16)}</span></div>
       <h3><a href="${esc(safeUrl(r.link))}" target="_blank" rel="noopener">${esc(r["title_" + state.lang] || r.title_en || r.title_nl)}</a></h3>
       ${tldr(r) ? `<p class="tldr">${esc(tldr(r))}</p>` : ""}
+      ${typeof readBtns === "function" ? readBtns(r) : ""}
       <div class="tags">${(r.conflicts || []).map((k) => `<a class="tag conflict-tag" href="#c=${esc(k)}">${esc(confName[k] || k)}</a>`).join("")}
         ${(r.cats || []).slice(0, 3).map((k) => `<span class="tag" data-cat="${esc(k)}">${esc(d.categories[k]?.[state.lang] || k)}</span>`).join("")}</div>
     </div></article>`).join("");

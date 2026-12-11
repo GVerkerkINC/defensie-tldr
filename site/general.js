@@ -116,6 +116,7 @@ function genCard(it) {
       <h3><a href="${esc(safeUrl(it.link))}" target="_blank" rel="noopener">${esc(gTitle(it))}</a></h3>
       ${gTldr(it) ? `<p class="tldr">${esc(gTldr(it))}</p>` : ""}
       ${translated ? `<span class="orig">${t("origTitle")}: ${esc(it.title_orig)}</span>` : ""}
+      ${typeof readBtns === "function" ? readBtns(it) : ""}
       <div class="tags">
         ${topicTag(it.topic)}
         ${(it.countries || []).slice(0, 3).map((c) => `<a class="tag" href="#algemeen/${esc(c)}">${gFlag(c)} ${esc(gName(c))}</a>`).join("")}
@@ -130,6 +131,7 @@ function genCard(it) {
 /* --------------------------------------------------------- the page */
 async function renderGeneralPage() {
   const iso = state.gcountry;
+  if (typeof renderTimeBars === "function") { timeStop(false); renderTimeBars(); }
   $("#conf-heading").innerHTML = iso ? `${gFlag(iso)} ${esc(gName(iso))}` : esc(t("world"));
   $("#conf-reset").hidden = !iso;
   $("#news-col-title").textContent = iso ? t("g_news_country", gName(iso)) : t("g_news_world");
@@ -404,9 +406,8 @@ function genDrawPins() {
   if (GEN.show.places) {
     for (const p of D.places || []) {
       if (!inView(p)) continue;
-      L.marker([p.lat, p.lon], { icon: pinIcon("#475569", PLACE_ICON[p.kind] || "•", false) })
-        .bindTooltip(`${esc(p.name)} · ${esc(t("g_kind_" + p.kind))}`)
-        .bindPopup(() => placePopup(p), { maxWidth: 320 }).addTo(GEN.pins);
+      bindCard(L.marker([p.lat, p.lon], { icon: pinIcon("#475569", PLACE_ICON[p.kind] || "•", false) })
+        .bindTooltip(`${esc(p.name)} · ${esc(t("g_kind_" + p.kind))}`), () => placePopup(p), { maxWidth: 320 }).addTo(GEN.pins);
     }
   }
   if (GEN.show.pins) {
@@ -420,18 +421,16 @@ function genDrawPins() {
     for (const { place, items } of Object.values(byPlace)) {
       if (iso && !inView({ ...place, iso2: null })) continue;
       const col = TOPIC_COLORS[items[0].topic] || TOPIC_COLORS.other;
-      L.marker([place.lat, place.lon], { icon: pinIcon(col, items.length > 1 ? String(items.length) : "", false), zIndexOffset: 400 })
-        .bindTooltip(`📍 ${esc(place.name)} · ${t("g_articles", items.length)}`)
-        .bindPopup(`<div class="g-pop"><b>📍 ${esc(place.name)}</b>${items.slice(0, 5).map((it) => `<p>${topicTag(it.topic)} <a href="${esc(safeUrl(it.link))}" target="_blank" rel="noopener">${esc(gTitle(it))}</a><br><span class="muted small">${esc(it.source)} · ${ago(it.published)}</span></p>`).join("")}${popSysChips([...new Set(items.flatMap((it) => it.systems || []))], "g_pop_sys")}</div>`, { maxWidth: 320 })
+      bindCard(L.marker([place.lat, place.lon], { icon: pinIcon(col, items.length > 1 ? String(items.length) : "", false), zIndexOffset: 400 })
+        .bindTooltip(`📍 ${esc(place.name)} · ${t("g_articles", items.length)}`), `<div class="g-pop"><b>📍 ${esc(place.name)}</b>${items.slice(0, 5).map((it) => `<p>${topicTag(it.topic)} <a href="${esc(safeUrl(it.link))}" target="_blank" rel="noopener">${esc(gTitle(it))}</a><br><span class="muted small">${esc(it.source)} · ${ago(it.published)}</span></p>`).join("")}${popSysChips([...new Set(items.flatMap((it) => it.systems || []))], "g_pop_sys")}</div>`, { maxWidth: 320 })
         .addTo(GEN.pins);
     }
   }
   if (GEN.show.ex) {
     for (const e of currentExercises(iso)) {
       if (e.lat == null) continue;
-      L.marker([e.lat, e.lon], { icon: pinIcon(TOPIC_COLORS.exercise, "🎯", false), zIndexOffset: 300 })
-        .bindTooltip(`🎯 ${esc(e.name)}${e.place ? ` · ${esc(e.place)}` : ""}`)
-        .bindPopup(`<div class="g-pop"><b>🎯 ${esc(e.name)}</b>${exList([e])}</div>`, { maxWidth: 320 }).addTo(GEN.pins);
+      bindCard(L.marker([e.lat, e.lon], { icon: pinIcon(TOPIC_COLORS.exercise, "🎯", false), zIndexOffset: 300 })
+        .bindTooltip(`🎯 ${esc(e.name)}${e.place ? ` · ${esc(e.place)}` : ""}`), `<div class="g-pop"><b>🎯 ${esc(e.name)}</b>${exList([e])}</div>`, { maxWidth: 320 }).addTo(GEN.pins);
     }
   }
 }
