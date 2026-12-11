@@ -8785,5 +8785,2157 @@
   "source": "Wikipedia (CC BY-SA), checked and completed by hand",
   "generated": "2026-12-09",
   "v": 2
+ },
+ "k2-black-panther": {
+  "type_en": "Main battle tank",
+  "type_nl": "Gevechtstank",
+  "manufacturer": "Hyundai Rotem",
+  "in_service": "2014-present",
+  "role_en": "The K2 Black Panther is a fourth-generation main battle tank designed to meet the strategic requirements of high-speed maneuver warfare and network-centric operations. It provides high mobility, advanced firepower, and improved crew operability across diverse terrains including mountains. It is used by armoured and mechanized units for frontline combat, targeting armored vehicles, and engaging low-flying aircraft.",
+  "role_nl": "De K2 Black Panther is een vierde generatie gevechtstank die is ontworpen om te voldoen aan de strategische eisen van hogesnelheidsmanoeuvreerorlogvoering en netwerkcentrische operaties. Hij biedt hoge mobiliteit, geavanceerde vuurkracht en een verbeterde bedienbaarheid voor de bemanning in uiteenlopende terreinen, waaronder bergachtige gebieden. De tank wordt ingezet door gepantserde en gemotoriseerde eenheden voor gevechten in de frontlinie, het bestrijden van gepantserde voertuigen en het engageren van laagvliegende vliegtuigen.",
+  "specs": [
+   {
+    "label_en": "Main armament",
+    "label_nl": "Hoofdbewapening",
+    "value": "CN08 120 mm 55 caliber smoothbore gun"
+   },
+   {
+    "label_en": "Max road speed",
+    "label_nl": "Maximale snelheid op de weg",
+    "value": "70 km/h"
+   },
+   {
+    "label_en": "Main gun ammunition",
+    "label_nl": "Munitie hoofdwapen",
+    "value": "40 rounds total"
+   },
+   {
+    "label_en": "Autoloader rate",
+    "label_nl": "Laadsnelheid autolader",
+    "value": "Up to 10 rounds per minute"
+   },
+   {
+    "label_en": "FCS tracking range",
+    "label_nl": "Vuurleidingssysteem volgbereik",
+    "value": "Up to 9.8 kilometers"
+   }
+  ],
+  "subsystems": [
+   {
+    "group": "weapons",
+    "name": "CN08 120 mm Smoothbore Gun",
+    "desc_en": "A chrome-plated 55-caliber main gun developed by ADD and Hyundai WIA, firing high-velocity hypersonic ammunition.",
+    "desc_nl": "Een verchroomd 55-kaliber hoofdwapen ontwikkeld door ADD en Hyundai WIA, dat hypersone munitie afvuurt.",
+    "details": [
+     {
+      "label_en": "Calibre",
+      "label_nl": "Kaliber",
+      "value": "120 mm"
+     },
+     {
+      "label_en": "Muzzle velocity",
+      "label_nl": "Mondingssnelheid",
+      "value": "1,760 m/s"
+     },
+     {
+      "label_en": "Target accuracy",
+      "label_nl": "Doelnauwkeurigheid",
+      "value": "Hit 30 cm object at range greater than 1 km"
+     }
+    ]
+   },
+   {
+    "group": "weapons",
+    "name": "Bustle-type Autoloader",
+    "desc_en": "An automated ammunition loading system featuring a laser barcode identifier to automatically select munition types.",
+    "desc_nl": "Een geautomatiseerd munitielaadsysteem met een laser-streepjescode-identificatie om automatisch munitietypen te selecteren.",
+    "details": [
+     {
+      "label_en": "Ready magazine",
+      "label_nl": "Gereed magazijn",
+      "value": "16-shell magazine"
+     },
+     {
+      "label_en": "Hull ammunition",
+      "label_nl": "Romp-munitie",
+      "value": "24 rounds"
+     }
+    ]
+   },
+   {
+    "group": "sensors",
+    "name": "Fire-Control System and Radar",
+    "desc_en": "Advanced fire-control system linked to an EHF L-band Pulsed Doppler Radar, VAS-1K raman laser rangefinder, and thermographic camera.",
+    "desc_nl": "Geavanceerd vuurleidingssysteem gekoppeld aan een EHF L-band Pulsed Doppler-radar, VAS-1K raman-laserafstandsmeter en thermografische camera.",
+    "details": [
+     {
+      "label_en": "Tracking range",
+      "label_nl": "Volgbereik",
+      "value": "9.8 kilometers"
+     }
+    ]
+   },
+   {
+    "group": "propulsion",
+    "name": "Powerpack and Auxiliary Power Unit",
+    "desc_en": "Engine system providing high acceleration and a compact APU to power onboard systems when the main engine is off.",
+    "desc_nl": "Motorsysteem dat zorgt voor hoge acceleratie en een compacte hulpmotor (APU) om boordsystemen van stroom te voorzien wanneer de hoofdmotor uitgeschakeld is.",
+    "details": [
+     {
+      "label_en": "APU power output",
+      "label_nl": "APU-vermogen",
+      "value": "8~10 kW"
+     }
+    ]
+   },
+   {
+    "group": "propulsion",
+    "name": "In-arm Suspension Unit (ISU)",
+    "desc_en": "A semi-active suspension system allowing individual control of bogie wheels and posture adjustments.",
+    "desc_nl": "Een semi-actief veringssysteem dat individuele besturing van de loopwielen en standaanpassingen mogelijk maakt.",
+    "details": [
+     {
+      "label_en": "Height adjustment",
+      "label_nl": "Hoogteverstelling",
+      "value": "40 centimeters"
+     }
+    ]
+   }
+  ],
+  "strengths_en": [
+   "Advanced fire-control system with 'lock-on' capability and moving-target engagement.",
+   "Versatile in-arm suspension unit (ISU) enabling posture control like sitting, standing, and kneeling for improved terrain adaptability and gun elevation.",
+   "High firepower from the 120 mm 55-caliber smoothbore gun firing hypersonic APFSDS rounds.",
+   "Extensive automation including a bustle-type autoloader allowing a high rate of fire."
+  ],
+  "strengths_nl": [
+   "Geavanceerd vuurleidingssysteem met 'lock-on'-functionaliteit en de capaciteit om bewegende doelen te engageren.",
+   "Veelzijdig in-arm veringssysteem (ISU) dat standaanpassingen zoals zitten, staan en knielen mogelijk maakt voor betere terreinaanpassing en kanelevatie.",
+   "Hoge vuurkracht vanuit het 120 mm 55-kaliber gladde loopkanon dat hypersone APFSDS-munitie afvuurt.",
+   "Uitgebreide automatisering inclusief een autoloader van het rekkentype die een hoge vuursnelheid mogelijk maakt."
+  ],
+  "weaknesses_en": [
+   "High unit procurement costs exacerbated by developmental delays and cancellation of certain subsystems like KAPS due to budget constraints.",
+   "Initial delays in fielding due to challenges in developing a domestic powerpack.",
+   "Complex maintenance requirements associated with advanced electronics and suspension systems."
+  ],
+  "weaknesses_nl": [
+   "Hoge eenheidsprijs en aanschafkosten, verergerd door vertragingen in de ontwikkeling en de annulering van bepaalde subsystemen zoals KAPS vanwege budgettaire beperkingen.",
+   "Aanvankelijke vertragingen bij de invoering als gevolg van uitdagingen bij de ontwikkeling van een binnenlandse krachtbron.",
+   "Complexe onderhoudsvereisten in verband met geavanceerde elektronica en veringssystemen."
+  ],
+  "operators": [
+   {
+    "iso2": "pl",
+    "country_en": "Poland",
+    "country_nl": "Polen",
+    "quantity": "238",
+    "year": 2026,
+    "status": "current"
+   },
+   {
+    "iso2": "kr",
+    "country_en": "South Korea",
+    "country_nl": "Zuid-Korea",
+    "quantity": "260",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "sa",
+    "country_en": "Saudi Arabia",
+    "country_nl": "Saoedi-Arabië",
+    "quantity": "single-digit",
+    "year": 2024,
+    "status": "current"
+   }
+  ],
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/U_S_%2C_ROK_forces_forge_interoperability_with_combined_arms_exercise_%288875690%29.jpg/960px-U_S_%2C_ROK_forces_forge_interoperability_with_combined_arms_exercise_%288875690%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:U_S_,_ROK_forces_forge_interoperability_with_combined_arms_exercise_(8875690).jpg",
+   "artist": "U.S. Air Force photo by Staff Sgt. Jason Cochran",
+   "license": "Public domain",
+   "license_url": null
+  },
+  "wiki_url": "https://en.wikipedia.org/wiki/K2_Black_Panther",
+  "generated": "2026-12-11",
+  "source": "Wikipedia (CC BY-SA), summarised with AI",
+  "v": 2
+ },
+ "challenger": {
+  "type_en": "Main battle tank",
+  "type_nl": "Gevechtstank",
+  "manufacturer": "Vickers Defence Systems (now Rheinmetall BAE Systems Land (RBSL))",
+  "in_service": "1998–present",
+  "role_en": "The Challenger 2 is a third-generation main battle tank designed to engage enemy armoured forces, fortified structures, and vehicles. Operated by a four-person crew, it combines heavy composite protection with a rifled main gun capable of firing both kinetic and high-explosive squash head rounds. Today it remains in active operational service with the British Army, the Royal Army of Oman, and Ukrainian forces, seeing frontline combat in Ukraine.",
+  "role_nl": "De Challenger 2 is een derde-generatie gevechtstank ontworpen om vijandelijke pantservoertuigen, versterkte bouwwerken en voertuigen uit te schakelen. De tank wordt bediend door een vierkoppige bemanning en combineert zware composietbepantsering met een getrokken kanon dat zowel kinetische munitie als pantserkopgranaten kan afvuren. Tegenwoordig is hij operationeel in dienst bij de British Army, het Royal Army of Oman en Oekraïense strijdkrachten, waaronder inzet aan het front in Oekraïne.",
+  "specs": [
+   {
+    "label_en": "Crew",
+    "label_nl": "Bemanning",
+    "value": "4 (commander, gunner, loader, driver)"
+   },
+   {
+    "label_en": "Main armament",
+    "label_nl": "Hoofdbewapening",
+    "value": "120 mm L30A1 55-calibre rifled tank gun"
+   },
+   {
+    "label_en": "Engine power",
+    "label_nl": "Motorvermogen",
+    "value": "1,200 bhp (890 kW) at 2300 rpm"
+   },
+   {
+    "label_en": "Maximum road speed",
+    "label_nl": "Maximale wegsnelheid",
+    "value": "59 km/h (37 mph)"
+   },
+   {
+    "label_en": "Maximum road range",
+    "label_nl": "Maximaal bereik op de weg",
+    "value": "550 km (342 mi) with external fuel"
+   },
+   {
+    "label_en": "Cross-country speed",
+    "label_nl": "Snelheid in het terrein",
+    "value": "40 km/h (25 mph)"
+   }
+  ],
+  "subsystems": [
+   {
+    "group": "weapons",
+    "name": "L30A1 120 mm rifled tank gun",
+    "desc_en": "A 55-calibre rifled tank gun constructed from electro-slag remelting steel with a chromium alloy lining, fitted with a thermal sleeve, fume extractor, and muzzle reference system.",
+    "desc_nl": "Een 55-kaliber getrokken tankkanon van 'electro-slag remelting'-staal met een chroomlegering binnenlaag, voorzien van een thermische mantel, rookafzuiger en mondingsreferentiesysteem.",
+    "details": [
+     {
+      "label_en": "Calibre",
+      "label_nl": "Kaliber",
+      "value": "120 mm (4.7 in), 55-calibre"
+     },
+     {
+      "label_en": "Main ammo capacity",
+      "label_nl": "Munitievoorraad hoofdwapen",
+      "value": "49 or 50 rounds"
+     },
+     {
+      "label_en": "Turret rotation time",
+      "label_nl": "Koepeldraaitijd",
+      "value": "9 seconds through 360 degrees"
+     },
+     {
+      "label_en": "Ammunition types",
+      "label_nl": "Munitietypes",
+      "value": "L27A1 APFSDS (CHARM 3), L31 HESH, L34 white phosphorus smoke"
+     }
+    ]
+   },
+   {
+    "group": "weapons",
+    "name": "Secondary armament",
+    "desc_en": "Mounted machine guns providing close-in and anti-infantry defence, including a coaxial chain gun and a commander/loader-operated pintle machine gun.",
+    "desc_nl": "Machinegeweren voor nabij- en infanteriebeveiliging, bestaande uit een coaxiaal kettinggeweer en een op affuit gemonteerd machinegeweer bij het ladersluik.",
+    "details": [
+     {
+      "label_en": "Coaxial weapon",
+      "label_nl": "Coaxiaal wapen",
+      "value": "7.62 mm L94A1 EX-34 chain gun"
+     },
+     {
+      "label_en": "Pintle weapon",
+      "label_nl": "Affuitwapen",
+      "value": "7.62 mm L37A2 (GPMG) machine gun"
+     },
+     {
+      "label_en": "Secondary ammo capacity",
+      "label_nl": "Voorraad secundaire munitie",
+      "value": "4,200 rounds of 7.62 mm"
+     },
+     {
+      "label_en": "Remote weapon station option",
+      "label_nl": "Optioneel op afstand bediend wapenstation",
+      "value": "Leonardo Enforcer RCWS (7.62 mm, 12.7 mm, or 40 mm AGL)"
+     }
+    ]
+   },
+   {
+    "group": "protection",
+    "name": "Chobham / Dorchester armour",
+    "desc_en": "Second-generation composite armour fitted to the turret and hull to defeat kinetic and shaped-charge threats, supplemented by a radar-minimising vehicle shape.",
+    "desc_nl": "Tweede-generatie composietpantser op de koepel en romp ter bescherming tegen kinetische en holleladingsdreigingen, aangevuld met een radarafslankende rompvorm.",
+    "details": [
+     {
+      "label_en": "Type",
+      "label_nl": "Type",
+      "value": "Second-generation Chobham (Dorchester)"
+     },
+     {
+      "label_en": "HEAT mass efficiency",
+      "label_nl": "Massa-efficiëntie tegen HEAT",
+      "value": "More than twice that of rolled homogeneous armour"
+     },
+     {
+      "label_en": "Additional protection options",
+      "label_nl": "Aanvullende bepantseringsopties",
+      "value": "Explosive reactive armour kits, bar/slat armour, anti-drone cages"
+     }
+    ]
+   },
+   {
+    "group": "protection",
+    "name": "NBC protection & smoke screening",
+    "desc_en": "Crew protection systems comprising a turret-bustle-mounted NBC system, smoke grenade dischargers, and an exhaust fuel injection system for smoke screen creation.",
+    "desc_nl": "Beschermingssystemen voor de bemanning, waaronder een NBC-systeem in de torenkorf, rookgranaatwerpers en een dieselinjectiesysteem in de uitlaat voor rookgordijnen.",
+    "details": [
+     {
+      "label_en": "NBC system location",
+      "label_nl": "Locatie NBC-systeem",
+      "value": "Turret bustle"
+     },
+     {
+      "label_en": "Smoke dischargers",
+      "label_nl": "Rookgranaatwerpers",
+      "value": "5 L8 dischargers per turret side (10 total)"
+     },
+     {
+      "label_en": "Exhaust smoke generation",
+      "label_nl": "Rookopwekking via uitlaat",
+      "value": "Diesel fuel injection into exhaust manifolds"
+     }
+    ]
+   },
+   {
+    "group": "sensors",
+    "name": "Thermal imaging system",
+    "desc_en": "Night-vision and thermal sight capabilities for the crew, supported by mid-life upgrades to improve target detection.",
+    "desc_nl": "Nachtzicht- en warmtebeeldzichtsystemen voor de bemanning, ondersteund door tussentijdse moderniseringen ter verbetering van doeldetectie.",
+    "details": [
+     {
+      "label_en": "Thermal camera upgrade",
+      "label_nl": "Warmtebeeldcamera upgrade",
+      "value": "Thales Catherine Megapixel (MP)"
+     }
+    ]
+   },
+   {
+    "group": "propulsion",
+    "name": "Perkins CV12-6A diesel engine",
+    "desc_en": "A 26.1-litre, 60-degree V12 twin-turbocharged direct-injection diesel engine providing primary propulsion for the vehicle.",
+    "desc_nl": "Een 26,1-liter 60° V12 direct ingespoten dieselmotor met dubbele turbo die de hoofdaandrijving van het voertuig levert.",
+    "details": [
+     {
+      "label_en": "Power output",
+      "label_nl": "Vermogen",
+      "value": "1,200 bhp (890 kW) at 2300 rpm"
+     },
+     {
+      "label_en": "Torque",
+      "label_nl": "Koppel",
+      "value": "4126 Nm at 1700 rpm"
+     },
+     {
+      "label_en": "Displacement & configuration",
+      "label_nl": "Cilinderinhoud en configuratie",
+      "value": "26.1 litre, 60° vee, twin turbocharged, four-stroke"
+     },
+     {
+      "label_en": "Control system",
+      "label_nl": "Regelsysteem",
+      "value": "Petards Vehicle Integrated Control System (VICS)"
+     }
+    ]
+   },
+   {
+    "group": "propulsion",
+    "name": "David Brown Santasalo TN54E transmission",
+    "desc_en": "An epicyclical transmission transmitting power from the CV12 engine to the tracks.",
+    "desc_nl": "Een epicyclische transmissie die het motorvermogen van de CV12-motor overbrengt op de rupsbanden.",
+    "details": [
+     {
+      "label_en": "Gears",
+      "label_nl": "Versnellingen",
+      "value": "6 forward, 2 reverse"
+     },
+     {
+      "label_en": "Power rating",
+      "label_nl": "Nominaal vermogen",
+      "value": "1200 bhp (upgradable to 1500 bhp)"
+     }
+    ]
+   },
+   {
+    "group": "propulsion",
+    "name": "Suspension and tracks",
+    "desc_en": "Hydrogas running gear and double-pin tracks configured for cross-country and on-road mobility.",
+    "desc_nl": "Hydrogas-loopwerk en dubbelpens rupsbanden geconfigureerd voor mobiliteit in het terrein en op de weg.",
+    "details": [
+     {
+      "label_en": "Suspension type",
+      "label_nl": "Veringtype",
+      "value": "Horstman Defence Systems 2nd-gen hydrogas (HSU)"
+     },
+     {
+      "label_en": "Track model",
+      "label_nl": "Rupsbandmodel",
+      "value": "William Cook Defence TR60 414FS double-pin"
+     }
+    ]
+   },
+   {
+    "group": "propulsion",
+    "name": "Auxiliary Power Unit (APU / GUE)",
+    "desc_en": "A diesel auxiliary power unit that supplies electrical power while stationary with the main engine off, lowering audio/thermal signatures and fuel use.",
+    "desc_nl": "Een diesel-hulpmotor die stilstaand stroom levert met uitgeschakelde hoofdmotor, wat brandstofverbruik en audio-/thermische handtekeningen verlaagt.",
+    "details": [
+     {
+      "label_en": "Manufacturer / Model",
+      "label_nl": "Fabrikant / Model",
+      "value": "Extel Systems Wedel (Perkins P404C-22 diesel engine)"
+     },
+     {
+      "label_en": "Power output",
+      "label_nl": "Vermogen",
+      "value": "38 kW"
+     },
+     {
+      "label_en": "Electrical output",
+      "label_nl": "Elektrisch vermogen",
+      "value": "600 A"
+     }
+    ]
+   },
+   {
+    "group": "other",
+    "name": "Electric turret and gun drive",
+    "desc_en": "Solid-state all-electric drive and stabilisation system for gun elevation and turret traverse, avoiding high-pressure hydraulic lines in the crew compartment.",
+    "desc_nl": "Volledig elektrisch 'solid-state' aandrijf- en stabilisatiesysteem voor het richten van het kanon en draaien van de koepel, waardoor hydraulische leidingen in het bemanningscompartiment worden vermeden.",
+    "details": [
+     {
+      "label_en": "Drive type",
+      "label_nl": "Aandrijvingstype",
+      "value": "Solid state all-electric"
+     }
+    ]
+   }
+  ],
+  "strengths_en": [
+   "Heavy Dorchester (second-generation Chobham) armour providing high mass-efficiency against HEAT warheads.",
+   "Rifled L30A1 gun enables use of HESH rounds offering up to 8 km longer range and high effectiveness against buildings and thin-skinned vehicles.",
+   "Enhanced crew safety through three-part separated ammunition and solid-state electric turret drives instead of flammable hydraulic fluid.",
+   "Integrated auxiliary power unit reduces stationary fuel consumption as well as acoustic and thermal signatures."
+  ],
+  "strengths_nl": [
+   "Zware Dorchester-bepantsering (tweede generatie Chobham) met een hoge massa-efficiëntie tegen HEAT-gevechtskoppen.",
+   "Getrokken L30A1-kanon maakt inzet van HESH-granaten mogelijk met tot 8 km meer bereik en hoge effectiviteit tegen gebouwen en licht gepantserde voertuigen.",
+   "Verbeterde bemanningsveiligheid dankzij driedelige gescheiden munitie en elektrische koepelaandrijving in plaats van brandbare hydraulische vloeistof.",
+   "Ingebouwde hulpmotor (APU) verlaagt het stationaire brandstofverbruik en vermindert akoestische en thermische handtekeningen."
+  ],
+  "weaknesses_en": [
+   "Rifled barrel and three-part ammunition are non-standard within NATO MBTs, limiting ammunition interchangeability.",
+   "Modest top road speed of 59 km/h when equipped with additional armour modules.",
+   "Vulnerable to modern shaped-charge munitions and FPV drone attacks, with losses confirmed in combat operations in Ukraine.",
+   "Cross-country range on internal fuel is limited to 250 km (156 mi)."
+  ],
+  "weaknesses_nl": [
+   "Getrokken loop en driedelige munitie wijken af van de NAVO-standaard, wat munitie-uitwisselbaarheid belemmert.",
+   "Bescheiden maximale wegsnelheid van 59 km/u indien uitgerust met extra pantsermodules.",
+   "Kwetsbaar voor moderne holleladingswapens en FPV-droneaanvallen, met bevestigde verliezen tijdens gevechten in Oekraïne.",
+   "Het bereik in het terrein op interne brandstof is beperkt tot 250 km."
+  ],
+  "operators": [
+   {
+    "iso2": "gb",
+    "country_en": "United Kingdom",
+    "country_nl": "Verenigd Koninkrijk",
+    "quantity": "213",
+    "year": 2025,
+    "status": "current"
+   },
+   {
+    "iso2": "om",
+    "country_en": "Oman",
+    "country_nl": "Oman",
+    "quantity": "38",
+    "year": 2025,
+    "status": "current"
+   },
+   {
+    "iso2": "ua",
+    "country_en": "Ukraine",
+    "country_nl": "Oekraïne",
+    "quantity": "13",
+    "year": 2024,
+    "status": "current"
+   }
+  ],
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Challenger2-Bergen-Hohne-Training-Area-2.jpg/960px-Challenger2-Bergen-Hohne-Training-Area-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Challenger2-Bergen-Hohne-Training-Area-2.jpg",
+   "artist": "Fiorellino",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "wiki_url": "https://en.wikipedia.org/wiki/Challenger_2",
+  "generated": "2026-12-11",
+  "source": "Wikipedia (CC BY-SA), summarised with AI",
+  "v": 2
+ },
+ "boxer": {
+  "type_en": "Armoured fighting vehicle family",
+  "type_nl": "Familie van gepantserde gevechtsvoertuigen",
+  "manufacturer": "ARTEC GmbH (KNDS Deutschland, Rheinmetall, Rheinmetall Defence Nederland B.V.)",
+  "in_service": "2009–present",
+  "role_en": "The Boxer is an eight-wheeled multirole armoured fighting vehicle built around a standardised drive module and interchangeable mission modules. It is designed to accomplish a wide spectrum of operational roles by rapidly swapping modules, including troop transport, reconnaissance, command and control, and medical treatment. Today, operators employ the Boxer across various configurations ranging from heavily armed combat reconnaissance and air defence platforms to combat support and logistics vehicles.",
+  "role_nl": "De Boxer is een acht-wielig multifunctioneel gepantserd gevechtsvoertuig dat is opgebouwd rond een gestandaardiseerde rijmodule en verwisselbare missiemodules. Het is ontworpen om een breed scala aan operationele taken uit te voeren door modules snel te wisselen, waaronder infanterietransport, verkenning, commandovoering en gewondenverzorging. Tegenwoordig zetten gebruikers de Boxer in uiteenlopende configuraties in, variërend van zwaar bewapende verkennings- en luchtverdedigingsplatforms tot gevechtsondersteunende en logistieke voertuigen.",
+  "specs": [
+   {
+    "label_en": "Configuration",
+    "label_nl": "Wielformule",
+    "value": "8x8"
+   },
+   {
+    "label_en": "Combat weight (A1 / A2)",
+    "label_nl": "Gevechtsgewicht (A1 / A2)",
+    "value": "36.5 tonnes"
+   },
+   {
+    "label_en": "Combat weight (A3)",
+    "label_nl": "Gevechtsgewicht (A3)",
+    "value": "up to 38.5 tonnes"
+   },
+   {
+    "label_en": "Maximum combat weight (RCH variant)",
+    "label_nl": "Maximaal gevechtsgewicht (RCH-variant)",
+    "value": "39 tonnes"
+   },
+   {
+    "label_en": "Trench crossing (tested at 41 t)",
+    "label_nl": "Overschrijdingsvermogen (getest bij 41 t)",
+    "value": "up to 2.2 m"
+   },
+   {
+    "label_en": "Vertical obstacle (tested at 41 t)",
+    "label_nl": "Klimvermogen (getest bij 41 t)",
+    "value": "1 m"
+   }
+  ],
+  "subsystems": [
+   {
+    "group": "weapons",
+    "name": "Lance Medium Calibre Turret",
+    "desc_en": "A two-man medium-calibre turret installed on Australian Boxer CRV Reconnaissance platforms, providing direct fire against ground targets.",
+    "desc_nl": "Een tweemanskoepel van middelgroot kaliber geplaatst op Australische Boxer CRV-verkenningsplatforms voor directe vuursteun tegen gronddoelen.",
+    "details": [
+     {
+      "label_en": "Main armament",
+      "label_nl": "Hoofdbewapening",
+      "value": "Rheinmetall Mauser MK 30-2/ABM dual-feed stabilised cannon"
+     },
+     {
+      "label_en": "Coaxial weapon",
+      "label_nl": "Coaxiale bewapening",
+      "value": "7.62 mm coaxial machine gun"
+     },
+     {
+      "label_en": "Traverse and elevation",
+      "label_nl": "Draai- en elevatiebereik",
+      "value": "360° all-electric traverse; -15° to +45° elevation"
+     },
+     {
+      "label_en": "Anti-tank missiles",
+      "label_nl": "Antitankraketten",
+      "value": "2 turret-mounted Spike LR2 missiles (Block II)"
+     }
+    ]
+   },
+   {
+    "group": "weapons",
+    "name": "Samson Mk II Remote Controlled Turret",
+    "desc_en": "An unmanned weapon station mounted on Lithuanian Boxer variants, incorporating autocannon, machine gun, and guided anti-tank missiles.",
+    "desc_nl": "Een onbemande wapenkoepel gemonteerd op Litouwse Boxer-varianten, voorzien van een snelvuurkanon, machinegeweer en geleide antitankraketten.",
+    "details": [
+     {
+      "label_en": "Autocannon",
+      "label_nl": "Snelvuurkanon",
+      "value": "Orbital ATK Mk 44 30 mm dual-feed stabilised cannon"
+     },
+     {
+      "label_en": "Coaxial weapon",
+      "label_nl": "Coaxiale bewapening",
+      "value": "7.62 mm machine gun"
+     },
+     {
+      "label_en": "Missile system",
+      "label_nl": "Raketsysteem",
+      "value": "Spike-LR missiles"
+     }
+    ]
+   },
+   {
+    "group": "weapons",
+    "name": "FLW-200 Remote Weapon Station",
+    "desc_en": "A dual-axis stabilised remote weapon station equipping standard German Army Boxers for self-defence.",
+    "desc_nl": "Een twee-assig gestabiliseerd op afstand bediend wapenstation op standaard Duitse Boxer-voertuigen voor zelfverdediging.",
+    "details": [
+     {
+      "label_en": "Armament options",
+      "label_nl": "Bewapeningsopties",
+      "value": "7.62 mm MG3, 12.7 mm M3M HMG, or 40 mm GMW automatic grenade launcher"
+     },
+     {
+      "label_en": "Optronics and sights",
+      "label_nl": "Optronica en vizieren",
+      "value": "Thermal imager and laser rangefinder"
+     },
+     {
+      "label_en": "Stabilisation",
+      "label_nl": "Stabilisatie",
+      "value": "Dual-axis"
+     }
+    ]
+   },
+   {
+    "group": "sensors",
+    "name": "Rheinmetall SEOSS Sighting System",
+    "desc_en": "Stabilised electro-optical sighting systems for the gunner and commander on Lance-equipped Boxer CRVs, enabling hunter-killer capabilities.",
+    "desc_nl": "Gestabiliseerde elektro-optische viziersystemen voor de schutter en commandant op met de Lance-koepel uitgeruste Boxer CRV's voor 'hunter-killer'-inzet.",
+    "details": [
+     {
+      "label_en": "Sensor channels",
+      "label_nl": "Sensorkanalen",
+      "value": "Daylight channel, thermal channel, eye-safe laser rangefinder"
+     },
+     {
+      "label_en": "Commander sight",
+      "label_nl": "Commandantenvisier",
+      "value": "Panoramic sighting system with hunter/killer capability"
+     },
+     {
+      "label_en": "Fire control",
+      "label_nl": "Vuurleidingssysteem",
+      "value": "Rheinmetall computerised fire-control system"
+     }
+    ]
+   },
+   {
+    "group": "protection",
+    "name": "Base Hull and AMAP-B Appliqué Armour",
+    "desc_en": "A composite protection system combining an all-welded steel base hull, shock-mounted appliqué armour, and shaped hull floors against mines.",
+    "desc_nl": "Een composiet beschermingssysteem bestaande uit een gelaste stalen basisromp, schokdempend gemonteerd pantser en gevormde rompbodems tegen mijnen.",
+    "details": [
+     {
+      "label_en": "Base construction",
+      "label_nl": "Basisconstructie",
+      "value": "Rolled all-welded steel with AMAP-B appliqué modules"
+     },
+     {
+      "label_en": "Ballistic rating",
+      "label_nl": "Ballistische classificatie",
+      "value": "All-round resistant to 14.5 mm AP (STANAG 4569 Level 4)"
+     },
+     {
+      "label_en": "Mine protection",
+      "label_nl": "Mijnbescherming",
+      "value": "Triple-layered floor incorporating composite materials (v-over-v hull)"
+     },
+     {
+      "label_en": "Dutch A2 weight reduction",
+      "label_nl": "Gewichtsbesparing Nederlandse A2",
+      "value": "500 kg lower weight with identical protection"
+     }
+    ]
+   },
+   {
+    "group": "protection",
+    "name": "AMAP-L Spall Liner and Decoupled Seating",
+    "desc_en": "Internal passive protection elements designed to shield the crew from interior fragments and blast shocks upon hull penetration or mine detonation.",
+    "desc_nl": "Interne passieve beschermingselementen om de bemanning te vrijwaren van rondvliegende scherven en schokgolven bij penetratie of mijnontploffing.",
+    "details": [
+     {
+      "label_en": "Spall liner type",
+      "label_nl": "Type scherfmantel",
+      "value": "AMAP-L spall liner covering the crew compartment"
+     },
+     {
+      "label_en": "Seating design",
+      "label_nl": "Stoelontwerp",
+      "value": "Decoupled from floor to prevent shock transmission"
+     }
+    ]
+   },
+   {
+    "group": "protection",
+    "name": "Iron Fist Active Protection System",
+    "desc_en": "An active defence suite fitted to Australian Block II Boxer CRV Reconnaissance vehicles to defeat incoming anti-armour projectiles.",
+    "desc_nl": "Een actief verdedigingssysteem op Australische Block II Boxer CRV-verkenningsvoertuigen om inkomende antitankprojectielen te onderscheppen.",
+    "details": [
+     {
+      "label_en": "Developer",
+      "label_nl": "Ontwikkelaar",
+      "value": "Elbit Systems"
+     },
+     {
+      "label_en": "Application",
+      "label_nl": "Toepassing",
+      "value": "Australian Block II CRV Reconnaissance variants"
+     }
+    ]
+   },
+   {
+    "group": "weapons",
+    "name": "Kongsberg Protector RWS",
+    "desc_en": "Remote weapon stations mounted on British, Dutch, and selected Australian Boxer platforms for point defence and secondary firepower.",
+    "desc_nl": "Op afstand bediende wapenstations geplaatst op Britse, Nederlandse en bepaalde Australische Boxer-platforms voor puntverdediging en secundaire vuurkracht.",
+    "details": [
+     {
+      "label_en": "Dutch model",
+      "label_nl": "Nederlands model",
+      "value": "Protector M151 RWS with 12.7 mm HMG"
+     },
+     {
+      "label_en": "British / German JFST model",
+      "label_nl": "Brits / Duits JFST-model",
+      "value": "Protector RS4 RWS"
+     }
+    ]
+   }
+  ],
+  "strengths_en": [
+   "Modular architecture featuring interchangeable mission modules on a common drive module enables rapid reconfiguration for different missions.",
+   "Comprehensive protection design featuring AMAP-B appliqué armour, AMAP-L spall liner, and a triple-layered v-over-v mine-resistant floor.",
+   "Diverse and powerful weapon options ranging from light remote weapon stations to 30 mm autocannons, guided anti-tank missiles, and heavy artillery systems.",
+   "High level of mobility and terrain traversal demonstrated in trials at weights up to 41 tonnes across gaps and steep gradients."
+  ],
+  "strengths_nl": [
+   "Modulaire opbouw met uitwisselbare missiemodules op een uniforme rijmodule maakt snelle herconfiguratie voor diverse operationele rollen mogelijk.",
+   "Uitgebreide bescherming bestaande uit AMAP-B-pantsering, AMAP-L-scherfmantels en een drielaagse v-over-v-rompbodem tegen mijnen.",
+   "Veelzijdige bewapeningsopties variërend van lichte op afstand bediende wapenstations tot 30mm-snelvuurkanonnen, antitankraketten en zware artilleriesystemen.",
+   "Hoge mobiliteit en terreinvaardigheid bewezen tijdens beproevingen tot 41 ton over greppels en steile hellingen."
+  ],
+  "weaknesses_en": [
+   "Significantly heavier and bulkier than many contemporary armoured fighting vehicles, with weights reaching 36.5 to 39 tonnes.",
+   "Increases in protection and mission kit necessitate continuous uprating of the suspension and drive components across build configurations."
+  ],
+  "weaknesses_nl": [
+   "Aanzienlijk zwaarder en omvangrijker dan veel tijdgenoten in dezelfde voertuigklasse, met gewichten variërend van 36,5 tot 39 ton.",
+   "Gewichtstoenames door extra bepantsering en missie-uitrusting vereisen voortdurende versterking van de wielophanging en aandrijflijn over opeenvolgende bouwstandaarden."
+  ],
+  "operators": [
+   {
+    "iso2": "de",
+    "country_en": "Germany",
+    "country_nl": "Duitsland",
+    "quantity": "609",
+    "year": 2026,
+    "status": "ordered"
+   },
+   {
+    "iso2": "au",
+    "country_en": "Australia",
+    "country_nl": "Australië",
+    "quantity": "186",
+    "year": null,
+    "status": "ordered"
+   },
+   {
+    "iso2": "nl",
+    "country_en": "Netherlands",
+    "country_nl": "Nederland",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "lt",
+    "country_en": "Lithuania",
+    "country_nl": "Litouwen",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "gb",
+    "country_en": "United Kingdom",
+    "country_nl": "Verenigd Koninkrijk",
+    "quantity": null,
+    "year": 2021,
+    "status": "ordered"
+   },
+   {
+    "iso2": "ua",
+    "country_en": "Ukraine",
+    "country_nl": "Oekraïne",
+    "quantity": null,
+    "year": 2025,
+    "status": "ordered"
+   },
+   {
+    "iso2": "qa",
+    "country_en": "Qatar",
+    "country_nl": "Qatar",
+    "quantity": null,
+    "year": 2025,
+    "status": "ordered"
+   }
+  ],
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/DSCN7330-crop_-_Copy.jpg/960px-DSCN7330-crop_-_Copy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:DSCN7330-crop_-_Copy.jpg",
+   "artist": "SurfaceAgentX2Zero",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "wiki_url": "https://en.wikipedia.org/wiki/Boxer_(armoured_fighting_vehicle)",
+  "generated": "2026-12-11",
+  "source": "Wikipedia (CC BY-SA), summarised with AI",
+  "v": 2
+ },
+ "patria-amv": {
+  "type_en": "Multi-role armoured vehicle",
+  "type_nl": "Multifunctioneel gepantserd voertuig",
+  "manufacturer": "Patria",
+  "in_service": "2004–present",
+  "role_en": "The Patria AMV (Armoured Modular Vehicle) is an 8×8 multi-role military vehicle designed to replace older platforms such as the Sisu Pasi. Its modular carriage allows it to serve as an armoured personnel carrier, infantry fighting vehicle, communications platform, ambulance, and fire-support platform. It is deployed in active operations worldwide, including combat deployments in Afghanistan with Polish forces and in Yemen with the United Arab Emirates.",
+  "role_nl": "De Patria AMV (Armoured Modular Vehicle) is een 8×8 multifunctioneel militair voertuig, ontworpen ter vervanging van oudere platforms zoals de Sisu Pasi. Dankzij het modulaire chassis kan het worden ingezet als pantserinfanterievoertuig, gevechtsvoertuig, verbindingsvoertuig, gewondenvervoer en vuursteunplatform. Het voertuig wordt wereldwijd operationeel gebruikt, onder meer tijdens gevechtsoperaties in Afghanistan door Poolse eenheden en in Jemen door de Verenigde Arabische Emiraten.",
+  "specs": [
+   {
+    "label_en": "Configuration",
+    "label_nl": "Configuratie",
+    "value": "8×8"
+   },
+   {
+    "label_en": "Weight class",
+    "label_nl": "Gewichtsklasse",
+    "value": "15–27 tonnes"
+   },
+   {
+    "label_en": "Mine protection",
+    "label_nl": "Mijnbescherming",
+    "value": "Up to 10 kg TNT"
+   },
+   {
+    "label_en": "Frontal ballistic protection",
+    "label_nl": "Ballistische bescherming frontaal",
+    "value": "Up to 30 mm APFSDS"
+   }
+  ],
+  "subsystems": [
+   {
+    "group": "protection",
+    "name": "Armour and Mine Protection",
+    "desc_en": "Provides ballistic resistance against direct fire and protects the crew against anti-personnel and anti-tank landmines.",
+    "desc_nl": "Biedt ballistische bescherming tegen direct vuur en beschermt de bemanning tegen antipersoons- en antitankmijnen.",
+    "details": [
+     {
+      "label_en": "Frontal protection level",
+      "label_nl": "Beschermingsniveau voorzijde",
+      "value": "Up to 30 mm APFSDS"
+     },
+     {
+      "label_en": "Mine blast resistance",
+      "label_nl": "Mijnexplosiebestendigheid",
+      "value": "Up to 10 kg TNT"
+     }
+    ]
+   },
+   {
+    "group": "propulsion",
+    "name": "Hydropneumatic Suspension",
+    "desc_en": "Enables agility, speed, and crew comfort over rough terrain by regulating individual wheel stations.",
+    "desc_nl": "Biedt wendbaarheid, snelheid en bemanningscomfort op ruw terrein door individuele afstelling per wiel.",
+    "details": [
+     {
+      "label_en": "Type",
+      "label_nl": "Type",
+      "value": "Hydropneumatic suspension"
+     },
+     {
+      "label_en": "Wheel adjustment",
+      "label_nl": "Wielafstelling",
+      "value": "Adjusts each wheel individually"
+     }
+    ]
+   },
+   {
+    "group": "weapons",
+    "name": "Oto Melara Hitfist-30P Turret",
+    "desc_en": "Autocannon turret integrated on Polish KTO Rosomak IFVs.",
+    "desc_nl": "Snelvuurkanontoren geïntegreerd op Poolse KTO Rosomak-gevechtsvoertuigen.",
+    "details": [
+     {
+      "label_en": "Armament calibre",
+      "label_nl": "Kaliber bewapening",
+      "value": "30 mm"
+     }
+    ]
+   },
+   {
+    "group": "weapons",
+    "name": "AMOS Mortar System",
+    "desc_en": "Heavy wheeled mortar carrier system fielded on dedicated AMV fire-support variants.",
+    "desc_nl": "Zwaar mobiel mortiersysteem op wielen, toegepast op AMV-vuursteunvarianten.",
+    "details": [
+     {
+      "label_en": "System type",
+      "label_nl": "Systeemtype",
+      "value": "Armoured wheeled mortar carrier"
+     }
+    ]
+   },
+   {
+    "group": "weapons",
+    "name": "Kongsberg Protector Remote Weapon Station",
+    "desc_en": "Remote weapon turret utilized on standard APC variants for vehicle defence.",
+    "desc_nl": "Op afstand bediend wapenstation toegepast op standaard pantserinfanterievoertuigen.",
+    "details": [
+     {
+      "label_en": "Compatible armaments",
+      "label_nl": "Geschikte bewapening",
+      "value": "12.7 mm M2HB QCB heavy machine gun or GMG grenade machine gun"
+     }
+    ]
+   },
+   {
+    "group": "weapons",
+    "name": "Elbit UT30MK2 Turret",
+    "desc_en": "Combat turret with integrated anti-tank guided missile capabilities ordered for infantry fighting vehicle variants.",
+    "desc_nl": "Gevechtstoren met geïntegreerde antitankraketten, besteld voor pantserinfanterievarianten.",
+    "details": [
+     {
+      "label_en": "Missile armament",
+      "label_nl": "Raketbewapening",
+      "value": "Spike LR missiles"
+     }
+    ]
+   },
+   {
+    "group": "weapons",
+    "name": "TURRA 30 Turret",
+    "desc_en": "Weapon station integrated into the Slovak BOV 8×8 VYDRA variant.",
+    "desc_nl": "Wapenkoepel geïntegreerd op de Slowaakse BOV 8×8 VYDRA-variant.",
+    "details": [
+     {
+      "label_en": "Armament",
+      "label_nl": "Bewapening",
+      "value": "30 mm GTS 30 cannon"
+     }
+    ]
+   },
+   {
+    "group": "weapons",
+    "name": "Valhalla Mangart 25 RCT",
+    "desc_en": "Remote controlled turret fitted onto Slovenian modified vehicles.",
+    "desc_nl": "Op afstand bediende toren geplaatst op aangepaste Sloveense voertuigen.",
+    "details": [
+     {
+      "label_en": "Armament calibre",
+      "label_nl": "Kaliber bewapening",
+      "value": "25 mm autocannon"
+     }
+    ]
+   },
+   {
+    "group": "weapons",
+    "name": "CMI Defense CT-CV 105HP Turret",
+    "desc_en": "Large-caliber turret featuring an autoloader and missile firing capability.",
+    "desc_nl": "Grootkalibertoren voorzien van een automatische lader en raketlanceerfunctie.",
+    "details": [
+     {
+      "label_en": "Features",
+      "label_nl": "Kenmerken",
+      "value": "Autoloader, laser warning system, barrel launched guided missile capability"
+     }
+    ]
+   },
+   {
+    "group": "protection",
+    "name": "LMT Underfloor Armour Package",
+    "desc_en": "Specialized mine-protection package applied to the South African Badger variant.",
+    "desc_nl": "Gespecialiseerd mijnbeschermingspakket voor onder de vloer van de Zuid-Afrikaanse Badger-variant.",
+    "details": [
+     {
+      "label_en": "Manufacturer",
+      "label_nl": "Fabrikant",
+      "value": "Land Mobility Technologies (LMT)"
+     }
+    ]
+   }
+  ],
+  "strengths_en": [
+   "High modularity allows a single platform to accommodate diverse turrets, weapons, sensors, and specialist roles.",
+   "Superior survivability featuring mine blast protection up to 10 kg TNT and frontal resistance against 30 mm APFSDS rounds.",
+   "Very good rough-terrain mobility and agility delivered by individually adjustable hydropneumatic suspension.",
+   "Combat-proven platform through operational deployments in Afghanistan with Poland and in Yemen with the UAE."
+  ],
+  "strengths_nl": [
+   "Hoge modulariteit waardoor één platform verschillende torens, wapens, sensoren en specialistische rollen kan dragen.",
+   "Uitstekende overlevingskansen met bescherming tegen mijnexplosies tot 10 kg TNT en frontale weerstand tegen 30mm-APFSDS-munitie.",
+   "Zeer goede mobiliteit en wendbaarheid op ruw terrein dankzij individueel verstelbare hydropneumatische vering.",
+   "In de praktijk bewezen tijdens gevechtsinzet in Afghanistan door Polen en in Jemen door de VAE."
+  ],
+  "weaknesses_en": [
+   "Programmes have suffered significant delays, legal cancellations, and contractual issues, as experienced in Slovenia and South Africa.",
+   "Accommodating larger systems (such as the BMP-3 turret) required hull design modifications like lengthening.",
+   "Large-scale procurement and local production schemes have experienced political controversies and corruption investigations."
+  ],
+  "weaknesses_nl": [
+   "Programma's hebben te kampen gehad met aanzienlijke vertragingen, juridische annuleringen en contractuele problemen, zoals in Slovenië en Zuid-Afrika.",
+   "Voor grotere systemen (zoals de BMP-3-toren) waren aanpassingen aan het rompontwerp nodig, zoals verlenging.",
+   "Grootschalige verwervings- en lokale productieprogramma's kenden politieke controverses en corruptieonderzoeken."
+  ],
+  "operators": [
+   {
+    "iso2": "hr",
+    "country_en": "Croatia",
+    "country_nl": "Kroatië",
+    "quantity": "126 in service, 30 on order",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "fi",
+    "country_en": "Finland",
+    "country_nl": "Finland",
+    "quantity": "80",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "pl",
+    "country_en": "Poland",
+    "country_nl": "Polen",
+    "quantity": "1,197",
+    "year": 2019,
+    "status": "current"
+   },
+   {
+    "iso2": "sk",
+    "country_en": "Slovakia",
+    "country_nl": "Slowakije",
+    "quantity": "76",
+    "year": 2022,
+    "status": "current"
+   },
+   {
+    "iso2": "si",
+    "country_en": "Slovenia",
+    "country_nl": "Slovenië",
+    "quantity": "30 in service, 106 on order",
+    "year": 2024,
+    "status": "current"
+   },
+   {
+    "iso2": "se",
+    "country_en": "Sweden",
+    "country_nl": "Zweden",
+    "quantity": "113",
+    "year": 2010,
+    "status": "current"
+   },
+   {
+    "iso2": "ae",
+    "country_en": "United Arab Emirates",
+    "country_nl": "Verenigde Arabische Emiraten",
+    "quantity": "55",
+    "year": 2016,
+    "status": "current"
+   },
+   {
+    "iso2": "jp",
+    "country_en": "Japan",
+    "country_nl": "Japan",
+    "quantity": "105 ordered, 810 planned in total",
+    "year": null,
+    "status": "ordered"
+   },
+   {
+    "iso2": "za",
+    "country_en": "South Africa",
+    "country_nl": "Zuid-Afrika",
+    "quantity": "4",
+    "year": 2023,
+    "status": "former"
+   }
+  ],
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Pansarterr%C3%A4ngbil_360_Revinge_2015-7.jpg/960px-Pansarterr%C3%A4ngbil_360_Revinge_2015-7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Pansarterr%C3%A4ngbil_360_Revinge_2015-7.jpg",
+   "artist": "Jorchr",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "wiki_url": "https://en.wikipedia.org/wiki/Patria_AMV",
+  "generated": "2026-12-11",
+  "source": "Wikipedia (CC BY-SA), summarised with AI",
+  "v": 2
+ },
+ "lynx": {
+  "type_en": "Infantry fighting vehicle",
+  "type_nl": "Infanteriegevechtsvoertuig",
+  "manufacturer": "Rheinmetall",
+  "in_service": "2022–present",
+  "role_en": "The Lynx is a tracked armoured fighting vehicle designed to serve primarily as an infantry fighting vehicle with lower unit and through-life costs. It focuses on reduced complexity and the integration of proven sub-systems with high technology readiness levels. In current service, it is deployed as an infantry fighting vehicle, with multiple specialized variants such as reconnaissance, air defence, and mortar carriers under development.",
+  "role_nl": "De Lynx is een gepantserd rupsvoertuig dat primair is ontworpen als infanteriegevechtsvoertuig met lagere aanschaf- en levenscycluskosten. Het concept legt de nadruk op verminderde complexiteit en de integratie van beproefde subsystemen met een hoge technologische gereedheid. Tegenwoordig wordt het ingezet als infanteriegevechtsvoertuig, terwijl diverse gespecialiseerde varianten zoals verkenning, luchtverdediging en mortierdragers in ontwikkeling zijn.",
+  "specs": [
+   {
+    "label_en": "Maximum engagement range",
+    "label_nl": "Maximaal gevechtsbereik",
+    "value": "up to 3,000 m"
+   },
+   {
+    "label_en": "Main gun elevation",
+    "label_nl": "Elevatie boordkanon",
+    "value": "+45° to −10°"
+   },
+   {
+    "label_en": "Main gun rate of fire",
+    "label_nl": "Vuursnelheid boordkanon",
+    "value": "200 rounds/min"
+   },
+   {
+    "label_en": "Coaxial machine gun rate of fire",
+    "label_nl": "Vuursnelheid coaxiale mitrailleur",
+    "value": "up to 800 rounds/min"
+   },
+   {
+    "label_en": "Planned production rate",
+    "label_nl": "Geplande productiesnelheid",
+    "value": "50 vehicles/year (Hungary)"
+   }
+  ],
+  "subsystems": [
+   {
+    "group": "weapons",
+    "name": "Lance / Lance 2.0 turret",
+    "desc_en": "Manned turret mounting an externally powered, stabilized autocannon capable of firing airburst munitions while static or on the move.",
+    "desc_nl": "Bemande toren met een extern aangedreven, gestabiliseerd snelvuurkanon dat stilstaand en rijdend airburst-munitie kan afvuren.",
+    "details": [
+     {
+      "label_en": "Calibre",
+      "label_nl": "Kaliber",
+      "value": "50 mm or 55 mm"
+     },
+     {
+      "label_en": "Rate of fire",
+      "label_nl": "Vuursnelheid",
+      "value": "200 rounds per minute"
+     },
+     {
+      "label_en": "Elevation",
+      "label_nl": "Elevatie",
+      "value": "+45˚ to −10˚"
+     },
+     {
+      "label_en": "Engagement range",
+      "label_nl": "Gevechtsbereik",
+      "value": "up to 3,000 m"
+     }
+    ]
+   },
+   {
+    "group": "weapons",
+    "name": "Rheinmetall Machine Gun (RMG) 7.62 mm",
+    "desc_en": "Coaxial machine gun mounted to the right of the main armament for secondary fire support.",
+    "desc_nl": "Coaxiale mitrailleur gemonteerd rechts van het hoofdwapen voor secundaire vuursteun.",
+    "details": [
+     {
+      "label_en": "Calibre",
+      "label_nl": "Kaliber",
+      "value": "7.62×51mm NATO"
+     },
+     {
+      "label_en": "Maximum rate of fire",
+      "label_nl": "Maximale vuursnelheid",
+      "value": "800 rounds a minute"
+     }
+    ]
+   },
+   {
+    "group": "weapons",
+    "name": "Spike-LR ATGM launcher",
+    "desc_en": "Optional anti-tank guided missile system mounted on the turret to engage heavy armoured targets.",
+    "desc_nl": "Optioneel geleid antitankraketsysteem op de toren voor het bestrijden van zware gepantserde doelen.",
+    "details": [
+     {
+      "label_en": "Configuration",
+      "label_nl": "Configuratie",
+      "value": "Twin-round launcher"
+     }
+    ]
+   },
+   {
+    "group": "weapons",
+    "name": "120 mm smoothbore gun",
+    "desc_en": "Derivative of Rheinmetall's 120 mm tank gun fitted to the Lynx 120 fire support variant.",
+    "desc_nl": "Afgeleide van Rheinmetalls 120mm-gladdeloopskanon toegepast op de Lynx 120 vuursteunvariant.",
+    "details": [
+     {
+      "label_en": "Ammunition capability",
+      "label_nl": "Munitiecompatibiliteit",
+      "value": "DM11 programmable HE round"
+     }
+    ]
+   },
+   {
+    "group": "weapons",
+    "name": "Remote Weapon Station (RWS)",
+    "desc_en": "Roof-mounted weapon station fitted on the rear of the Lynx 120 turret for local defence.",
+    "desc_nl": "Op het dak gemonteerd wapenstation achterop de Lynx 120-toren voor nabijbeveiliging.",
+    "details": [
+     {
+      "label_en": "Armament",
+      "label_nl": "Bewapening",
+      "value": "12.7 mm heavy machine gun"
+     }
+    ]
+   },
+   {
+    "group": "sensors",
+    "name": "Commander's panoramic sight",
+    "desc_en": "Observation and target acquisition optic installed on the turret roof.",
+    "desc_nl": "Observatie- en doelopsporingsoptiek geïnstalleerd op het torendak.",
+    "details": []
+   },
+   {
+    "group": "protection",
+    "name": "Wegmann 76 mm smoke dischargers",
+    "desc_en": "Screening smoke grenade launcher system mounted on both sides of the turret behind the hatches.",
+    "desc_nl": "Rookgranaatlanceersysteem aan weerszijden van de toren achter de luiken voor het leggen van rookgordijnen.",
+    "details": [
+     {
+      "label_en": "Configuration",
+      "label_nl": "Configuratie",
+      "value": "Row of eight dischargers on either side"
+     },
+     {
+      "label_en": "Calibre",
+      "label_nl": "Kaliber",
+      "value": "76 mm"
+     }
+    ]
+   }
+  ],
+  "strengths_en": [
+   "Lower unit and through-life costs due to the integration of mature, high-readiness subsystems",
+   "High versatility with flexible mission pods on the Lance 2.0 turret and rapid configuration changes",
+   "Effective firepower with a 50 mm or 55 mm autocannon capable of firing airburst ammunition up to 3,000 meters"
+  ],
+  "strengths_nl": [
+   "Lagere aanschaf- en levenscycluskosten dankzij de integratie van beproefde subsystemen met hoge technologische gereedheid",
+   "Hoge veelzijdigheid met flexibele missiemodules op de Lance 2.0-toren en snelle configuratiewisselingen",
+   "Effectieve vuurkracht met een 50mm- of 55mm-snelvuurkanon dat airburst-munitie kan afvuren tot op 3.000 meter"
+  ],
+  "weaknesses_en": [
+   "The KF41 configuration is a larger and heavier platform compared to the earlier KF31",
+   "Turret relies on manual back-up operation if vehicle electrical power fails",
+   "Several announced operational variants still require development and testing"
+  ],
+  "weaknesses_nl": [
+   "De KF41-configuratie is een groter en zwaarder platform vergeleken met de eerdere KF31",
+   "De toren is afhankelijk van handmatige noodbediening bij uitval van de elektrische voeding",
+   "Verschillende aangekondigde operationele varianten moeten nog worden ontwikkeld en beproefd"
+  ],
+  "operators": [
+   {
+    "iso2": "hu",
+    "country_en": "Hungary",
+    "country_nl": "Hongarije",
+    "quantity": "218",
+    "year": 2020,
+    "status": "current"
+   },
+   {
+    "iso2": "ua",
+    "country_en": "Ukraine",
+    "country_nl": "Oekraïne",
+    "quantity": null,
+    "year": 2024,
+    "status": "current"
+   },
+   {
+    "iso2": "it",
+    "country_en": "Italy",
+    "country_nl": "Italië",
+    "quantity": "69",
+    "year": 2024,
+    "status": "ordered"
+   }
+  ],
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Hungarian_Lynx_KF-41.jpg/960px-Hungarian_Lynx_KF-41.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Hungarian_Lynx_KF-41.jpg",
+   "artist": "Lukas1325",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "wiki_url": "https://en.wikipedia.org/wiki/Lynx_(Rheinmetall_armoured_fighting_vehicle)",
+  "generated": "2026-12-11",
+  "source": "Wikipedia (CC BY-SA), summarised with AI",
+  "v": 2
+ },
+ "stryker": {
+  "type_en": "Armored fighting vehicle family",
+  "type_nl": "Familie van gepantserde gevechtsvoertuigen",
+  "manufacturer": "General Dynamics Land Systems-Canada (GDLS-C)",
+  "in_service": "2002–present",
+  "role_en": "The Stryker was conceived as a versatile family of eight-wheeled armored vehicles to form the core of medium-weight brigade combat teams, balancing the deployability of light infantry with the combat power of heavy armor. Initially acquired under the Interim Armored Vehicle program, it bridges the operational gap between light utility vehicles like the Humvee and heavy tracked vehicles like the M2 Bradley. Today, diverse variants serve in rapid deployment units, performing roles including mechanized troop transport, reconnaissance, mobile assault gun fire support, and medical evacuation.",
+  "role_nl": "De Stryker werd ontworpen als een veelzijdige familie van achtwielige gepantserde voertuigen om de kern te vormen van middelzware brigadegevechtsteams, waarbij een balans werd gezocht tussen de inzetbaarheid van lichte infanterie en de gevechtskracht van zware pantservoertuigen. Het platform werd aangeschaft via het Interim Armored Vehicle-programma om het gat tussen lichte utility-voertuigen zoals de Humvee en zware rupsvoertuigen zoals de M2 Bradley te overbruggen. Tegenwoordig worden verschillende varianten gebruikt in snelle-inzetbaarheidseenheden voor troepentransport, verkenning, vuursteun met mobiele geschutssystemen en gewondentransport.",
+  "specs": [
+   {
+    "label_en": "Wheel configuration",
+    "label_nl": "Wielconfiguratie",
+    "value": "8-wheeled (8×4 switchable to 8×8)"
+   },
+   {
+    "label_en": "Engine",
+    "label_nl": "Motor",
+    "value": "Caterpillar C7 diesel (originally Caterpillar 3126)"
+   },
+   {
+    "label_en": "Transmission",
+    "label_nl": "Transmissie",
+    "value": "Allison 3200SP"
+   },
+   {
+    "label_en": "Baseline hull protection",
+    "label_nl": "Basisrompbescherming",
+    "value": "14.5 mm (frontal arc), 7.62 mm ball (all-around)"
+   }
+  ],
+  "subsystems": [
+   {
+    "group": "propulsion",
+    "name": "Caterpillar C7 Diesel Engine",
+    "desc_en": "Diesel powerpack shared with U.S. Army medium-lift trucks to simplify logistics, replacing the earlier Caterpillar 3126.",
+    "desc_nl": "Dieselkrachtbron die gedeeld wordt met middelzware vrachtwagens van het Amerikaanse leger om de logistiek te vereenvoudigen, ter vervanging van de eerdere Caterpillar 3126.",
+    "details": [
+     {
+      "label_en": "Engine type",
+      "label_nl": "Motortype",
+      "value": "Caterpillar C7 (replaced Caterpillar 3126)"
+     },
+     {
+      "label_en": "Transmission",
+      "label_nl": "Transmissie",
+      "value": "Allison 3200SP"
+     },
+     {
+      "label_en": "Removal/reinstallation time",
+      "label_nl": "Uitbouw-/inbouwtijd",
+      "value": "Approximately 2 hours"
+     }
+    ]
+   },
+   {
+    "group": "propulsion",
+    "name": "Pneumatic 8×4 / 8×8 Drivetrain",
+    "desc_en": "Drivetrain system using pneumatics to shift between standard four-wheel drive and all-wheel drive modes.",
+    "desc_nl": "Aandrijflijn die met behulp van pneumatiek kan schakelen tussen standaard vierwielaandrijving en permanente achtwielaandrijving.",
+    "details": [
+     {
+      "label_en": "Drive configuration",
+      "label_nl": "Aandrijfconfiguratie",
+      "value": "Four-wheel drive (8×4) switchable to all-wheel drive (8×8)"
+     },
+     {
+      "label_en": "Actuation mechanism",
+      "label_nl": "Bedieningsmechanisme",
+      "value": "Pneumatic"
+     }
+    ]
+   },
+   {
+    "group": "protection",
+    "name": "High-Hardness Steel Hull",
+    "desc_en": "Constructed from high-hardness steel to provide structural integrity and baseline ballistic resistance against small arms.",
+    "desc_nl": "Vervaardigd uit hooghard staal om structurele stevigheid en ballistische basisbescherming tegen handvuurwapens te bieden.",
+    "details": [
+     {
+      "label_en": "Frontal protection",
+      "label_nl": "Frontale bescherming",
+      "value": "14.5 mm rounds"
+     },
+     {
+      "label_en": "All-around protection",
+      "label_nl": "Rondombescherming",
+      "value": "7.62 mm ball ammunition"
+     }
+    ]
+   },
+   {
+    "group": "protection",
+    "name": "Bolt-on Ceramic Armor",
+    "desc_en": "Add-on ceramic panels fitted to upgrade ballistic protection against heavy machine guns and artillery fragments.",
+    "desc_nl": "Opboutbare keramische bepantseringspanelen om de ballistische bescherming tegen zware machinegeweren en artilleriefragmenten te verhogen.",
+    "details": [
+     {
+      "label_en": "Ballistic threat rating",
+      "label_nl": "Ballistische beschermingsgraad",
+      "value": "14.5 mm armor-piercing ammunition"
+     },
+     {
+      "label_en": "Fragmentation rating",
+      "label_nl": "Fragmentatiebescherming",
+      "value": "155 mm artillery fragments"
+     },
+     {
+      "label_en": "Primary supplier",
+      "label_nl": "Hoofdtoeleverancier",
+      "value": "DEW Engineering"
+     }
+    ]
+   },
+   {
+    "group": "protection",
+    "name": "Stryker Reactive Armor Tiles (SRAT)",
+    "desc_en": "Explosive reactive armor packages designed to defeat shaped-charge projectiles and RPGs while preserving vehicle maneuverability.",
+    "desc_nl": "Reactieve pantsertegels (ERA) ontworpen om holleladingsprojectielen en RPG's te neutraliseren met behoud van voertuigmanoeuvreerbaarheid.",
+    "details": [
+     {
+      "label_en": "Primary threat defeated",
+      "label_nl": "Voornaamste dreiging",
+      "value": "Rocket-propelled grenades (RPGs)"
+     },
+     {
+      "label_en": "Suppliers",
+      "label_nl": "Leveranciers",
+      "value": "General Dynamics and Rafael"
+     }
+    ]
+   },
+   {
+    "group": "protection",
+    "name": "Slat Armor Cage",
+    "desc_en": "Standoff bar armor cage mounted around the hull designed to disrupt incoming shaped-charge warheads.",
+    "desc_nl": "Traliepansersysteem rondom de romp dat ontworpen is om inkomende holleladingskoppen voortijdig te verstoren.",
+    "details": [
+     {
+      "label_en": "Standoff distance",
+      "label_nl": "Afstand tot de romp",
+      "value": "50 cm"
+     },
+     {
+      "label_en": "Effective against",
+      "label_nl": "Effectief tegen",
+      "value": "HEAT rounds and RPGs"
+     }
+    ]
+   },
+   {
+    "group": "protection",
+    "name": "Hull Protection Kit & Armored Skirts",
+    "desc_en": "Supplementary protection packages including skirts and underbody kits designed to counter explosive devices.",
+    "desc_nl": "Aanvullende beschermingspakketten inclusief zijskirts en rompbeschermingssets gericht op het weerstaan van explosieven.",
+    "details": [
+     {
+      "label_en": "Primary threat focus",
+      "label_nl": "Voornaamste dreiging",
+      "value": "Improvised explosive devices (IEDs)"
+     },
+     {
+      "label_en": "Additional shielding",
+      "label_nl": "Extra afscherming",
+      "value": "Ballistic shield for commander's hatch"
+     }
+    ]
+   },
+   {
+    "group": "weapons",
+    "name": "GDLS 105 mm Automatic Gun",
+    "desc_en": "Overhead-mounted automatic gun system featured on the M1128 Mobile Gun System variant.",
+    "desc_nl": "Extern gemonteerd automatisch kanonsysteem dat op de M1128 Mobile Gun System-variant is geplaatst.",
+    "details": [
+     {
+      "label_en": "Calibre",
+      "label_nl": "Kaliber",
+      "value": "105 mm"
+     },
+     {
+      "label_en": "Variant",
+      "label_nl": "Variant",
+      "value": "M1128 Mobile Gun System"
+     }
+    ]
+   },
+   {
+    "group": "weapons",
+    "name": "Common Remotely Operated Weapon Station (CROWS)",
+    "desc_en": "Remotely operated weapon station allowing the vehicle crew to aim and fire heavy machine guns from inside the armor.",
+    "desc_nl": "Op afstand bediend wapenstation waarmee de bemanning van binnenuit onder pantser zware machinegeweren kan richten en afvuren.",
+    "details": [
+     {
+      "label_en": "Primary armament",
+      "label_nl": "Hoofdbewapening",
+      "value": "M2A1 0.50 caliber machine gun"
+     },
+     {
+      "label_en": "Countermeasures",
+      "label_nl": "Tegenmaatregelen",
+      "value": "M6 smoke grenade launchers"
+     }
+    ]
+   },
+   {
+    "group": "sensors",
+    "name": "AN/VAS-5 Driver's Vision Enhancer",
+    "desc_en": "Electro-optical sensor system providing enhanced vision and situational awareness for the vehicle driver.",
+    "desc_nl": "Elektro-optisch sensorsysteem dat de chauffeur voorziet van verbeterd zicht en situationeel bewustzijn.",
+    "details": [
+     {
+      "label_en": "Sensor type",
+      "label_nl": "Sensortype",
+      "value": "Driver's vision enhancer"
+     }
+    ]
+   },
+   {
+    "group": "communications",
+    "name": "Harris Radios and Defense Advanced GPS",
+    "desc_en": "Tactical communication and satellite navigation equipment installed to enable coordinated battlefield operations.",
+    "desc_nl": "Tactische communicatie- en satellietnavigatieapparatuur voor gecoördineerde gevechtsoperaties.",
+    "details": [
+     {
+      "label_en": "Radios",
+      "label_nl": "Radio's",
+      "value": "Harris radios"
+     },
+     {
+      "label_en": "Navigation unit",
+      "label_nl": "Navigatie-eenheid",
+      "value": "Defense Advanced GPS receiver"
+     }
+    ]
+   }
+  ],
+  "strengths_en": [
+   "High maintainability with quick-disconnect mechanisms that allow the engine and transmission to be removed and reinstalled in approximately two hours.",
+   "Logistical commonality using a Caterpillar diesel engine shared with standard U.S. Army medium-lift trucks.",
+   "Modular survivability features supporting multiple optional add-on armor packages, including ceramic tiles, slat armor cages, and reactive armor (SRAT).",
+   "Pneumatically switchable all-wheel drive providing operational flexibility between highway 8×4 and cross-country 8×8 modes."
+  ],
+  "strengths_nl": [
+   "Hoge onderhoudsvriendelijkheid dankzij snelkoppelingsmechanismen waarmee de motor en transmissie in circa twee uur kunnen worden uit- en ingebouwd.",
+   "Logistieke uitwisselbaarheid dankzij het gebruik van een Caterpillar-dieselmotor die gedeeld wordt met middelzware legertrucks van de VS.",
+   "Modulaire bescherming die diverse optionele pantserpakketten ondersteunt, waaronder keramische panelen, traliepantser en reactief pantser (SRAT).",
+   "Pneumatisch omschakelbare aandrijving die operationele flexibiliteit biedt tussen 8×4 op de weg en 8×8 in het terrein."
+  ],
+  "weaknesses_en": [
+   "Reactive armor tiles can be defeated by tandem-charge weapons such as the RPG-29 or by explosively formed penetrators (EFPs).",
+   "Initial production suffered from ceramic armor panel failures against 14.5 mm rounds during testing, requiring a temporary steel add-on.",
+   "Encountered questions during introduction regarding whether the platform was underclassed in protection compared to potential battlefield adversaries."
+  ],
+  "weaknesses_nl": [
+   "De reactieve pantsertegels kunnen worden doorbroken door wapens met een tandemlading zoals de RPG-29 of door explosief gevormde penetratoren (EFP's).",
+   "Vroege productieseries kampten met falende keramische bepantsering tegen 14,5mm-munitie tijdens tests, wat een tijdelijke stalen noodoplossing vereiste.",
+   "Rond de introductie bestonden er zorgen dat het voertuig qua bepantsering ondergeschikt zou zijn aan mogelijke tegenstanders op het slagveld."
+  ],
+  "operators": [
+   {
+    "iso2": "ar",
+    "country_en": "Argentina",
+    "country_nl": "Argentinië",
+    "quantity": "8",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "bg",
+    "country_en": "Bulgaria",
+    "country_nl": "Bulgarije",
+    "quantity": "183",
+    "year": "2023",
+    "status": "current"
+   },
+   {
+    "iso2": "mk",
+    "country_en": "North Macedonia",
+    "country_nl": "Noord-Macedonië",
+    "quantity": "42",
+    "year": "2026",
+    "status": "current"
+   },
+   {
+    "iso2": "th",
+    "country_en": "Thailand",
+    "country_nl": "Thailand",
+    "quantity": "147",
+    "year": "2026",
+    "status": "current"
+   },
+   {
+    "iso2": "ua",
+    "country_en": "Ukraine",
+    "country_nl": "Oekraïne",
+    "quantity": "More than 400",
+    "year": "2023",
+    "status": "current"
+   },
+   {
+    "iso2": "us",
+    "country_en": "United States",
+    "country_nl": "Verenigde Staten",
+    "quantity": "4,466",
+    "year": "2014",
+    "status": "current"
+   }
+  ],
+  "image": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/51/Stryker_ICV_front_q.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Stryker_ICV_front_q.jpg",
+   "artist": "U.S. Army",
+   "license": "Public domain",
+   "license_url": null
+  },
+  "wiki_url": "https://en.wikipedia.org/wiki/Stryker",
+  "generated": "2026-12-11",
+  "source": "Wikipedia (CC BY-SA), summarised with AI",
+  "v": 2
+ },
+ "jltv": {
+  "type_en": "Light utility/combat multi-role vehicle",
+  "type_nl": "Licht multifunctioneel utiliteits-/gevechtsvoertuig",
+  "manufacturer": "Oshkosh / AM General",
+  "in_service": "2019-present",
+  "role_en": "The Joint Light Tactical Vehicle (JLTV) was developed under a US military program to partially replace the AM General HMMWV. It provides a level of blast and ballistic protection comparable to heavier MRAP designs while retaining high maneuverability. Today, it serves across various armed forces in utility, troop transport, reconnaissance, command, weapons carrier, and ambulance roles.",
+  "role_nl": "Het Joint Light Tactical Vehicle (JLTV) is ontwikkeld binnen een Amerikaans militair programma om de AM General HMMWV gedeeltelijk te vervangen. Het biedt een niveau van mijn- en kogelbescherming vergelijkbaar met zwaardere MRAP-ontwerpen, gecombineerd met een hoge wendbaarheid. Tegenwoordig dient het bij verschillende strijdkrachten in rollen als utiliteit, troepentransport, verkenning, commando, wapendrager en ambulance.",
+  "specs": [
+   {
+    "label_en": "Curb weight",
+    "label_nl": "Leeggewicht",
+    "value": "14,000 lb (6,400 kg)"
+   },
+   {
+    "label_en": "Payload allowance (CTV)",
+    "label_nl": "Laadvermogen (CTV)",
+    "value": "3,500 lb (1,600 kg)"
+   },
+   {
+    "label_en": "Payload allowance (CSV / Utility)",
+    "label_nl": "Laadvermogen (CSV / Utility)",
+    "value": "5,100 lb (2,300 kg)"
+   },
+   {
+    "label_en": "Engine power",
+    "label_nl": "Motorvermogen",
+    "value": "400 hp (298 kW; 406 PS)"
+   },
+   {
+    "label_en": "Engine torque",
+    "label_nl": "Motorkoppel",
+    "value": "850 lb⋅ft (1,152 N⋅m)"
+   },
+   {
+    "label_en": "Wheel travel",
+    "label_nl": "Veerweg",
+    "value": "Up to 20 in (51 cm)"
+   }
+  ],
+  "subsystems": [
+   {
+    "group": "propulsion",
+    "name": "Gale Banks Engineering 866T engine",
+    "desc_en": "A digitally-controlled V8 turbodiesel engine based on the General Motors Duramax L5P architecture that provides the vehicle's motive power.",
+    "desc_nl": "Een digitaal geregelde V8-turbodieselmotor gebaseerd op de General Motors Duramax L5P-architectuur die de aandrijving levert.",
+    "details": [
+     {
+      "label_en": "Configuration",
+      "label_nl": "Configuratie",
+      "value": "V8 turbodiesel"
+     },
+     {
+      "label_en": "Power output",
+      "label_nl": "Vermogen",
+      "value": "400 hp (298 kW; 406 PS)"
+     },
+     {
+      "label_en": "Torque",
+      "label_nl": "Koppel",
+      "value": "850 lb⋅ft (1,152 N⋅m)"
+     }
+    ]
+   },
+   {
+    "group": "propulsion",
+    "name": "Allison 2500SP transmission",
+    "desc_en": "The standard transmission system fitted across all JLTV configurations.",
+    "desc_nl": "Het standaard transmissiesysteem dat op alle JLTV-configuraties is gemonteerd.",
+    "details": [
+     {
+      "label_en": "Type",
+      "label_nl": "Type",
+      "value": "Six-speed fully automatic"
+     }
+    ]
+   },
+   {
+    "group": "propulsion",
+    "name": "TAK-4i independent suspension",
+    "desc_en": "An intelligent, non-coil-sprung independent suspension system providing variable ride-height control.",
+    "desc_nl": "Een intelligent, niet-spiraalgeveerd onafhankelijk veersysteem met variabele rijhoogteregeling.",
+    "details": [
+     {
+      "label_en": "Wheel travel",
+      "label_nl": "Veerweg",
+      "value": "Up to 20 inches (51 cm)"
+     }
+    ]
+   },
+   {
+    "group": "protection",
+    "name": "CORE 1080 crew protection system",
+    "desc_en": "An integrated survivability system that incorporates the vehicle's hull design, materials, and internal protections.",
+    "desc_nl": "Een geïntegreerd overlevingssysteem dat het rompontwerp, materialen en interne bescherming omvat.",
+    "details": [
+     {
+      "label_en": "Components",
+      "label_nl": "Onderdelen",
+      "value": "Hull design, armor materials, fire-extinguishing system, energy-absorbing floors, seats, restraint systems"
+     }
+    ]
+   },
+   {
+    "group": "protection",
+    "name": "Modular A-kit / B-kit armor",
+    "desc_en": "A modular armor configuration where the A-kit is installed during production and the B-kit provides add-on armor when required.",
+    "desc_nl": "Een modulaire pantserconfiguratie waarbij de A-kit tijdens de productie wordt geïnstalleerd en de B-kit naar behoefte extra bepantsering biedt.",
+    "details": [
+     {
+      "label_en": "A-kit role",
+      "label_nl": "Rol A-kit",
+      "value": "Fixings for add-on armor and small amounts of armor in hard-to-reach areas"
+     },
+     {
+      "label_en": "B-kit role",
+      "label_nl": "Rol B-kit",
+      "value": "Modular add-on armor fitted when needed"
+     }
+    ]
+   },
+   {
+    "group": "weapons",
+    "name": "M41A7 Saber missile system",
+    "desc_en": "Heavy anti-tank and anti-armor weapon system integrated into the M1281 Close Combat Weapons Carrier variant.",
+    "desc_nl": "Zwaar antitank- en pantserafweerwapensysteem geïntegreerd in de M1281 Close Combat Weapons Carrier-variant.",
+    "details": [
+     {
+      "label_en": "Ammunition fired",
+      "label_nl": "Afgevuurde munitie",
+      "value": "TOW missiles"
+     }
+    ]
+   },
+   {
+    "group": "weapons",
+    "name": "M153 CROWS v2 remote weapon station",
+    "desc_en": "Remote weapon system mounted on variants such as the Lithuanian M1278A1.",
+    "desc_nl": "Op afstand bediend wapenstation gemonteerd op varianten zoals de Litouwse M1278A1.",
+    "details": [
+     {
+      "label_en": "Armament",
+      "label_nl": "Bewapening",
+      "value": "M2 QCB50 machine gun"
+     }
+    ]
+   },
+   {
+    "group": "sensors",
+    "name": "M230 TacFLIR multisensor system",
+    "desc_en": "Electro-optical sensor payload integrated into the CROWS v2 station on Lithuanian M1278A1 vehicles.",
+    "desc_nl": "Elektro-optisch sensorsysteem geïntegreerd in het CROWS v2-station op Litouwse M1278A1-voertuigen.",
+    "details": [
+     {
+      "label_en": "Type",
+      "label_nl": "Type",
+      "value": "Multisensor system"
+     }
+    ]
+   },
+   {
+    "group": "weapons",
+    "name": "Spear Mk2 low recoil mortar system",
+    "desc_en": "120 mm mortar system contracted by Montenegro for installation on the JLTV platform.",
+    "desc_nl": "120mm-mortiersysteem gecontracteerd door Montenegro voor installatie op het JLTV-platform.",
+    "details": [
+     {
+      "label_en": "Calibre",
+      "label_nl": "Kaliber",
+      "value": "120 mm"
+     },
+     {
+      "label_en": "Intended variant",
+      "label_nl": "Beoogde variant",
+      "value": "M1279 Utility"
+     }
+    ]
+   },
+   {
+    "group": "propulsion",
+    "name": "ProPulse diesel-electric powertrain",
+    "desc_en": "An optional hybrid diesel-electric propulsion system designed to enhance fuel efficiency and provide exportable electrical power.",
+    "desc_nl": "Een optionele hybride diesel-elektrische aandrijflijn ontworpen om het brandstofverbruik te verbeteren en exporteerbare stroom te leveren.",
+    "details": [
+     {
+      "label_en": "Fuel economy improvement",
+      "label_nl": "Verbetering brandstofverbruik",
+      "value": "Up to 35 percent in certain circumstances"
+     },
+     {
+      "label_en": "External power output",
+      "label_nl": "Extern vermogen",
+      "value": "Up to 120 kW of AC power"
+     }
+    ]
+   }
+  ],
+  "strengths_en": [
+   "High level of blast protection equivalent to heavier MRAP-class vehicles at roughly one-third to one-half the weight",
+   "High reliability demonstrated in testing, achieving 7,051 Mean Miles Between Operational Mission Failure",
+   "Modular A-kit/B-kit armor system allows removal of add-on armor to reduce vehicle wear and tear when not required",
+   "Advanced TAK-4i independent suspension provides 20 inches of wheel travel for superior cross-country mobility"
+  ],
+  "strengths_nl": [
+   "Hoge mate van explosiebescherming gelijkwaardig aan zwaardere MRAP-voertuigen bij ongeveer een derde tot de helft van het gewicht",
+   "Hoge betrouwbaarheid aangetoond tijdens tests, met 7.051 Mean Miles Between Operational Mission Failure",
+   "Modulair A-kit/B-kit bepantseringsconcept maakt demontage van extra pantser mogelijk om slijtage te beperken wanneer dit niet nodig is",
+   "Geavanceerde onafhankelijke TAK-4i-ophanging biedt 51 cm veerweg voor superieure terreinvaardigheid"
+  ],
+  "weaknesses_en": [
+   "Significantly heavier curb weight (14,000 lb / 6,400 kg) than original unarmored light utility vehicles like early HMMWVs",
+   "Base vehicle lacks standard organic armament and relies on customer-specified ring mounts or RWS integrations",
+   "Only partially replaces the HMMWV fleet rather than achieving a full one-for-one replacement as originally planned"
+  ],
+  "weaknesses_nl": [
+   "Aanzienlijk zwaarder leeggewicht (6.400 kg / 14.000 lb) dan oorspronkelijke ongepantserde lichte utiliteitsvoertuigen zoals vroege HMMWV's",
+   "Basisvoertuig beschikt niet over standaard organische bewapening en vereist klantspecifieke ringaffuiten of RWS-integraties",
+   "Vervangt de HMMWV-vloot slechts gedeeltelijk in plaats van de oorspronkelijk beoogde één-op-één-vervanging"
+  ],
+  "operators": [
+   {
+    "iso2": "us",
+    "country_en": "United States",
+    "country_nl": "Verenigde Staten",
+    "quantity": "49,099 for the Army; approximately 12,500 for the Marine Corps; 2,000 for the Air Force; approximately 400 for the Navy",
+    "year": 2022,
+    "status": "current"
+   },
+   {
+    "iso2": "be",
+    "country_en": "Belgium",
+    "country_nl": "België",
+    "quantity": "322",
+    "year": 2020,
+    "status": "current"
+   },
+   {
+    "iso2": "br",
+    "country_en": "Brazil",
+    "country_nl": "Brazilië",
+    "quantity": "12",
+    "year": 2020,
+    "status": "current"
+   },
+   {
+    "iso2": "il",
+    "country_en": "Israel",
+    "country_nl": "Israël",
+    "quantity": "≥ 99",
+    "year": 2023,
+    "status": "current"
+   },
+   {
+    "iso2": "lt",
+    "country_en": "Lithuania",
+    "country_nl": "Litouwen",
+    "quantity": "500",
+    "year": 2026,
+    "status": "current"
+   },
+   {
+    "iso2": "me",
+    "country_en": "Montenegro",
+    "country_nl": "Montenegro",
+    "quantity": "67",
+    "year": 2019,
+    "status": "current"
+   },
+   {
+    "iso2": "mk",
+    "country_en": "North Macedonia",
+    "country_nl": "Noord-Macedonië",
+    "quantity": "33",
+    "year": 2020,
+    "status": "ordered"
+   }
+  ],
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/L-ATV_4.jpg/960px-L-ATV_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:L-ATV_4.jpg",
+   "artist": "https://oshkoshdefense.com/photo-gallery/?category=Vehicles",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "wiki_url": "https://en.wikipedia.org/wiki/Joint_Light_Tactical_Vehicle",
+  "generated": "2026-12-11",
+  "source": "Wikipedia (CC BY-SA), summarised with AI",
+  "v": 2
+ },
+ "k9-thunder": {
+  "type_en": "Self-propelled howitzer",
+  "type_nl": "Pantserhouwitser",
+  "manufacturer": "Hanwha Aerospace",
+  "in_service": "1998–present",
+  "role_en": "The K9 Thunder is a 155 mm self-propelled howitzer developed for the Republic of Korea Armed Forces and exported internationally. It operates alongside the K10 armoured ammunition resupply vehicle to maintain sustained artillery fires. Today, active fleets are receiving iterative modernization to the K9A1 standard and undergoing advanced testing for the automated K9A2 variant.",
+  "role_nl": "De K9 Thunder is een 155mm-pantserhouwitser ontwikkeld voor de strijdkrachten van de Republiek Korea en buitenlandse exportklanten. Het systeem opereert samen met het K10-munitiebevoorradingsvoertuig om aanhoudende artilleriesteun te leveren. Tegenwoordig worden actieve vloten gemoderniseerd naar de K9A1-standaard en vinden tests plaats voor de geautomatiseerde K9A2-variant.",
+  "specs": [
+   {
+    "label_en": "Calibre",
+    "label_nl": "Kaliber",
+    "value": "155 mm"
+   },
+   {
+    "label_en": "Engine power",
+    "label_nl": "Motorvermogen",
+    "value": "1,000 hp"
+   },
+   {
+    "label_en": "Localization rate",
+    "label_nl": "Lokalisatiegraad",
+    "value": "80% (as of June 2023)"
+   },
+   {
+    "label_en": "Global market share",
+    "label_nl": "Wereldwijd marktaandeel",
+    "value": "52% (as of 2022)"
+   },
+   {
+    "label_en": "Power pack removal time",
+    "label_nl": "Verwijderingsduur powerpack",
+    "value": "10 minutes"
+   }
+  ],
+  "subsystems": [
+   {
+    "group": "sensors",
+    "name": "MVRS-3000 Muzzle Velocity Radar System",
+    "desc_en": "A domestic muzzle velocity Doppler radar system that significantly increases artillery firing accuracy.",
+    "desc_nl": "Een lokaal ontwikkeld Doppler-radarsysteem voor mondingssnelheid dat de vuurprecisie aanzienlijk verbetert.",
+    "details": [
+     {
+      "label_en": "Impact error reduction",
+      "label_nl": "Vermindering inslagfout",
+      "value": "From 0.1% to 0.05%"
+     }
+    ]
+   },
+   {
+    "group": "sensors",
+    "name": "TALIN 5000 Inertial Navigation System",
+    "desc_en": "An inertial navigation system produced under licence by Navcours for onboard positioning and targeting.",
+    "desc_nl": "Een traagheidsnavigatiesysteem dat onder licentie door Navcours wordt geproduceerd voor positiebepaling en vuurleiding.",
+    "details": []
+   },
+   {
+    "group": "weapons",
+    "name": "155 mm Main Armament and Guided Munitions",
+    "desc_en": "The main 155 mm ordnance, capable of integrating course-correction fuzes on rounds like the K333 for real-time trajectory adjustment.",
+    "desc_nl": "Het 155mm-hoofdwapen, geschikt voor integratie van koerscorrigerende buizen op granaten zoals de K333 voor realtime baanoptimalisatie.",
+    "details": [
+     {
+      "label_en": "Accuracy improvement",
+      "label_nl": "Verbetering van precisie",
+      "value": "Sixfold over conventional 155 mm ammunition"
+     },
+     {
+      "label_en": "Guidance type",
+      "label_nl": "Geleidingstype",
+      "value": "GPS-based guidance, navigation, and control (GNC)"
+     }
+    ]
+   },
+   {
+    "group": "protection",
+    "name": "Armour Steel Plating",
+    "desc_en": "Ballistic steel plates providing protection, sourced from POSCO for domestic vehicles and Bisalloy Steels for export models.",
+    "desc_nl": "Pantserstalen bepantsering geleverd door POSCO voor binnenlandse voertuigen en door Bisalloy Steels voor exportmodellen.",
+    "details": []
+   },
+   {
+    "group": "protection",
+    "name": "Automatic Fire Suppression System (AFSS)",
+    "desc_en": "Onboard fire suppression hardware provided through cooperation between HIFraser and DNB Co.",
+    "desc_nl": "Boordbrandblussysteem geleverd via een samenwerking tussen HIFraser en DNB Co.",
+    "details": []
+   },
+   {
+    "group": "propulsion",
+    "name": "STX Engine SMV1000 Diesel Engine",
+    "desc_en": "An indigenous 1,000 hp clean-sheet diesel engine designed to replace German MTU designs and bypass export restrictions.",
+    "desc_nl": "Een lokaal ontwikkelde 1.000 pk sterke dieselmotor ontworpen ter vervanging van Duitse MTU-ontwerpen om exportrestricties te omzeilen.",
+    "details": [
+     {
+      "label_en": "Power output",
+      "label_nl": "Vermogen",
+      "value": "1,000 hp"
+     },
+     {
+      "label_en": "Weight reduction",
+      "label_nl": "Gewichtsbesparing",
+      "value": "76 kg (168 lb) lighter compared to MT881"
+     },
+     {
+      "label_en": "Fuel efficiency",
+      "label_nl": "Brandstofefficiëntie",
+      "value": "5% better compared to MT881"
+     }
+    ]
+   },
+   {
+    "group": "propulsion",
+    "name": "X1100-5A3 Transmission",
+    "desc_en": "An automatic transmission system incorporating locally produced offset components from Daeshin Metal and SNT Dynamics.",
+    "desc_nl": "Een automatische transmissie voorzien van lokaal geproduceerde componenten van Daeshin Metal en SNT Dynamics.",
+    "details": []
+   },
+   {
+    "group": "other",
+    "name": "RB-155 Automatic Bore Cleaner (ABC)",
+    "desc_en": "An automated system adapted for Korean K9 howitzers to clean the artillery barrel rapidly with minimal personnel.",
+    "desc_nl": "Een geautomatiseerd reinigingssysteem voor Zuid-Koreaanse K9-houwitsers om de schietbuis snel en met minimale mankracht te reinigen.",
+    "details": [
+     {
+      "label_en": "Cleaning time",
+      "label_nl": "Reinigingstijd",
+      "value": "20 minutes"
+     },
+     {
+      "label_en": "Personnel required",
+      "label_nl": "Vereist personeel",
+      "value": "1 person"
+     }
+    ]
+   },
+   {
+    "group": "other",
+    "name": "K10 Armoured Ammunition Resupply Vehicle (AARV)",
+    "desc_en": "A companion armoured vehicle designed to resupply artillery units, supported by interactive 3D virtual reality digital manuals.",
+    "desc_nl": "Een bijbehorend gepantserd bevoorradingsvoertuig voor munitie, ondersteund door interactieve digitale 3D-handleidingen.",
+    "details": []
+   }
+  ],
+  "strengths_en": [
+   "Commands a dominant global market position, representing 52% of post-2000 self-propelled howitzer deliveries as of 2022.",
+   "Adoption of the indigenous SMV1000 engine removes foreign export veto vulnerabilities while reducing weight and improving fuel economy.",
+   "Streamlined maintenance features include barrel cleaning in 20 minutes by one person and power pack replacement in ten minutes.",
+   "User nations benefit from shared logistics agreements, such as fast-track spare parts sharing between Norway, Finland, and South Korea."
+  ],
+  "strengths_nl": [
+   "Heeft een dominante wereldwijde marktpositie met 52% van alle sinds 2000 geleverde pantserhouwitsers per 2022.",
+   "De overstap naar de eigen SMV1000-motor omzeilt buitenlandse exportrestricties, bespaart gewicht en levert 5% lager brandstofverbruik op.",
+   "Onderhoudsvriendelijke eigenschappen zoals een buisreiniging in 20 minuten door één persoon en vervanging van het powerpack in tien minuten.",
+   "Gebruikerslanden profiteren van logistieke verdragen, zoals vereenvoudigde onderdelendeling tussen Noorwegen, Finland en Zuid-Korea."
+  ],
+  "weaknesses_en": [
+   "Historical dependence on German MTU engine components previously subjected export efforts, such as Turkish sales, to foreign vetoes.",
+   "Requires substantial ongoing domestic capital investments to upgrade large legacy fleets from base K9 to K9A1 and K9A2 configurations.",
+   "Depends on accompanying dedicated support platforms (K10/AS10) for automated armoured ammunition replenishment."
+  ],
+  "weaknesses_nl": [
+   "Historische afhankelijkheid van Duitse MTU-motoronderdelen leidde in het verleden tot exportveto's, onder meer bij Turkse exportpogingen.",
+   "Vereist aanzienlijke investeringen om grote bestaande vloten te moderniseren van de basis-K9 naar de K9A1- en K9A2-standaard.",
+   "Is voor gepantserde en geautomatiseerde munitiebevoorrading afhankelijk van gespecialiseerde ondersteuningsvoertuigen (K10/AS10)."
+  ],
+  "operators": [
+   {
+    "iso2": "au",
+    "country_en": "Australia",
+    "country_nl": "Australië",
+    "quantity": "6 AS9 Huntsman",
+    "year": 2026,
+    "status": "current"
+   },
+   {
+    "iso2": "eg",
+    "country_en": "Egypt",
+    "country_nl": "Egypte",
+    "quantity": "At least 6 K9A1EGYs",
+    "year": 2025,
+    "status": "current"
+   },
+   {
+    "iso2": "ee",
+    "country_en": "Estonia",
+    "country_nl": "Estland",
+    "quantity": "30 K9EST Kõu",
+    "year": 2025,
+    "status": "current"
+   },
+   {
+    "iso2": "fi",
+    "country_en": "Finland",
+    "country_nl": "Finland",
+    "quantity": "96 K9FIN Moukari",
+    "year": 2025,
+    "status": "current"
+   },
+   {
+    "iso2": "in",
+    "country_en": "India",
+    "country_nl": "India",
+    "quantity": "100 K9 Vajra-T",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "no",
+    "country_en": "Norway",
+    "country_nl": "Noorwegen",
+    "quantity": "28 K9 VIDAR",
+    "year": 2025,
+    "status": "current"
+   },
+   {
+    "iso2": "pl",
+    "country_en": "Poland",
+    "country_nl": "Polen",
+    "quantity": "218 K9PL and 168 PK9",
+    "year": 2025,
+    "status": "current"
+   },
+   {
+    "iso2": "kr",
+    "country_en": "South Korea",
+    "country_nl": "Zuid-Korea",
+    "quantity": "An estimated 1,036 K9/K9A1",
+    "year": 2025,
+    "status": "current"
+   },
+   {
+    "iso2": "ro",
+    "country_en": "Romania",
+    "country_nl": "Roemenië",
+    "quantity": "1 K9 Tunet",
+    "year": 2026,
+    "status": "current"
+   },
+   {
+    "iso2": "tr",
+    "country_en": "Turkey",
+    "country_nl": "Turkije",
+    "quantity": "280 T-155 Firtina I",
+    "year": null,
+    "status": "current"
+   }
+  ],
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/2011.2.17_%EC%9C%A1%EA%B5%B06%ED%8F%AC%EB%B3%91%EC%97%AC%EB%8B%A8_k-9%2Ck-55_%EC%9E%90%EC%A3%BC%ED%8F%AC%EC%82%AC%EA%B2%A9_%287633864346%29.jpg/960px-2011.2.17_%EC%9C%A1%EA%B5%B06%ED%8F%AC%EB%B3%91%EC%97%AC%EB%8B%A8_k-9%2Ck-55_%EC%9E%90%EC%A3%BC%ED%8F%AC%EC%82%AC%EA%B2%A9_%287633864346%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:2011.2.17_%EC%9C%A1%EA%B5%B06%ED%8F%AC%EB%B3%91%EC%97%AC%EB%8B%A8_k-9,k-55_%EC%9E%90%EC%A3%BC%ED%8F%AC%EC%82%AC%EA%B2%A9_(7633864346).jpg",
+   "artist": "대한민국 국군 Republic of Korea Armed Forces",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  "wiki_url": "https://en.wikipedia.org/wiki/K9_Thunder",
+  "generated": "2026-12-11",
+  "source": "Wikipedia (CC BY-SA), summarised with AI",
+  "v": 2
  }
 }

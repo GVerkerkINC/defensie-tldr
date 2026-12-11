@@ -271,5 +271,453 @@
   "artist": "U.S. Army Missile Command, Redstone Arsenal",
   "license": "Public domain",
   "license_url": null
+ },
+ "k2-black-panther": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/U_S_%2C_ROK_forces_forge_interoperability_with_combined_arms_exercise_%288875690%29.jpg/960px-U_S_%2C_ROK_forces_forge_interoperability_with_combined_arms_exercise_%288875690%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:U_S_,_ROK_forces_forge_interoperability_with_combined_arms_exercise_(8875690).jpg",
+  "artist": "U.S. Air Force photo by Staff Sgt. Jason Cochran",
+  "license": "Public domain",
+  "license_url": null
+ },
+ "challenger": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Challenger2-Bergen-Hohne-Training-Area-2.jpg/960px-Challenger2-Bergen-Hohne-Training-Area-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Challenger2-Bergen-Hohne-Training-Area-2.jpg",
+  "artist": "Fiorellino",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "boxer": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/DSCN7330-crop_-_Copy.jpg/960px-DSCN7330-crop_-_Copy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:DSCN7330-crop_-_Copy.jpg",
+  "artist": "SurfaceAgentX2Zero",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+ },
+ "patria-amv": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Pansarterr%C3%A4ngbil_360_Revinge_2015-7.jpg/960px-Pansarterr%C3%A4ngbil_360_Revinge_2015-7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Pansarterr%C3%A4ngbil_360_Revinge_2015-7.jpg",
+  "artist": "Jorchr",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "lynx": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Hungarian_Lynx_KF-41.jpg/960px-Hungarian_Lynx_KF-41.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Hungarian_Lynx_KF-41.jpg",
+  "artist": "Lukas1325",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "stryker": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/51/Stryker_ICV_front_q.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "page": "https://commons.wikimedia.org/wiki/File:Stryker_ICV_front_q.jpg",
+  "artist": "U.S. Army",
+  "license": "Public domain",
+  "license_url": null
+ },
+ "jltv": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/L-ATV_4.jpg/960px-L-ATV_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:L-ATV_4.jpg",
+  "artist": "https://oshkoshdefense.com/photo-gallery/?category=Vehicles",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "k9-thunder": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/2011.2.17_%EC%9C%A1%EA%B5%B06%ED%8F%AC%EB%B3%91%EC%97%AC%EB%8B%A8_k-9%2Ck-55_%EC%9E%90%EC%A3%BC%ED%8F%AC%EC%82%AC%EA%B2%A9_%287633864346%29.jpg/960px-2011.2.17_%EC%9C%A1%EA%B5%B06%ED%8F%AC%EB%B3%91%EC%97%AC%EB%8B%A8_k-9%2Ck-55_%EC%9E%90%EC%A3%BC%ED%8F%AC%EC%82%AC%EA%B2%A9_%287633864346%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:2011.2.17_%EC%9C%A1%EA%B5%B06%ED%8F%AC%EB%B3%91%EC%97%AC%EB%8B%A8_k-9,k-55_%EC%9E%90%EC%A3%BC%ED%8F%AC%EC%82%AC%EA%B2%A9_(7633864346).jpg",
+  "artist": "대한민국 국군 Republic of Korea Armed Forces",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0"
+ },
+ "archer": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Archerside_commons.jpg/960px-Archerside_commons.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Archerside_commons.jpg",
+  "artist": "Ibaril",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "m777": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/M777_howitzer_rear.jpg/960px-M777_howitzer_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:M777_howitzer_rear.jpg",
+  "artist": "Sgt. Jose E. Guillen",
+  "license": "Public domain",
+  "license_url": null
+ },
+ "rch-155": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/KMW-RCH155-01.jpg/960px-KMW-RCH155-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:KMW-RCH155-01.jpg",
+  "artist": "Foto: Krauss-Maffei Wegmann GmbH & Co. KG",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0"
+ },
+ "m270": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/M270A1_Multiple_Launch_Rocket_System_South_Dakota_ANG.jpg/960px-M270A1_Multiple_Launch_Rocket_System_South_Dakota_ANG.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:M270A1_Multiple_Launch_Rocket_System_South_Dakota_ANG.jpg",
+  "artist": null,
+  "license": "Public domain",
+  "license_url": null
+ },
+ "chunmoo": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Hanwha_CTM-290_missile_at_IDEX_2025.jpg/960px-Hanwha_CTM-290_missile_at_IDEX_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Hanwha_CTM-290_missile_at_IDEX_2025.jpg",
+  "artist": "Mztourist",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0"
+ },
+ "puls": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/PULS_MLRS_Landmacht_1.jpg/960px-PULS_MLRS_Landmacht_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:PULS_MLRS_Landmacht_1.jpg",
+  "artist": "Ministerie van Defensie",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "samp-t": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Italian_Army_-_4th_Anti-aircraft_Artillery_Regiment_%22Peschiera%22_SAMPT_missile_launch.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "page": "https://commons.wikimedia.org/wiki/File:Italian_Army_-_4th_Anti-aircraft_Artillery_Regiment_%22Peschiera%22_SAMPT_missile_launch.jpg",
+  "artist": "Italian Army",
+  "license": "CC BY 2.5",
+  "license_url": "https://creativecommons.org/licenses/by/2.5"
+ },
+ "thaad": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/The_first_of_two_Terminal_High_Altitude_Area_Defense_%28THAAD%29_interceptors_is_launched_during_a_successful_intercept_test_-_US_Army.jpg/960px-The_first_of_two_Terminal_High_Altitude_Area_Defense_%28THAAD%29_interceptors_is_launched_during_a_successful_intercept_test_-_US_Army.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:The_first_of_two_Terminal_High_Altitude_Area_Defense_(THAAD)_interceptors_is_launched_during_a_successful_intercept_test_-_US_Army.jpg",
+  "artist": "The U.S. Army\n\nRalph Scott/Missile Defense Agency/U.S. Department of Defense",
+  "license": "Public domain",
+  "license_url": null
+ },
+ "arrow": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/IAF-Arrow-3-%D7%97%D7%A5-sq1666.jpg/960px-IAF-Arrow-3-%D7%97%D7%A5-sq1666.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:IAF-Arrow-3-%D7%97%D7%A5-sq1666.jpg",
+  "artist": "Administration for the Development of Weapons and Technological Infrastructure",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "davids-sling": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/David-Sling-0001.jpg/960px-David-Sling-0001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:David-Sling-0001.jpg",
+  "artist": "United States Missile Defense Agency",
+  "license": "Public domain",
+  "license_url": null
+ },
+ "skynex": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Skynex_AC_West.jpg/960px-Skynex_AC_West.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Skynex_AC_West.jpg",
+  "artist": "Повітряне командування \"Захід\" Повітряних Сил ЗС України",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0"
+ },
+ "gepard": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/010_FZD_030.jpg/960px-010_FZD_030.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:010_FZD_030.jpg",
+  "artist": "Maverikkk",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "s-300": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/S-300_-_2009_Moscow_Victory_Day_Parade_%282%29.jpg/960px-S-300_-_2009_Moscow_Victory_Day_Parade_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:S-300_-_2009_Moscow_Victory_Day_Parade_(2).jpg",
+  "artist": "Vitaly V. Kuzmin",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "pantsir": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/MAKS_Airshow_2013_%28Ramenskoye_Airport%2C_Russia%29_%28521-05%29.jpg/960px-MAKS_Airshow_2013_%28Ramenskoye_Airport%2C_Russia%29_%28521-05%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:MAKS_Airshow_2013_(Ramenskoye_Airport,_Russia)_(521-05).jpg",
+  "artist": "Vitaly V. Kuzmin",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "buk": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Buk-M1-2_air_defence_system_in_2010.jpg/960px-Buk-M1-2_air_defence_system_in_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Buk-M1-2_air_defence_system_in_2010.jpg",
+  "artist": "Vitaly V. Kuzmin",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "an-tpy-2": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/f2/TPY-2_%28Forward_Based_X-Band_Radar%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "page": "https://commons.wikimedia.org/wiki/File:TPY-2_(Forward_Based_X-Band_Radar).jpg",
+  "artist": "US Army employee",
+  "license": "Public domain",
+  "license_url": null
+ },
+ "rafale": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Rafale_-_RIAT_2009_%283751416421%29.jpg/960px-Rafale_-_RIAT_2009_%283751416421%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Rafale_-_RIAT_2009_(3751416421).jpg",
+  "artist": "Tim Felce (Airwolfhound)",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0"
+ },
+ "eurofighter": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/RAF_Eurofighter_EF-2000_Typhoon_F2_Lofting-1.jpg/960px-RAF_Eurofighter_EF-2000_Typhoon_F2_Lofting-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:RAF_Eurofighter_EF-2000_Typhoon_F2_Lofting-1.jpg",
+  "artist": "Chris Lofting",
+  "license": "GFDL 1.2",
+  "license_url": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html"
+ },
+ "gripen": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Saab_JAS_39_Gripen_at_Kaivopuisto_Air_Show%2C_June_2017_%28altered%29_copy.jpg/960px-Saab_JAS_39_Gripen_at_Kaivopuisto_Air_Show%2C_June_2017_%28altered%29_copy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Saab_JAS_39_Gripen_at_Kaivopuisto_Air_Show,_June_2017_(altered)_copy.jpg",
+  "artist": "Tuomo Salonen / SIMFinnish Aviation Museum",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "f-15": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/F-15C_Eagle_from_the_44th_Fighter_Squadron_flies_during_a_routine_training_exercise_April_15%2C_2019.jpg/960px-F-15C_Eagle_from_the_44th_Fighter_Squadron_flies_during_a_routine_training_exercise_April_15%2C_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:F-15C_Eagle_from_the_44th_Fighter_Squadron_flies_during_a_routine_training_exercise_April_15,_2019.jpg",
+  "artist": "Airman 1st Class Matthew Seefeldt",
+  "license": "Public domain",
+  "license_url": null
+ },
+ "f-18": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/44/FA-18C_desert_refueling.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "page": "https://commons.wikimedia.org/wiki/File:FA-18C_desert_refueling.jpg",
+  "artist": "US Air Force",
+  "license": "Public domain",
+  "license_url": null
+ },
+ "su-35": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Russian_Air_Force%2C_RF-81719%2C_Sukhoi_Su-35S_%2849581740157%29.jpg/960px-Russian_Air_Force%2C_RF-81719%2C_Sukhoi_Su-35S_%2849581740157%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Russian_Air_Force,_RF-81719,_Sukhoi_Su-35S_(49581740157).jpg",
+  "artist": "Anna Zvereva from Tallinn, Estonia",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0"
+ },
+ "j-20": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/J-20_at_CCAS2022_%2820220827103424%29.jpg/960px-J-20_at_CCAS2022_%2820220827103424%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:J-20_at_CCAS2022_(20220827103424).jpg",
+  "artist": "N509FZ",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "kf-21": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/2024-09-25_KF-21_Boramae_001.jpg/960px-2024-09-25_KF-21_Boramae_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:2024-09-25_KF-21_Boramae_001.jpg",
+  "artist": "Rhk111",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "b-21": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/B-21-in-flight.jpg/960px-B-21-in-flight.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:B-21-in-flight.jpg",
+  "artist": "USAF",
+  "license": "Public domain",
+  "license_url": null
+ },
+ "c-390": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Embraer_KC-390%2C_Paris_Air_Show_2019%2C_Le_Bourget_%28SIAE0824%29.jpg/960px-Embraer_KC-390%2C_Paris_Air_Show_2019%2C_Le_Bourget_%28SIAE0824%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Embraer_KC-390,_Paris_Air_Show_2019,_Le_Bourget_(SIAE0824).jpg",
+  "artist": "Matti Blume",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "a400m": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/German_Air_Force_Airbus_A400M_%28out_cropped%29.jpg/960px-German_Air_Force_Airbus_A400M_%28out_cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:German_Air_Force_Airbus_A400M_(out_cropped).jpg",
+  "artist": "Peng Chen",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "c-130": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Lockheed_C-130_Hercules.jpg/960px-Lockheed_C-130_Hercules.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Lockheed_C-130_Hercules.jpg",
+  "artist": "U.S. Air Force photo by Tech. Sgt. Howard Blair",
+  "license": "Public domain",
+  "license_url": null
+ },
+ "p-8": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/US_Navy_P-8_Poseidon_taking_off_at_Perth_Airport.jpg/960px-US_Navy_P-8_Poseidon_taking_off_at_Perth_Airport.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:US_Navy_P-8_Poseidon_taking_off_at_Perth_Airport.jpg",
+  "artist": "Darren Koch",
+  "license": "GFDL 1.2",
+  "license_url": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html"
+ },
+ "e-7": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/A30-001_in_flight_over_the_United_States_in_April_2025_%28cropped%29.jpg/960px-A30-001_in_flight_over_the_United_States_in_April_2025_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:A30-001_in_flight_over_the_United_States_in_April_2025_(cropped).jpg",
+  "artist": "US Air Force photo by Richard Gonzales",
+  "license": "Public domain",
+  "license_url": null
+ },
+ "nh90": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/NH90_-_RIAT_2018_%2845206723701%29.jpg/960px-NH90_-_RIAT_2018_%2845206723701%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:NH90_-_RIAT_2018_(45206723701).jpg",
+  "artist": "Airwolfhound from  Hertfordshire, UK",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0"
+ },
+ "ch-47": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/CH-47_assigned_to_3rd_General_Support_Aviation_Battalion%2C_82nd_Combat_Aviation_Brigade.jpg/960px-CH-47_assigned_to_3rd_General_Support_Aviation_Battalion%2C_82nd_Combat_Aviation_Brigade.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:CH-47_assigned_to_3rd_General_Support_Aviation_Battalion,_82nd_Combat_Aviation_Brigade.jpg",
+  "artist": "Sgt. Steven Galimore",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+ },
+ "uh-60": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/National-Guard-UH-60-Black-Hawk-operations-at-Fort-McCoy.jpg/960px-National-Guard-UH-60-Black-Hawk-operations-at-Fort-McCoy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:National-Guard-UH-60-Black-Hawk-operations-at-Fort-McCoy.jpg",
+  "artist": "147th Aviation Regiment",
+  "license": "Public domain",
+  "license_url": null
+ },
+ "mi-8": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Mil_Mi-8P%2C_Baltic_Airlines_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "page": "https://commons.wikimedia.org/wiki/File:Mil_Mi-8P,_Baltic_Airlines_(cropped).jpg",
+  "artist": "Igor Dvurekov",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0"
+ },
+ "akinci": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Bayraktar_Ak%C4%B1nc%C4%B1_of_the_Azerbaijani_Air_Force.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "page": "https://commons.wikimedia.org/wiki/File:Bayraktar_Ak%C4%B1nc%C4%B1_of_the_Azerbaijani_Air_Force.jpg",
+  "artist": "Press Service of the President of the Republic of Azerbaijan",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "orlan-10": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Orlan-10_UAV_Army-2022_2022-08-20_2475.jpg/960px-Orlan-10_UAV_Army-2022_2022-08-20_2475.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Orlan-10_UAV_Army-2022_2022-08-20_2475.jpg",
+  "artist": "Mike1979 Russia",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "heron": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/IAI_Heron%28_framed%29.jpg/960px-IAI_Heron%28_framed%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:IAI_Heron(_framed).jpg",
+  "artist": "SSGT REYNALDO RAMON",
+  "license": "Public domain",
+  "license_url": null
+ },
+ "switchblade": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/76/Switchblade_300_launch.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "page": "https://commons.wikimedia.org/wiki/File:Switchblade_300_launch.jpg",
+  "artist": "U.S. Army AMRDEC Public Affairs",
+  "license": "Public domain",
+  "license_url": null
+ },
+ "type-26": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/HMS_Glasgow_%2852567292390%29.jpg/960px-HMS_Glasgow_%2852567292390%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:HMS_Glasgow_(52567292390).jpg",
+  "artist": "Ian Dick from Glasgow, UK",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0"
+ },
+ "fremm": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Nave_Bergamini_3.JPG/960px-Nave_Bergamini_3.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Nave_Bergamini_3.JPG",
+  "artist": "Fabius1975",
+  "license": "Public domain",
+  "license_url": null
+ },
+ "type-055": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/PLANS_Nanchang_%28DDG-101%29_20210427.jpg/960px-PLANS_Nanchang_%28DDG-101%29_20210427.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:PLANS_Nanchang_(DDG-101)_20210427.jpg",
+  "artist": "日本防衛省・統合幕僚監部",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0"
+ },
+ "virginia": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/US_Navy_040730-N-1234E-002_PCU_Virginia_%28SSN_774%29_returns_to_the_General_Dynamics_Electric_Boat_shipyard.jpg/960px-US_Navy_040730-N-1234E-002_PCU_Virginia_%28SSN_774%29_returns_to_the_General_Dynamics_Electric_Boat_shipyard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:US_Navy_040730-N-1234E-002_PCU_Virginia_(SSN_774)_returns_to_the_General_Dynamics_Electric_Boat_shipyard.jpg",
+  "artist": "U.S. Navy photo by General Dynamics Electric Boat",
+  "license": "Public domain",
+  "license_url": null
+ },
+ "walrus": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/e/e4/4_walrusklasse_onderzeeboten.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "page": "https://commons.wikimedia.org/wiki/File:4_walrusklasse_onderzeeboten.jpg",
+  "artist": "Royal Netherlands Navy / Koninklijke Marine",
+  "license": "Attribution",
+  "license_url": null
+ },
+ "orka": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Orka_class_submarines_Netherlands.jpg/960px-Orka_class_submarines_Netherlands.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Orka_class_submarines_Netherlands.jpg",
+  "artist": "https://magazines.defensie.nl/allehens/2024/08/02_bold-quest",
+  "license": "Public domain",
+  "license_url": null
+ },
+ "type-212": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Type_212_submarine.svg/960px-Type_212_submarine.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Type_212_submarine.svg",
+  "artist": "Mike1979 Russia",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "kinzhal": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/2018_Moscow_Victory_Day_Parade_66.jpg/960px-2018_Moscow_Victory_Day_Parade_66.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:2018_Moscow_Victory_Day_Parade_66.jpg",
+  "artist": "The Presidential Press and Information Office",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0"
+ },
+ "oreshnik": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/NASA_FIRMS_2025-08-31_Polikarovka.png/960px-NASA_FIRMS_2025-08-31_Polikarovka.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:NASA_FIRMS_2025-08-31_Polikarovka.png",
+  "artist": "Imagery from LANCE FIRMS operated by NASA's Earth Science Data and Information System (ESDIS) with funding provided by N",
+  "license": "Public domain",
+  "license_url": null
+ },
+ "prsm": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Precision_Strike_Missile_%28PrSM%29_Increment_1_Limited_User_Test.jpg/960px-Precision_Strike_Missile_%28PrSM%29_Increment_1_Limited_User_Test.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Precision_Strike_Missile_(PrSM)_Increment_1_Limited_User_Test.jpg",
+  "artist": "Darrell Ames",
+  "license": "Public domain",
+  "license_url": null
+ },
+ "tomahawk": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Tomahawk_Block_IV_cruise_missile_-crop.jpg/960px-Tomahawk_Block_IV_cruise_missile_-crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Tomahawk_Block_IV_cruise_missile_-crop.jpg",
+  "artist": "U.S. Navy\nderivative work: The High Fin Sperm Whale",
+  "license": "Public domain",
+  "license_url": null
+ },
+ "nsm": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Naval_Strike_Missile_launch.png/960px-Naval_Strike_Missile_launch.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Naval_Strike_Missile_launch.png",
+  "artist": "Department of Defense",
+  "license": "Public domain",
+  "license_url": null
+ },
+ "jassm": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Agm-158_JASSM.jpg/960px-Agm-158_JASSM.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Agm-158_JASSM.jpg",
+  "artist": "U.S. Air Force",
+  "license": "Public domain",
+  "license_url": null
+ },
+ "taurus": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Taurus_ILA2006.JPG/960px-Taurus_ILA2006.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Taurus_ILA2006.JPG",
+  "artist": "axesofevil2000",
+  "license": "Public domain",
+  "license_url": null
+ },
+ "kh-101": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/H101_missile.jpg/960px-H101_missile.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:H101_missile.jpg",
+  "artist": "Vslv",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+ },
+ "neptune": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Neptune_R-360_missile%2C_Kyiv_2021%2C_05.jpg/960px-Neptune_R-360_missile%2C_Kyiv_2021%2C_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Neptune_R-360_missile,_Kyiv_2021,_05.jpg",
+  "artist": "VoidWanderer",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "nlaw": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/NLAW_Kokonaisturvallisuus_2015_01_%28cropped%29.JPG/960px-NLAW_Kokonaisturvallisuus_2015_01_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:NLAW_Kokonaisturvallisuus_2015_01_(cropped).JPG",
+  "artist": "MKFI",
+  "license": "Public domain",
+  "license_url": null
+ },
+ "spike": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/86/SPIKE_ATGM.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "page": "https://commons.wikimedia.org/wiki/File:SPIKE_ATGM.jpg",
+  "artist": "Dave1185 (talk)",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0"
  }
 }
