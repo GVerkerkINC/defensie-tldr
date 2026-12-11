@@ -112,7 +112,7 @@ function genCard(it) {
   return `<article class="card g-card">
     ${it.image ? `<img src="${esc(safeUrl(it.image))}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">` : ""}
     <div class="card-body">
-      <div class="meta"><span>${it.official ? `<span class="g-off">${esc(t("g_official_badge"))}</span> ` : ""}${esc(it.source)}${!it.g && typeof stypeBadge === "function" && !it.official ? stypeBadge(it) : ""}</span><span>${ago(it.published)}</span></div>
+      <div class="meta"><span>${it.official ? `<span class="g-off">${esc(t("g_official_badge"))}</span> ` : ""}${esc(it.source)}${!it.g && typeof stypeBadge === "function" && !it.official ? stypeBadge(it) : ""}</span><span class="meta-r">${it.place && typeof locPlaceBtn === "function" ? locPlaceBtn(it.place, `data-g-pan="${it.place.lat},${it.place.lon}"`) : ""}${ago(it.published)}</span></div>
       <h3><a href="${esc(safeUrl(it.link))}" target="_blank" rel="noopener">${esc(gTitle(it))}</a></h3>
       ${gTldr(it) ? `<p class="tldr">${esc(gTldr(it))}</p>` : ""}
       ${translated ? `<span class="orig">${t("origTitle")}: ${esc(it.title_orig)}</span>` : ""}
@@ -421,9 +421,10 @@ function genDrawPins() {
     for (const { place, items } of Object.values(byPlace)) {
       if (iso && !inView({ ...place, iso2: null })) continue;
       const col = TOPIC_COLORS[items[0].topic] || TOPIC_COLORS.other;
-      bindCard(L.marker([place.lat, place.lon], { icon: pinIcon(col, items.length > 1 ? String(items.length) : "", false), zIndexOffset: 400 })
+      const pin = bindCard(L.marker([place.lat, place.lon], { icon: pinIcon(col, items.length > 1 ? String(items.length) : "", false), zIndexOffset: 400 })
         .bindTooltip(`📍 ${esc(place.name)} · ${t("g_articles", items.length)}`), `<div class="g-pop"><b>📍 ${esc(place.name)}</b>${items.slice(0, 5).map((it) => `<p>${topicTag(it.topic)} <a href="${esc(safeUrl(it.link))}" target="_blank" rel="noopener">${esc(gTitle(it))}</a><br><span class="muted small">${esc(it.source)} · ${ago(it.published)}</span></p>`).join("")}${popSysChips([...new Set(items.flatMap((it) => it.systems || []))], "g_pop_sys")}</div>`, { maxWidth: 320 })
         .addTo(GEN.pins);
+      pin._gkey = `${place.lat.toFixed(2)},${place.lon.toFixed(2)}`;
     }
   }
   if (GEN.show.ex) {
@@ -470,9 +471,22 @@ $("#panel").addEventListener("change", (e) => {
 $("#conf-news").addEventListener("click", (e) => {
   const p = e.target.closest("[data-g-pan]"); if (!p || !map) return;
   const [lat, lon] = p.dataset.gPan.split(",").map(Number);
+  e.preventDefault();
   if (!GEN.show.pins) { GEN.show.pins = true; genLayersBar(); }
+  if (typeof closeSheet === "function") closeSheet();
+  // on a phone the map is above the list: bring it into view under the header
+  const mapEl = $("#map"), head = document.querySelector(".top")?.getBoundingClientRect().bottom || 0;
+  const r = mapEl?.getBoundingClientRect();
+  if (r && (r.top < head || r.bottom > window.innerHeight)) window.scrollTo({ top: Math.max(0, r.top + window.scrollY - head - 8), behavior: "smooth" });
   map.flyTo([lat, lon], Math.max(map.getZoom(), 7), { duration: 0.5 });
-  setTimeout(genDrawPins, 600);
+  // then open the card of the pin on that spot
+  setTimeout(() => {
+    genDrawPins();
+    const key = `${lat.toFixed(2)},${lon.toFixed(2)}`;
+    let hit = null;
+    GEN.pins?.eachLayer((l) => { if (!hit && l._gkey === key) hit = l; });
+    if (hit) hit.fire("click");
+  }, 650);
 });
 document.addEventListener("keydown", (e) => {
   if (e.key === "Escape" && state.tab === "news" && state.mode === "general" && state.gcountry && !e.target.closest("input, select, textarea")) go("#algemeen");

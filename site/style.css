@@ -518,3 +518,10 @@ h1 .st { font-size: .7rem; margin-left: 6px; }
 /* the pin whose card is open in the sheet (phone) */
 .leaflet-marker-icon.is-picked { z-index: 9999 !important; filter: drop-shadow(0 0 1px #fff) drop-shadow(0 0 1px #fff) drop-shadow(0 0 8px #4c8dff) drop-shadow(0 0 8px #4c8dff); }
 .leaflet-marker-icon.is-picked .g-pin-in, .leaflet-marker-icon.is-picked > span { border-color: #fff !important; border-width: 3px; }
+
+/* 📍 from an article to its place on the map (Android's "my location" symbol) */
+.meta-r { display: inline-flex; align-items: center; gap: 6px; margin-left: auto; }
+.loc-btn { display: inline-grid; place-items: center; width: 26px; height: 26px; margin: -4px 0; padding: 0; border: 1px solid var(--line, #2a3440); border-radius: 50%;
+  background: transparent; color: #4fa3ff; cursor: pointer; flex: none; }
+.loc-btn:hover, .loc-btn:focus-visible { background: rgba(79, 163, 255, .15); border-color: #4fa3ff; }
+@media (max-width: 700px) { .loc-btn { width: 32px; height: 32px; } .loc-btn svg { width: 18px; height: 18px; } }

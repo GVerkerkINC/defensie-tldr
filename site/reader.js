@@ -119,7 +119,7 @@ async function ftToggle(btn) {
 // a Leaflet popup must be re-measured when its content grows
 let openPopupRef = null;
 function ftResized(box) {
-  if (openPopupRef && openPopupRef.isOpen() && box.closest(".leaflet-popup")) openPopupRef.update();
+  if (openPopupRef && openPopupRef.isOpen() && box.closest(".leaflet-popup")) { openPopupRef.update(); centerPopup(openPopupRef); }
 }
 function hookPopups(m) {
   if (!m || m._rdHooked) return;
@@ -249,10 +249,95 @@ function bindCard(marker, htmlFn, popupOpts = {}) {
     // a DOM node, not a string: popup.update() (after "Lees meer" grows the card) would otherwise rebuild it
     const node = document.createElement("div");
     node.innerHTML = html;
-    L.popup({ maxHeight: Math.max(220, Math.min(window.innerHeight * 0.7, m.getSize().y - 60)), ...popupOpts }).setLatLng(ll).setContent(node).openOn(m);
+    // Leaflet's own auto-pan only nudges a popup until it just fits, and a tall one then ends up cut off
+    // at the top of the map. Instead the map moves so the whole card sits in the middle of the map.
+    const pop = L.popup({ maxHeight: Math.max(200, m.getSize().y - 40), ...popupOpts, autoPan: false }).setLatLng(ll).setContent(node).openOn(m);
+    centerPopup(pop);
   });
   return marker;
 }
+
+// Pan the map so an open popup is in the middle of the map field (computers only).
+function centerPopup(pop) {
+  const m = pop?._map, el = pop?.getElement?.();
+  if (!m || !el || !pop.isOpen()) return;
+  const r = m.getContainer().getBoundingClientRect(), b = el.getBoundingClientRect();
+  const dx = (b.left + b.width / 2) - (r.left + r.width / 2), dy = (b.top + b.height / 2) - (r.top + r.height / 2);
+  if (Math.abs(dx) > 4 || Math.abs(dy) > 4) m.panBy([Math.round(dx), Math.round(dy)], { animate: true, duration: 0.25 });
+}
+
+/* ============================================ 📍 from an article to its dot on the map */
+// The same "my location" symbol as on Android (Material icon, Apache 2.0).
+const LOC_SVG = '<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M12 8c-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4-1.79-4-4-4zm8.94 3A8.994 8.994 0 0 0 13 3.06V1h-2v2.06A8.994 8.994 0 0 0 3.06 11H1v2h2.06A8.994 8.994 0 0 0 11 20.94V23h2v-2.06A8.994 8.994 0 0 0 20.94 13H23v-2h-2.06zM12 19c-3.87 0-7-3.13-7-7s3.13-7 7-7 7 3.13 7 7-3.13 7-7 7z"/></svg>';
+const LOC_I18N = { nl: (p) => `Toon op de kaart: ${p}`, en: (p) => `Show on the map: ${p}` };
+const LOC_AREA_RX = /\b(region|oblast|province|governorate|state|krai|district|raion|county|front)\b/i;
+const LOC = { want: null };
+
+// The place an article's dot on the news map stands on (the same rule as the map itself uses).
+function locPlace(it) {
+  if (!it || !it.id || !(it.conflicts || []).length || !it.published) return null;
+  if (Date.now() - Date.parse(it.published) > TSTEPS[TSTEPS.length - 1] * 3600e3) return null;   // older than the slider reaches
+  return (it.places || []).find((p) => p.lat != null && p.type !== "other" && !LOC_AREA_RX.test(p.name)) || null;
+}
+function locBtn(it) {
+  const p = locPlace(it);
+  if (!p) return "";
+  const conf = state.conflict && it.conflicts.includes(state.conflict) ? state.conflict : it.conflicts[0];
+  const label = LOC_I18N[state.lang](p.name);
+  return `<button type="button" class="loc-btn" data-loc="${esc(it.id)}" data-loc-c="${esc(conf)}" data-loc-t="${esc(it.published)}" title="${esc(label)}" aria-label="${esc(label)}">${LOC_SVG}</button>`;
+}
+// a button for any place (Algemeen pins): the handler is in general.js
+function locPlaceBtn(place, attrs) {
+  const label = LOC_I18N[state.lang](place.name);
+  return `<button type="button" class="loc-btn" ${attrs} title="${esc(label)}" aria-label="${esc(label)}">${LOC_SVG}</button>`;
+}
+
+function locGo(b) {
+  const id = b.dataset.loc, conf = b.dataset.locC, pub = b.dataset.locT;
+  if (!id || !conf) return;
+  if (!inWindow(pub)) {
+    const age = (Date.now() - Date.parse(pub)) / 3600e3;
+    const h = TSTEPS.find((s) => s >= age + 0.1) || TSTEPS[TSTEPS.length - 1];
+    if (h !== TIME.h || TIME.at) { timeStop(false); TIME.h = h; localStorage.setItem("timeHours", String(h)); }
+  }
+  if (typeof SIT !== "undefined" && !SIT.show.posts) { SIT.show.posts = true; localStorage.setItem("sitLayers", JSON.stringify(SIT.show)); }
+  LOC.want = { id, at: Date.now() };
+  closeSheet();
+  if (state.tab !== "news" || state.mode === "general" || state.conflict !== conf) go(`#c=${conf}`);
+  else { timeApply(true); tLoadDays(() => timeApply(true)); }
+  // on a phone the map is above the list: bring it into view under the header
+  const mapEl = $("#map");
+  if (mapEl) {
+    const head = document.querySelector(".top")?.getBoundingClientRect().bottom || 0;
+    const y = mapEl.getBoundingClientRect().top + window.scrollY - head - 8;
+    if (mapEl.getBoundingClientRect().top < head || mapEl.getBoundingClientRect().bottom > window.innerHeight) window.scrollTo({ top: Math.max(0, y), behavior: "smooth" });
+  }
+  locTry();
+}
+// Called after the news map drew its dots: open the dot that was asked for.
+function locTry() {
+  const w = LOC.want;
+  if (!w) return;
+  if (Date.now() - w.at > 15000) { LOC.want = null; return; }
+  if (typeof SV === "undefined" || !SV.news.map || !SV.news.postLayer) return;
+  let hit = null;
+  SV.news.postLayer.eachLayer((l) => { if (!hit && l._oid === w.id) hit = l; });
+  if (!hit) return;
+  LOC.want = null;
+  // only once the map has finished flying to the conflict, or that flight ends somewhere else
+  const m = SV.news.map;
+  const open = () => {
+    if (!hit._map) return;
+    m.setView(hit.getLatLng(), Math.max(m.getZoom(), 8), { animate: false });
+    hit.fire("click");
+  };
+  const busy = () => m._flyToFrame || m._animatingZoom || m._panAnim?._inProgress;
+  setTimeout(() => { if (busy()) m.once("moveend", () => setTimeout(open, 30)); else open(); }, 60);
+}
+document.addEventListener("click", (e) => {
+  const b = e.target.closest("[data-loc]");
+  if (b) { e.preventDefault(); locGo(b); }
+});
 
 /* ===================================================== time slider */
 const TSTEPS = [1, 3, 6, 12, 24, 48, 168];

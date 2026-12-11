@@ -652,9 +652,11 @@ function renderPostDots() {
     const col = SRC_COLORS[d.src] || "#8b98a6", f = d.fade ?? 1;
     const m = L.circleMarker([d.lat, d.lon], { pane: "posts", radius: 6.5, weight: 2.5, color: col, opacity: Math.max(0.35, f), fillColor: d.solid ? col : "#ffffff", fillOpacity: 0.95 * f })
       .bindTooltip(`${esc(d.src === "news" ? `${pt("news")} · ${d.o.source || ""}` : d.src)} · ${esc(d.place.name)} · ${esc(ago(d.o.published))}`);
-    bindCard(m, () => postPopup(d), { maxWidth: 380, minWidth: 280, className: "post-pop", autoPanPadding: [20, 20] });
+    bindCard(m, () => postPopup(d), { maxWidth: 380, minWidth: 280, className: "post-pop" });
+    m._oid = d.o.id;
     m.addTo(V.postLayer);
   });
+  if (V.id === "news" && typeof locTry === "function") locTry();
 }
 // only the report dots (time slider, ▶ Afspelen); the other layers stay as they are
 function redrawPosts() {

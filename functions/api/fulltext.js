@@ -5,7 +5,8 @@
 // so this endpoint only ever fetches links the site already shows; it is not an open proxy.
 // The password middleware (functions/_middleware.js) runs before this.
 //
-// Translation uses Cloudflare Workers AI (binding AI in wrangler.toml): its own free daily allowance,
+// Most articles are translated in advance by a scheduled Claude Code task (scripts/fulltext.py); those
+// come from /data/fulltext/<id>.json. Otherwise translation uses Cloudflare Workers AI (binding AI in wrangler.toml): its own free daily allowance,
 // separate from the Groq/Gemini keys that write the summaries. MAX_PER_DAY caps the translations.
 // Results are kept in Cloudflare's cache for 30 days, so opening an article again costs nothing.
 // Paywalls are not bypassed: when the page has no readable text, the answer says so.
@@ -32,6 +33,12 @@ export async function onRequestGet({ request, env }) {
   const day = /^\d{4}-\d{2}-\d{2}$/.test(u.searchParams.get("day") || "") ? u.searchParams.get("day") : "";
   const lang = u.searchParams.get("lang") === "en" ? "en" : "nl";
   if (!/^[\w-]+$/.test(id)) return json({ ok: false, reason: "bad_request" }, 400);
+
+  // 1. translated in advance by the scheduled Claude Code task (scripts/fulltext.py): no daily limit
+  if (lang === "nl") {
+    const pre = await readAsset(env, request, `/data/fulltext/${id}.json`);
+    if (pre?.ok && Array.isArray(pre.paragraphs) && pre.paragraphs.length) return json(pre);
+  }
 
   const cache = caches.default;
   const key = new Request(`https://fulltext.defensie-tldr.internal/${CACHE_V}/${id}/${lang}`);
@@ -86,15 +93,22 @@ export async function onRequestGet({ request, env }) {
 }
 
 /* ------------------------------------------------------------------ lookup */
+async function readAsset(env, request, path) {
+  try {
+    const url = new URL(path, request.url);
+    const r = env.ASSETS ? await env.ASSETS.fetch(url) : await fetch(url, { headers: { Authorization: request.headers.get("Authorization") || "" } });
+    if (!r.ok || !/json/.test(r.headers.get("Content-Type") || "")) return null;
+    return await r.json();
+  } catch { return null; }
+}
+
 async function findItem(env, request, id, day) {
   const files = ["/data/news.json", "/data/general.json"];
   if (day) files.push(`/data/archive/${day}.json`);
   for (const f of files) {
     try {
-      const url = new URL(f, request.url);
-      const r = env.ASSETS ? await env.ASSETS.fetch(url) : await fetch(url, { headers: { Authorization: request.headers.get("Authorization") || "" } });
-      if (!r.ok) continue;
-      const d = await r.json();
+      const d = await readAsset(env, request, f);
+      if (!d) continue;
       const list = Array.isArray(d) ? d : [...(d.items || []), ...(d.field || [])];
       const it = list.find((x) => x && x.id === id);
       if (it) return it;
