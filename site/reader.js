@@ -138,9 +138,6 @@ const SHEET = { el: null, ring: null, map: null, hist: false };
 
 function sheetEl() {
   if (SHEET.el) return SHEET.el;
-  const back = document.createElement("div");
-  back.className = "sheet-back";
-  back.addEventListener("click", () => closeSheet());
   const el = document.createElement("div");
   el.className = "sheet";
   el.setAttribute("role", "dialog");
@@ -148,8 +145,8 @@ function sheetEl() {
   el.innerHTML = `<div class="sheet-grab"><span class="sheet-handle"></span></div>
     <button type="button" class="sheet-x" aria-label="${esc(rt("close"))}" title="${esc(rt("close"))}">✕</button><div class="sheet-body"></div>`;
   el.querySelector(".sheet-x").addEventListener("click", () => closeSheet());
-  document.body.append(back, el);
-  SHEET.el = el; SHEET.back = back;
+  document.body.append(el);
+  SHEET.el = el;
   // swipe: down closes, up makes the sheet tall
   let y0 = null, dy = 0, fromBody = false;
   el.addEventListener("touchstart", (e) => {
@@ -182,12 +179,18 @@ function openSheet(html, opts = {}) {
   el.querySelector(".sheet-body").scrollTop = 0;
   el.classList.remove("tall");
   el.querySelector(".sheet-x").setAttribute("aria-label", rt("close"));
-  requestAnimationFrame(() => { el.classList.add("on"); SHEET.back.classList.add("on"); });
+  requestAnimationFrame(() => el.classList.add("on"));
   document.documentElement.classList.add("sheet-open");
   if (!SHEET.hist) { history.pushState({ sheet: 1 }, ""); SHEET.hist = true; }
   if (opts.map && opts.at) {
     SHEET.map = opts.map;
-    SHEET.ring = L.circleMarker(opts.at, { radius: 13, weight: 3, color: "#fff", fill: false, interactive: false, pane: opts.map.getPane("posts") ? "posts" : "overlayPane" }).addTo(opts.map);
+    // mark the picked item: a ring around a dot; a pin (anchored at its tip) gets a glow on the icon itself
+    const icon = opts.marker?.getElement?.();
+    if (icon && opts.marker instanceof L.Marker) { icon.classList.add("is-picked"); SHEET.picked = icon; }
+    else SHEET.ring = L.circleMarker(opts.at, { radius: 13, weight: 3, color: "#fff", fill: false, interactive: false, pane: opts.map.getPane("posts") ? "posts" : "overlayPane" }).addTo(opts.map);
+    // The map stays usable while the sheet is open (pan, zoom, tap another dot); a tap on an empty
+    // part of the map closes the sheet.
+    if (!opts.map._sheetHooked) { opts.map._sheetHooked = true; opts.map.on("click", () => { if (SHEET.el?.classList.contains("on")) closeSheet(); }); }
     // Keep the picked dot visible above the sheet. The page itself never scrolls (that moved the dot
     // out of view while the map was panning); only the map moves, and only when the sheet covers the dot.
     requestAnimationFrame(() => keepDotVisible(opts.map, opts.at, el));
@@ -214,9 +217,10 @@ function closeSheet(quiet) {
   const el = SHEET.el;
   if (!el || !el.classList.contains("on")) return;
   el.querySelectorAll("video").forEach((v) => { v.pause(); v._hls?.destroy(); });
-  el.classList.remove("on", "tall"); el.style.maxHeight = ""; SHEET.back.classList.remove("on");
+  el.classList.remove("on", "tall"); el.style.maxHeight = "";
   document.documentElement.classList.remove("sheet-open");
   if (SHEET.ring) { SHEET.ring.remove(); SHEET.ring = null; }
+  if (SHEET.picked) { SHEET.picked.classList.remove("is-picked"); SHEET.picked = null; }
   if (!quiet) {
     setTimeout(() => { if (!el.classList.contains("on")) el.querySelector(".sheet-body").innerHTML = ""; }, 300);
     if (SHEET.hist) { SHEET.hist = false; if (history.state?.sheet) history.back(); }
@@ -240,7 +244,7 @@ function bindCard(marker, htmlFn, popupOpts = {}) {
     L.DomEvent.stop(e);
     const html = typeof htmlFn === "function" ? htmlFn() : htmlFn;
     const ll = marker.getLatLng();
-    if (narrow()) { m.closePopup(); marker.closeTooltip?.(); openSheet(html, { map: m, at: ll }); return; }
+    if (narrow()) { m.closePopup(); marker.closeTooltip?.(); openSheet(html, { map: m, at: ll, marker }); return; }
     hookPopups(m);
     // a DOM node, not a string: popup.update() (after "Lees meer" grows the card) would otherwise rebuild it
     const node = document.createElement("div");
