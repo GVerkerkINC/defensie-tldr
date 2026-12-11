@@ -136,8 +136,10 @@ const I18N = {
     cat_cruise_missile: "Kruisraketten", cat_vehicle: "Voertuigen en brandstoftanks",
     cat_ground_robot: "Onbemande grondvoertuigen", cat_special: "Speciaal materieel",
     systems_title: "Wapensystemen",
-    systems_intro: "Systemen die in de gevolgde conflicten worden ingezet of vaak in het nieuws zijn. Klik op een systeem voor details.",
+    systems_intro: "Alle wapensystemen uit de catalogus, van tanks tot onderzeeërs. Filter eventueel op een conflict om alleen de systemen te zien die daar worden ingezet. Klik op een systeem voor details.",
     all_conflicts: "Alle conflicten",
+    sys_all: "Alle systemen", sys_filter: "Filter op conflict:", sys_in_conf: (n, c) => `${n} ${n === 1 ? "systeem" : "systemen"} in ${c}`, sys_clear: "× Filter wissen",
+    sys_conf_list: "Wapensystemen in dit conflict", sys_more: (n) => `+${n} meer`,
     used_by: "Ingezet door",
     no_systems: "Geen systemen gevonden.",
     back_systems: "← Alle wapensystemen",
@@ -293,8 +295,10 @@ const I18N = {
     cat_cruise_missile: "Cruise missiles", cat_vehicle: "Vehicles and fuel tanks",
     cat_ground_robot: "Unmanned ground vehicles", cat_special: "Special equipment",
     systems_title: "Weapon systems",
-    systems_intro: "Systems used in the tracked conflicts or often in the news. Click a system for details.",
+    systems_intro: "All weapon systems in the catalogue, from tanks to submarines. Optionally filter on a conflict to see only the systems used there. Click a system for details.",
     all_conflicts: "All conflicts",
+    sys_all: "All systems", sys_filter: "Filter by conflict:", sys_in_conf: (n, c) => `${n} ${n === 1 ? "system" : "systems"} in ${c}`, sys_clear: "× Clear filter",
+    sys_conf_list: "Weapon systems in this conflict", sys_more: (n) => `+${n} more`,
     used_by: "Used by",
     no_systems: "No systems found.",
     back_systems: "← All weapon systems",
@@ -471,6 +475,15 @@ function renderConflictNews() {
   box.scrollTop = 0;
 }
 
+// Clickable chips of the catalogue systems used in a conflict (each opens the system page)
+function confSystemsHtml(key) {
+  const list = (state.systems?.systems || []).filter((s) => s.conflicts.includes(key));
+  if (!list.length) return "";
+  const MAX = 14;
+  return `<h3>${t("sys_conf_list")}</h3><div class="chips-row">${list.slice(0, MAX).map((s) =>
+    `<a class="chip" href="#systeem/${esc(s.id)}">${flag(s.origin)}${esc(s.name)}</a>`).join("")}${list.length > MAX ? `<a class="chip" href="#systemen/c=${esc(key)}">${t("sys_more", list.length - MAX)}</a>` : ""}</div>`;
+}
+
 function renderPanel() {
   const c = currentConflict();
   const d = state.data;
@@ -516,6 +529,7 @@ function renderPanel() {
       <a class="btn" href="#systemen/c=${esc(c.key)}">${t("systems_in")}</a>
       <a class="btn" href="#situatie?c=${esc(c.key)}">${t("sit_link")}</a>
     </div>
+    ${confSystemsHtml(c.key)}
     </div>`;
   if (typeof renderNewsSitPanel === "function") renderNewsSitPanel();
   $("#panel").querySelectorAll("[data-party]").forEach((el) => {
@@ -942,8 +956,13 @@ function renderSystemsPage() {
   $("#sys-list-view").hidden = false; $("#sys-detail").hidden = true;
   const d = state.data, S = state.systems;
   const confWith = d.conflicts.filter((c) => S.systems.some((s) => s.conflicts.includes(c.key)));
-  $("#sys-conflicts").innerHTML = [`<a class="chip ${!state.sysConflict ? "on" : ""}" href="#systemen">${t("all_conflicts")}</a>`,
-    ...confWith.map((c) => `<a class="chip ${state.sysConflict === c.key ? "on" : ""}" href="#systemen/c=${esc(c.key)}">${esc(c.name[state.lang])}<small>${S.systems.filter((s) => s.conflicts.includes(c.key)).length}</small></a>`)].join("");
+  // Default: the whole catalogue. The conflict chips are an optional filter on top of it.
+  const cur = d.conflicts.find((c) => c.key === state.sysConflict);
+  if (state.sysConflict && !cur) state.sysConflict = null;
+  $("#sys-conflicts").innerHTML = `<span class="filter-label muted small">${t("sys_filter")}</span>` +
+    [`<a class="chip ${!state.sysConflict ? "on" : ""}" href="#systemen">${t("sys_all")}<small>${S.systems.length}</small></a>`,
+    ...confWith.map((c) => `<a class="chip ${state.sysConflict === c.key ? "on" : ""}" href="#systemen/c=${esc(c.key)}">${esc(c.name[state.lang])}<small>${S.systems.filter((s) => s.conflicts.includes(c.key)).length}</small></a>`)].join("") +
+    (cur ? `<p class="sys-filter-note small"><b>${esc(t("sys_in_conf", S.systems.filter((s) => s.conflicts.includes(cur.key)).length, cur.name[state.lang]))}</b> · <a class="link-btn" href="#systemen">${t("sys_clear")}</a></p>` : "");
   const q = state.sysQ.trim().toLowerCase();
   const list = S.systems.filter((s) => (!state.sysConflict || s.conflicts.includes(state.sysConflict)) &&
     (!q || (s.name + " " + (s.detail?.type_en || "") + " " + (s.detail?.type_nl || "")).toLowerCase().includes(q)));

@@ -1,5 +1,5 @@
 {
- "_note": "Defence industry, bases and headquarters: a map layer in the Algemeen view, and places for articles that name one (alias = lowercase text in the title or text). Approximate coordinates (town level).",
+ "_note": "Defence industry, bases and headquarters: a map layer in the Algemeen view, and places for articles that name one (alias = lowercase text in the title or text). Approximate coordinates (town level). systems = catalogue systems (data/systems.json) made by that company, shown in the pin's card.",
  "places": [
   {
    "name": "Thales Nederland, Hengelo",
@@ -11,6 +11,9 @@
     "thales nederland",
     "thales hengelo",
     "hengelo"
+   ],
+   "systems": [
+    "smart-l"
    ]
   },
   {
@@ -23,6 +26,9 @@
     "damen naval",
     "damen schelde",
     "vlissingen"
+   ],
+   "systems": [
+    "de-zeven-provincien"
    ]
   },
   {
@@ -225,6 +231,11 @@
    "lon": 6.78,
    "aliases": [
     "rheinmetall"
+   ],
+   "systems": [
+    "lynx",
+    "boxer",
+    "skynex"
    ]
   },
   {
@@ -236,6 +247,9 @@
    "aliases": [
     "unterlüß",
     "unterluss"
+   ],
+   "systems": [
+    "lynx"
    ]
   },
   {
@@ -248,6 +262,13 @@
     "knds deutschland",
     "krauss-maffei",
     "kmw"
+   ],
+   "systems": [
+    "leopard-2",
+    "pzh-2000",
+    "rch-155",
+    "boxer",
+    "gepard"
    ]
   },
   {
@@ -269,6 +290,9 @@
    "aliases": [
     "diehl defence",
     "diehl"
+   ],
+   "systems": [
+    "iris-t-slm"
    ]
   },
   {
@@ -280,6 +304,9 @@
    "aliases": [
     "tkms",
     "thyssenkrupp marine"
+   ],
+   "systems": [
+    "type-212"
    ]
   },
   {
@@ -291,6 +318,9 @@
    "aliases": [
     "airbus defence",
     "manching"
+   ],
+   "systems": [
+    "eurofighter"
    ]
   },
   {
@@ -322,6 +352,10 @@
    "aliases": [
     "thales group",
     "thales sa"
+   ],
+   "systems": [
+    "samp-t",
+    "smart-l"
    ]
   },
   {
@@ -332,6 +366,10 @@
    "lon": -3.37,
    "aliases": [
     "naval group"
+   ],
+   "systems": [
+    "fremm",
+    "orka"
    ]
   },
   {
@@ -343,6 +381,9 @@
    "aliases": [
     "dassault",
     "rafale production"
+   ],
+   "systems": [
+    "rafale"
    ]
   },
   {
@@ -353,6 +394,10 @@
    "lon": 2.26,
    "aliases": [
     "mbda"
+   ],
+   "systems": [
+    "storm-shadow",
+    "samp-t"
    ]
   },
   {
@@ -374,6 +419,9 @@
    "aliases": [
     "nexter",
     "knds france"
+   ],
+   "systems": [
+    "caesar"
    ]
   },
   {
@@ -407,6 +455,9 @@
     "govan",
     "scotstoun",
     "type 26"
+   ],
+   "systems": [
+    "type-26"
    ]
   },
   {
@@ -481,6 +532,10 @@
     "saab",
     "linköping",
     "gripen"
+   ],
+   "systems": [
+    "gripen",
+    "nlaw"
    ]
   },
   {
@@ -504,6 +559,9 @@
     "hägglunds",
     "hagglunds",
     "örnsköldsvik"
+   ],
+   "systems": [
+    "cv90"
    ]
   },
   {
@@ -515,6 +573,9 @@
    "aliases": [
     "bofors",
     "karlskoga"
+   ],
+   "systems": [
+    "archer"
    ]
   },
   {
@@ -525,6 +586,10 @@
    "lon": 9.65,
    "aliases": [
     "kongsberg"
+   ],
+   "systems": [
+    "nasams",
+    "nsm"
    ]
   },
   {
@@ -546,6 +611,9 @@
    "lon": 24.46,
    "aliases": [
     "patria"
+   ],
+   "systems": [
+    "patria-amv"
    ]
   },
   {
@@ -599,6 +667,9 @@
    "lon": 13.77,
    "aliases": [
     "fincantieri"
+   ],
+   "systems": [
+    "fremm"
    ]
   },
   {
@@ -653,6 +724,9 @@
     "lockheed martin",
     "f-35 production",
     "fort worth"
+   ],
+   "systems": [
+    "f-35"
    ]
   },
   {
@@ -663,6 +737,12 @@
    "lon": -92.83,
    "aliases": [
     "lockheed martin camden"
+   ],
+   "systems": [
+    "himars",
+    "atacms",
+    "prsm",
+    "m270"
    ]
   },
   {
@@ -674,6 +754,10 @@
    "aliases": [
     "raytheon",
     "rtx"
+   ],
+   "systems": [
+    "tomahawk",
+    "javelin"
    ]
   },
   {
@@ -684,6 +768,9 @@
    "lon": -118.08,
    "aliases": [
     "northrop grumman",
+    "b-21"
+   ],
+   "systems": [
     "b-21"
    ]
   },
@@ -696,6 +783,9 @@
    "aliases": [
     "electric boat",
     "groton"
+   ],
+   "systems": [
+    "virginia"
    ]
   },
   {
@@ -707,6 +797,9 @@
    "aliases": [
     "newport news",
     "huntington ingalls"
+   ],
+   "systems": [
+    "virginia"
    ]
   },
   {
@@ -718,6 +811,10 @@
    "aliases": [
     "boeing defense",
     "st. louis"
+   ],
+   "systems": [
+    "f-15",
+    "f-18"
    ]
   },
   {
@@ -728,6 +825,9 @@
    "lon": -117.12,
    "aliases": [
     "general atomics"
+   ],
+   "systems": [
+    "mq-9"
    ]
   },
   {
@@ -790,6 +890,10 @@
    "aliases": [
     "hanwha",
     "changwon"
+   ],
+   "systems": [
+    "k9-thunder",
+    "chunmoo"
    ]
   },
   {
@@ -801,6 +905,9 @@
    "aliases": [
     "hyundai rotem",
     "k2 black panther"
+   ],
+   "systems": [
+    "k2-black-panther"
    ]
   },
   {
@@ -812,6 +919,9 @@
    "aliases": [
     "korea aerospace",
     "fa-50",
+    "kf-21"
+   ],
+   "systems": [
     "kf-21"
    ]
   },
@@ -856,6 +966,10 @@
    "aliases": [
     "israel aerospace",
     "iai"
+   ],
+   "systems": [
+    "heron",
+    "arrow"
    ]
   },
   {
@@ -867,6 +981,11 @@
    "aliases": [
     "rafael advanced",
     "rafael defense"
+   ],
+   "systems": [
+    "iron-dome",
+    "davids-sling",
+    "spike"
    ]
   },
   {
@@ -877,6 +996,9 @@
    "lon": 34.99,
    "aliases": [
     "elbit"
+   ],
+   "systems": [
+    "puls"
    ]
   },
   {
@@ -888,6 +1010,10 @@
    "aliases": [
     "baykar",
     "bayraktar"
+   ],
+   "systems": [
+    "tb2",
+    "akinci"
    ]
   },
   {
@@ -908,6 +1034,9 @@
    "lon": -45.86,
    "aliases": [
     "embraer"
+   ],
+   "systems": [
+    "c-390"
    ]
   },
   {
@@ -963,6 +1092,10 @@
    "aliases": [
     "uralvagonzavod",
     "nizhny tagil"
+   ],
+   "systems": [
+    "t-90",
+    "t-72"
    ]
   },
   {
@@ -985,6 +1118,9 @@
    "aliases": [
     "alabuga",
     "yelabuga"
+   ],
+   "systems": [
+    "shahed-136"
    ]
   },
   {
@@ -1017,6 +1153,9 @@
    "aliases": [
     "avic",
     "aviation industry corporation of china"
+   ],
+   "systems": [
+    "j-20"
    ]
   },
   {
@@ -1039,6 +1178,9 @@
    "aliases": [
     "jiangnan",
     "cssc"
+   ],
+   "systems": [
+    "type-055"
    ]
   },
   {
@@ -1060,6 +1202,9 @@
    "aliases": [
     "ukroboronprom",
     "ukrainian defense industry"
+   ],
+   "systems": [
+    "neptune"
    ]
   },
   {

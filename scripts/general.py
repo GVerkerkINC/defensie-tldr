@@ -438,11 +438,12 @@ def main():
         "developments": developments(items, news_items, prev.get("developments")),
         "sources": sorted(status, key=lambda s: (s["iso2"], s["name"])),
         "sites": site_links(sources),
-        "places": [{k: p[k] for k in ("name", "kind", "iso2", "lat", "lon")}
+        "places": [{**{k: p[k] for k in ("name", "kind", "iso2", "lat", "lon")},
+                    **({"systems": p["systems"]} if p.get("systems") else {})}
                    for p in json.loads((DATA / "places.json").read_text(encoding="utf-8"))["places"]],
     }
     changed = FORCE or bool(new_ids) or n_ai > 0 or out["developments"] != prev.get("developments") \
-        or out["media"] != prev.get("media") or not prev
+        or out["media"] != prev.get("media") or out["places"] != prev.get("places") or not prev
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     log(f"wrote {OUT} ({OUT.stat().st_size // 1024} KB): {len(out['items'])} official articles, {len(media)} news articles "
