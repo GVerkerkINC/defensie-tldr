@@ -186,6 +186,33 @@
    }
   },
   {
+   "id": "k2-black-panther",
+   "name": "K2 Black Panther",
+   "wiki": "K2_Black_Panther",
+   "sub": "mbt",
+   "origin": "kr",
+   "aliases": [
+    "k2 black panther",
+    "k2 tank",
+    "k2pl"
+   ],
+   "used_in": {}
+  },
+  {
+   "id": "challenger",
+   "name": "Challenger 2 / 3",
+   "wiki": "Challenger_2",
+   "sub": "mbt",
+   "origin": "gb",
+   "aliases": [
+    "challenger 2",
+    "challenger 3",
+    "challenger-2",
+    "challenger-3"
+   ],
+   "used_in": {}
+  },
+  {
    "id": "cv90",
    "name": "CV90",
    "wiki": "CV90",
@@ -235,20 +262,72 @@
    }
   },
   {
-   "id": "himars",
-   "name": "M142 HIMARS",
-   "wiki": "M142_HIMARS",
-   "sub": "rocket",
+   "id": "boxer",
+   "name": "Boxer",
+   "wiki": "Boxer_(armoured_fighting_vehicle)",
+   "sub": "afv",
+   "origin": "de",
+   "aliases": [
+    "boxer armoured",
+    "boxer vehicle",
+    "boxer rcv",
+    "boxer ifv",
+    "boxer apc",
+    "boxer-pantser",
+    "boxer pantser"
+   ],
+   "used_in": {}
+  },
+  {
+   "id": "patria-amv",
+   "name": "Patria AMV",
+   "wiki": "Patria_AMV",
+   "sub": "afv",
+   "origin": "fi",
+   "aliases": [
+    "patria amv",
+    "patria 6x6",
+    "patria 8x8",
+    "rosomak"
+   ],
+   "used_in": {}
+  },
+  {
+   "id": "lynx",
+   "name": "Rheinmetall Lynx (KF41)",
+   "wiki": "Rheinmetall_Lynx",
+   "sub": "afv",
+   "origin": "de",
+   "aliases": [
+    "lynx kf41",
+    "kf41",
+    "lynx ifv",
+    "lynx infantry fighting vehicle"
+   ],
+   "used_in": {}
+  },
+  {
+   "id": "stryker",
+   "name": "Stryker",
+   "wiki": "Stryker",
+   "sub": "afv",
    "origin": "us",
    "aliases": [
-    "himars",
-    "m142"
+    "stryker"
    ],
-   "used_in": {
-    "ukraine": [
-     "ua"
-    ]
-   }
+   "used_in": {}
+  },
+  {
+   "id": "jltv",
+   "name": "JLTV",
+   "wiki": "Joint_Light_Tactical_Vehicle",
+   "sub": "light",
+   "origin": "us",
+   "aliases": [
+    "jltv",
+    "joint light tactical vehicle"
+   ],
+   "used_in": {}
   },
   {
    "id": "pzh-2000",
@@ -301,6 +380,115 @@
      "ru"
     ]
    }
+  },
+  {
+   "id": "k9-thunder",
+   "name": "K9 Thunder",
+   "wiki": "K9_Thunder",
+   "sub": "artillery",
+   "origin": "kr",
+   "aliases": [
+    "k9 thunder",
+    "k9a1",
+    "k9a2",
+    "k9 howitzer",
+    "k9 self-propelled"
+   ],
+   "used_in": {}
+  },
+  {
+   "id": "archer",
+   "name": "Archer",
+   "wiki": "Archer_Artillery_System",
+   "sub": "artillery",
+   "origin": "se",
+   "aliases": [
+    "archer artillery",
+    "archer howitzer",
+    "archer self-propelled",
+    "archer system"
+   ],
+   "used_in": {}
+  },
+  {
+   "id": "m777",
+   "name": "M777",
+   "wiki": "M777_howitzer",
+   "sub": "artillery",
+   "origin": "us",
+   "aliases": [
+    "m777"
+   ],
+   "used_in": {}
+  },
+  {
+   "id": "rch-155",
+   "name": "RCH 155",
+   "wiki": "RCH_155",
+   "sub": "artillery",
+   "origin": "de",
+   "aliases": [
+    "rch 155",
+    "rch-155",
+    "rch155"
+   ],
+   "used_in": {}
+  },
+  {
+   "id": "himars",
+   "name": "M142 HIMARS",
+   "wiki": "M142_HIMARS",
+   "sub": "rocket",
+   "origin": "us",
+   "aliases": [
+    "himars",
+    "m142"
+   ],
+   "used_in": {
+    "ukraine": [
+     "ua"
+    ]
+   }
+  },
+  {
+   "id": "m270",
+   "name": "M270 MLRS",
+   "wiki": "M270_Multiple_Launch_Rocket_System",
+   "sub": "rocket",
+   "origin": "us",
+   "aliases": [
+    "m270",
+    "m270a2"
+   ],
+   "used_in": {}
+  },
+  {
+   "id": "chunmoo",
+   "name": "K239 Chunmoo",
+   "wiki": "K239_Chunmoo",
+   "sub": "rocket",
+   "origin": "kr",
+   "aliases": [
+    "chunmoo",
+    "k239"
+   ],
+   "used_in": {}
+  },
+  {
+   "id": "puls",
+   "name": "PULS",
+   "wiki": "PULS_(multiple_rocket_launcher)",
+   "sub": "rocket",
+   "origin": "il",
+   "aliases": [
+    "puls rocket",
+    "puls launcher",
+    "puls artillery",
+    "precise and universal launching system",
+    "puls-raketartillerie",
+    "puls system"
+   ],
+   "used_in": {}
   },
   {
    "id": "patriot",
@@ -388,6 +576,122 @@
    }
   },
   {
+   "id": "samp-t",
+   "name": "SAMP/T",
+   "wiki": "SAMP/T",
+   "sub": "sam",
+   "origin": "fr",
+   "aliases": [
+    "samp/t",
+    "samp-t",
+    "mamba air defence",
+    "aster 30"
+   ],
+   "used_in": {}
+  },
+  {
+   "id": "thaad",
+   "name": "THAAD",
+   "wiki": "Terminal_High_Altitude_Area_Defense",
+   "sub": "sam",
+   "origin": "us",
+   "aliases": [
+    "thaad"
+   ],
+   "used_in": {}
+  },
+  {
+   "id": "arrow",
+   "name": "Arrow",
+   "wiki": "Arrow_(missile_family)",
+   "sub": "sam",
+   "origin": "il",
+   "aliases": [
+    "arrow 3",
+    "arrow-3",
+    "arrow 2",
+    "arrow-2",
+    "arrow 4"
+   ],
+   "used_in": {}
+  },
+  {
+   "id": "davids-sling",
+   "name": "David's Sling",
+   "wiki": "David's_Sling",
+   "sub": "sam",
+   "origin": "il",
+   "aliases": [
+    "david's sling",
+    "davids sling",
+    "david’s sling"
+   ],
+   "used_in": {}
+  },
+  {
+   "id": "skynex",
+   "name": "Skynex",
+   "wiki": "Skynex",
+   "sub": "sam",
+   "origin": "de",
+   "aliases": [
+    "skynex",
+    "skyranger"
+   ],
+   "used_in": {}
+  },
+  {
+   "id": "gepard",
+   "name": "Gepard",
+   "wiki": "Flakpanzer_Gepard",
+   "sub": "sam",
+   "origin": "de",
+   "aliases": [
+    "gepard"
+   ],
+   "used_in": {}
+  },
+  {
+   "id": "s-300",
+   "name": "S-300",
+   "wiki": "S-300_missile_system",
+   "sub": "sam",
+   "origin": "ru",
+   "aliases": [
+    "s-300",
+    "s300"
+   ],
+   "used_in": {}
+  },
+  {
+   "id": "pantsir",
+   "name": "Pantsir",
+   "wiki": "Pantsir_missile_system",
+   "sub": "sam",
+   "origin": "ru",
+   "aliases": [
+    "pantsir"
+   ],
+   "used_in": {}
+  },
+  {
+   "id": "buk",
+   "name": "Buk",
+   "wiki": "Buk_missile_system",
+   "sub": "sam",
+   "origin": "ru",
+   "aliases": [
+    "buk-m1",
+    "buk-m2",
+    "buk-m3",
+    "buk missile",
+    "buk system",
+    "buk air defence",
+    "buk air defense"
+   ],
+   "used_in": {}
+  },
+  {
    "id": "krasukha",
    "name": "Krasukha",
    "wiki": "Krasukha_(electronic_warfare_system)",
@@ -410,6 +714,18 @@
    "origin": "nl",
    "aliases": [
     "smart-l"
+   ],
+   "used_in": {}
+  },
+  {
+   "id": "an-tpy-2",
+   "name": "AN/TPY-2",
+   "wiki": "AN/TPY-2_transportable_radar",
+   "sub": "radar_ew",
+   "origin": "us",
+   "aliases": [
+    "an/tpy-2",
+    "tpy-2"
    ],
    "used_in": {}
   },
@@ -471,6 +787,185 @@
    }
   },
   {
+   "id": "rafale",
+   "name": "Rafale",
+   "wiki": "Dassault_Rafale",
+   "sub": "fighter",
+   "origin": "fr",
+   "aliases": [
+    "rafale"
+   ],
+   "used_in": {}
+  },
+  {
+   "id": "eurofighter",
+   "name": "Eurofighter Typhoon",
+   "wiki": "Eurofighter_Typhoon",
+   "sub": "fighter",
+   "origin": "eu",
+   "aliases": [
+    "eurofighter",
+    "typhoon fighter",
+    "typhoon jet"
+   ],
+   "used_in": {}
+  },
+  {
+   "id": "gripen",
+   "name": "Gripen",
+   "wiki": "Saab_JAS_39_Gripen",
+   "sub": "fighter",
+   "origin": "se",
+   "aliases": [
+    "gripen",
+    "jas 39",
+    "jas-39"
+   ],
+   "used_in": {}
+  },
+  {
+   "id": "f-15",
+   "name": "F-15 Eagle",
+   "wiki": "McDonnell_Douglas_F-15_Eagle",
+   "sub": "fighter",
+   "origin": "us",
+   "aliases": [
+    "f-15",
+    "f15",
+    "f-15e",
+    "f-15ex",
+    "strike eagle"
+   ],
+   "used_in": {}
+  },
+  {
+   "id": "f-18",
+   "name": "F/A-18 Hornet",
+   "wiki": "McDonnell_Douglas_F/A-18_Hornet",
+   "sub": "fighter",
+   "origin": "us",
+   "aliases": [
+    "f/a-18",
+    "f-18",
+    "super hornet",
+    "ea-18g",
+    "growler"
+   ],
+   "used_in": {}
+  },
+  {
+   "id": "su-35",
+   "name": "Su-35",
+   "wiki": "Sukhoi_Su-35",
+   "sub": "fighter",
+   "origin": "ru",
+   "aliases": [
+    "su-35",
+    "su35"
+   ],
+   "used_in": {}
+  },
+  {
+   "id": "j-20",
+   "name": "J-20",
+   "wiki": "Chengdu_J-20",
+   "sub": "fighter",
+   "origin": "cn",
+   "aliases": [
+    "j-20",
+    "j20"
+   ],
+   "used_in": {}
+  },
+  {
+   "id": "kf-21",
+   "name": "KF-21 Boramae",
+   "wiki": "KAI_KF-21_Boramae",
+   "sub": "fighter",
+   "origin": "kr",
+   "aliases": [
+    "kf-21",
+    "boramae"
+   ],
+   "used_in": {}
+  },
+  {
+   "id": "b-21",
+   "name": "B-21 Raider",
+   "wiki": "Northrop_Grumman_B-21_Raider",
+   "sub": "fighter",
+   "origin": "us",
+   "aliases": [
+    "b-21",
+    "b21 raider"
+   ],
+   "used_in": {}
+  },
+  {
+   "id": "c-390",
+   "name": "C-390 Millennium",
+   "wiki": "Embraer_C-390_Millennium",
+   "sub": "support_aircraft",
+   "origin": "br",
+   "aliases": [
+    "c-390",
+    "kc-390",
+    "c390"
+   ],
+   "used_in": {}
+  },
+  {
+   "id": "a400m",
+   "name": "A400M Atlas",
+   "wiki": "Airbus_A400M_Atlas",
+   "sub": "support_aircraft",
+   "origin": "eu",
+   "aliases": [
+    "a400m"
+   ],
+   "used_in": {}
+  },
+  {
+   "id": "c-130",
+   "name": "C-130 Hercules",
+   "wiki": "Lockheed_C-130_Hercules",
+   "sub": "support_aircraft",
+   "origin": "us",
+   "aliases": [
+    "c-130",
+    "c-130j",
+    "hercules aircraft",
+    "super hercules"
+   ],
+   "used_in": {}
+  },
+  {
+   "id": "p-8",
+   "name": "P-8 Poseidon",
+   "wiki": "Boeing_P-8_Poseidon",
+   "sub": "support_aircraft",
+   "origin": "us",
+   "aliases": [
+    "p-8",
+    "p-8a",
+    "poseidon aircraft",
+    "poseidon patrol"
+   ],
+   "used_in": {}
+  },
+  {
+   "id": "e-7",
+   "name": "E-7 Wedgetail",
+   "wiki": "Boeing_E-7_Wedgetail",
+   "sub": "support_aircraft",
+   "origin": "us",
+   "aliases": [
+    "e-7",
+    "wedgetail"
+   ],
+   "used_in": {}
+  },
+  {
    "id": "ka-52",
    "name": "Ka-52 Alligator",
    "wiki": "Kamov_Ka-52_Alligator",
@@ -505,6 +1000,56 @@
    }
   },
   {
+   "id": "nh90",
+   "name": "NH90",
+   "wiki": "NHIndustries_NH90",
+   "sub": "helicopter",
+   "origin": "eu",
+   "aliases": [
+    "nh90",
+    "nh-90"
+   ],
+   "used_in": {}
+  },
+  {
+   "id": "ch-47",
+   "name": "CH-47 Chinook",
+   "wiki": "Boeing_CH-47_Chinook",
+   "sub": "helicopter",
+   "origin": "us",
+   "aliases": [
+    "chinook",
+    "ch-47"
+   ],
+   "used_in": {}
+  },
+  {
+   "id": "uh-60",
+   "name": "UH-60 Black Hawk",
+   "wiki": "Sikorsky_UH-60_Black_Hawk",
+   "sub": "helicopter",
+   "origin": "us",
+   "aliases": [
+    "black hawk",
+    "blackhawk",
+    "uh-60"
+   ],
+   "used_in": {}
+  },
+  {
+   "id": "mi-8",
+   "name": "Mi-8 / Mi-17",
+   "wiki": "Mil_Mi-8",
+   "sub": "helicopter",
+   "origin": "ru",
+   "aliases": [
+    "mi-8",
+    "mi-17",
+    "mi-171"
+   ],
+   "used_in": {}
+  },
+  {
    "id": "tb2",
    "name": "Bayraktar TB2",
    "wiki": "Baykar_Bayraktar_TB2",
@@ -535,6 +1080,44 @@
      "us"
     ]
    }
+  },
+  {
+   "id": "akinci",
+   "name": "Bayraktar Akıncı",
+   "wiki": "Baykar_Bayraktar_Akıncı",
+   "sub": "uav",
+   "origin": "tr",
+   "aliases": [
+    "akinci",
+    "akıncı"
+   ],
+   "used_in": {}
+  },
+  {
+   "id": "orlan-10",
+   "name": "Orlan-10",
+   "wiki": "Orlan-10",
+   "sub": "uav",
+   "origin": "ru",
+   "aliases": [
+    "orlan-10",
+    "orlan"
+   ],
+   "used_in": {}
+  },
+  {
+   "id": "heron",
+   "name": "IAI Heron",
+   "wiki": "IAI_Heron",
+   "sub": "uav",
+   "origin": "il",
+   "aliases": [
+    "heron tp",
+    "heron drone",
+    "iai heron",
+    "eitan drone"
+   ],
+   "used_in": {}
   },
   {
    "id": "shahed-136",
@@ -570,6 +1153,17 @@
      "ru"
     ]
    }
+  },
+  {
+   "id": "switchblade",
+   "name": "Switchblade",
+   "wiki": "AeroVironment_Switchblade",
+   "sub": "loitering",
+   "origin": "us",
+   "aliases": [
+    "switchblade"
+   ],
+   "used_in": {}
   },
   {
    "id": "magura-v5",
@@ -644,6 +1238,45 @@
    "used_in": {}
   },
   {
+   "id": "type-26",
+   "name": "Type 26 / City-class frigate",
+   "wiki": "Type_26_frigate",
+   "sub": "surface",
+   "origin": "gb",
+   "aliases": [
+    "type 26 frigate",
+    "type-26 frigate",
+    "city-class frigate",
+    "hunter-class frigate"
+   ],
+   "used_in": {}
+  },
+  {
+   "id": "fremm",
+   "name": "FREMM",
+   "wiki": "FREMM_multipurpose_frigate",
+   "sub": "surface",
+   "origin": "fr",
+   "aliases": [
+    "fremm",
+    "constellation-class"
+   ],
+   "used_in": {}
+  },
+  {
+   "id": "type-055",
+   "name": "Type 055",
+   "wiki": "Type_055_destroyer",
+   "sub": "surface",
+   "origin": "cn",
+   "aliases": [
+    "type 055",
+    "type-055",
+    "renhai"
+   ],
+   "used_in": {}
+  },
+  {
    "id": "kilo-sub",
    "name": "Kilo-class submarine",
    "wiki": "Kilo-class_submarine",
@@ -659,6 +1292,63 @@
      "ru"
     ]
    }
+  },
+  {
+   "id": "virginia",
+   "name": "Virginia-class submarine",
+   "wiki": "Virginia-class_submarine",
+   "sub": "submarine",
+   "origin": "us",
+   "aliases": [
+    "virginia-class",
+    "virginia class submarine"
+   ],
+   "used_in": {}
+  },
+  {
+   "id": "walrus",
+   "name": "Walrus-class submarine",
+   "wiki": "Walrus-class_submarine",
+   "sub": "submarine",
+   "origin": "nl",
+   "aliases": [
+    "walrus-class",
+    "walrusklasse",
+    "zr.ms. walrus",
+    "hnlms walrus",
+    "walrus submarine",
+    "walrusonderzeeboot"
+   ],
+   "used_in": {}
+  },
+  {
+   "id": "orka",
+   "name": "Orka-class submarine",
+   "wiki": "Orka-class_submarine",
+   "sub": "submarine",
+   "origin": "nl",
+   "aliases": [
+    "orka-class",
+    "orka class",
+    "orka submarine",
+    "orka-onderzeeboot",
+    "orkaklasse"
+   ],
+   "used_in": {}
+  },
+  {
+   "id": "type-212",
+   "name": "Type 212",
+   "wiki": "Type_212_submarine",
+   "sub": "submarine",
+   "origin": "de",
+   "aliases": [
+    "type 212",
+    "type-212",
+    "u212",
+    "212cd"
+   ],
+   "used_in": {}
   },
   {
    "id": "ropucha",
@@ -704,6 +1394,41 @@
      "ua"
     ]
    }
+  },
+  {
+   "id": "kinzhal",
+   "name": "Kinzhal",
+   "wiki": "Kh-47M2_Kinzhal",
+   "sub": "ballistic",
+   "origin": "ru",
+   "aliases": [
+    "kinzhal",
+    "kh-47"
+   ],
+   "used_in": {}
+  },
+  {
+   "id": "oreshnik",
+   "name": "Oreshnik",
+   "wiki": "Oreshnik_(missile)",
+   "sub": "ballistic",
+   "origin": "ru",
+   "aliases": [
+    "oreshnik"
+   ],
+   "used_in": {}
+  },
+  {
+   "id": "prsm",
+   "name": "PrSM",
+   "wiki": "Precision_Strike_Missile",
+   "sub": "ballistic",
+   "origin": "us",
+   "aliases": [
+    "prsm",
+    "precision strike missile"
+   ],
+   "used_in": {}
   },
   {
    "id": "storm-shadow",
@@ -758,6 +1483,81 @@
    }
   },
   {
+   "id": "tomahawk",
+   "name": "Tomahawk",
+   "wiki": "Tomahawk_(missile)",
+   "sub": "cruise",
+   "origin": "us",
+   "aliases": [
+    "tomahawk"
+   ],
+   "used_in": {}
+  },
+  {
+   "id": "nsm",
+   "name": "Naval Strike Missile",
+   "wiki": "Naval_Strike_Missile",
+   "sub": "cruise",
+   "origin": "no",
+   "aliases": [
+    "naval strike missile",
+    "nsm missile",
+    "nsm launcher"
+   ],
+   "used_in": {}
+  },
+  {
+   "id": "jassm",
+   "name": "JASSM",
+   "wiki": "AGM-158_JASSM",
+   "sub": "cruise",
+   "origin": "us",
+   "aliases": [
+    "jassm",
+    "agm-158"
+   ],
+   "used_in": {}
+  },
+  {
+   "id": "taurus",
+   "name": "Taurus KEPD 350",
+   "wiki": "Taurus_KEPD_350",
+   "sub": "cruise",
+   "origin": "de",
+   "aliases": [
+    "taurus kepd",
+    "taurus missile",
+    "taurus cruise",
+    "kepd 350"
+   ],
+   "used_in": {}
+  },
+  {
+   "id": "kh-101",
+   "name": "Kh-101",
+   "wiki": "Kh-101",
+   "sub": "cruise",
+   "origin": "ru",
+   "aliases": [
+    "kh-101",
+    "kh-555"
+   ],
+   "used_in": {}
+  },
+  {
+   "id": "neptune",
+   "name": "R-360 Neptune",
+   "wiki": "R-360_Neptune",
+   "sub": "cruise",
+   "origin": "ua",
+   "aliases": [
+    "neptune missile",
+    "r-360",
+    "long neptune"
+   ],
+   "used_in": {}
+  },
+  {
    "id": "javelin",
    "name": "FGM-148 Javelin",
    "wiki": "FGM-148_Javelin",
@@ -771,6 +1571,32 @@
      "ua"
     ]
    }
+  },
+  {
+   "id": "nlaw",
+   "name": "NLAW",
+   "wiki": "NLAW",
+   "sub": "antitank",
+   "origin": "gb",
+   "aliases": [
+    "nlaw"
+   ],
+   "used_in": {}
+  },
+  {
+   "id": "spike",
+   "name": "Spike",
+   "wiki": "Spike_(missile)",
+   "sub": "antitank",
+   "origin": "il",
+   "aliases": [
+    "spike missile",
+    "spike nlos",
+    "spike lr",
+    "spike-lr",
+    "spike er"
+   ],
+   "used_in": {}
   }
  ]
 }

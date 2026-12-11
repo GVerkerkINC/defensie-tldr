@@ -25,6 +25,7 @@ Object.assign(I18N.nl, {
   g_st_announced: "aangekondigd", g_st_approved: "goedgekeurd", g_st_signed: "getekend", g_st_delivered: "geleverd",
   g_layers: "Lagen", g_l_bubbles: "Berichten per land", g_l_pins: "Plaatsen uit artikelen", g_l_places: "Industrie en bases", g_l_ex: "Oefeningen",
   g_leg_size: "grootte = aantal berichten (7 d)", g_leg_pin: "plaats uit artikel", g_none_proc: "Geen aankopen gemeld in de laatste 30 dagen.",
+  g_place_sys: "Wapensystemen van dit bedrijf", g_place_news: "In het nieuws", g_pop_sys: "Wapensystemen",
   g_kind_industry: "Industrie", g_kind_base: "Kazerne / basis", g_kind_naval: "Marinebasis", g_kind_air: "Vliegbasis", g_kind_hq: "Hoofdkwartier",
   g_articles: (n) => `${n} bericht${n === 1 ? "" : "en"}`, g_from: "Bron", g_esc: "Esc of nogmaals klikken = terug naar het overzicht",
   topic_procurement: "aankoop", topic_exercise: "oefening", topic_deployment: "inzet", topic_industry: "industrie",
@@ -48,6 +49,7 @@ Object.assign(I18N.en, {
   g_st_announced: "announced", g_st_approved: "approved", g_st_signed: "signed", g_st_delivered: "delivered",
   g_layers: "Layers", g_l_bubbles: "Articles per country", g_l_pins: "Places in articles", g_l_places: "Industry and bases", g_l_ex: "Exercises",
   g_leg_size: "size = number of articles (7 d)", g_leg_pin: "place in article", g_none_proc: "No procurement reported in the last 30 days.",
+  g_place_sys: "Weapon systems from this company", g_place_news: "In the news", g_pop_sys: "Weapon systems",
   g_kind_industry: "Industry", g_kind_base: "Barracks / base", g_kind_naval: "Naval base", g_kind_air: "Air base", g_kind_hq: "Headquarters",
   g_articles: (n) => `${n} article${n === 1 ? "" : "s"}`, g_from: "Source", g_esc: "Esc or click again = back to the overview",
   topic_procurement: "procurement", topic_exercise: "exercise", topic_deployment: "deployment", topic_industry: "industry",
@@ -373,6 +375,25 @@ function genZoomPins() { if (state.mode === "general" && !state.gcountry) genDra
 
 // Pins: places named in articles (last 14 days), exercises, and the fixed industry/bases layer.
 // On the world view only from zoom level 5, so Europe does not fill up with overlapping pins.
+// Catalogue systems as chips that open the system page (used in the map's cards)
+function popSysChips(ids, label) {
+  const S = state.systems?.systems || [];
+  const list = ids.map((id) => S.find((s) => s.id === id)).filter(Boolean);
+  if (!list.length) return "";
+  return `<h4>${t(label)}</h4><div class="chips-row">${list.map((s) => `<a class="chip" href="#systeem/${esc(s.id)}">${flag(s.origin)}${esc(s.name)}</a>`).join("")}</div>`;
+}
+// Card of a fixed place (factory, base, headquarters): its systems and the latest articles about it
+function placePopup(p) {
+  const near = (a) => a && Math.abs(a.lat - p.lat) < 0.02 && Math.abs(a.lon - p.lon) < 0.02;
+  const arts = (GEN.data.items || []).filter((it) => it.place && (it.place.name === p.name || near(it.place)))
+    .sort((a, b) => b.published.localeCompare(a.published)).slice(0, 3);
+  const own = p.systems || [];
+  const named = [...new Set(arts.flatMap((it) => it.systems || []))].filter((id) => !own.includes(id));
+  return `<div class="g-pop"><b>${PLACE_ICON[p.kind] || "•"} ${esc(p.name)}</b><br><span class="muted small">${esc(t("g_kind_" + p.kind))}</span>
+    ${popSysChips(own, "g_place_sys")}${popSysChips(named, "g_pop_sys")}
+    ${arts.length ? `<h4>${t("g_place_news")}</h4>${arts.map((it) => `<p><a href="${esc(safeUrl(it.link))}" target="_blank" rel="noopener">${esc(gTitle(it))}</a><br><span class="muted small">${esc(it.source)} · ${ago(it.published)}</span></p>`).join("")}` : ""}</div>`;
+}
+
 function genDrawPins() {
   if (!GEN.pins) return;
   GEN.pins.clearLayers();
@@ -384,7 +405,8 @@ function genDrawPins() {
     for (const p of D.places || []) {
       if (!inView(p)) continue;
       L.marker([p.lat, p.lon], { icon: pinIcon("#475569", PLACE_ICON[p.kind] || "•", false) })
-        .bindTooltip(`${esc(p.name)} · ${esc(t("g_kind_" + p.kind))}`).addTo(GEN.pins);
+        .bindTooltip(`${esc(p.name)} · ${esc(t("g_kind_" + p.kind))}`)
+        .bindPopup(() => placePopup(p), { maxWidth: 320 }).addTo(GEN.pins);
     }
   }
   if (GEN.show.pins) {
@@ -400,7 +422,7 @@ function genDrawPins() {
       const col = TOPIC_COLORS[items[0].topic] || TOPIC_COLORS.other;
       L.marker([place.lat, place.lon], { icon: pinIcon(col, items.length > 1 ? String(items.length) : "", false), zIndexOffset: 400 })
         .bindTooltip(`📍 ${esc(place.name)} · ${t("g_articles", items.length)}`)
-        .bindPopup(`<div class="g-pop"><b>📍 ${esc(place.name)}</b>${items.slice(0, 5).map((it) => `<p>${topicTag(it.topic)} <a href="${esc(safeUrl(it.link))}" target="_blank" rel="noopener">${esc(gTitle(it))}</a><br><span class="muted small">${esc(it.source)} · ${ago(it.published)}</span></p>`).join("")}</div>`, { maxWidth: 320 })
+        .bindPopup(`<div class="g-pop"><b>📍 ${esc(place.name)}</b>${items.slice(0, 5).map((it) => `<p>${topicTag(it.topic)} <a href="${esc(safeUrl(it.link))}" target="_blank" rel="noopener">${esc(gTitle(it))}</a><br><span class="muted small">${esc(it.source)} · ${ago(it.published)}</span></p>`).join("")}${popSysChips([...new Set(items.flatMap((it) => it.systems || []))], "g_pop_sys")}</div>`, { maxWidth: 320 })
         .addTo(GEN.pins);
     }
   }
