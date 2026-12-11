@@ -92,12 +92,12 @@ async function ftToggle(btn) {
   if (open) {
     full.hidden = true; btn.setAttribute("aria-expanded", "false"); btn.textContent = rt("more");
     ftResized(box);
-    (box.closest(".card, .pp") || box).scrollIntoView({ block: "nearest" });
+    if (!box.closest(".sheet, .leaflet-popup")) (box.closest(".card") || box).scrollIntoView({ block: "nearest" });
     return;
   }
   btn.setAttribute("aria-expanded", "true"); btn.textContent = `▲ ${rt("less")}`;
   full.hidden = false;
-  box.closest(".sheet")?.classList.add("tall");   // on a phone the sheet grows to almost full height for reading
+  { const sh = box.closest(".sheet"); if (sh) { sh.style.maxHeight = ""; sh.classList.add("tall"); } }   // on a phone the sheet grows to almost full height for reading
   const id = box.dataset.rdId, src = box.dataset.rdSrc;
   if (full.dataset.done === state.lang) { ftResized(box); return; }
   const local = ftGet(id);
@@ -169,7 +169,7 @@ function sheetEl() {
     if (y0 == null) return;
     el.style.transition = ""; el.style.transform = "";
     if (dy > 90) closeSheet();
-    else if (dy < -50) el.classList.add("tall");
+    else if (dy < -50) { el.style.maxHeight = ""; el.classList.add("tall"); }
     y0 = null;
   });
   return el;
@@ -188,24 +188,33 @@ function openSheet(html, opts = {}) {
   if (opts.map && opts.at) {
     SHEET.map = opts.map;
     SHEET.ring = L.circleMarker(opts.at, { radius: 13, weight: 3, color: "#fff", fill: false, interactive: false, pane: opts.map.getPane("posts") ? "posts" : "overlayPane" }).addTo(opts.map);
-    // keep the picked dot visible in the part of the map above the sheet
-    setTimeout(() => {
-      const m = opts.map, box = m.getContainer().getBoundingClientRect(), top = window.innerHeight - el.getBoundingClientRect().height;
-      if (box.top < 0 || box.top > top - 120) window.scrollBy({ top: box.top - 8, behavior: "smooth" });
-      setTimeout(() => {
-        const b2 = m.getContainer().getBoundingClientRect(), visBottom = Math.min(b2.bottom, window.innerHeight - el.getBoundingClientRect().height);
-        const p = m.latLngToContainerPoint(opts.at), want = Math.max(40, (visBottom - b2.top) / 2);
-        if (Math.abs(p.y - want) > 30 || p.x < 20 || p.x > b2.width - 20) m.panBy([p.x - b2.width / 2, p.y - want], { animate: true });
-      }, 320);
-    }, 30);
+    // Keep the picked dot visible above the sheet. The page itself never scrolls (that moved the dot
+    // out of view while the map was panning); only the map moves, and only when the sheet covers the dot.
+    requestAnimationFrame(() => keepDotVisible(opts.map, opts.at, el));
   }
+}
+
+function keepDotVisible(m, at, el) {
+  const r = m.getContainer().getBoundingClientRect();
+  const head = document.querySelector(".top")?.getBoundingClientRect().bottom || 0;
+  const sheetTop = window.innerHeight - el.offsetHeight;
+  const visTop = Math.max(r.top, head) + 12, visBot = Math.min(r.bottom, sheetTop) - 12;
+  const p = m.latLngToContainerPoint(at), y = r.top + p.y;
+  if (y >= visTop && y <= visBot) return;              // already in view: nothing moves
+  if (visBot - visTop >= 24) {                         // pan the map so the dot sits in the middle of the visible part
+    m.panBy([0, y - (visTop + visBot) / 2], { animate: true, duration: 0.3 });
+    return;
+  }
+  // almost none of the map is visible above the sheet: make the sheet lower instead of moving the page
+  const room = window.innerHeight - y - 28;
+  if (room >= 160) el.style.maxHeight = `${Math.round(room)}px`;
 }
 
 function closeSheet(quiet) {
   const el = SHEET.el;
   if (!el || !el.classList.contains("on")) return;
   el.querySelectorAll("video").forEach((v) => { v.pause(); v._hls?.destroy(); });
-  el.classList.remove("on", "tall"); SHEET.back.classList.remove("on");
+  el.classList.remove("on", "tall"); el.style.maxHeight = ""; SHEET.back.classList.remove("on");
   document.documentElement.classList.remove("sheet-open");
   if (SHEET.ring) { SHEET.ring.remove(); SHEET.ring = null; }
   if (!quiet) {
