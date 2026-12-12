@@ -18986,5 +18986,1348 @@
   "generated": "2026-12-12",
   "source": "Wikipedia (CC BY-SA), summarised with AI",
   "v": 2
+ },
+ "type-212": {
+  "type_en": "Diesel-electric attack submarine",
+  "type_nl": "Dieselelektrische aanvalsonderzeeboot",
+  "manufacturer": "Howaldtswerke-Deutsche Werft AG (HDW)",
+  "in_service": null,
+  "role_en": "The Type 212A is an attack submarine designed for both high-speed diesel operations and silent, prolonged submerged cruising using fuel cell air-independent propulsion. Its shallow operating draft enables it to navigate confined strategic waterways such as the Baltic Sea's Kadetrinne while fully submerged. It is employed in littoral zones close to shores to support commando missions and reconnaissance, as well as to engage maritime and aerial targets.",
+  "role_nl": "De Type 212A is een aanvalsonderzeeboot ontworpen voor zowel snelle verplaatsingen op dieselkracht als stil en langdurig onderwater varen via een luchtonafhankelijk brandstofcelsysteem. Dankzij de geringe diepgang kan de boot volledig onder water door strategische knelpunten zoals de Kadetrinne in de Oostzee varen. Hij wordt ingezet in kustwateren voor commandomissies en verkenning, evenals voor het bestrijden van doelen op zee en in de lucht.",
+  "specs": [
+   {
+    "label_en": "Minimum operating depth",
+    "label_nl": "Minimale operationele waterdiepte",
+    "value": "17 m (56 ft)"
+   },
+   {
+    "label_en": "Submerged AIP endurance",
+    "label_nl": "Onderwateruithoudingsvermogen op AIP",
+    "value": "Up to 3 weeks"
+   },
+   {
+    "label_en": "Torpedo tubes",
+    "label_nl": "Torpedobuizen",
+    "value": "6"
+   }
+  ],
+  "subsystems": [
+   {
+    "group": "propulsion",
+    "name": "Siemens Energy PEM Fuel Cell AIP",
+    "desc_en": "Air-independent propulsion system utilizing proton-exchange membrane compressed hydrogen fuel cells for silent, slow submerged cruising with minimal exhaust heat.",
+    "desc_nl": "Luchtonafhankelijk voortstuwingssysteem met protonuitwisselingsmembraan-brandstofcellen op samengeperste waterstof voor stil en langzaam onderwater varen met weinig uitlaatwarmte.",
+    "details": [
+     {
+      "label_en": "Submerged endurance",
+      "label_nl": "Onderwateruithoudingsvermogen",
+      "value": "Up to 3 weeks"
+     }
+    ]
+   },
+   {
+    "group": "propulsion",
+    "name": "Diesel propulsion system",
+    "desc_en": "Conventional diesel engine installation used for high-speed transit operations.",
+    "desc_nl": "Conventionele dieselinstallatie die wordt gebruikt voor snelle verplaatsingen.",
+    "details": []
+   },
+   {
+    "group": "propulsion",
+    "name": "TKMS Lithium-ion battery system",
+    "desc_en": "Advanced battery storage system developed by Thyssenkrupp Marine Systems to be installed and tested on an existing submarine.",
+    "desc_nl": "Geavanceerd batterijopslagsysteem ontwikkeld door Thyssenkrupp Marine Systems om te worden geïnstalleerd en beproefd op een bestaande onderzeeboot.",
+    "details": []
+   },
+   {
+    "group": "weapons",
+    "name": "Torpedo tubes",
+    "desc_en": "Six bow tubes equipped with a water ram expulsion system for launching heavyweight torpedoes and missiles.",
+    "desc_nl": "Zes buizen in de boeg voorzien van een waterram-uitstootsysteem voor het lanceren van zware torpedo's en raketten.",
+    "details": [
+     {
+      "label_en": "Tube count",
+      "label_nl": "Aantal buizen",
+      "value": "6"
+     },
+     {
+      "label_en": "Expulsion mechanism",
+      "label_nl": "Uitstootmechanisme",
+      "value": "Water ram expulsion system"
+     }
+    ]
+   },
+   {
+    "group": "weapons",
+    "name": "DM2A4 Seehecht",
+    "desc_en": "Fiber optic-guided heavyweight torpedo deployed from the torpedo tubes.",
+    "desc_nl": "Glasvezelgeleide zware torpedo die vanuit de torpedobuizen wordt gelanceerd.",
+    "details": [
+     {
+      "label_en": "Guidance",
+      "label_nl": "Geleiding",
+      "value": "Fiber-optic"
+     }
+    ]
+   },
+   {
+    "group": "weapons",
+    "name": "WASS BlackShark",
+    "desc_en": "Heavyweight torpedo integrated for launch from the boat's torpedo tubes.",
+    "desc_nl": "Zware torpedo geïntegreerd voor lancering vanuit de torpedobuizen van de onderzeeboot.",
+    "details": []
+   },
+   {
+    "group": "weapons",
+    "name": "IDAS missile system",
+    "desc_en": "Fiber-optic guided short-range missile based on the IRIS-T, designed to engage air threats as well as small and medium sea or near-land targets.",
+    "desc_nl": "Glasvezelgeleide kortebereikraket gebaseerd op de IRIS-T, ontworpen tegen luchtdreigingen en kleine tot middelgrote doelen op zee of nabij land.",
+    "details": [
+     {
+      "label_en": "Range",
+      "label_nl": "Bereik",
+      "value": "Approximately 20 km (12 mi)"
+     },
+     {
+      "label_en": "Tube capacity",
+      "label_nl": "Capaciteit per buis",
+      "value": "4 missiles per magazine"
+     },
+     {
+      "label_en": "Guidance",
+      "label_nl": "Geleiding",
+      "value": "Fiber-optic"
+     }
+    ]
+   },
+   {
+    "group": "weapons",
+    "name": "Muräne 30 mm autocannon",
+    "desc_en": "Retractable mast-mounted autocannon, likely based on the Rheinmetall RMK30, designed to fire warning shots and support divers without surfacing.",
+    "desc_nl": "In een intrekbare mast gemonteerd snelvuurkanon, vermoedelijk gebaseerd op de Rheinmetall RMK30, ontworpen voor waarschuwingsschoten en duikersondersteuning zonder boven water te komen.",
+    "details": [
+     {
+      "label_en": "Calibre",
+      "label_nl": "Kaliber",
+      "value": "30 mm"
+     }
+    ]
+   },
+   {
+    "group": "sensors",
+    "name": "Aladin UAV reconnaissance mast",
+    "desc_en": "Retractable mast system designed to carry and launch small unmanned aerial vehicles for reconnaissance tasks.",
+    "desc_nl": "Intrekbaar mastsysteem ontworpen voor het meevoeren en inzetten van kleine onbemande verkenningsvliegtuigen.",
+    "details": [
+     {
+      "label_en": "UAV capacity",
+      "label_nl": "Capaciteit UAV's",
+      "value": "3 Aladin UAVs"
+     }
+    ]
+   },
+   {
+    "group": "protection",
+    "name": "Stealth hull design",
+    "desc_en": "Prismatic hull cross-section with smooth fairing transitions from the hull to the sail to minimize detection signatures.",
+    "desc_nl": "Prismatische rompdoorsnede met vloeiende overgangen tussen de romp en de toren om de detectiesignaturen te verkleinen.",
+    "details": []
+   },
+   {
+    "group": "other",
+    "name": "X-stern plane arrangement",
+    "desc_en": "Stern control surfaces arranged in an X-configuration allowing the boat to operate safely in very shallow coastal waters.",
+    "desc_nl": "In een X-vorm geplaatste roeren aan het achterschip waarmee de boot veilig in zeer ondiepe kustwateren kan manoeuvreren.",
+    "details": [
+     {
+      "label_en": "Minimum operating depth",
+      "label_nl": "Minimale operationele diepte",
+      "value": "17 m (56 ft)"
+     }
+    ]
+   }
+  ],
+  "strengths_en": [
+   "Exceptional shallow-water capability allowing submerged operations in as little as 17 metres of water.",
+   "Long underwater endurance of up to three weeks without surfacing, using silent fuel cell propulsion with minimal exhaust heat.",
+   "Mitigated explosion hazards through external storage of hydrogen and oxygen tanks outside the crew compartment.",
+   "Enhanced stealth profile achieved through a prismatic hull cross-section and smoothly faired sail transitions."
+  ],
+  "strengths_nl": [
+   "Uitzonderlijk vermogen om in ondiep water te opereren, met een minimale waterdiepte van slechts 17 meter.",
+   "Langdurig onderwateruithoudingsvermogen tot drie weken dankzij stille brandstofcelaandrijving met minimale uitstoot van warmte.",
+   "Beperkt explosierisico doordat waterstof- en zuurstoftanks buiten het bemanningscompartiment zijn geplaatst.",
+   "Verbeterde stealth door een prismatische rompvorm en vloeiende overgangen naar de toren."
+  ],
+  "weaknesses_en": [
+   "AIP mode is limited to slow cruising speeds, requiring diesel power for high-speed transits.",
+   "Safety management complexity due to the presence of volatile hydrogen and oxygen fuel systems onboard."
+  ],
+  "weaknesses_nl": [
+   "De AIP-modus is beperkt tot lage snelheden, waardoor voor snelle transits dieselaandrijving vereist blijft.",
+   "Complexe veiligheidsrisico's door de aanwezigheid van ontvlambare waterstof- en zuurstofsystemen aan boord."
+  ],
+  "operators": [
+   {
+    "iso2": "de",
+    "country_en": "Germany",
+    "country_nl": "Duitsland",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "it",
+    "country_en": "Italy",
+    "country_nl": "Italië",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   }
+  ],
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Type_212_submarine.svg/960px-Type_212_submarine.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Type_212_submarine.svg",
+   "artist": "Mike1979 Russia",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "wiki_url": "https://en.wikipedia.org/wiki/Type_212A_submarine",
+  "generated": "2026-12-12",
+  "source": "Wikipedia (CC BY-SA), summarised with AI",
+  "v": 2
+ },
+ "kinzhal": {
+  "type_en": "Air-launched ballistic missile",
+  "type_nl": "Lucht-gelanceerde ballistische raket",
+  "manufacturer": null,
+  "in_service": "2017-present",
+  "role_en": "The Kh-47M2 Kinzhal is a Russian air-launched ballistic missile designed to hit static targets as well as mobile targets such as aircraft carriers. It is launched from aircraft including MiG-31K interceptors, Tu-22M3 bombers, and modified Su-34 fighter-bombers. In modern operational use, it provides high-speed strike capability carrying conventional or nuclear warheads, being employed for target penetration and conducting patrols over regions such as the Black Sea.",
+  "role_nl": "De Ch-47M2 Kinzjal is een Russische vanuit de lucht gelanceerde ballistische raket die is ontworpen om zowel statische doelen als mobiele doelen zoals vliegdekschepen te treffen. Het wapen wordt gelanceerd vanaf vliegtuigen zoals MiG-31K-onderscheppingsjagers, Tu-22M3-bommenwerpers en aangepaste Su-34-jachtbommenwerpers. In de hedendaagse inzet biedt het een aanvalscapaciteit met hoge snelheid voor conventionele of nucleaire ladingen, en wordt het onder meer ingezet voor penetratieaanvallen en patrouilles boven de Zwarte Zee.",
+  "specs": [
+   {
+    "label_en": "Estimated missile range",
+    "label_nl": "Geschat bereik van de raket",
+    "value": "460–480 km (290–300 mi)"
+   },
+   {
+    "label_en": "Reported top speed",
+    "label_nl": "Gerapporteerde topsnelheid",
+    "value": "Mach 10"
+   },
+   {
+    "label_en": "Estimated cost",
+    "label_nl": "Geschatte kosten",
+    "value": "About US$10 million per missile"
+   },
+   {
+    "label_en": "Warhead types",
+    "label_nl": "Soorten kernkoppen",
+    "value": "Conventional or nuclear"
+   },
+   {
+    "label_en": "Launch platforms",
+    "label_nl": "Lanceerplatforms",
+    "value": "MiG-31K, Tu-22M3/Tu-22M3M, Su-34, Tu-160M"
+   }
+  ],
+  "subsystems": [
+   {
+    "group": "sensors",
+    "name": "Modified guidance section",
+    "desc_en": "A modified guidance section adapted from the 9K720 Iskander that enables the missile to engage static and mobile targets, with reported mid-flight re-targeting capability.",
+    "desc_nl": "Een aangepaste geleidingssectie afgeleid van de 9K720 Iskander waarmee de raket statische en mobiele doelen kan bestrijken, met gerapporteerde capaciteit voor herprogrammering tijdens de vlucht.",
+    "details": [
+     {
+      "label_en": "Target types",
+      "label_nl": "Doeltypes",
+      "value": "Static targets and mobile ones such as aircraft carriers"
+     },
+     {
+      "label_en": "Capability",
+      "label_nl": "Capaciteit",
+      "value": "Mid-flight re-targeting"
+     }
+    ]
+   },
+   {
+    "group": "weapons",
+    "name": "Warhead",
+    "desc_en": "Payload section capable of carrying either conventional or nuclear ordnance.",
+    "desc_nl": "Ladingsectie die zowel conventionele als nucleaire munitie kan dragen.",
+    "details": [
+     {
+      "label_en": "Payload type",
+      "label_nl": "Type lading",
+      "value": "Conventional or nuclear warheads"
+     }
+    ]
+   },
+   {
+    "group": "propulsion",
+    "name": "Rocket engine",
+    "desc_en": "Standard ballistic missile rocket engine design that propels the missile to high speeds after air launch.",
+    "desc_nl": "Standaard raketmotor voor ballistische raketten die de raket na lancering vanuit de lucht naar hoge snelheden stuwt.",
+    "details": [
+     {
+      "label_en": "Reported top speed",
+      "label_nl": "Gerapporteerde topsnelheid",
+      "value": "Mach 10"
+     },
+     {
+      "label_en": "Technology",
+      "label_nl": "Technologie",
+      "value": "Standard ballistic missile technology"
+     }
+    ]
+   }
+  ],
+  "strengths_en": [
+   "High flight speed of up to Mach 10 provides short flight times and superior target penetration compared to slower cruise missiles.",
+   "Better evasion capabilities against surface-to-air missile (SAM) defense systems than lighter, slower cruise missiles.",
+   "Versatile launch envelope from multiple aircraft types, including the MiG-31K, Tu-22M3, and Su-34.",
+   "Ability to strike both fixed positions and mobile maritime targets such as aircraft carriers, with mid-flight re-targeting capability."
+  ],
+  "strengths_nl": [
+   "Hoge vliegsnelheid tot Mach 10 zorgt voor korte vluchttijden en een betere doelpenetratie dan langzamere kruisvluchtwapens.",
+   "Beter in staat om luchtdoelraketsystemen (SAM) te omzeilen dan lichtere, langzamere kruisvluchtwapens.",
+   "Veelzijdig inzetbaar vanaf meerdere typen vliegtuigen, waaronder de MiG-31K, Tu-22M3 en Su-34.",
+   "Geschikt voor het treffen van zowel vaste doelen als mobiele maritieme doelen zoals vliegdekschepen, met herprogrammering tijdens de vlucht."
+  ],
+  "weaknesses_en": [
+   "Vulnerable to interception by modern air defence systems, with the first confirmed interception by MIM-104 Patriot batteries occurring in May 2023.",
+   "High unit procurement cost, estimated by Ukrainian sources at about US$10 million per missile.",
+   "Relies on standard ballistic missile technology rather than technological innovations like scramjet propulsion or hypersonic glide.",
+   "Standalone missile range is limited to an estimated 460–480 km once released from the launch aircraft."
+  ],
+  "weaknesses_nl": [
+   "Kwetsbaar voor onderschepping door moderne luchtverdedigingssystemen, met een eerste bevestigde onderschepping door MIM-104 Patriot-batterijen in mei 2023.",
+   "Hoge kosten per eenheid, door Oekraïense bronnen geschat op circa 10 miljoen dollar per raket.",
+   "Gebaseerd op standaard ballistische rakettechnologie in plaats van technologische innovaties zoals scramjet-voortstuwing of hypersonisch glijden.",
+   "Het op zichzelf staande bereik van de raket is beperkt tot naar schatting 460–480 km na lancering vanaf het vliegtuig."
+  ],
+  "operators": [
+   {
+    "iso2": "ru",
+    "country_en": "Russia",
+    "country_nl": "Rusland",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   }
+  ],
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/2018_Moscow_Victory_Day_Parade_66.jpg/960px-2018_Moscow_Victory_Day_Parade_66.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:2018_Moscow_Victory_Day_Parade_66.jpg",
+   "artist": "The Presidential Press and Information Office",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "wiki_url": "https://en.wikipedia.org/wiki/Kh-47M2_Kinzhal",
+  "generated": "2026-12-12",
+  "source": "Wikipedia (CC BY-SA), summarised with AI",
+  "v": 2
+ },
+ "oreshnik": {
+  "type_en": "Intermediate-range ballistic missile",
+  "type_nl": "Middellangeafstandsballistische raket",
+  "manufacturer": null,
+  "in_service": "2024–present",
+  "role_en": "The Oreshnik is an intermediate-range ballistic missile utilized for delivering high-speed strikes against strategic and infrastructure targets. In operational use, it delivers multiple independently targetable reentry vehicles at hypersonic velocities exceeding Mach 10. It has been employed during the Russo-Ukrainian war in combat strikes against Ukrainian facilities, serving both destructive and political demonstration purposes. The system is also deployed operationally on mobile launchers within missile brigades and stationed in allied territory.",
+  "role_nl": "De Oreshnik is een middellangeafstandsballistische raket die wordt ingezet voor het uitvoeren van aanvallen met hoge snelheid op strategische doelen en infrastructuur. Operationeel levert het systeem meerdere onafhankelijk richtbare terugkeervoertuigen af met hypersonische snelheden van meer dan Mach 10. Het wapen is tijdens de Russisch-Oekraïense oorlog ingezet bij aanvallen op Oekraïense faciliteiten, zowel voor fysieke vernietiging als voor politieke demonstratiedoeleinden. Daarnaast is het systeem op mobiele lanceerders gestationeerd binnen raketbrigades en op bondgenootschappelijk grondgebied.",
+  "specs": [
+   {
+    "label_en": "Maximum speed",
+    "label_nl": "Topsnelheid",
+    "value": "Exceeding Mach 10 (12,300 km/h; 3.40 km/s)"
+   },
+   {
+    "label_en": "Payload type",
+    "label_nl": "Ladingstype",
+    "value": "Multiple independently targetable reentry vehicles (MIRV)"
+   },
+   {
+    "label_en": "Warhead count",
+    "label_nl": "Aantal oorlogskoppen",
+    "value": "6 warheads"
+   },
+   {
+    "label_en": "Base platform",
+    "label_nl": "Basisplatform",
+    "value": "Variant of RS-26 Rubezh IRBM"
+   }
+  ],
+  "subsystems": [
+   {
+    "group": "weapons",
+    "name": "MIRV Payload System",
+    "desc_en": "Carries multiple independently targetable reentry vehicles equipped with multiple warheads to hit targets.",
+    "desc_nl": "Vervoert meerdere onafhankelijk richtbare terugkeervoertuigen uitgerust met koppen om doelen te bestoken.",
+    "details": [
+     {
+      "label_en": "Number of warheads",
+      "label_nl": "Aantal oorlogskoppen",
+      "value": "6"
+     },
+     {
+      "label_en": "Submunitions",
+      "label_nl": "Submunitie",
+      "value": "Reportedly contained in each warhead"
+     },
+     {
+      "label_en": "Warhead configuration",
+      "label_nl": "Kopconfiguratie",
+      "value": "Can include explosive or dummy/inert warheads"
+     }
+    ]
+   },
+   {
+    "group": "propulsion",
+    "name": "Ballistic Rocket Propulsion",
+    "desc_en": "Propels the missile along a lofted ballistic flight path to reach hypersonic velocities.",
+    "desc_nl": "Stuwt de raket voort langs een steil ballistisch vluchttraject om hypersonische snelheden te bereiken.",
+    "details": [
+     {
+      "label_en": "Maximum velocity",
+      "label_nl": "Maximale snelheid",
+      "value": "Exceeding Mach 10 (12,300 km/h)"
+     },
+     {
+      "label_en": "Observed trajectory",
+      "label_nl": "Waargenomen baan",
+      "value": "Lofted trajectory"
+     }
+    ]
+   },
+   {
+    "group": "other",
+    "name": "Mobile Missile Launcher",
+    "desc_en": "Road-mobile launcher unit used to transport, erect, and fire the ballistic missile.",
+    "desc_nl": "Wegmobiele lanceereenheid die wordt gebruikt om de ballistische raket te vervoeren, op te richten en te lanceren.",
+    "details": [
+     {
+      "label_en": "Mobility type",
+      "label_nl": "Type mobiliteit",
+      "value": "Mobile launcher"
+     }
+    ]
+   }
+  ],
+  "strengths_en": [
+   "Reported speed exceeding Mach 10 makes the incoming warheads highly difficult to intercept",
+   "Carries a MIRV payload with six warheads, each reportedly holding submunitions",
+   "Hypersonic kinetic energy allows even inert or dummy warheads to cause significant impact damage",
+   "Can be deployed from road-mobile launchers"
+  ],
+  "strengths_nl": [
+   "Gemelde snelheid van meer dan Mach 10 maakt onderschepping van de koppen zeer moeilijk",
+   "Vervoert een MIRV-lading met zes koppen die elk naar verluidt submunitie bevatten",
+   "Hypersonische kinetische energie kan zelfs met inerte dummykoppen aanzienlijke inslagscade veroorzaken",
+   "Kan worden ingezet vanaf wegmobiele lanceerders"
+  ],
+  "weaknesses_en": [
+   "Modern ballistic missile interceptors are specifically designed to counter this type of missile system",
+   "Delivering inert dummy warheads was assessed as an expensive method for achieving limited physical destruction",
+   "Satellite imagery from operational use showed minimal structural damage to targeted building roofs"
+  ],
+  "weaknesses_nl": [
+   "Moderne interceptors voor ballistische raketten zijn specifiek ontworpen om dit type raketsysteem tegen te gaan",
+   "Het afleveren van inerte dummykoppen werd beoordeeld als een dure methode met relatief weinig fysieke vernietiging",
+   "Satellietbeelden na operationele inzet toonden minimale constructieve schade aan daken van doelwitten"
+  ],
+  "operators": [
+   {
+    "iso2": "ru",
+    "country_en": "Russia",
+    "country_nl": "Rusland",
+    "quantity": null,
+    "year": 2025,
+    "status": "current"
+   },
+   {
+    "iso2": "by",
+    "country_en": "Belarus",
+    "country_nl": "Wit-Rusland",
+    "quantity": null,
+    "year": 2025,
+    "status": "current"
+   }
+  ],
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/NASA_FIRMS_2025-08-31_Polikarovka.png/960px-NASA_FIRMS_2025-08-31_Polikarovka.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:NASA_FIRMS_2025-08-31_Polikarovka.png",
+   "artist": "Imagery from LANCE FIRMS operated by NASA's Earth Science Data and Information System (ESDIS) with funding provided by N",
+   "license": "Public domain",
+   "license_url": null
+  },
+  "wiki_url": "https://en.wikipedia.org/wiki/Oreshnik_(missile)",
+  "generated": "2026-12-12",
+  "source": "Wikipedia (CC BY-SA), summarised with AI",
+  "v": 2
+ },
+ "prsm": {
+  "type_en": "Short- to medium-range ballistic missile",
+  "type_nl": "Korte- tot middellangeafstandsballistische raket",
+  "manufacturer": "Lockheed Martin",
+  "in_service": "2025–present",
+  "role_en": "The Precision Strike Missile (PrSM) is a series of short- and medium-range ballistic missiles designed to replace the MGM-140 ATACMS. It is used by ground forces for long-range land strike and maritime defence operations. Currently deployed from mobile rocket artillery launchers, it saw its first operational combat use during the 2026 Iran war.",
+  "role_nl": "De Precision Strike Missile (PrSM) is een serie ballistische raketten voor de korte en middellange afstand, ontwikkeld om de MGM-140 ATACMS te vervangen. Het systeem wordt door landstrijdkrachten ingezet voor langeafstandsaanvallen op landdoelen en maritieme defensie. De raket wordt momenteel afgevuurd vanaf mobiele raketartillerie en kende zijn eerste operationele gevechtsinzet tijdens de oorlog in Iran in 2026.",
+  "specs": [
+   {
+    "label_en": "Maximum range",
+    "label_nl": "Maximaal bereik",
+    "value": "1,000 km (620 mi) (later Increment variants)"
+   },
+   {
+    "label_en": "Current launch platform",
+    "label_nl": "Huidig lanceerplatform",
+    "value": "M142 HIMARS"
+   },
+   {
+    "label_en": "Predecessor",
+    "label_nl": "Voorganger",
+    "value": "MGM-140 ATACMS"
+   }
+  ],
+  "subsystems": [
+   {
+    "group": "weapons",
+    "name": "PrSM Increment One",
+    "desc_en": "Early ballistic missile variant designed to replace the MGM-140 ATACMS in active service.",
+    "desc_nl": "Vroege ballistische raketvariant ontworpen om de MGM-140 ATACMS in actieve dienst te vervangen.",
+    "details": []
+   },
+   {
+    "group": "sensors",
+    "name": "Increment Two Anti-Ship Seeker",
+    "desc_en": "Targeting capability providing the missile with maritime strike and anti-ship abilities.",
+    "desc_nl": "Doelzoekcapaciteit die de raket voorziet van maritieme aanvals- en antischeepscapaciteiten.",
+    "details": []
+   },
+   {
+    "group": "weapons",
+    "name": "Modular Payload System (Later Increments)",
+    "desc_en": "Payload capability developed for later missile variants enabling modular mission configurations.",
+    "desc_nl": "Ladingcapaciteit ontwikkeld voor latere raketvarianten die modulaire missieconfiguraties mogelijk maakt.",
+    "details": [
+     {
+      "label_en": "Extended range",
+      "label_nl": "Vergroot bereik",
+      "value": "1,000 km (620 mi)"
+     }
+    ]
+   },
+   {
+    "group": "other",
+    "name": "M142 HIMARS Integration",
+    "desc_en": "Primary operational ground-based launcher system capable of firing the missile.",
+    "desc_nl": "Primair operationeel grondgebonden lanceersysteem dat geschikt is om de raket af te vuren.",
+    "details": []
+   }
+  ],
+  "strengths_en": [
+   "Extended strike range reaching up to 1,000 km in later development variants.",
+   "Multi-domain versatility, incorporating anti-ship capabilities alongside long-range land strike.",
+   "Combat-proven operational deployment during the 2026 Iran war."
+  ],
+  "strengths_nl": [
+   "Vergroot aanvalsbereik tot 1.000 km in latere ontwikkelingsvarianten.",
+   "Veelzijdigheid in meerdere domeinen dankzij antischeepscapaciteiten naast aanvallen op landdoelen.",
+   "Gevechtsbeproefde operationele inzet tijdens de oorlog in Iran in 2026."
+  ],
+  "weaknesses_en": [
+   "Combat usage was restricted by low initial stockpile inventory during the 2026 Iran war.",
+   "Operational launching is currently restricted solely to the M142 HIMARS platform.",
+   "Subject to tight export denials, preventing acquisition by some allied nations such as Norway."
+  ],
+  "weaknesses_nl": [
+   "Gevechtsinzet werd beperkt door een lage initiële voorraad tijdens de oorlog in Iran in 2026.",
+   "Operationele lancering is momenteel uitsluitend beperkt tot het M142 HIMARS-platform.",
+   "Onderhevig aan strikte exportweigeringen, waardoor aankoop door sommige bondgenoten zoals Noorwegen werd verhinderd."
+  ],
+  "operators": [
+   {
+    "iso2": "au",
+    "country_en": "Australia",
+    "country_nl": "Australië",
+    "quantity": null,
+    "year": 2025,
+    "status": "current"
+   },
+   {
+    "iso2": "us",
+    "country_en": "United States",
+    "country_nl": "Verenigde Staten",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "gb",
+    "country_en": "United Kingdom",
+    "country_nl": "Verenigd Koninkrijk",
+    "quantity": null,
+    "year": 2026,
+    "status": "ordered"
+   },
+   {
+    "iso2": "se",
+    "country_en": "Sweden",
+    "country_nl": "Zweden",
+    "quantity": null,
+    "year": 2026,
+    "status": "ordered"
+   }
+  ],
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Precision_Strike_Missile_%28PrSM%29_Increment_1_Limited_User_Test.jpg/960px-Precision_Strike_Missile_%28PrSM%29_Increment_1_Limited_User_Test.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Precision_Strike_Missile_(PrSM)_Increment_1_Limited_User_Test.jpg",
+   "artist": "Darrell Ames",
+   "license": "Public domain",
+   "license_url": null
+  },
+  "wiki_url": "https://en.wikipedia.org/wiki/Precision_Strike_Missile",
+  "generated": "2026-12-12",
+  "source": "Wikipedia (CC BY-SA), summarised with AI",
+  "v": 2
+ },
+ "tomahawk": {
+  "type_en": "Subsonic cruise missile",
+  "type_nl": "Subsoon kruisraket",
+  "manufacturer": "Raytheon",
+  "in_service": "1983-present",
+  "role_en": "The Tomahawk is a long-range, all-weather, jet-powered, subsonic cruise missile primarily used in ship- and submarine-based land-attack operations. It fulfills the need for a medium- to long-range, low-altitude weapon capable of delivering diverse conventional or nuclear payloads. The missile relies on advanced guidance systems including GPS and terrain matching to strike targets precisely from standoff distances.",
+  "role_nl": "De Tomahawk is een lange-afstands, alle-weers, straalaangedreven, subsone kruisraket die voornamelijk wordt gebruikt bij landaanvallen vanaf schepen en onderzeeërs. Het vervult de behoefte aan een middelgrote tot lange-afstands wapen op lage hoogte dat in staat is diverse conventionele of nucleaire ladingen te bezorgen. De raket steunt op geavanceerde geleidingssystemen zoals GPS en terreinvergelijking om doelen vanaf grote afstand nauwkeurig te raken.",
+  "specs": [
+   {
+    "label_en": "Circular error probable",
+    "label_nl": "Cirkelvormige foutkans",
+    "value": "about 30 feet (10 m)"
+   },
+   {
+    "label_en": "Warhead weight (WDU-25/B)",
+    "label_nl": "Kopgewicht (WDU-25/B)",
+    "value": "992 pounds (450 kg)"
+   },
+   {
+    "label_en": "Explosive mass (WDU-25/B)",
+    "label_nl": "Explosieve massa (WDU-25/B)",
+    "value": "378 pounds (171 kg)"
+   },
+   {
+    "label_en": "Warhead weight (WDU-36/B)",
+    "label_nl": "Kopgewicht (WDU-36/B)",
+    "value": "690 pounds (310 kg)"
+   },
+   {
+    "label_en": "Explosive mass (WDU-36/B)",
+    "label_nl": "Explosieve massa (WDU-36/B)",
+    "value": "265 pounds (120 kg)"
+   }
+  ],
+  "subsystems": [
+   {
+    "group": "sensors",
+    "name": "Guidance and Navigation Suite",
+    "desc_en": "Multiple guidance systems combining inertial navigation, GPS, and terrain matching for accurate en-route and terminal navigation.",
+    "desc_nl": "Meerdere geleidingssystemen die traagheidsnavigatie, GPS en terreinvergelijking combineren voor nauwkeurige navigatie onderweg en tijdens de eindoefening.",
+    "details": [
+     {
+      "label_en": "En-route guidance",
+      "label_nl": "Geleiding onderweg",
+      "value": "Inertial navigation, GPS, and Terrain Contour Matching (TERCOM)"
+     },
+     {
+      "label_en": "Terminal guidance",
+      "label_nl": "Eindgeleiding",
+      "value": "Digital Scene Matching Area Correlation (DSMAC) system or GPS"
+     }
+    ]
+   },
+   {
+    "group": "weapons",
+    "name": "Warhead Options",
+    "desc_en": "Modular design allows compatibility with various high-explosive, submunition, and nuclear payloads.",
+    "desc_nl": "Het modulaire ontwerp maakt compatibiliteit mogelijk met diverse spring-, submunitie- en nucleaire ladingen.",
+    "details": [
+     {
+      "label_en": "Unitary warhead (WDU-25/B)",
+      "label_nl": "Enkelvoudige gevechtskop (WDU-25/B)",
+      "value": "Picratol and Composition H-6 high explosives"
+     },
+     {
+      "label_en": "Unitary warhead (WDU-36/B)",
+      "label_nl": "Enkelvoudige gevechtskop (WDU-36/B)",
+      "value": "PBXN-107 high explosive"
+     },
+     {
+      "label_en": "Submunition dispenser (TLAM-D)",
+      "label_nl": "Submunitiedispenser (TLAM-D)",
+      "value": "166 BLU-97/B Combined Effects Bomblets"
+     }
+    ]
+   },
+   {
+    "group": "propulsion",
+    "name": "Turbofan Engine and Booster",
+    "desc_en": "Combines a solid-fuel booster for launch phases with a turbofan engine deployed after wing unfolding for cruise flight.",
+    "desc_nl": "Combineert een vaste-brandstofbooster voor de lanceerfase met een turbofanmotor die na het uitvouwen van de vleugels wordt gebruikt voor de vlucht.",
+    "details": [
+     {
+      "label_en": "Launch propulsion",
+      "label_nl": "Lanceervoortstuwing",
+      "value": "Solid-fuel booster"
+     },
+     {
+      "label_en": "Cruise propulsion",
+      "label_nl": "Kruisvoortstuwing",
+      "value": "Turbofan engine"
+     }
+    ]
+   }
+  ],
+  "strengths_en": [
+   "Modular design allows compatibility with a wide range of conventional and nuclear warheads",
+   "Diverse guidance systems including GPS, inertial navigation, TERCOM, and DSMAC provide high precision",
+   "Extensive launch platform adaptability including surface ships, submarines, and ground-based systems",
+   "Low-altitude flight profile designed to evade enemy air defenses"
+  ],
+  "strengths_nl": [
+   "Modulair ontwerp maakt compatibiliteit met uiteenlopende conventionele en nucleaire gevechtskoppen mogelijk",
+   "Verschillende geleidingssystemen waaronder GPS, traagheidsnavigatie, TERCOM en DSMAC zorgen voor hoge precisie",
+   "Uitgebreide aanpasbaarheid voor lanceerplatformen waaronder oppervlakteschepen, onderzeeërs en grondgebonden systemen",
+   "Vliegprofiel op lage hoogte ontworpen om vijandelijke luchtverdediging te ontwijken"
+  ],
+  "weaknesses_en": [
+   "Certain variants were forced into withdrawal or conversion due to international arms control treaties like the INF Treaty",
+   "Complex mission planning and weapon control infrastructure required"
+  ],
+  "weaknesses_nl": [
+   "Bepaalde varianten moesten worden ingetrokken of omgebouwd vanwege internationale wapenbeheersingsverdragen zoals het INF-verdrag",
+   "Complexe missieplanning en infrastructuur voor wapencontrole vereist"
+  ],
+  "operators": [
+   {
+    "iso2": "us",
+    "country_en": "United States",
+    "country_nl": "Verenigde Staten",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "au",
+    "country_en": "Australia",
+    "country_nl": "Australië",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "nl",
+    "country_en": "Netherlands",
+    "country_nl": "Nederland",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "gb",
+    "country_en": "United Kingdom",
+    "country_nl": "Verenigd Koninkrijk",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   }
+  ],
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Tomahawk_Block_IV_cruise_missile_-crop.jpg/960px-Tomahawk_Block_IV_cruise_missile_-crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Tomahawk_Block_IV_cruise_missile_-crop.jpg",
+   "artist": "U.S. Navy\nderivative work: The High Fin Sperm Whale",
+   "license": "Public domain",
+   "license_url": null
+  },
+  "wiki_url": "https://en.wikipedia.org/wiki/Tomahawk_missile",
+  "generated": "2026-12-12",
+  "source": "Wikipedia (CC BY-SA), summarised with AI",
+  "v": 2
+ },
+ "nsm": {
+  "type_en": "Anti-ship and land-attack missile",
+  "type_nl": "Antischeeps- en landaanvalsraket",
+  "manufacturer": "Kongsberg Defence & Aerospace (KDA)",
+  "in_service": null,
+  "role_en": "The Naval Strike Missile is a long-range precision weapon designed to engage sea targets in littoral and open waters as well as land targets. It is employed as a primary anti-ship armament on surface combatants using deck-mounted canisters, and in coastal defence batteries. The missile utilizes sea-skimming flight, passive infrared homing, and low-observable shaping to penetrate hostile air defences.",
+  "role_nl": "De Naval Strike Missile is een langeafstandswapen ontworpen voor het uitschakelen van zeedoelen in kustwateren en op open zee, evenals landdoelen. Het fungeert als primaire antischeepsbewapening op oppervlakteschepen vanuit deklanceerders en binnen kustverdedigingsbatterijen. De raket maakt gebruik van een vlucht rakelings boven het wateroppervlak (sea-skimming), passieve infraroodzoekers en stealth-eigenschappen om vijandelijke luchtverdediging te omzeilen.",
+  "specs": [
+   {
+    "label_en": "Launch weight",
+    "label_nl": "Lanceergewicht",
+    "value": "> 400 kg (880 lb)"
+   },
+   {
+    "label_en": "Operational range",
+    "label_nl": "Operationeel bereik",
+    "value": "> 185 km (115 mi; 100 nmi)"
+   },
+   {
+    "label_en": "Warhead weight",
+    "label_nl": "Oorlogskopgewicht",
+    "value": "125 kg"
+   },
+   {
+    "label_en": "Speed",
+    "label_nl": "Snelheid",
+    "value": "High subsonic"
+   },
+   {
+    "label_en": "Flight profile",
+    "label_nl": "Vluchtprofiel",
+    "value": "Sea-skimming, bank-to-turn"
+   },
+   {
+    "label_en": "System weight (4 launchers)",
+    "label_nl": "Systeemgewicht (4 lanceerders)",
+    "value": "3,900 kg (8,600 lb)"
+   }
+  ],
+  "subsystems": [
+   {
+    "group": "sensors",
+    "name": "Imaging Infrared (IIR) Seeker",
+    "desc_en": "Provides target detection, recognition, and discrimination by matching imagery against an onboard target database.",
+    "desc_nl": "Biedt doeldetectie, herkenning en discriminatie door beelden te vergelijken met een interne doelendatabase.",
+    "details": [
+     {
+      "label_en": "Guidance mode",
+      "label_nl": "Geleidingsmodus",
+      "value": "Imaging infrared with target database"
+     }
+    ]
+   },
+   {
+    "group": "sensors",
+    "name": "Navigation Suite",
+    "desc_en": "Enables terrain-following and route-planning navigation over land and sea using multiple guidance inputs.",
+    "desc_nl": "Maakt terreinvolgende en routegeplande navigatie over land en zee mogelijk met behulp van meerdere systemen.",
+    "details": [
+     {
+      "label_en": "Navigation types",
+      "label_nl": "Navigatietypen",
+      "value": "GPS, inertial, TERCOM"
+     }
+    ]
+   },
+   {
+    "group": "sensors",
+    "name": "TRS-15C Radar",
+    "desc_en": "Target acquisition radar integrated into the mobile radar vehicle of coastal defence batteries.",
+    "desc_nl": "Doelopsporingsradar geïntegreerd in het mobiele radarvoertuig van kustverdedigingsbatterijen.",
+    "details": [
+     {
+      "label_en": "Platform",
+      "label_nl": "Platform",
+      "value": "Mobile Radar Vehicle (MRV)"
+     }
+    ]
+   },
+   {
+    "group": "weapons",
+    "name": "Blast/Fragmentation Warhead",
+    "desc_en": "High-strength titanium alloy blast/fragmentation warhead manufactured by TDW containing insensitive high-explosive.",
+    "desc_nl": "Hoogwaardige titaangelegeerde scherf-/brisantkop vervaardigd door TDW, voorzien van ongevoelige springstof.",
+    "details": [
+     {
+      "label_en": "Weight",
+      "label_nl": "Gewicht",
+      "value": "125 kg"
+     },
+     {
+      "label_en": "Material",
+      "label_nl": "Materiaal",
+      "value": "Titanium alloy"
+     }
+    ]
+   },
+   {
+    "group": "weapons",
+    "name": "Programmable Intelligent Multi-Purpose Fuze",
+    "desc_en": "Void-sensing fuze designed to optimise internal blast effect against hard maritime and land targets.",
+    "desc_nl": "Holtegevoelige programmeerbare ontsteker die het explosieve effect tegen harde doelen optimaliseert.",
+    "details": [
+     {
+      "label_en": "Type",
+      "label_nl": "Type",
+      "value": "Void-sensing programmable multi-purpose fuze"
+     }
+    ]
+   },
+   {
+    "group": "propulsion",
+    "name": "Solid Rocket Booster",
+    "desc_en": "Accelerates the missile out of its launcher canister before being jettisoned upon burnout.",
+    "desc_nl": "Lanceert de raket uit de container en wordt na ontbranding afgeworpen.",
+    "details": [
+     {
+      "label_en": "Function",
+      "label_nl": "Functie",
+      "value": "Launch acceleration / jettisonable booster"
+     }
+    ]
+   },
+   {
+    "group": "propulsion",
+    "name": "Turbojet Sustainer Engine",
+    "desc_en": "Sustains high subsonic cruise speed during the midcourse and terminal approach phases.",
+    "desc_nl": "Handhaaft de hoge subsonische kruissnelheid tijdens de kruisvlucht en de eindnadering.",
+    "details": [
+     {
+      "label_en": "Flight speed",
+      "label_nl": "Vluchtsnelheid",
+      "value": "High subsonic"
+     }
+    ]
+   },
+   {
+    "group": "protection",
+    "name": "Stealth Airframe",
+    "desc_en": "Constructed with composite materials to provide low radar observability against hostile defenses.",
+    "desc_nl": "Gebouwd met composietmaterialen om de radardwarsdoorsnede voor vijandelijke radars te minimaliseren.",
+    "details": [
+     {
+      "label_en": "Construction",
+      "label_nl": "Constructie",
+      "value": "Composite materials"
+     }
+    ]
+   },
+   {
+    "group": "communications",
+    "name": "Coastal Defense Communications Link",
+    "desc_en": "Network system connecting missile launch vehicles to combat command vehicles over distance.",
+    "desc_nl": "Netwerksysteem dat lanceervoertuigen op afstand verbindt met gevechtscommandovoertuigen.",
+    "details": [
+     {
+      "label_en": "Media",
+      "label_nl": "Media",
+      "value": "Optical fiber or radio"
+     },
+     {
+      "label_en": "Operating range",
+      "label_nl": "Bereik",
+      "value": "Up to 10 km (6.2 mi)"
+     }
+    ]
+   }
+  ],
+  "strengths_en": [
+   "Sophisticated low-observable stealth design using composite materials.",
+   "Autonomous target discrimination via passive imaging infrared seeker and onboard database.",
+   "Dual-role capability against surface warships and land targets in littoral and open waters.",
+   "High survivability using sea-skimming flight, terrain masking, and random terminal manoeuvres."
+  ],
+  "strengths_nl": [
+   "Geavanceerde stealth-eigenschappen dankzij het gebruik van composietmaterialen.",
+   "Autonome doelherkenning en discriminatie via passieve infraroodzoeker en interne database.",
+   "Inzetbaar tegen zowel marineschepen als landdoelen in kust- en diepzeewateren.",
+   "Hoge overlevingskansen door sea-skimming vluchtprofiel, terreinmaskering en willekeurige ontwijkmanoeuvres in de eindfase."
+  ],
+  "weaknesses_en": [
+   "High subsonic flight speed makes it slower than supersonic anti-ship missiles.",
+   "Shipboard installations impose considerable top weight (up to 12,000 kg for 12 launchers).",
+   "Subject to strict export restrictions and potential political sales bans."
+  ],
+  "weaknesses_nl": [
+   "Hoge subsonische snelheid maakt het langzamer dan supersonische antischeepsraketten.",
+   "Installaties aan boord van schepen voegen aanzienlijk topgewicht toe (tot 12.000 kg voor 12 lanceerders).",
+   "Onderhevig aan strikte exportrestricties en mogelijke politieke leveringsverboden."
+  ],
+  "operators": [
+   {
+    "iso2": "au",
+    "country_en": "Australia",
+    "country_nl": "Australië",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "nl",
+    "country_en": "Netherlands",
+    "country_nl": "Nederland",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "no",
+    "country_en": "Norway",
+    "country_nl": "Noorwegen",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "gb",
+    "country_en": "United Kingdom",
+    "country_nl": "Verenigd Koninkrijk",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "us",
+    "country_en": "United States",
+    "country_nl": "Verenigde Staten",
+    "quantity": "261 NMESIS-systems planned",
+    "year": 2033,
+    "status": "current"
+   },
+   {
+    "iso2": "pl",
+    "country_en": "Poland",
+    "country_nl": "Polen",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "ua",
+    "country_en": "Ukraine",
+    "country_nl": "Oekraïne",
+    "quantity": null,
+    "year": 2026,
+    "status": "current"
+   },
+   {
+    "iso2": "be",
+    "country_en": "Belgium",
+    "country_nl": "België",
+    "quantity": null,
+    "year": null,
+    "status": "ordered"
+   },
+   {
+    "iso2": "ca",
+    "country_en": "Canada",
+    "country_nl": "Canada",
+    "quantity": null,
+    "year": null,
+    "status": "ordered"
+   },
+   {
+    "iso2": "dk",
+    "country_en": "Denmark",
+    "country_nl": "Denemarken",
+    "quantity": null,
+    "year": null,
+    "status": "ordered"
+   },
+   {
+    "iso2": "de",
+    "country_en": "Germany",
+    "country_nl": "Duitsland",
+    "quantity": null,
+    "year": null,
+    "status": "ordered"
+   },
+   {
+    "iso2": "ro",
+    "country_en": "Romania",
+    "country_nl": "Roemenië",
+    "quantity": "7 systems",
+    "year": 2026,
+    "status": "ordered"
+   },
+   {
+    "iso2": "es",
+    "country_en": "Spain",
+    "country_nl": "Spanje",
+    "quantity": "120",
+    "year": null,
+    "status": "ordered"
+   },
+   {
+    "iso2": "bg",
+    "country_en": "Bulgaria",
+    "country_nl": "Bulgarije",
+    "quantity": null,
+    "year": 2030,
+    "status": "ordered"
+   },
+   {
+    "iso2": "lv",
+    "country_en": "Latvia",
+    "country_nl": "Letland",
+    "quantity": null,
+    "year": null,
+    "status": "ordered"
+   },
+   {
+    "iso2": "jp",
+    "country_en": "Japan",
+    "country_nl": "Japan",
+    "quantity": null,
+    "year": 2022,
+    "status": "ordered"
+   },
+   {
+    "iso2": "my",
+    "country_en": "Malaysia",
+    "country_nl": "Maleisië",
+    "quantity": null,
+    "year": 2026,
+    "status": "former"
+   }
+  ],
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Naval_Strike_Missile_launch.png/960px-Naval_Strike_Missile_launch.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Naval_Strike_Missile_launch.png",
+   "artist": "Department of Defense",
+   "license": "Public domain",
+   "license_url": null
+  },
+  "wiki_url": "https://en.wikipedia.org/wiki/Naval_Strike_Missile",
+  "generated": "2026-12-12",
+  "source": "Wikipedia (CC BY-SA), summarised with AI",
+  "v": 2
+ },
+ "jassm": {
+  "type_en": "Air-launched cruise missile",
+  "type_nl": "Luchtgelanceerd kruisvluchtwapen",
+  "manufacturer": "Lockheed Martin",
+  "in_service": "2009–present",
+  "role_en": "The AGM-158 JASSM is a low-detection standoff air-launched cruise missile designed to destroy high-value, well-defended targets at long ranges. Equipped with an armor-piercing warhead, it is deployed from strike aircraft to neutralize hardened structures without exposing launch platforms to enemy air defenses. It is actively utilized by the United States and international allies in various combat and deterrence operations.",
+  "role_nl": "De AGM-158 JASSM is een luchtgelanceerd stand-off kruisvluchtwapen met geringe detecteerbaarheid, ontworpen om zwaar verdedigde en waardevolle doelen op lange afstand uit te schakelen. Uitgerust met een pantserdoorborende oorlogskop wordt het wapen door gevechtsvliegtuigen gelanceerd om versterkte structuren te vernietigen buiten het bereik van vijandelijke luchtverdediging. Het wapen wordt actief ingezet door de Verenigde Staten en internationale bondgenoten voor gevechts- en afschrikkingsoperaties.",
+  "specs": [
+   {
+    "label_en": "Type",
+    "label_nl": "Type",
+    "value": "Standoff air-launched cruise missile"
+   },
+   {
+    "label_en": "Warhead weight",
+    "label_nl": "Oorlogskopgewicht",
+    "value": "1,000 lb (450 kg)"
+   },
+   {
+    "label_en": "Warhead type",
+    "label_nl": "Type oorlogskop",
+    "value": "Armor piercing"
+   }
+  ],
+  "subsystems": [
+   {
+    "group": "weapons",
+    "name": "Armor-piercing warhead",
+    "desc_en": "A heavy conventional warhead designed to penetrate hardened targets and armor before detonating.",
+    "desc_nl": "Een zware conventionele oorlogskop ontworpen om versterkte doelen en bepantsering te doorboren alvorens te ontploffen.",
+    "details": [
+     {
+      "label_en": "Weight",
+      "label_nl": "Gewicht",
+      "value": "1,000 lb (450 kg)"
+     },
+     {
+      "label_en": "Type",
+      "label_nl": "Type",
+      "value": "Armor piercing"
+     }
+    ]
+   },
+   {
+    "group": "protection",
+    "name": "Low-detection airframe",
+    "desc_en": "A stealthy airframe shaped to reduce radar signature and improve survivability against air defense systems.",
+    "desc_nl": "Een stealth-rompontwerp gericht op het verlagen van de radarhandtekening en het vergroten van de overlevingskans tegen luchtverdedigingssystemen.",
+    "details": [
+     {
+      "label_en": "Design feature",
+      "label_nl": "Ontwerpkenmerk",
+      "value": "Low detection / stealthy"
+     }
+    ]
+   }
+  ],
+  "strengths_en": [
+   "Stealthy airframe with low radar detectability for penetrating defended airspace.",
+   "Equipped with a heavy 1,000-pound (450 kg) armor-piercing warhead for hardened targets.",
+   "Extensive combat-proven record across multiple conflicts (Syria, Yemen, Venezuela, Iran)."
+  ],
+  "strengths_nl": [
+   "Stealth-rompontwerp met geringe detecteerbaarheid om betwist luchtruim binnen te dringen.",
+   "Uitgerust met een zware pantserdoorborende oorlogskop van 450 kg (1.000 pond) tegen versterkte doelen.",
+   "Uitgebreid in de gevechtspraktijk bewezen tijdens meerdere conflicten (Syrië, Jemen, Venezuela, Iran)."
+  ],
+  "weaknesses_en": [
+   "Integrating the missile into Soviet-era aircraft requires substantial time and modifications.",
+   "High combat usage in large-scale conflicts can rapidly deplete stockpiles.",
+   "Vulnerable to adversary claims of unexploded missile recovery and technological exploitation."
+  ],
+  "weaknesses_nl": [
+   "Integratie op vliegtuigen uit het Sovjettijdperk vergt aanzienlijke tijd en aanpassingen.",
+   "Grootschalig operationeel verbruik kan de aanwezige voorraden snel uitputten.",
+   "Gevoelig voor claims van tegenstanders over het bergen en onderzoeken van niet-ontplofte exemplaren."
+  ],
+  "operators": [
+   {
+    "iso2": "au",
+    "country_en": "Australia",
+    "country_nl": "Australië",
+    "quantity": "260 AGM-158A, 80 AGM-158B-2 delivered",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "fi",
+    "country_en": "Finland",
+    "country_nl": "Finland",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "pl",
+    "country_en": "Poland",
+    "country_nl": "Polen",
+    "quantity": "40 AGM-158A, 70 AGM-158B, 821 AGM-158B-2 on order",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "us",
+    "country_en": "United States",
+    "country_nl": "Verenigde Staten",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "nl",
+    "country_en": "Netherlands",
+    "country_nl": "Nederland",
+    "quantity": "120 AGM-158B/B-2",
+    "year": null,
+    "status": "ordered"
+   },
+   {
+    "iso2": "jp",
+    "country_en": "Japan",
+    "country_nl": "Japan",
+    "quantity": "50 AGM-158B/B-2",
+    "year": null,
+    "status": "ordered"
+   },
+   {
+    "iso2": "it",
+    "country_en": "Italy",
+    "country_nl": "Italië",
+    "quantity": "100 JASSM-ER missiles",
+    "year": null,
+    "status": "ordered"
+   },
+   {
+    "iso2": "dk",
+    "country_en": "Denmark",
+    "country_nl": "Denemarken",
+    "quantity": "200 AGM-158B/B-2 missiles",
+    "year": null,
+    "status": "ordered"
+   }
+  ],
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Agm-158_JASSM.jpg/960px-Agm-158_JASSM.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Agm-158_JASSM.jpg",
+   "artist": "U.S. Air Force",
+   "license": "Public domain",
+   "license_url": null
+  },
+  "wiki_url": "https://en.wikipedia.org/wiki/AGM-158_JASSM",
+  "generated": "2026-12-12",
+  "source": "Wikipedia (CC BY-SA), summarised with AI",
+  "v": 2
+ },
+ "taurus": {
+  "type_en": "Air-launched cruise missile",
+  "type_nl": "Luchtgelanceerde kruisraket",
+  "manufacturer": "Taurus Systems GmbH (MBDA Deutschland GmbH and Saab Bofors Dynamics)",
+  "in_service": null,
+  "role_en": "The Taurus KEPD-350 is an air-launched cruise missile developed to provide standoff strike capabilities after Germany funded the powered system in 1998 following unsuccessful plans to procure French Apache missiles. It is operated from combat aircraft including the Panavia Tornado IDS, Eurofighter Typhoon, EF-18A+ Hornet, and F-15K Slam Eagle. The missile continues in operational inventory with Germany, Spain, and South Korea.",
+  "role_nl": "De Taurus KEPD-350 is een luchtgelanceerde kruisraket die werd ontwikkeld nadat Duitsland in 1998 de ontwikkeling van een aangedreven systeem financierde, volgend op eerdere niet-geslaagde plannen om Franse Apache-raketten te verwerven. Het wapen wordt ingezet vanaf gevechtsvliegtuigen zoals de Panavia Tornado IDS, Eurofighter Typhoon, EF-18A+ Hornet en F-15K Slam Eagle. De raket is momenteel in gebruik bij Duitsland, Spanje en Zuid-Korea.",
+  "specs": [
+   {
+    "label_en": "Development funding year",
+    "label_nl": "Jaar van ontwikkelingsfinanciering",
+    "value": "1998"
+   },
+   {
+    "label_en": "German procurement cost",
+    "label_nl": "Duitse aanschafkosten",
+    "value": "€570 million"
+   },
+   {
+    "label_en": "Spanish program cost",
+    "label_nl": "Kosten Spaans programma",
+    "value": "€60 million"
+   }
+  ],
+  "subsystems": [],
+  "strengths_en": [
+   "Integrated across multiple distinct fighter platforms, including the Tornado IDS, Eurofighter Typhoon, EF-18A+, and F-15K",
+   "Successfully exported to multiple international air forces in Europe and Asia",
+   "Continued long-term procurement interest, including orders for the Taurus NEO variant"
+  ],
+  "strengths_nl": [
+   "Geïntegreerd op meerdere typen gevechtsvliegtuigen, waaronder de Tornado IDS, Eurofighter Typhoon, EF-18A+ en F-15K",
+   "Succesvol geëxporteerd naar verschillende internationale luchtmachten in Europa en Azië",
+   "Aanhoudende interesse voor de lange termijn, inclusief bestellingen voor de Taurus NEO-variant"
+  ],
+  "weaknesses_en": [
+   "Development initiated only after failed German efforts to acquire French Apache missiles",
+   "High total acquisition and program costs for operator nations",
+   "Deliveries for initial main procurement contracts took many years to complete"
+  ],
+  "weaknesses_nl": [
+   "Ontwikkeling pas gestart na mislukte Duitse plannen om Franse Apache-raketten aan te schaffen",
+   "Hoge totale aanschaf- en programmakosten voor gebruikerslanden",
+   "Leveringstrajecten voor initiële hoofdcontracten namen vele jaren in beslag"
+  ],
+  "operators": [
+   {
+    "iso2": "de",
+    "country_en": "Germany",
+    "country_nl": "Duitsland",
+    "quantity": "600 ordered (Taurus), estimate of 600 (Taurus NEO)",
+    "year": 2010,
+    "status": "current"
+   },
+   {
+    "iso2": "es",
+    "country_en": "Spain",
+    "country_nl": "Spanje",
+    "quantity": "43",
+    "year": 2010,
+    "status": "current"
+   },
+   {
+    "iso2": "kr",
+    "country_en": "South Korea",
+    "country_nl": "Zuid-Korea",
+    "quantity": "177 ordered in 2013, 90 ordered in 2018",
+    "year": 2020,
+    "status": "current"
+   }
+  ],
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Taurus_ILA2006.JPG/960px-Taurus_ILA2006.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Taurus_ILA2006.JPG",
+   "artist": "axesofevil2000",
+   "license": "Public domain",
+   "license_url": null
+  },
+  "wiki_url": "https://en.wikipedia.org/wiki/Taurus_KEPD_350",
+  "generated": "2026-12-12",
+  "source": "Wikipedia (CC BY-SA), summarised with AI",
+  "v": 2
  }
 }
