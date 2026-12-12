@@ -110,5 +110,42 @@
     "source": "Al Jazeera"
    }
   ]
+ },
+ {
+  "date": "2026-12-12",
+  "count": 7,
+  "fighting": 7,
+  "top": [
+   {
+    "title_en": "IMF approves $1.2bn disbursement for Pakistan, urges reform momentum amid high economic risks",
+    "title_nl": "IMF keurt $1,2 mrd uitbetaling voor Pakistan goed en dringt aan op hervormingsimpuls te midden van hoge economische risico's",
+    "link": "https://www.dawn.com/news/2050661/imf-approves-12bn-disbursement-for-pakistan-urges-reform-momentum-amid-high-economic-risks",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "IMF board clears $1.2bn disbursement for Pakistan under two programmes",
+    "title_nl": "IMF-raad keurt $1,2 mrd uitbetaling voor Pakistan onder twee programma's goed",
+    "link": "https://www.dawn.com/news/2050661/imf-board-clears-12bn-disbursement-for-pakistan-under-two-programmes",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "Work resumes to unearth medieval church in Sudan",
+    "title_nl": "Werk hervat om middeleeuwse kerk in Soedan op te graven",
+    "link": "https://www.taipeitimes.com/News/world/archives/2026/12/12/2003869351",
+    "source": "Taipei Times"
+   },
+   {
+    "title_en": "IMF Board to Review Pakistan's Loan Programs",
+    "title_nl": "IMF-raad bespreekt leningsprogramma's van Pakistan",
+    "link": "https://www.dawn.com/news/2050589/imf-board-to-take-up-pakistans-loan-programmes",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "Sections of huge medieval church unearthed in Sudan",
+    "title_nl": "Delen van enorme middeleeuwse kerk opgegraven in Soedan",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/sections-of-huge-medieval-church-are-unearthed-in-sudan?traffic_source=rss",
+    "source": "Al Jazeera"
+   }
+  ]
  }
 ]

@@ -122,5 +122,36 @@
     "source": "TASS"
    }
   ]
+ },
+ {
+  "date": "2026-12-12",
+  "count": 4,
+  "fighting": 4,
+  "top": [
+   {
+    "title_en": "New premier is a fragile promise of change in Israel",
+    "title_nl": "Nieuwe premier is een fragiele belofte van verandering in Israël",
+    "link": "https://www1.folha.uol.com.br/opiniao/2026/12/novo-premie-e-promessa-fragil-de-mudanca-em-israel.shtml",
+    "source": "folha.uol.com.br"
+   },
+   {
+    "title_en": "Walking a fine line: Hezbollah and government positions harden in Lebanon",
+    "title_nl": "Op een smalle koord: Hezbollah en regering verharden standpunten in Libanon",
+    "link": "https://www.aljazeera.com/news/2026/12/11/hezbollah-government-lebanon-positions-harden?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Lebanese army launches flares as pro‑Hezbollah protests enter 10th day",
+    "title_nl": "Libanese leger vuurt fakkels terwijl pro‑Hezbollah protesten 10e dag bereiken",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/aje-onl-nf_lebanese-army-launch-flares-pro-hezbollah-protests-111226?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Salman Rushdi attacker gets 10 more years for aiding Hezbollah",
+    "title_nl": "Aanvaller Salman Rushdi krijgt 10 jaar extra voor steun aan Hezbollah",
+    "link": "https://www.aljazeera.com/news/2026/12/11/salman-rushdi-attacker-gets-10-more-years-for-aiding-hezbollah?traffic_source=rss",
+    "source": "Al Jazeera"
+   }
+  ]
  }
 ]

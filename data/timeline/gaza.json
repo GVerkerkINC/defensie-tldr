@@ -146,5 +146,42 @@
     "source": "Al Jazeera"
    }
   ]
+ },
+ {
+  "date": "2026-12-12",
+  "count": 9,
+  "fighting": 9,
+  "top": [
+   {
+    "title_en": "Mamdani welcomes Netanyahu’s exit, calls for end to Gaza genocide",
+    "title_nl": "Mamdani verwelkomt vertrek Netanyahu, roept tot einde van Gaza-genocide",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/11-12-clip-mamdani-netanyahu-israel-gaza?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Palestinians in Gaza sceptical of change under new PM Eisenkot",
+    "title_nl": "Palestijnen in Gaza sceptisch over verandering onder nieuwe premier Eisenkot",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/palestinians-in-gaza-sceptical-of-change-under-new-pm-eisenkot?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "New Israel government reinstates military detention for violent West Bank settlers",
+    "title_nl": "Nieuwe Israëlische regering herstelt militaire detentie voor gewelddadige nederzetters op de Westelijke Jordaanoever",
+    "link": "https://www.dawn.com/news/2050581/new-israel-government-reinstates-military-detention-for-violent-west-bank-settlers",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "New Israeli government reinstates military detention for violent settlers",
+    "title_nl": "Nieuwe Israëlische regering herstelt militaire detentie voor gewelddadige kolonisten",
+    "link": "https://www.dawn.com/news/2050581/new-israel-government-reinstates-military-detention-for-settlers-who-carry-out-violence",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "Israel launches deadly attacks in Gaza and West Bank as Eisenkot takes power",
+    "title_nl": "Israël lanceert dodelijke aanvallen in Gaza en Westelijke Jordaanoever terwijl Eisenkot aan de macht komt",
+    "link": "https://www.aljazeera.com/news/2026/12/11/israel-launches-deadly-attacks-in-gaza-west-bank-as-eisenkot-takes-power?traffic_source=rss",
+    "source": "Al Jazeera"
+   }
+  ]
  }
 ]

@@ -128,5 +128,42 @@
     "source": "RFI Afrique"
    }
   ]
+ },
+ {
+  "date": "2026-12-12",
+  "count": 5,
+  "fighting": 5,
+  "top": [
+   {
+    "title_en": "Ali twins strike double gold as Pakistan finish runners-up at Asian MMA Championships",
+    "title_nl": "Tweeling Ali wint dubbel goud terwijl Pakistan tweede wordt op Aziatische MMA-kampioenschappen",
+    "link": "https://www.dawn.com/news/2050600/ali-twins-strike-double-gold-as-pakistan-finish-runners-up-at-asian-mma-championships",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "West African traditional markets threatened by large supermarkets?",
+    "title_nl": "Traditionele markten in West-Afrika onder druk door grote supermarkten?",
+    "link": "https://www.france24.com/fr/afrique/20261211-afrique-ouest-grandes-surfaces-danger-marches-traditionnels",
+    "source": "France 24 Afrique"
+   },
+   {
+    "title_en": "Amnesty International demands release of Malian influencer",
+    "title_nl": "Amnesty International eist vrijlating van Malinese influencer",
+    "link": "https://www.france24.com/fr/vid%C3%A9o/20261211-mali-amnesty-international-demande-la-lib%C3%A9ration-de-rose-la-vie-ch%C3%A8re",
+    "source": "France 24 Afrique"
+   },
+   {
+    "title_en": "Front page: In Mali, Mountaga Tall celebrates his 70th birthday in prison",
+    "title_nl": "Voorpagina: In Mali viert Mountaga Tall zijn 70e verjaardag in de gevangenis",
+    "link": "https://www.rfi.fr/fr/podcasts/revue-de-presse-afrique/20261211-%C3%A0-la-une-au-mali-ma%C3%AEtre-mountaga-tall-f%C3%AAte-son-70e-anniversaire-en-prison",
+    "source": "RFI Afrique"
+   },
+   {
+    "title_en": "Mali: EU cooperation with AES seen as a boost to coup plotters, says CFR opposition",
+    "title_nl": "Mali: EU‑samenwerking met AES gezien als steun voor couppogingen, zegt CFR‑oppositie",
+    "link": "https://www.rfi.fr/fr/afrique/20261211-mali-relancer-la-coop%C3%A9ration-europ%C3%A9enne-avec-l-aes-serait-une-prime-aux-putschistes-selon-les-opposants-de-la-cfr",
+    "source": "RFI Afrique"
+   }
+  ]
  }
 ]

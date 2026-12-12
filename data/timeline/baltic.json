@@ -146,5 +146,42 @@
     "source": "Ukrainska Pravda"
    }
   ]
+ },
+ {
+  "date": "2026-12-12",
+  "count": 17,
+  "fighting": 17,
+  "top": [
+   {
+    "title_en": "Lithuanian lawmakers back Taiwan",
+    "title_nl": "Litouwse wetgevers steunen Taiwan",
+    "link": "https://www.taipeitimes.com/News/front/archives/2026/12/12/2003869323",
+    "source": "Taipei Times"
+   },
+   {
+    "title_en": "Taiwan reiterates support for closer Lithuanian ties",
+    "title_nl": "Taiwan bevestigt steun voor nauwere betrekkingen met Litouwen",
+    "link": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/12/2003869338",
+    "source": "Taipei Times"
+   },
+   {
+    "title_en": "Poland’s HSW to Build Allison Transmissions for Borsuk Combat Vehicles",
+    "title_nl": "Poolse HSW gaat Allison-transmissies bouwen voor Borsuk-gevechtsvoertuigen",
+    "link": "https://thedefensepost.com/2026/12/11/polands-hsw-to-build-allison-transmissions-for-borsuk-combat-vehicles/",
+    "source": "The Defense Post"
+   },
+   {
+    "title_en": "Putin promised firm response if threats to Kaliningrad created",
+    "title_nl": "Poetin beloofde stevige reactie bij bedreigingen aan Kaliningrad",
+    "link": "https://tass.com/politics/2233909",
+    "source": "TASS"
+   },
+   {
+    "title_en": "Polish foreign minister warns of threat posed by Russian nuclear weapons in Kaliningrad",
+    "title_nl": "Poolse minister van Buitenlandse Zaken waarschuwt voor dreiging van Russische kernwapens in Kaliningrad",
+    "link": "https://www.pravda.com.ua/eng/news/2026/12/11/8067374/",
+    "source": "Ukrainska Pravda"
+   }
+  ]
  }
 ]

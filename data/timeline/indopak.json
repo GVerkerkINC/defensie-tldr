@@ -146,5 +146,42 @@
     "source": "Dawn"
    }
   ]
+ },
+ {
+  "date": "2026-12-12",
+  "count": 35,
+  "fighting": 35,
+  "top": [
+   {
+    "title_en": "Beyond raising sons",
+    "title_nl": "Buiten het opvoeden van zonen",
+    "link": "https://www.dawn.com/news/2050720/beyond-raising-sons",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "Bilawal asks Mayor Wahab to prioritise supply to Karachi’s water‑scarce neighbourhoods",
+    "title_nl": "Bilawal vraagt burgemeester Wahab prioriteit te geven aan watervoorziening in waterarme wijken van Karachi",
+    "link": "https://www.dawn.com/news/2050709/bilawal-asks-mayor-wahab-to-prioritise-supply-to-karachis-water-scarce-neighbourhoods",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "IMF approves $1.2bn disbursement for Pakistan, urges reform momentum amid high economic risks",
+    "title_nl": "IMF keurt $1,2 mrd uitbetaling voor Pakistan goed en dringt aan op hervormingsimpuls te midden van hoge economische risico's",
+    "link": "https://www.dawn.com/news/2050661/imf-approves-12bn-disbursement-for-pakistan-urges-reform-momentum-amid-high-economic-risks",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "Dialogue with US",
+    "title_nl": "Dialoog met de VS",
+    "link": "https://www.dawn.com/news/2050714/dialogue-with-us",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "Supreme Court Rejects Father's Request to Reduce Child Maintenance",
+    "title_nl": "Hooggerechtshof wijst verzoek van vader af om kinderbijslag te verlagen",
+    "link": "https://www.dawn.com/news/2050679/father-cannot-bargain-over-childs-upkeep-sc",
+    "source": "Dawn"
+   }
+  ]
  }
 ]

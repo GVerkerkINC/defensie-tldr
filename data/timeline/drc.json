@@ -146,5 +146,42 @@
     "source": "RFI Afrique"
    }
   ]
+ },
+ {
+  "date": "2026-12-12",
+  "count": 8,
+  "fighting": 8,
+  "top": [
+   {
+    "title_en": "Eastern DRC: Recent fighting displaces 150,000 people, says OCHA",
+    "title_nl": "Oost-DRC: Recente gevechten verplaatsen 150.000 mensen, zegt OCHA",
+    "link": "https://www.rfi.fr/fr/afrique/20261212-est-de-la-rdc-les-combats-r%C3%A9cents-ont-d%C3%A9plac%C3%A9-150-000-personnes-selon-ocha",
+    "source": "RFI Afrique"
+   },
+   {
+    "title_en": "Ebola death toll rises sharply in eastern Congo",
+    "title_nl": "Eboladoden stijgen snel in Oost-Congo",
+    "link": "https://nos.nl/l/2643412",
+    "source": "NOS Buitenland"
+   },
+   {
+    "title_en": "DR Congo Ebola cases top 13,000 as insecurity plagues affected areas",
+    "title_nl": "Ebola-gevallen in DR Congo overstijgen 13.000 te midden van onveiligheid",
+    "link": "https://www.aljazeera.com/news/2026/12/11/dr-congo-ebola-cases-top-13000-as-insecurity-plagues-affected-areas?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Ebola: hope for vaccine candidates in DRC",
+    "title_nl": "Ebola: hoop voor vaccins in de DRC",
+    "link": "https://www.france24.com/fr/vid%C3%A9o/20261211-ebola-l-espoir-des-candidats-vaccins-en-rdc",
+    "source": "France 24 Afrique"
+   },
+   {
+    "title_en": "DRC: authorities seek medical equipment for stadiums after two players die",
+    "title_nl": "RDC: autoriteiten willen medische voorzieningen in stadions na dood van twee spelers",
+    "link": "https://www.rfi.fr/fr/afrique/20261211-rdc-apr%C3%A8s-la-mort-de-deux-joueurs-les-autorit%C3%A9s-veulent-des-moyens-m%C3%A9dicaux-dans-les-stades",
+    "source": "RFI Afrique"
+   }
+  ]
  }
 ]

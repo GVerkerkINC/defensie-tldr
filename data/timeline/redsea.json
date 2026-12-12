@@ -122,5 +122,36 @@
     "source": "NOS"
    }
   ]
+ },
+ {
+  "date": "2026-12-12",
+  "count": 4,
+  "fighting": 4,
+  "top": [
+   {
+    "title_en": "Iran war live: Houthi missiles target Riyadh as Yemen fighting escalates",
+    "title_nl": "Iran-oorlog live: Houthi-raketten richten zich op Riyad terwijl gevechten in Jemen oplopen",
+    "link": "https://www.aljazeera.com/news/liveblog/2026/12/12/iran-war-live-houthi-missiles-target-riyadh-as-yemen-fighting-escalates?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Saudi Arabia Is “Sweeping Everything” Off the Artillery Shell Marketplace, Ukrainian Arms Maker Warns",
+    "title_nl": "Saoedi-Arabië “veegt alles weg” van de artillerie‑schietmarkt, Oekraïense wapenfabrikant waarschuwt",
+    "link": "https://www.twz.com/news-features/saudi-arabia-is-sweeping-everything-off-the-artillery-shell-marketplace-ukrainian-arms-maker-warns",
+    "source": "The War Zone"
+   },
+   {
+    "title_en": "Fighting escalates in Yemen as Houthi restrictions on besieged Taiz tighten",
+    "title_nl": "Gevechten escaleren in Jemen nu Houthi-beperkingen in belegerde Taiz verstrakken",
+    "link": "https://www.aljazeera.com/news/2026/12/11/fighting-escalates-in-yemen-as-houthi-restrictions-on-besieged-taiz-tighten?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Saudi‑backed telecom company aims to weaken Yemen’s Houthis",
+    "title_nl": "Door Saoedi‑ondersteunde telecomonderneming wil invloed op Houthi’s in Jemen verminderen",
+    "link": "https://www.aljazeera.com/news/2026/12/11/can-a-government-backed-telecoms-company-weaken-yemens-houthis?traffic_source=rss",
+    "source": "Al Jazeera"
+   }
+  ]
  }
 ]

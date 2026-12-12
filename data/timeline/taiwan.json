@@ -146,5 +146,42 @@
     "source": "Taipei Times"
    }
   ]
+ },
+ {
+  "date": "2026-12-12",
+  "count": 17,
+  "fighting": 17,
+  "top": [
+   {
+    "title_en": "Lithuanian lawmakers back Taiwan",
+    "title_nl": "Litouwse wetgevers steunen Taiwan",
+    "link": "https://www.taipeitimes.com/News/front/archives/2026/12/12/2003869323",
+    "source": "Taipei Times"
+   },
+   {
+    "title_en": "Lai unveils action plan to boost Taiwan tech",
+    "title_nl": "Lai presenteert actieplan om Taiwan-technologie te stimuleren",
+    "link": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/12/2003869334",
+    "source": "Taipei Times"
+   },
+   {
+    "title_en": "Taiwan reiterates support for closer Lithuanian ties",
+    "title_nl": "Taiwan bevestigt steun voor nauwere betrekkingen met Litouwen",
+    "link": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/12/2003869338",
+    "source": "Taipei Times"
+   },
+   {
+    "title_en": "Taiwan launches pilot emissions trading platform",
+    "title_nl": "Taiwan lanceert proefplatform voor emissiehandel",
+    "link": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/12/2003869345",
+    "source": "Taipei Times"
+   },
+   {
+    "title_en": "DBS sharpens focus on trusted AI as CEO visits Taiwan",
+    "title_nl": "DBS richt zich meer op vertrouwde AI tijdens CEO-bezoek aan Taiwan",
+    "link": "https://www.taipeitimes.com/News/biz/archives/2026/12/12/2003869308",
+    "source": "Taipei Times"
+   }
+  ]
  }
 ]

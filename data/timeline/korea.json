@@ -134,5 +134,42 @@
     "source": "Vietnam.vn"
    }
   ]
+ },
+ {
+  "date": "2026-12-12",
+  "count": 13,
+  "fighting": 13,
+  "top": [
+   {
+    "title_en": "Kim Jong Un plans to open nearly 100 facilities across North Korea",
+    "title_nl": "Kim Jong Un wil bijna 100 faciliteiten openen in Noord-Korea",
+    "link": "https://tass.com/world/2233997",
+    "source": "TASS"
+   },
+   {
+    "title_en": "Dialogue on defence policy between Vietnam and South Korea",
+    "title_nl": "Dialoog over defensiebeleid tussen Vietnam en Zuid-Korea",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWkFHREs0X0tVVlNkc2FHT0NNbGlTWWNBRWtUeHk3bWNmcEthUDZVVVY0dDdRVVQwUGpKV2RxTkRnQXBfZFRLc3paRGp1V0NtR1huMHFiOHQ2NXI4VnNWS0IyeE96VkttNVpyWlZxWWFQZ1dmdDhXcXFyQ2lwcVFQWA?oc=5",
+    "source": "Vietnam.vn"
+   },
+   {
+    "title_en": "No need to bring European quarrel to East Asia — South Korean deputy",
+    "title_nl": "Geen noodzaak om Europees conflict naar Oost-Azië te brengen — Zuid-Koreaanse diplomaat",
+    "link": "https://tass.com/world/2233773",
+    "source": "TASS"
+   },
+   {
+    "title_en": "Russia’s Iskander system can neutralize Japanese-produced Type-25 missiles — expert",
+    "title_nl": "Russische Iskander kan Japanse Type‑25 raketten neutraliseren — expert",
+    "link": "https://tass.com/defense/2233755",
+    "source": "TASS"
+   },
+   {
+    "title_en": "Hanwha Aerospace unveils seven combat vehicle prototypes in South Korea",
+    "title_nl": "Hanwha Aerospace onthult zeven gevechtsvoertuig‑prototypes in Zuid‑Korea",
+    "link": "https://www.army-technology.com/news/hanwha-aerospace-combat-vehicles/",
+    "source": "Army Technology"
+   }
+  ]
  }
 ]

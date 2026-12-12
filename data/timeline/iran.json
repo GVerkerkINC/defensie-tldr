@@ -146,5 +146,42 @@
     "source": "The Defense Post"
    }
   ]
+ },
+ {
+  "date": "2026-12-12",
+  "count": 17,
+  "fighting": 17,
+  "top": [
+   {
+    "title_en": "Iran war live: Houthi missiles target Riyadh as Yemen fighting escalates",
+    "title_nl": "Iran-oorlog live: Houthi-raketten richten zich op Riyad terwijl gevechten in Jemen oplopen",
+    "link": "https://www.aljazeera.com/news/liveblog/2026/12/12/iran-war-live-houthi-missiles-target-riyadh-as-yemen-fighting-escalates?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Student protests in Iran after university closures over energy shortage",
+    "title_nl": "Studentenprotesten in Iran na sluiting universiteiten om energietekort",
+    "link": "https://nos.nl/l/2643429",
+    "source": "NOS Buitenland"
+   },
+   {
+    "title_en": "IRGC says downs three US Red Dragon attack drones",
+    "title_nl": "IRGC meldt drie Amerikaanse Red Dragon aanvalsdrones neergehaald",
+    "link": "https://tass.com/world/2233963",
+    "source": "TASS"
+   },
+   {
+    "title_en": "US Democrats push to block Iran war funding amid shutdown threat",
+    "title_nl": "Amerikaanse Democraten dringen aan op blokkering Iran-oorlogsfinanciering tijdens dreiging van shutdown",
+    "link": "https://www.aljazeera.com/news/2026/12/11/us-dems-make-last-minute-push-to-stop-iran-war-funding-in-shutdown-standoff?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Can Ukraine win over Israel's new government?",
+    "title_nl": "Kan Oekraïne het nieuwe Israëlische kabinet winnen?",
+    "link": "https://kyivindependent.com/can-ukraine-win-over-israels-new-government/",
+    "source": "Kyiv Independent"
+   }
+  ]
  }
 ]

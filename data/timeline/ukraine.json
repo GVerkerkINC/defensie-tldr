@@ -146,5 +146,42 @@
     "source": "TASS"
    }
   ]
+ },
+ {
+  "date": "2026-12-12",
+  "count": 155,
+  "fighting": 155,
+  "top": [
+   {
+    "title_en": "Russia, Ukraine agree to Trump‑mediated holiday ceasefires",
+    "title_nl": "Rusland en Oekraïne stemmen in met door Trump bemiddelde feestdagenstilstand",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/russia-ukraine-agree-to-trump-mediated-holiday-ceasefires?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Trump raises his voice at Zelensky during phone call – Axios",
+    "title_nl": "Trump verheft stem tegen Zelensky tijdens telefoongesprek – Axios",
+    "link": "https://tass.com/world/2233993",
+    "source": "TASS"
+   },
+   {
+    "title_en": "Trump says temporary ceasefires agreed around Christmas and New Year in Ukraine",
+    "title_nl": "Trump: gevechtspauzes afgesproken rond Kerst en Nieuwjaar in Oekraïne",
+    "link": "https://nos.nl/l/2643434",
+    "source": "NOS Buitenland"
+   },
+   {
+    "title_en": "IMF deems Ukraine effectively insolvent without donor support — Reuters",
+    "title_nl": "IMF achtet Oekraïne effectief insolvent zonder donorondersteuning — Reuters",
+    "link": "https://tass.com/world/2233989",
+    "source": "TASS"
+   },
+   {
+    "title_en": "Ukraine reportedly strikes Russian chemical, semiconductor plants in attack on several regions",
+    "title_nl": "Oekraïne zou Russische chemische en halfgeleiderfabrieken hebben aangevallen in verschillende regio's",
+    "link": "https://kyivindependent.com/ukraine-reportedly-strikes-russian-chemical-semiconductor-plants-in-attack-on-several-regions/",
+    "source": "Kyiv Independent"
+   }
+  ]
  }
 ]
