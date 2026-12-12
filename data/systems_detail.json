@@ -17710,5 +17710,1281 @@
   "generated": "2026-12-11",
   "source": "Wikipedia (CC BY-SA), summarised with AI",
   "v": 2
+ },
+ "heron": {
+  "type_en": "Medium-altitude long-endurance unmanned aerial vehicle",
+  "type_nl": "Onbemand luchtvaartuig voor middelhoge hoogte en lange vliegduur",
+  "manufacturer": "Malat (UAV) division of Israel Aerospace Industries",
+  "in_service": "2005-present",
+  "role_en": "The IAI Heron is a medium-altitude long-endurance (MALE) unmanned aerial vehicle designed for airborne ground surveillance, target acquisition, and intelligence collection. It provides real-time situational awareness and artillery adjustment for ground forces during combat operations. Currently, it is employed internationally by armed forces, naval units, and border surveillance agencies, including monitoring migrant activities in the Mediterranean.",
+  "role_nl": "De IAI Heron is een onbemand luchtvaartuig voor middelhoge hoogte en lange vliegduur (MALE), ontworpen voor luchtverkenning, doelopsporing en inlichtingenverzameling. Het biedt grondtroepen real-time situationeel bewustzijn en artilleriecorrectie tijdens gevechtsoperaties. Tegenwoordig wordt het internationaal ingezet door strijdkrachten, marineonderdelen en grensagentschappen, onder meer voor het monitoren van migrantenactiviteiten op de Middellandse Zee.",
+  "specs": [
+   {
+    "label_en": "Max takeoff weight",
+    "label_nl": "Maximaal startgewicht",
+    "value": "1,150 kg (2,535 lb)"
+   },
+   {
+    "label_en": "Payload capacity",
+    "label_nl": "Laadvermogen",
+    "value": "250 kg (551 lb)"
+   },
+   {
+    "label_en": "Wingspan",
+    "label_nl": "Spanwijdte",
+    "value": "16.6 m (54 ft 6 in)"
+   },
+   {
+    "label_en": "Maximum speed",
+    "label_nl": "Maximumsnelheid",
+    "value": "207 km/h (129 mph, 112 kn)"
+   },
+   {
+    "label_en": "Endurance",
+    "label_nl": "Vliegduur",
+    "value": "52 hours"
+   },
+   {
+    "label_en": "Service ceiling",
+    "label_nl": "Dienstplafond",
+    "value": "10,000 m (33,000 ft) / up to 10.5 km (35,000 ft)"
+   }
+  ],
+  "subsystems": [
+   {
+    "group": "sensors",
+    "name": "Surveillance and Intelligence Payload",
+    "desc_en": "Array of reconnaissance and intelligence gathering sensors capable of target acquisition and artillery adjustment.",
+    "desc_nl": "Reeks verkennings- en inlichtingensensoren die in staat zijn tot doelopsporing en artilleriecorrectie.",
+    "details": [
+     {
+      "label_en": "Sensor types",
+      "label_nl": "Sensortypes",
+      "value": "Thermographic camera (infrared), visible-light ground surveillance, COMINT, ELINT, and radar systems"
+     },
+     {
+      "label_en": "Maximum payload weight",
+      "label_nl": "Maximaal payloadgewicht",
+      "value": "up to 250 kg (550 lb)"
+     }
+    ]
+   },
+   {
+    "group": "sensors",
+    "name": "ASELFLIR-300T (Turkish variant)",
+    "desc_en": "Airborne thermal imaging and targeting system fitted to Turkish Heron variants.",
+    "desc_nl": "Thermisch beeld- en richtsysteem voor de luchtvaart gemonteerd op Turkse Heron-varianten.",
+    "details": [
+     {
+      "label_en": "Manufacturer",
+      "label_nl": "Fabrikant",
+      "value": "ASELSAN"
+     },
+     {
+      "label_en": "Type",
+      "label_nl": "Type",
+      "value": "Airborne thermal imaging and targeting system"
+     }
+    ]
+   },
+   {
+    "group": "propulsion",
+    "name": "Rotax 916 Engine",
+    "desc_en": "Piston engine driving a three-bladed pusher propeller.",
+    "desc_nl": "Zuigermotor die een driebladige duwpropeller aandrijft.",
+    "details": [
+     {
+      "label_en": "Engine type",
+      "label_nl": "Motortype",
+      "value": "4-cylinder air and water cooled horizontally-opposed piston engine"
+     },
+     {
+      "label_en": "Power output",
+      "label_nl": "Vermogen",
+      "value": "160 kW (210 hp)"
+     },
+     {
+      "label_en": "Propeller",
+      "label_nl": "Propeller",
+      "value": "3-bladed pusher propeller"
+     }
+    ]
+   },
+   {
+    "group": "communications",
+    "name": "Real-Time Data Link and Relay",
+    "desc_en": "Enables real-time communication between payload sensors, the UAV, and ground control stations.",
+    "desc_nl": "Maakt real-time communicatie mogelijk tussen payloadsensoren, het onbemande toestel en grondstations.",
+    "details": [
+     {
+      "label_en": "Transmission modes",
+      "label_nl": "Verzendingsmodi",
+      "value": "Direct line of sight data link or airborne/satellite relay"
+     }
+    ]
+   },
+   {
+    "group": "other",
+    "name": "Autonomous Flight and Navigation System",
+    "desc_en": "Internal navigation unit providing autonomous launch, flight profiling, return-to-base, and landing capabilities.",
+    "desc_nl": "Intern navigatiesysteem dat zorgt voor automatische start, vluchtprofielen, terugkeer naar basis en landing.",
+    "details": [
+     {
+      "label_en": "Navigation hardware",
+      "label_nl": "Navigatiehardware",
+      "value": "Internal GPS navigation device"
+     },
+     {
+      "label_en": "Launch and recovery",
+      "label_nl": "Start en landing",
+      "value": "Fully automatic launch and recovery (ALR)"
+     },
+     {
+      "label_en": "Fail-safe capability",
+      "label_nl": "Veiligheidsfunctie",
+      "value": "Autonomous return to base and landing on lost communication"
+     }
+    ]
+   }
+  ],
+  "strengths_en": [
+   "High endurance of up to 52 hours of continuous flight",
+   "High level of autonomy with fully automatic launch, recovery, and fail-safe return-to-base capabilities",
+   "Multi-sensor capability carrying radar, optical/infrared, and COMINT/ELINT systems up to 250 kg",
+   "All-weather operational capability"
+  ],
+  "strengths_nl": [
+   "Lange vliegduur van maximaal 52 uur onafgebroken vliegen",
+   "Hoge mate van autonomie met volledig automatische start-, landings- en noodterugkeerfuncties",
+   "Geschikt voor meerdere sensoren tegelijk (radar, optisch/infrarood en COMINT/ELINT) tot 250 kg",
+   "Inzetbaar onder alle weersomstandigheden"
+  ],
+  "weaknesses_en": [
+   "All export models are unarmed, limiting direct strike capabilities",
+   "Effective operational flight duration is reduced depending on payload and flight profile",
+   "Vulnerable to hostile fire, with at least one variant confirmed shot down in combat"
+  ],
+  "weaknesses_nl": [
+   "Alle exportversies zijn onbewapend, wat directe aanvalscapaciteiten uitsluit",
+   "De effectieve operationele vliegduur neemt af afhankelijk van de lading en het vluchtprofiel",
+   "Kwetsbaar voor vijandelijk vuur, met ten minste één bevestigd neergeschoten toestel tijdens gevechten"
+  ],
+  "operators": [
+   {
+    "iso2": "az",
+    "country_en": "Azerbaijan",
+    "country_nl": "Azerbeidzjan",
+    "quantity": "5",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "br",
+    "country_en": "Brazil",
+    "country_nl": "Brazilië",
+    "quantity": "2",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "ca",
+    "country_en": "Canada",
+    "country_nl": "Canada",
+    "quantity": "2",
+    "year": 2011,
+    "status": "current"
+   },
+   {
+    "iso2": "ec",
+    "country_en": "Ecuador",
+    "country_nl": "Ecuador",
+    "quantity": "2",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "de",
+    "country_en": "Germany",
+    "country_nl": "Duitsland",
+    "quantity": "3",
+    "year": 2010,
+    "status": "current"
+   },
+   {
+    "iso2": "gr",
+    "country_en": "Greece",
+    "country_nl": "Griekenland",
+    "quantity": "2+1",
+    "year": 2021,
+    "status": "current"
+   },
+   {
+    "iso2": "in",
+    "country_en": "India",
+    "country_nl": "India",
+    "quantity": "Total 68 Heron Mk1 received",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "il",
+    "country_en": "Israel",
+    "country_nl": "Israël",
+    "quantity": "at least 1",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "kr",
+    "country_en": "South Korea",
+    "country_nl": "Zuid-Korea",
+    "quantity": "3",
+    "year": 2014,
+    "status": "ordered"
+   },
+   {
+    "iso2": "mt",
+    "country_en": "Malta",
+    "country_nl": "Malta",
+    "quantity": "1",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "ma",
+    "country_en": "Morocco",
+    "country_nl": "Marokko",
+    "quantity": "three",
+    "year": 2014,
+    "status": "current"
+   },
+   {
+    "iso2": "sg",
+    "country_en": "Singapore",
+    "country_nl": "Singapore",
+    "quantity": "2",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "tr",
+    "country_en": "Turkey",
+    "country_nl": "Turkije",
+    "quantity": "10",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "us",
+    "country_en": "United States",
+    "country_nl": "Verenigde Staten",
+    "quantity": "2",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "vn",
+    "country_en": "Vietnam",
+    "country_nl": "Vietnam",
+    "quantity": "3",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "au",
+    "country_en": "Australia",
+    "country_nl": "Australië",
+    "quantity": "2",
+    "year": 2017,
+    "status": "former"
+   }
+  ],
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/IAI_Heron%28_framed%29.jpg/960px-IAI_Heron%28_framed%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:IAI_Heron(_framed).jpg",
+   "artist": "SSGT REYNALDO RAMON",
+   "license": "Public domain",
+   "license_url": null
+  },
+  "wiki_url": "https://en.wikipedia.org/wiki/IAI_Heron",
+  "generated": "2026-12-12",
+  "source": "Wikipedia (CC BY-SA), summarised with AI",
+  "v": 2
+ },
+ "switchblade": {
+  "type_en": "Loitering munition",
+  "type_nl": "Rondhangende munitie",
+  "manufacturer": "AeroVironment",
+  "in_service": "2011–present",
+  "role_en": "The Switchblade is a backpackable, tube-launched loitering munition designed to provide infantry units with rapid precision strike capabilities against enemy ambushes and targets in dug-in positions. It flies to the target area, acquires and tracks targets using onboard sensors, and crashes into the target to detonate its explosive warhead. Unlike many other weapons, it can wave off or abort a mission to minimize collateral damage. The U.S. Army classifies it as a direct-fire munition rather than a drone.",
+  "role_nl": "De Switchblade is rondhangende munitie die vanuit een lanceerbuis wordt afgevuurd en in een rugzak past, ontworpen om infanterie-eenheden directe precisieaanvallen te laten uitvoeren tegen vijandelijke hinderlagen en ingegraven stellingen. Het systeem vliegt naar het doelgebied, detecteert en volgt doelen met ingebouwde sensoren en stort zich op het doelwit terwijl de explosieve lading ontploft. In tegenstelling tot veel andere wapens kan de aanval worden afgebroken om nevenschade te beperken. Het Amerikaanse leger classificeert het als directvuurmunitie in plaats van als een drone.",
+  "specs": [
+   {
+    "label_en": "Launch method",
+    "label_nl": "Lanceermethode",
+    "value": "Tube-launched"
+   },
+   {
+    "label_en": "Portability",
+    "label_nl": "Draagbaarheid",
+    "value": "Man-portable (fits in ALICE or MOLLE backpack)"
+   },
+   {
+    "label_en": "Military classification",
+    "label_nl": "Militaire classificatie",
+    "value": "Direct-fire munition"
+   }
+  ],
+  "subsystems": [
+   {
+    "group": "sensors",
+    "name": "Targeting and tracking sensors",
+    "desc_en": "Sensors used to spot enemy fighters and targets. The system locks onto and tracks a selected target.",
+    "desc_nl": "Sensoren die worden gebruikt om vijandelijke strijders en doelen te lokaliseren. Het systeem vergrendelt en volgt het geselecteerde doelwit.",
+    "details": []
+   },
+   {
+    "group": "weapons",
+    "name": "Explosive warhead",
+    "desc_en": "Warhead designed to attack targets from above, detonating upon crashing into the target.",
+    "desc_nl": "Explosieve lading ontworpen om doelen van bovenaf aan te vallen en te detoneren bij inslag.",
+    "details": []
+   },
+   {
+    "group": "other",
+    "name": "Spring-loaded folding wings",
+    "desc_en": "Spring-loaded wings that remain folded inside the launch tube and flip out immediately upon release.",
+    "desc_nl": "Verende inklapbare vleugels die opgevouwen in de lanceerbuis zitten en openklappen zodra ze worden gelanceerd.",
+    "details": []
+   },
+   {
+    "group": "other",
+    "name": "Launch tube",
+    "desc_en": "Man-portable tube used to transport and deploy the munition.",
+    "desc_nl": "Draagbare buis die dient voor het transporteren en lanceren van de munitie.",
+    "details": []
+   }
+  ],
+  "strengths_en": [
+   "Man-portable and small enough to fit inside a soldier's ALICE or MOLLE backpack.",
+   "Mission can be waved off or aborted if the tactical situation changes, helping avoid collateral damage.",
+   "Provides quick organic strike capabilities against ambushes without waiting for costly or delayed close air support.",
+   "Locks onto and automatically tracks targets once selected."
+  ],
+  "strengths_nl": [
+   "Draagbaar door één persoon en compact genoeg om in een ALICE- of MOLLE-rugzak te passen.",
+   "Aanval kan worden afgebroken als de tactische situatie verandert, wat nevenschade helpt voorkomen.",
+   "Biedt een snelle eigen aanvalscapaciteit tegen hinderlagen zonder te hoeven wachten op trage of kostbare luchtsteun.",
+   "Vergrendelt op en volgt automatisch doelen zodra deze zijn geselecteerd."
+  ],
+  "weaknesses_en": [
+   "High frontline demand rapidly exceeded initial supplies and military budget limitations.",
+   "The original model required development of a much larger, very different variant (Switchblade 600) to engage armoured targets."
+  ],
+  "weaknesses_nl": [
+   "De grote operationele vraag overschreed al snel de initiële voorraden en militaire budgetlimieten.",
+   "Het oorspronkelijke model vereiste de ontwikkeling van een veel grotere, afwijkende variant (Switchblade 600) om gepantserde doelen te bestrijden."
+  ],
+  "operators": [
+   {
+    "iso2": "gb",
+    "country_en": "United Kingdom",
+    "country_nl": "Verenigd Koninkrijk",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "lt",
+    "country_en": "Lithuania",
+    "country_nl": "Litouwen",
+    "quantity": null,
+    "year": 2025,
+    "status": "current"
+   },
+   {
+    "iso2": "us",
+    "country_en": "United States",
+    "country_nl": "Verenigde Staten",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "ua",
+    "country_en": "Ukraine",
+    "country_nl": "Oekraïne",
+    "quantity": "more than 700",
+    "year": 2022,
+    "status": "current"
+   },
+   {
+    "iso2": "nz",
+    "country_en": "New Zealand",
+    "country_nl": "Nieuw-Zeeland",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "au",
+    "country_en": "Australia",
+    "country_nl": "Australië",
+    "quantity": null,
+    "year": 2024,
+    "status": "ordered"
+   },
+   {
+    "iso2": "ca",
+    "country_en": "Canada",
+    "country_nl": "Canada",
+    "quantity": null,
+    "year": 2025,
+    "status": "ordered"
+   },
+   {
+    "iso2": "fr",
+    "country_en": "France",
+    "country_nl": "Frankrijk",
+    "quantity": null,
+    "year": 2023,
+    "status": "ordered"
+   },
+   {
+    "iso2": "gr",
+    "country_en": "Greece",
+    "country_nl": "Griekenland",
+    "quantity": null,
+    "year": 2024,
+    "status": "ordered"
+   },
+   {
+    "iso2": "ro",
+    "country_en": "Romania",
+    "country_nl": "Roemenië",
+    "quantity": "25 SwitchBlade 300 systems",
+    "year": 2024,
+    "status": "ordered"
+   },
+   {
+    "iso2": "se",
+    "country_en": "Sweden",
+    "country_nl": "Zweden",
+    "quantity": null,
+    "year": 2024,
+    "status": "ordered"
+   },
+   {
+    "iso2": "tw",
+    "country_en": "Taiwan",
+    "country_nl": "Taiwan",
+    "quantity": null,
+    "year": 2024,
+    "status": "ordered"
+   }
+  ],
+  "image": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/76/Switchblade_300_launch.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Switchblade_300_launch.jpg",
+   "artist": "U.S. Army AMRDEC Public Affairs",
+   "license": "Public domain",
+   "license_url": null
+  },
+  "wiki_url": "https://en.wikipedia.org/wiki/AeroVironment_Switchblade",
+  "generated": "2026-12-12",
+  "source": "Wikipedia (CC BY-SA), summarised with AI",
+  "v": 2
+ },
+ "type-26": {
+  "type_en": "Frigate",
+  "type_nl": "Fregat",
+  "manufacturer": "BAE Systems Maritime – Naval Ships",
+  "in_service": "Expected 2026",
+  "role_en": "The Type 26 / City-class frigate is designed primarily to conduct advanced anti-submarine warfare missions. It is also built to support air defence and general purpose naval operations. The class is intended to partially replace the Royal Navy's Type 23 frigates and serve as an adaptable export platform. Derivatives are currently being built and procured for allied navies including Australia, Canada, and Norway.",
+  "role_nl": "Het Type 26 / City-klasse fregat is primair ontworpen voor het uitvoeren van geavanceerde onderzeebootbestrijdingsmissies. Daarnaast is het schip gebouwd ter ondersteuning van luchtverdediging en algemene maritieme operaties. De klasse is bedoeld om de Type 23-fregatten van de Royal Navy gedeeltelijk te vervangen en dient als aanpasbaar exportplatform. Afgeleide varianten worden momenteel gebouwd en aangeschaft voor geallieerde marines, waaronder die van Australië, Canada en Noorwegen.",
+  "specs": [
+   {
+    "label_en": "Length",
+    "label_nl": "Lengte",
+    "value": "141 m"
+   },
+   {
+    "label_en": "Displacement",
+    "label_nl": "Waterverplaatsing",
+    "value": "6,850–6,900 tonnes"
+   },
+   {
+    "label_en": "Range",
+    "label_nl": "Bereik",
+    "value": "7,000 nmi at 18 knots"
+   },
+   {
+    "label_en": "Planned service life",
+    "label_nl": "Geplande levensduur",
+    "value": "25 years"
+   }
+  ],
+  "subsystems": [],
+  "strengths_en": [
+   "Multi-mission design capable of being adapted for anti-submarine warfare, anti-aircraft warfare, and general-purpose roles.",
+   "Extensive operational range of 7,000 nautical miles at 18 knots.",
+   "Strong international adoption and commonality across allied navies (UK, Australia, Canada, and Norway)."
+  ],
+  "strengths_nl": [
+   "Veelzijdig ontwerp dat kan worden aangepast voor onderzeebootbestrijding, luchtverdediging en algemene taken.",
+   "Groot operationeel bereik van 7.000 zeemijl bij een snelheid van 18 knopen.",
+   "Brede internationale invoering en interoperabiliteit tussen geallieerde marines (VK, Australië, Canada en Noorwegen)."
+  ],
+  "weaknesses_en": [
+   "Programme delivery delays, with the first ship's commissioning slipping to late 2026 and initial operating capability to 2028.",
+   "High procurement costs led the UK to cut planned Type 26 orders from 13 to 8 hulls.",
+   "Protracted development cycle stemming from early concept work beginning in 1998."
+  ],
+  "weaknesses_nl": [
+   "Vertragingen in het programma, waardoor de indienststelling van het eerste schip is verschoven naar eind 2026 en de initiële inzetbaarheid naar 2028.",
+   "Hoge aanschafkosten dwongen het VK om de geplande aankoop terug te brengen van 13 naar 8 schepen.",
+   "Langdurig ontwikkelingstraject dat teruggaat tot vroege conceptstudies die al in 1998 begonnen."
+  ],
+  "operators": [
+   {
+    "iso2": "gb",
+    "country_en": "United Kingdom",
+    "country_nl": "Verenigd Koninkrijk",
+    "quantity": "8",
+    "year": 2015,
+    "status": "ordered"
+   },
+   {
+    "iso2": "au",
+    "country_en": "Australia",
+    "country_nl": "Australië",
+    "quantity": "6",
+    "year": 2018,
+    "status": "ordered"
+   },
+   {
+    "iso2": "ca",
+    "country_en": "Canada",
+    "country_nl": "Canada",
+    "quantity": "up to 15",
+    "year": 2019,
+    "status": "ordered"
+   },
+   {
+    "iso2": "no",
+    "country_en": "Norway",
+    "country_nl": "Noorwegen",
+    "quantity": "at least 5",
+    "year": 2025,
+    "status": "ordered"
+   }
+  ],
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/HMS_Glasgow_%2852567292390%29.jpg/960px-HMS_Glasgow_%2852567292390%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:HMS_Glasgow_(52567292390).jpg",
+   "artist": "Ian Dick from Glasgow, UK",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "wiki_url": "https://en.wikipedia.org/wiki/Type_26_frigate",
+  "generated": "2026-12-12",
+  "source": "Wikipedia (CC BY-SA), summarised with AI",
+  "v": 2
+ },
+ "fremm": {
+  "type_en": "Multi-purpose frigate",
+  "type_nl": "Multifunctioneel fregat",
+  "manufacturer": "Naval Group and Fincantieri",
+  "in_service": "2012–present",
+  "role_en": "The FREMM is a family of multi-role surface combatants designed to perform anti-submarine, anti-air, and surface warfare missions. It serves in navies such as France and Italy in various specialized configurations including anti-submarine and general-purpose variants. These warships provide robust naval power projection, escort capabilities, and littoral combat operations.",
+  "role_nl": "De FREMM is een familie van multifunctionele oppervlakte-oorlogsschepen ontworpen voor onderzeebootbestrijding, luchtverdediging en oppervlakteoorlogvoering. Het dient bij marines zoals de Franse en Italiaanse in verschillende gespecialiseerde configuraties, waaronder onderzeebootbestrijdings- en algemene varianten. Deze oorlogsschepen bieden robuuste projectie van zeemacht, escorteringsmogelijkheden en operaties in de kustwateren.",
+  "specs": [
+   {
+    "label_en": "Max range cruise missile",
+    "label_nl": "Maximale bereik kruisraket",
+    "value": "1,400 km"
+   },
+   {
+    "label_en": "GP gun range",
+    "label_nl": "Bereik kanon algemene versie",
+    "value": "120 km"
+   }
+  ],
+  "subsystems": [
+   {
+    "group": "sensors",
+    "name": "Héraklès radar",
+    "desc_en": "Multi-function radar used on French vessels for air and surface surveillance.",
+    "desc_nl": "Multifunctionele radar gebruikt op Franse schepen voor lucht- en oppervlaktewaarneming.",
+    "details": []
+   },
+   {
+    "group": "sensors",
+    "name": "Terma Scanter 2001 radar",
+    "desc_en": "Surface search radar used by French variants.",
+    "desc_nl": "Oppervlaktezoekradar gebruikt door Franse varianten.",
+    "details": []
+   },
+   {
+    "group": "sensors",
+    "name": "Thales Artemis IRST",
+    "desc_en": "Infrared search and track system for passive target detection.",
+    "desc_nl": "Infrarood zoek- en volg اخي systeem voor passieve doeldetectie.",
+    "details": []
+   },
+   {
+    "group": "sensors",
+    "name": "Leonardo Kronos Grand Naval (MFRA) AESA radar",
+    "desc_en": "3D C-band active electronically scanned array radar used on Italian ships.",
+    "desc_nl": "3D C-band actieve elektronisch gescande array-radar gebruikt op Italiaanse schepen.",
+    "details": []
+   },
+   {
+    "group": "sensors",
+    "name": "Leonardo RASS (RAN-30X-I) surface radar",
+    "desc_en": "Over-the-horizon surface search radar.",
+    "desc_nl": "Over-the-horizon oppervlaktezoekradar.",
+    "details": []
+   },
+   {
+    "group": "weapons",
+    "name": "MBDA SYLVER VLS",
+    "desc_en": "Vertical launching systems for Aster 15, Aster 30, and MdCN missiles.",
+    "desc_nl": "Verticale lanceersystemen voor Aster 15-, Aster 30- en MdCN-raketten.",
+    "details": [
+     {
+      "label_en": "Cell variants",
+      "label_nl": "Celvarianten",
+      "value": "A43, A50, A70"
+     }
+    ]
+   },
+   {
+    "group": "weapons",
+    "name": "MBDA Exocet MM40 Block 3 / Teseo Mk-2/A",
+    "desc_en": "Anti-ship and land-attack missiles equipped on French and Italian variants.",
+    "desc_nl": "Antischeeps- en landaanvalsraketten uitgerust op Franse en Italiaanse varianten.",
+    "details": []
+   },
+   {
+    "group": "weapons",
+    "name": "OTO Melara 76 mm / 127 mm guns",
+    "desc_en": "Main naval artillery guns providing surface combat and CIWS capabilities.",
+    "desc_nl": "Hoofd-scheepsartilleriekanonnen die oppervlaktegevechten en CIWS-capaciteiten bieden.",
+    "details": [
+     {
+      "label_en": "GP gun ammunition",
+      "label_nl": "Munitie algemeen kanon",
+      "value": "350 rounds + 56 in turret"
+     }
+    ]
+   },
+   {
+    "group": "propulsion",
+    "name": "Rigid-hulled inflatable boat (RHIB) systems",
+    "desc_en": "Lateral and stern release systems for fast rescue and boarding boats.",
+    "desc_nl": "Laterale en hekafgiftesystemen voor snelle reddings- en boardingboten.",
+    "details": [
+     {
+      "label_en": "Stemar boat engine",
+      "label_nl": "Stemar bootmotor",
+      "value": "225 hp"
+     },
+     {
+      "label_en": "Stemar boat speed",
+      "label_nl": "Stemar bootsnelheid",
+      "value": "38 knots"
+     },
+     {
+      "label_en": "Stemar boat crew",
+      "label_nl": "Stemar bootbemanning",
+      "value": "6 crew"
+     }
+    ]
+   }
+  ],
+  "strengths_en": [
+   "High versatility with dedicated anti-submarine and general-purpose variants",
+   "Advanced radar systems including AESA and multi-function arrays",
+   "Heavy firepower with long-range cruise and anti-ship missile options",
+   "Joint Franco-Italian design and production cooperation"
+  ],
+  "strengths_nl": [
+   "Hoge veelzijdigheid met speciale onderzeebootbestrijdings- en algemene varianten",
+   "Geavanceerde radarsystemen inclusief AESA- en multifunctionele arrays",
+   "Zware vuurkracht met lange-afstandskruisraketten en antischeepsraketten",
+   "Gezamenlijke Frans-Italiaanse ontwerP- en productiecoöperatie"
+  ],
+  "weaknesses_en": [
+   "Significant program reductions and cancellations for the French navy",
+   "Complex split equipment configurations between French and Italian versions"
+  ],
+  "weaknesses_nl": [
+   "Aanzienlijke programmareducties en annuleringen voor de Franse marine",
+   "Complexe gesplitste uitrustingsconfiguraties tussen Franse en Italiaanse versies"
+  ],
+  "operators": [
+   {
+    "iso2": "fr",
+    "country_en": "France",
+    "country_nl": "Frankrijk",
+    "quantity": "17",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "it",
+    "country_en": "Italy",
+    "country_nl": "Italië",
+    "quantity": "10",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "us",
+    "country_en": "United States",
+    "country_nl": "Verenigde Staten",
+    "quantity": "20",
+    "year": null,
+    "status": "former"
+   }
+  ],
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Nave_Bergamini_3.JPG/960px-Nave_Bergamini_3.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Nave_Bergamini_3.JPG",
+   "artist": "Fabius1975",
+   "license": "Public domain",
+   "license_url": null
+  },
+  "wiki_url": "https://en.wikipedia.org/wiki/FREMM_multipurpose_frigate",
+  "generated": "2026-12-12",
+  "source": "Wikipedia (CC BY-SA), summarised with AI",
+  "v": 2
+ },
+ "type-055": {
+  "type_en": "Guided-missile destroyer / cruiser",
+  "type_nl": "Geleidewapendestroyer / kruiser",
+  "manufacturer": "Chinese People's Liberation Army Navy",
+  "in_service": "2021",
+  "role_en": "The Type 055 is a class of large stealthy guided-missile destroyers constructed for the Chinese People's Liberation Army Navy. It has a multi-mission design combining sensors and weapons for a main role of area air defence, along with anti-submarine warfare capabilities. The ship undertakes blue-water expeditionary missions and serves as the primary escort for Chinese aircraft carriers.",
+  "role_nl": "De Type 055 is een klasse van grote, stealth-achtige geleidewapendestroyers gebouwd voor de marine van het Chinese Volksbevrijdingsleger. Het heeft een ontwerp voor meerdere taken waarin sensoren en wapens worden gecombineerd voor een hoofdtaak in luchtverdediging en onderzeebootbestrijding. Het vaartuig voert expeditiemissies op de open oceaan uit en dient als primaire escorte voor Chinese vliegdekschepen.",
+  "specs": [
+   {
+    "label_en": "Vertical launching system cells",
+    "label_nl": "Verticale lanceersysteemcellen",
+    "value": "112"
+   },
+   {
+    "label_en": "Main gun caliber",
+    "label_nl": "Kaliber hoofdaandeel",
+    "value": "130 mm"
+   },
+   {
+    "label_en": "Close-in weapon system",
+    "label_nl": "Close-in-wapensysteem",
+    "value": "11-barrel 30 mm"
+   },
+   {
+    "label_en": "Torpedo launchers",
+    "label_nl": "Torpedolanceerinrichtingen",
+    "value": "324 mm"
+   },
+   {
+    "label_en": "Aircraft capacity",
+    "label_nl": "Vliegtuigcapaciteit",
+    "value": "Two helicopters"
+   }
+  ],
+  "subsystems": [
+   {
+    "group": "weapons",
+    "name": "Vertical Launching System (VLS)",
+    "desc_en": "Missile vertical launching system with 112 cells capable of hot and cold launches.",
+    "desc_nl": "Verticaal lanceersysteem voor raketten met 112 cellen dat geschikt is voor warme en koude lanceringen.",
+    "details": [
+     {
+      "label_en": "Total cells",
+      "label_nl": "Totaal aantal cellen",
+      "value": "112"
+     },
+     {
+      "label_en": "Cell layout",
+      "label_nl": "Celindeling",
+      "value": "64 cells forward and 48 cells aft"
+     },
+     {
+      "label_en": "Standard",
+      "label_nl": "Standaard",
+      "value": "GJB 5860-2006"
+     }
+    ]
+   },
+   {
+    "group": "weapons",
+    "name": "Missile Armament",
+    "desc_en": "Carries various missiles for surface-to-air, anti-ship, land-attack, and anti-submarine roles.",
+    "desc_nl": "Draagt verschillende raketten voor luchtverdediging, anti-scheepsdoelen, landaanvallen en onderzeebootbestrijding.",
+    "details": [
+     {
+      "label_en": "Surface-to-air",
+      "label_nl": "Lucht-grond / luchtdoel",
+      "value": "HHQ-9"
+     },
+     {
+      "label_en": "Anti-ship cruise",
+      "label_nl": "Anti-scheepskruisraket",
+      "value": "YJ-18"
+     },
+     {
+      "label_en": "Land-attack cruise",
+      "label_nl": "Landaanvalkruisraket",
+      "value": "CJ-10"
+     },
+     {
+      "label_en": "Anti-ship ballistic",
+      "label_nl": "Ballistische anti-scheepsraket",
+      "value": "YJ-20"
+     }
+    ]
+   },
+   {
+    "group": "weapons",
+    "name": "Gun and Close-In Systems",
+    "desc_en": "Provides gun armament and point defense against missiles and close threats.",
+    "desc_nl": "Biedt geschutbewapening en puntverdediging tegen raketten en nabije dreigingen.",
+    "details": [
+     {
+      "label_en": "Main gun",
+      "label_nl": "Hoofdbewapening",
+      "value": "130 mm"
+     },
+     {
+      "label_en": "CIWS",
+      "label_nl": "CIWS",
+      "value": "11-barrel 30 mm"
+     },
+     {
+      "label_en": "Short-range air defense",
+      "label_nl": "Korte-afstandsluchtverdediging",
+      "value": "HHQ-10"
+     }
+    ]
+   },
+   {
+    "group": "weapons",
+    "name": "Torpedoes and Countermeasures",
+    "desc_en": "Provides anti-submarine torpedo capabilities and decoy launchers.",
+    "desc_nl": "Biedt anti-onderzeebootterpedo's en lanceerinrichtingen voor lokmiddelen.",
+    "details": [
+     {
+      "label_en": "Torpedo launchers",
+      "label_nl": "Torpedolanceerinrichtingen",
+      "value": "324 mm"
+     },
+     {
+      "label_en": "Countermeasures",
+      "label_nl": "Tegenmaatregelen",
+      "value": "Decoy launchers"
+     }
+    ]
+   }
+  ],
+  "strengths_en": [
+   "Multi-mission design combining area air defence and advanced anti-submarine warfare capabilities",
+   "Large capacity of 112 VLS cells supporting hot and cold launches",
+   "Versatile missile complement including surface-to-air, anti-ship cruise, land-attack, and anti-ship ballistic missiles",
+   "Stealthy design optimized for blue-water expeditionary missions and carrier escorts"
+  ],
+  "strengths_nl": [
+   "Ontwerp voor meerdere taken dat luchtverdediging en geavanceerde onderzeebootbestrijding combineert",
+   "Grote capaciteit van 112 VLS-cellen die warme en koude lanceringen ondersteunen",
+   "Veelzijdig raketarsenaal inclusief luchtdoelraketten, anti-scheepskruisraketten, landaanvalraketten en ballistische anti-scheepsraketten",
+   "Stealth-ontwerp geoptimaliseerd voor expeditiemissies op de open oceaan en vliegdekschepescorte"
+  ],
+  "weaknesses_en": [
+   "Classified as a cruiser by the USN due to large multi-mission size and flag facilities",
+   "Relies on hangar space limited to two helicopters"
+  ],
+  "weaknesses_nl": [
+   "Wordt door de Amerikaanse marine geclassificeerd als kruiser vanwege de grote omvang voor meerdere taken en vlaggenschipfaciliteiten",
+   "Hangarsuperstructuur beperkt tot twee helikopters"
+  ],
+  "operators": [
+   {
+    "iso2": "cn",
+    "country_en": "China",
+    "country_nl": "China",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   }
+  ],
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/PLANS_Nanchang_%28DDG-101%29_20210427.jpg/960px-PLANS_Nanchang_%28DDG-101%29_20210427.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:PLANS_Nanchang_(DDG-101)_20210427.jpg",
+   "artist": "日本防衛省・統合幕僚監部",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "wiki_url": "https://en.wikipedia.org/wiki/Type_055_destroyer",
+  "generated": "2026-12-12",
+  "source": "Wikipedia (CC BY-SA), summarised with AI",
+  "v": 2
+ },
+ "virginia": {
+  "type_en": "Nuclear-powered attack submarine",
+  "type_nl": "Kernonderzeeër",
+  "manufacturer": "General Dynamics Electric Boat and Newport News Shipbuilding",
+  "in_service": "2004–present",
+  "role_en": "The Virginia class consists of nuclear-powered attack submarines designed for a broad spectrum of open-ocean and littoral missions. They are utilized for anti-submarine warfare, intelligence-gathering operations, and cruise missile strikes using vertical launching systems. These submarines serve as the primary attack element of the United States Navy and are planned to remain in service through at least 2060.",
+  "role_nl": "De Virginia-klasse bestaat uit kernonderzeeërs die ontworpen zijn voor een breed scala aan open-oceaan- en kustmissies. Ze worden ingezet voor onderzeebootbestrijding, inlichtingenverzamelingsoperaties en kruisraketaanvallen met behulp van verticale lanceersystemen. Deze onderzeeërs vormen het primaire aanvalselement van de Amerikaanse marine en blijven naar verwachting in dienst tot ten minste 2060.",
+  "specs": [
+   {
+    "label_en": "Length",
+    "label_nl": "Lengte",
+    "value": "377 ft (114.91 m) [Block V: 460 ft (140.2 m)]"
+   },
+   {
+    "label_en": "Beam",
+    "label_nl": "Breedte",
+    "value": "34 ft (10.36 m)"
+   },
+   {
+    "label_en": "Displacement",
+    "label_nl": "Waterverplaatsing",
+    "value": "7,800 long tons (7,900 t) [Block V: 10,200 long tons (10,400 t)]"
+   },
+   {
+    "label_en": "Speed",
+    "label_nl": "Snelheid",
+    "value": "Greater than 25 knots (46 km/h; 29 mph), allegedly up to 35 knots (65 km/h; 40 mph)"
+   },
+   {
+    "label_en": "Test depth",
+    "label_nl": "Testdiepte",
+    "value": "Greater than 800 ft (240 m), allegedly around 1,600 feet (490 m)"
+   },
+   {
+    "label_en": "Crew",
+    "label_nl": "Bemanning",
+    "value": "120 enlisted and 14 officers"
+   }
+  ],
+  "subsystems": [
+   {
+    "group": "sensors",
+    "name": "BQQ-10 Sonar Array",
+    "desc_en": "Bow-mounted spherical active/passive sonar array (large-aperture bow sonar array from SSN-784 onward) serving as the main sonar system.",
+    "desc_nl": "Op de boeg gemonteerd sferisch actief/passief sonararray (grote-apertuurboigsonar vanaf SSN-784) dat dient als het hoofdsonsysteem.",
+    "details": []
+   },
+   {
+    "group": "sensors",
+    "name": "Wide-aperture Sonar Array",
+    "desc_en": "A wide-aperture, lightweight fiber-optic sonar array consisting of three flat panels mounted low along either side of the hull.",
+    "desc_nl": "Een brede-apertuur, lichtgewicht glasvezelsonararray bestaande uit drie platte panelen laag langs beide kanten van de romp.",
+    "details": []
+   },
+   {
+    "group": "sensors",
+    "name": "High-frequency Sonars",
+    "desc_en": "Two high-frequency active sonars mounted in the sail and bow, supplementing the main array for coastal operations, under-ice navigation, and anti-submarine warfare.",
+    "desc_nl": "Twee hoogfrequente actieve sonars gemonteerd in de conningtower en boeg, ter aanvulling op het hoofdarray voor kustoperaties, navigatie onder ijs en onderzeebootbestrijding.",
+    "details": []
+   },
+   {
+    "group": "sensors",
+    "name": "Conformal Array",
+    "desc_en": "A low-cost conformal array high-frequency sonar mounted on both sides of the sail to provide coverage above and behind the submarine.",
+    "desc_nl": "Een goedkope conforme hoogfrequente sonar gemonteerd aan beide zijden van de conningtower voor dekking boven en achter de onderzeeër.",
+    "details": []
+   },
+   {
+    "group": "sensors",
+    "name": "Towed Sonar Arrays",
+    "desc_en": "Equipped with both low-frequency and high-frequency towed sonar arrays, including tactical and long-range search variants.",
+    "desc_nl": "Uitgerust met zowel laagfrequente als hoogfrequente gesleepte sonararrays, inclusief tactische en lange-afstandszoekvarianten.",
+    "details": [
+     {
+      "label_en": "Tactical Towed Array",
+      "label_nl": "Tactisch gesleept array",
+      "value": "TB-16 or TB-34 fat-line"
+     },
+     {
+      "label_en": "Search Towed Array",
+      "label_nl": "Zoekgesleept array",
+      "value": "TB-29 or TB-33 thin-line"
+     }
+    ]
+   },
+   {
+    "group": "weapons",
+    "name": "Torpedo Tubes and VLS",
+    "desc_en": "Features 12 vertical launching system tubes and four torpedo tubes capable of launching torpedoes, cruise missiles, and anti-ship missiles.",
+    "desc_nl": "Beschikt over 12 verticale lanceersysteembuizen en vier torpedobuizen die in staat zijn torpedo's, kruisraketten en antischeepsraketten te lanceren.",
+    "details": [
+     {
+      "label_en": "Armament Types",
+      "label_nl": "Bewapeningstypen",
+      "value": "Mark 48 torpedoes, UGM-109 Tactical Tomahawks, Harpoon missiles, advanced mobile mine"
+     }
+    ]
+   },
+   {
+    "group": "weapons",
+    "name": "High-energy Laser Weapon",
+    "desc_en": "Planned high-energy laser weapon incorporated into the photonics mast, utilizing the submarine's reactor capacity.",
+    "desc_nl": "Gepland hoogenergetisch laserwapen geïntegreerd in de photonicsmast, gebruikmakend van de reactordynamiek van de onderzeeër.",
+    "details": [
+     {
+      "label_en": "Power Output",
+      "label_nl": "Vermogen",
+      "value": "300–500 kilowatts"
+     }
+    ]
+   },
+   {
+    "group": "protection",
+    "name": "Acoustic Countermeasures",
+    "desc_en": "Equipped with acoustic device countermeasures to decoy incoming threats.",
+    "desc_nl": "Uitgerust met akoestische tegenmaatregelen om naderende dreigingen te misleiden.",
+    "details": [
+     {
+      "label_en": "System",
+      "label_nl": "Systeem",
+      "value": "Acoustic Device Countermeasure Mk 3/4"
+     }
+    ]
+   },
+   {
+    "group": "propulsion",
+    "name": "Nuclear Propulsion",
+    "desc_en": "Powered by a nuclear reactor delivering significant shaft horsepower and featuring an extended core life.",
+    "desc_nl": "Aangedreven door een kernreactor die aanzienlijk asvermogen levert en een verlengde kernlevensduur heeft.",
+    "details": [
+     {
+      "label_en": "Reactor",
+      "label_nl": "Reactor",
+      "value": "S9G nuclear reactor"
+     },
+     {
+      "label_en": "Power",
+      "label_nl": "Vermogen",
+      "value": "40,000 shaft horsepower (30 MW)"
+     },
+     {
+      "label_en": "Nuclear Core Life",
+      "label_nl": "Levensduur kern",
+      "value": "Estimated at 33 years"
+     }
+    ]
+   }
+  ],
+  "strengths_en": [
+   "Most numerous active nuclear attack submarine class in the world, ensuring high operational availability.",
+   "Advanced open-system architecture allowing rapid insertion of new sonar hardware and software updates.",
+   "Versatile payload capacity including vertical launching systems for Tomahawk cruise missiles and special operations forces support.",
+   "Equipped with modern high-frequency and towed sonar arrays providing exceptional situational awareness in both littoral and open-ocean environments."
+  ],
+  "strengths_nl": [
+   "Meest talrijke actieve kernonderzeebootklasse ter wereld, wat zorgt voor een hoge operationele beschikbaarheid.",
+   "Geavanceerde open-systeemarchitectuur die snelle integratie van nieuwe sonarhardware en software-updates mogelijk maakt.",
+   "Veelzijdig laadvermogen inclusief verticale lanceersystemen voor Tomahawk-kruisraketten en ondersteuning voor speciale operaties.",
+   "Uitgerust met moderne hoogfrequente en gesleepte sonararrays die uitzonderlijk situationeel bewustzijn bieden in zowel kust- als open-oceaanomgevingen."
+  ],
+  "weaknesses_en": [
+   "Design and construction introduced significant initial engineering and maintenance problems despite the use of 3D visualization technology.",
+   "High unit production and operating costs, requiring extensive cost-reduction programs to meet budget targets.",
+   "Block V modifications add considerable length and displacement, altering base hydrodynamic and structural baselines."
+  ],
+  "weaknesses_nl": [
+   "Ontwerp en constructie veroorzaakten aanzienlijke initiële technische en onderhoudsproblemen ondanks het gebruik van 3D-visualisatietechnologie.",
+   "Hoge eenheidsproductie- en exploitatiekosten, die uitgebreide kostenreductieprogramma's vereisten om aan de budgetdoelstellingen te voldoen.",
+   "Block V-modificaties voegen aanzienlijke lengte en waterverplaatsing toe, wat de hydrodynamische en structurele basisingrediënten wijzigt."
+  ],
+  "operators": [
+   {
+    "iso2": "us",
+    "country_en": "United States",
+    "country_nl": "Verenigde Staten",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "au",
+    "country_en": "Australia",
+    "country_nl": "Australië",
+    "quantity": "3",
+    "year": null,
+    "status": "ordered"
+   }
+  ],
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/US_Navy_040730-N-1234E-002_PCU_Virginia_%28SSN_774%29_returns_to_the_General_Dynamics_Electric_Boat_shipyard.jpg/960px-US_Navy_040730-N-1234E-002_PCU_Virginia_%28SSN_774%29_returns_to_the_General_Dynamics_Electric_Boat_shipyard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:US_Navy_040730-N-1234E-002_PCU_Virginia_(SSN_774)_returns_to_the_General_Dynamics_Electric_Boat_shipyard.jpg",
+   "artist": "U.S. Navy photo by General Dynamics Electric Boat",
+   "license": "Public domain",
+   "license_url": null
+  },
+  "wiki_url": "https://en.wikipedia.org/wiki/Virginia-class_submarine",
+  "generated": "2026-12-12",
+  "source": "Wikipedia (CC BY-SA), summarised with AI",
+  "v": 2
+ },
+ "walrus": {
+  "type_en": "Submarine",
+  "type_nl": "Duikboot",
+  "manufacturer": "Directorate of Materiel of the Royal Netherlands Navy",
+  "in_service": "1990-present",
+  "role_en": "The Walrus-class submarines are silent when submerged and difficult to detect by ships, planes, and other submarines. They are used for combating surface vessels and submarines, protecting friendly units, gathering intelligence, and supporting special operations. Additionally, they have been employed to enforce international sanctions and combat piracy.",
+  "role_nl": "De onderzeeboten van de Walrusklasse zijn stil onder water en moeilijk te detecteren door schepen, vliegtuigen en andere duikboten. Ze worden ingezet voor het bestrijden van oppervlaktetechniek en duikboten, het beschermen van bevriende eenheden, het verzamelen van inlichtingen en het ondersteunen van speciale operaties. Daarnaast zijn ze gebruikt om internationale sancties te handhaven en piraterij te bestrijden.",
+  "specs": [],
+  "subsystems": [
+   {
+    "group": "propulsion",
+    "name": "X-tail configuration",
+    "desc_en": "Four combined rudders and diving planes mounted in an X configuration instead of a cross-shaped assembly.",
+    "desc_nl": "Vier gecombineerde roeren en duikvlakken gemonteerd in een X-configuratie in plaats van een kruisvormige opstelling.",
+    "details": [
+     {
+      "label_en": "Tail configuration",
+      "label_nl": "Staartconfiguratie",
+      "value": "X configuration"
+     }
+    ]
+   }
+  ],
+  "strengths_en": [
+   "Silent when submerged and difficult to detect",
+   "Highly suitable for gathering confidential intelligence",
+   "Good reputation in international exercises and mock battles"
+  ],
+  "strengths_nl": [
+   "Stil onder water en moeilijk te detecteren",
+   "Uiterst geschikt voor het verzamelen van vertrouwelijke inlichtingen",
+   "Goede reputatie tijdens internationale oefeningen en schijngevechten"
+  ],
+  "weaknesses_en": [
+   "X-tail configuration is a complex system",
+   "Approaching the end of their operational lifecycle and will be replaced in the 2030s"
+  ],
+  "weaknesses_nl": [
+   "X-staartconfiguratie is eencomplex systeem",
+   "Naderen het einde van hun operationele levensduur en worden in de jaren 2030 vervangen"
+  ],
+  "operators": [
+   {
+    "iso2": "nl",
+    "country_en": "Netherlands",
+    "country_nl": "Nederland",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   }
+  ],
+  "image": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/e/e4/4_walrusklasse_onderzeeboten.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:4_walrusklasse_onderzeeboten.jpg",
+   "artist": "Royal Netherlands Navy / Koninklijke Marine",
+   "license": "Attribution",
+   "license_url": null
+  },
+  "wiki_url": "https://en.wikipedia.org/wiki/Walrus-class_submarine",
+  "generated": "2026-12-12",
+  "source": "Wikipedia (CC BY-SA), summarised with AI",
+  "v": 2
+ },
+ "orka": {
+  "type_en": "Submarine class",
+  "type_nl": "Duikbootklasse",
+  "manufacturer": "Naval Group",
+  "in_service": "2035",
+  "role_en": "The Orka-class submarine is a future submarine class planned for the Royal Netherlands Navy to replace the aging Walrus class. They will be the first submarines of the RNLN built at a foreign shipyard. They are designed to carry out modern submarine operations utilizing advanced weapons and sensor suites.",
+  "role_nl": "De Orka-klasse duikboot is een toekomstige duikbootklasse gepland voor de Koninklijke Marine ter vervanging van de verouderende Walrus-klasse. Dit worden de eerste duikbooten van de Koninklijke Marine die op een buitenlandse werf worden gebouwd. Ze zijn ontworpen om moderne duikbootoperaties uit te voeren met behulp van geavanceerde wapen- en sensorsystemen.",
+  "specs": [
+   {
+    "label_en": "Expected service entry",
+    "label_nl": "Verwachte indiensttreding",
+    "value": "2035"
+   }
+  ],
+  "subsystems": [
+   {
+    "group": "weapons",
+    "name": "Armament",
+    "desc_en": "The submarines are expected to be equipped with the submarine-launched version of the Joint Strike Missile and the F21 Mk2 torpedo.",
+    "desc_nl": "De duikboten worden naar verwachting uitgerust met de vanuit een duikboot te lanceren versie van de Joint Strike Missile en de F21 Mk2 torpedo.",
+    "details": [
+     {
+      "label_en": "Missile",
+      "label_nl": "Raket",
+      "value": "Joint Strike Missile (JSM-SL)"
+     },
+     {
+      "label_en": "Torpedo",
+      "label_nl": "Torpedo",
+      "value": "F21 Mk2 torpedo"
+     }
+    ]
+   },
+   {
+    "group": "sensors",
+    "name": "Thales sonar suite",
+    "desc_en": "A comprehensive sonar suite derived from French Suffren-class nuclear submarines, including various sonar arrays and processing systems.",
+    "desc_nl": "Een uitgebreid sonarpakket afgeleid van de Franse nucleaire duikboten van de Suffren-klasse, inclusief verschillende sonararrays en verwerkingssystemen.",
+    "details": [
+     {
+      "label_en": "Components",
+      "label_nl": "Componenten",
+      "value": "Bow, flank, and obstacle avoidance sonars, underwater voice communication system, intercept array, passive towed-array sonar, signal processing racks"
+     },
+     {
+      "label_en": "Towed array technology",
+      "label_nl": "Sleeparray-technologie",
+      "value": "OptiArray technology from Optics11"
+     }
+    ]
+   }
+  ],
+  "strengths_en": [
+   "Equipped with advanced modern weapon systems including JSM-SL and F21 Mk2 torpedoes",
+   "Features state-of-the-art Thales sonar suite derived from French Suffren-class submarines",
+   "Incorporates innovative Dutch Optics11 OptiArray technology"
+  ],
+  "strengths_nl": [
+   "Uitgerust met geavanceerde moderne wapensystemen waaronder JSM-SL en F21 Mk2 torpedo's",
+   "Beschikt over een ultramodern Thales sonarpakket afgeleid van Franse onderzeeërs van de Suffren-klasse",
+   "Bevat innovatieve Nederlandse Optics11 OptiArray-technologie"
+  ],
+  "weaknesses_en": [
+   "First submarines of the RNLN to be built at a foreign shipyard",
+   "Aging Walrus-class must remain in service until the expected 2035 entry"
+  ],
+  "weaknesses_nl": [
+   "Eerste duikboten van de Koninklijke Marine die op een buitenlandse werf worden gebouwd",
+   "Verouderde Walrus-klasse moet in dienst blijven tot de verwachte indiensttreding in 2035"
+  ],
+  "operators": [
+   {
+    "iso2": "nl",
+    "country_en": "Netherlands",
+    "country_nl": "Nederland",
+    "quantity": null,
+    "year": null,
+    "status": "ordered"
+   }
+  ],
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Orka_class_submarines_Netherlands.jpg/960px-Orka_class_submarines_Netherlands.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Orka_class_submarines_Netherlands.jpg",
+   "artist": "https://magazines.defensie.nl/allehens/2024/08/02_bold-quest",
+   "license": "Public domain",
+   "license_url": null
+  },
+  "wiki_url": "https://en.wikipedia.org/wiki/Orka-class_submarine",
+  "generated": "2026-12-12",
+  "source": "Wikipedia (CC BY-SA), summarised with AI",
+  "v": 2
  }
 }
