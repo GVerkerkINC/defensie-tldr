@@ -149,38 +149,38 @@
  },
  {
   "date": "2026-12-12",
-  "count": 155,
-  "fighting": 155,
+  "count": 206,
+  "fighting": 206,
   "top": [
    {
-    "title_en": "Russia, Ukraine agree to Trump‑mediated holiday ceasefires",
-    "title_nl": "Rusland en Oekraïne stemmen in met door Trump bemiddelde feestdagenstilstand",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/russia-ukraine-agree-to-trump-mediated-holiday-ceasefires?traffic_source=rss",
-    "source": "Al Jazeera"
+    "title_en": "Bus strikes kill 25 in Ukraine as truce deal takes shape",
+    "title_nl": "Busaanvallen doden 25 in Oekraïne terwijl wapenstilstand wordt gevormd",
+    "link": "https://www.taipeitimes.com/News/front/archives/2026/12/13/2003869368",
+    "source": "Taipei Times"
    },
    {
-    "title_en": "Trump raises his voice at Zelensky during phone call – Axios",
-    "title_nl": "Trump verheft stem tegen Zelensky tijdens telefoongesprek – Axios",
-    "link": "https://tass.com/world/2233993",
+    "title_en": "New game lets players simulate air defense of Kyiv",
+    "title_nl": "Nieuw spel laat spelers luchtafweer van Kiev simuleren",
+    "link": "https://www.taipeitimes.com/News/biz/archives/2026/12/13/2003869354",
+    "source": "Taipei Times"
+   },
+   {
+    "title_en": "Twelve injured in Ukrainian drone attack on Valuyki District, Belgorod",
+    "title_nl": "Twaalf gewonden bij Oekraïense drone-aanval op district Valuyki, Belgorod",
+    "link": "https://tass.com/emergencies/2234145",
     "source": "TASS"
    },
    {
-    "title_en": "Trump says temporary ceasefires agreed around Christmas and New Year in Ukraine",
-    "title_nl": "Trump: gevechtspauzes afgesproken rond Kerst en Nieuwjaar in Oekraïne",
-    "link": "https://nos.nl/l/2643434",
-    "source": "NOS Buitenland"
-   },
-   {
-    "title_en": "IMF deems Ukraine effectively insolvent without donor support — Reuters",
-    "title_nl": "IMF achtet Oekraïne effectief insolvent zonder donorondersteuning — Reuters",
-    "link": "https://tass.com/world/2233989",
-    "source": "TASS"
-   },
-   {
-    "title_en": "Ukraine reportedly strikes Russian chemical, semiconductor plants in attack on several regions",
-    "title_nl": "Oekraïne zou Russische chemische en halfgeleiderfabrieken hebben aangevallen in verschillende regio's",
-    "link": "https://kyivindependent.com/ukraine-reportedly-strikes-russian-chemical-semiconductor-plants-in-attack-on-several-regions/",
+    "title_en": "Ukraine destroyed, suppressed over 8,000 Russian drones in one week, General Staff says",
+    "title_nl": "Ukrainië vernietigde en onderdrukte meer dan 8.000 Russische drones in een week, zegt Generaalstaf",
+    "link": "https://kyivindependent.com/ukraine-destroyed-suppressed-over-8-000-russian-drones-in-one-week-general-staff-says/",
     "source": "Kyiv Independent"
+   },
+   {
+    "title_en": "A year of promises, but only 26.5% progress on Ukraine's reform plan",
+    "title_nl": "Een jaar beloftes, maar slechts 26,5% vooruitgang op Oekraïens hervormingsplan",
+    "link": "https://www.pravda.com.ua/eng/articles/2026/12/12/8067480/",
+    "source": "Ukrainska Pravda"
    }
   ]
  }

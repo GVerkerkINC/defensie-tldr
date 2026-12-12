@@ -137,9 +137,21 @@
  },
  {
   "date": "2026-12-12",
-  "count": 13,
-  "fighting": 13,
+  "count": 11,
+  "fighting": 11,
   "top": [
+   {
+    "title_en": "South Korea, US Agree to Resume Nuclear-Powered Submarine Talks",
+    "title_nl": "Zuid‑Korea en VS komen overeen gesprekken over kernonderzeeërs te hervatten",
+    "link": "https://thedefensepost.com/2026/12/12/south-korea-us-agree-to-resume-nuclear-powered-submarine-talks/",
+    "source": "The Defense Post"
+   },
+   {
+    "title_en": "Vietnam‑South Korea defence cooperation focuses on depth, effectiveness and content",
+    "title_nl": "De defensiesamenwerking tussen Vietnam en Zuid-Korea is gericht op diepgang, effectiviteit en inhoud",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdllzbVNQVkZubXF4Zzc2cV9ESG1MXy1rWF9VZlk2ZzhFNHRYTWQ4YjA1dXJNc01iRWlSSjd1THlObHdXdkJPZFBsbFRMTFJibmpsdFVncUk3WGtKQnZWcVVCeGhZY1pPS3IzejZ3cFY0WFdMN1dUQ0ZUbnpPd3RCSVhkblg5ZXdLektqQW1WaTNRRmtVd0FCY0NRMGFpVnc3dEJFRWRQMA?oc=5",
+    "source": "Vietnam.vn"
+   },
    {
     "title_en": "Kim Jong Un plans to open nearly 100 facilities across North Korea",
     "title_nl": "Kim Jong Un wil bijna 100 faciliteiten openen in Noord-Korea",
@@ -157,18 +169,6 @@
     "title_nl": "Geen noodzaak om Europees conflict naar Oost-Azië te brengen — Zuid-Koreaanse diplomaat",
     "link": "https://tass.com/world/2233773",
     "source": "TASS"
-   },
-   {
-    "title_en": "Russia’s Iskander system can neutralize Japanese-produced Type-25 missiles — expert",
-    "title_nl": "Russische Iskander kan Japanse Type‑25 raketten neutraliseren — expert",
-    "link": "https://tass.com/defense/2233755",
-    "source": "TASS"
-   },
-   {
-    "title_en": "Hanwha Aerospace unveils seven combat vehicle prototypes in South Korea",
-    "title_nl": "Hanwha Aerospace onthult zeven gevechtsvoertuig‑prototypes in Zuid‑Korea",
-    "link": "https://www.army-technology.com/news/hanwha-aerospace-combat-vehicles/",
-    "source": "Army Technology"
    }
   ]
  }

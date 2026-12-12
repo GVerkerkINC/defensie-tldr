@@ -125,32 +125,38 @@
  },
  {
   "date": "2026-12-12",
-  "count": 4,
-  "fighting": 4,
+  "count": 14,
+  "fighting": 14,
   "top": [
    {
-    "title_en": "Iran war live: Houthi missiles target Riyadh as Yemen fighting escalates",
-    "title_nl": "Iran-oorlog live: Houthi-raketten richten zich op Riyad terwijl gevechten in Jemen oplopen",
-    "link": "https://www.aljazeera.com/news/liveblog/2026/12/12/iran-war-live-houthi-missiles-target-riyadh-as-yemen-fighting-escalates?traffic_source=rss",
+    "title_en": "At least 55 killed in Saudi airstrike on prison in Yemen",
+    "title_nl": "Zeker 55 doden bij Saudische luchtaanval op gevangenis in Jemen",
+    "link": "https://nos.nl/l/2643550",
+    "source": "NOS Buitenland"
+   },
+   {
+    "title_en": "Four killed in drone attack on coastguard HQ in Yemen’s Aden: Authorities",
+    "title_nl": "Vier doden bij drone-aanval op kustwachtcentrale in Aden, Jemen: Autoriteiten",
+    "link": "https://www.aljazeera.com/news/2026/12/12/four-killed-in-drone-attack-on-coastguard-hq-in-yemens-aden-authorities?traffic_source=rss",
     "source": "Al Jazeera"
    },
    {
-    "title_en": "Saudi Arabia Is “Sweeping Everything” Off the Artillery Shell Marketplace, Ukrainian Arms Maker Warns",
-    "title_nl": "Saoedi-Arabië “veegt alles weg” van de artillerie‑schietmarkt, Oekraïense wapenfabrikant waarschuwt",
-    "link": "https://www.twz.com/news-features/saudi-arabia-is-sweeping-everything-off-the-artillery-shell-marketplace-ukrainian-arms-maker-warns",
-    "source": "The War Zone"
-   },
-   {
-    "title_en": "Fighting escalates in Yemen as Houthi restrictions on besieged Taiz tighten",
-    "title_nl": "Gevechten escaleren in Jemen nu Houthi-beperkingen in belegerde Taiz verstrakken",
-    "link": "https://www.aljazeera.com/news/2026/12/11/fighting-escalates-in-yemen-as-houthi-restrictions-on-besieged-taiz-tighten?traffic_source=rss",
+    "title_en": "Why have they cut aid? Hungry Yemenis struggle to feed families amid war",
+    "title_nl": "Waarom is de hulp afgesneden? Hongerende Jemenieten worstelen om gezinnen te voeden tijdens oorlog",
+    "link": "https://www.aljazeera.com/news/2026/12/12/why-have-they-cut-aid-hungry-yemenis-struggle-to-feed-families-amid-war?traffic_source=rss",
     "source": "Al Jazeera"
    },
    {
-    "title_en": "Saudi‑backed telecom company aims to weaken Yemen’s Houthis",
-    "title_nl": "Door Saoedi‑ondersteunde telecomonderneming wil invloed op Houthi’s in Jemen verminderen",
-    "link": "https://www.aljazeera.com/news/2026/12/11/can-a-government-backed-telecoms-company-weaken-yemens-houthis?traffic_source=rss",
-    "source": "Al Jazeera"
+    "title_en": "PM Shehbaz says maritime security linked to economic security",
+    "title_nl": "PM Shehbaz zegt maritieme veiligheid gekoppeld aan economische veiligheid",
+    "link": "https://www.dawn.com/news/2050766/pm-shehbaz-says-maritime-security-linked-to-economic-security",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "Houthis Tell Riyadh Financial District, Jeddah Port to Evacuate",
+    "title_nl": "Houthis roepen evacuatie op in financiële wijk Riyad en haven Jeddah",
+    "link": "https://thedefensepost.com/2026/12/12/houthis-tell-riyadh-financial-district-jeddah-port-to-evacuate/",
+    "source": "The Defense Post"
    }
   ]
  }

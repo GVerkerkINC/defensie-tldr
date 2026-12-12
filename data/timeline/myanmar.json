@@ -89,9 +89,21 @@
  },
  {
   "date": "2026-12-12",
-  "count": 6,
-  "fighting": 6,
+  "count": 7,
+  "fighting": 7,
   "top": [
+   {
+    "title_en": "Myanmar nationals returned from Malaysia despite risks of persecution",
+    "title_nl": "Myanmar-nationale teruggestuurd vanuit Maleisië ondanks risico op vervolging",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/myanmar-nationals-returned-from-malaysia-despite-risks-of-persecution?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Deported from Malaysia, 1,450 Myanmar nationals arrive in Yangon",
+    "title_nl": "Deporteerde Myanmarezen uit Maleisië arriveren in Yangon",
+    "link": "https://www.aljazeera.com/news/2026/12/12/deported-from-malaysia-1450-myanmar-nationals-arrive-in-yangon?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
    {
     "title_en": "Min Aung Hlaing Calls for Corruption‑Free Myanmar as Graft Worsens",
     "title_nl": "Min Aung Hlaing roept op tot corruptievrij Myanmar terwijl omkoping toeneemt",
@@ -108,18 +120,6 @@
     "title_en": "Scammers penetrate Myanmar military enclave, China backs regime",
     "title_nl": "Oplichters dringen binnen in militaire enclaves Myanmar, China steunt regime",
     "link": "https://www.irrawaddy.com/news/china-briefing/scammers-penetrate-military-enclave-china-and-india-covet-kachins-riches-and-more.html",
-    "source": "The Irrawaddy"
-   },
-   {
-    "title_en": "Myanmar regime intensifies crackdown on illegal Thai imports",
-    "title_nl": "Myanmar-regime versterkt optreden tegen illegale Thaise importen",
-    "link": "https://www.irrawaddy.com/news/burma/myanmar-regime-intensifies-crackdown-on-illegal-imports-from-thailand.html",
-    "source": "The Irrawaddy"
-   },
-   {
-    "title_en": "Myanmar Regime Grants Oil Licenses in War-Torn Anyar Belt",
-    "title_nl": "Myanmar-regime verstrekt olielicenties in oorlogsgewoeste Anyar-regio",
-    "link": "https://www.irrawaddy.com/business/myanmar-regime-grants-oil-licenses-in-war-torn-anyar-belt.html",
     "source": "The Irrawaddy"
    }
   ]

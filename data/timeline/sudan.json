@@ -113,9 +113,21 @@
  },
  {
   "date": "2026-12-12",
-  "count": 7,
-  "fighting": 7,
+  "count": 8,
+  "fighting": 8,
   "top": [
+   {
+    "title_en": "The daily struggle of Sudanese families to access safe drinking water",
+    "title_nl": "De dagelijkse strijd van Soedanese gezinnen om veilig drinkwater te krijgen",
+    "link": "https://www.aljazeera.com/features/2026/12/12/the-daily-struggle-of-sudanese-families-to-access-safe-drinking-water?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "UN Renews Sudan Arms Embargo for Two Months Without Drone Curbs",
+    "title_nl": "VN verlengt wapenembargo voor Soedan met twee maanden, zonder drone‑beperkingen",
+    "link": "https://thedefensepost.com/2026/12/12/un-renews-sudan-arms-embargo-for-two-months-without-drone-curbs/",
+    "source": "The Defense Post"
+   },
    {
     "title_en": "IMF approves $1.2bn disbursement for Pakistan, urges reform momentum amid high economic risks",
     "title_nl": "IMF keurt $1,2 mrd uitbetaling voor Pakistan goed en dringt aan op hervormingsimpuls te midden van hoge economische risico's",
@@ -133,18 +145,6 @@
     "title_nl": "Werk hervat om middeleeuwse kerk in Soedan op te graven",
     "link": "https://www.taipeitimes.com/News/world/archives/2026/12/12/2003869351",
     "source": "Taipei Times"
-   },
-   {
-    "title_en": "IMF Board to Review Pakistan's Loan Programs",
-    "title_nl": "IMF-raad bespreekt leningsprogramma's van Pakistan",
-    "link": "https://www.dawn.com/news/2050589/imf-board-to-take-up-pakistans-loan-programmes",
-    "source": "Dawn"
-   },
-   {
-    "title_en": "Sections of huge medieval church unearthed in Sudan",
-    "title_nl": "Delen van enorme middeleeuwse kerk opgegraven in Soedan",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/sections-of-huge-medieval-church-are-unearthed-in-sudan?traffic_source=rss",
-    "source": "Al Jazeera"
    }
   ]
  }
