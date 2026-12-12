@@ -7,6 +7,8 @@ name: Vertalingen (Lees meer)
 #    (the site also picks them up on every other deploy, which happens about every 15 minutes)
 # See scripts/fulltext.py and the README ("Lees meer: vertalingen vooraf").
 
+# Started every hour at :30 by the Cloudflare scheduler (cloudflare/scheduler): GitHub's own schedules
+# in this repository do not fire reliably. The cron below is only a backup.
 on:
   schedule:
     - cron: "41 * * * *"
