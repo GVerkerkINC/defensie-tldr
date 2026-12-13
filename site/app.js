@@ -87,7 +87,7 @@ const I18N = {
     world: "Wereldoverzicht",
     back_world: "← Terug naar wereldoverzicht",
     conflict_news: "Belangrijkste nieuws",
-    highlights: "Hoogtepunten",
+    pc_more: "Meer over dit conflict", pc_less: "Minder tonen", cn_more: (n) => `Meer conflictnieuws (${n})`, legend: "Legenda",
     conflicts: "Lopende conflicten",
     latest: "Alle nieuws",
     search: "Zoeken…",
@@ -246,7 +246,7 @@ const I18N = {
     world: "World overview",
     back_world: "← Back to world overview",
     conflict_news: "Top news",
-    highlights: "Highlights",
+    pc_more: "More on this conflict", pc_less: "Show less", cn_more: (n) => `More conflict news (${n})`, legend: "Legend",
     conflicts: "Ongoing conflicts",
     latest: "All news",
     search: "Search…",
@@ -443,7 +443,7 @@ function renderNewsPage() {
   if (c && state.partyFor !== c.key) { state.party = 0; state.partyFor = c.key; }
   $("#conf-reset").hidden = !c;
   if (typeof renderTimeBars === "function") { tLoadDays(() => timeApply(true)); }
-  renderConflictNews(); renderPanel(); requestAnimationFrame(updateScrollHints); renderMap(); renderConflictList(); renderHighlights(); renderField(); renderFilters(); renderNews();
+  renderConflictNews(); renderPanel(); requestAnimationFrame(updateScrollHints); renderMap(); renderConflictList(); renderField(); renderFilters(); renderNews();
 }
 const currentConflict = () => state.data.conflicts.find((c) => c.key === state.conflict) || null;
 const stOf = (c) => c.review ? "review" : (c.status?.status || "active");
@@ -458,6 +458,15 @@ function rankedFrom(list, key) {
     .sort((a, b) => b.score - a.score).map((x) => x.it);
 }
 
+// Map legend folds away on a phone (button shown only there by CSS)
+$("#legend-toggle").addEventListener("click", (e) => {
+  const open = $(".col-map").classList.toggle("legend-open"); e.currentTarget.setAttribute("aria-expanded", open);
+});
+const CN_FIRST = 8;
+$("#conf-news").addEventListener("click", (e) => {
+  const b = e.target.closest(".cn-more"); if (!b) return;
+  state.confNewsOpen = state.conflict; $("#conf-news .cn-extra").classList.add("open"); b.remove();
+});
 function renderConflictNews() {
   // One scrollable column: the 2 most important articles as full cards, then the rest newest first,
   // then related articles (systems used in this conflict).
@@ -475,9 +484,15 @@ function renderConflictNews() {
     related = state.data.items.filter((it) => !it.conflicts.includes(key) && (it.systems || []).some((s) => sysIds.has(s))).slice(0, 8);
   }
   const box = $("#conf-news");
-  box.innerHTML = top.length ? top.map((it) => card(it)).join("") +
-    rest.map((it) => card(it)).join("") +
-    (related.length ? `<h3 class="sub-h">${t("related")}</h3>` + related.map((it) => card(it, { compact: true, noImage: true })).join("") : "")
+  // Below 1150px the column has no scroll box of its own, so on a phone only the first CN_FIRST articles
+  // show and the rest opens with a button (on a wide screen everything is in the scroll box as before).
+  const all = [...top, ...rest];
+  const extra = all.length - CN_FIRST + related.length;
+  const open = state.confNewsOpen === key;
+  box.innerHTML = top.length ? all.slice(0, CN_FIRST).map((it) => card(it)).join("") +
+    `<div class="cn-extra ${open ? "open" : ""}">` + all.slice(CN_FIRST).map((it) => card(it)).join("") +
+    (related.length ? `<h3 class="sub-h">${t("related")}</h3>` + related.map((it) => card(it, { compact: true, noImage: true })).join("") : "") + `</div>` +
+    (extra > 0 && !open ? `<button type="button" class="cn-more">${t("cn_more", all.length > CN_FIRST ? all.length - CN_FIRST : related.length)} ▾</button>` : "")
     : `<p class="empty">${t("empty")}</p>`;
   box.scrollTop = 0;
 }
@@ -510,13 +525,15 @@ function renderPanel() {
   const side = (list, i) => `<ul class="party ${state.party === i ? "on" : ""}" data-party="${i}" role="button" tabindex="0">` + (list || []).map((p) => `<li>${p.flag ? flag(p.flag, p.name[state.lang]) : `<span class="grp-icon ${p.kind === "org" ? "org" : ""}" aria-hidden="true"></span>`}<span>${esc(p.name[state.lang])}</span></li>`).join("") + "</ul>";
   const st = c.status || {};
   const tab = state.panelTab === "situation" ? "situation" : "conflict";
+  // On a phone the conflict details fold away below the "Latest" line, so the news follows right away.
+  const open = state.panelOpen === c.key;
   $("#panel").innerHTML = `
     <div class="ptabs" role="tablist">
       <button type="button" role="tab" data-ptab="conflict" aria-selected="${tab === "conflict"}" class="${tab === "conflict" ? "on" : ""}">${t("ptab_conf")}</button>
       <button type="button" role="tab" data-ptab="situation" aria-selected="${tab === "situation"}" class="${tab === "situation" ? "on" : ""}">${t("ptab_sit")}</button>
     </div>
     <div id="news-sit-panel" ${tab === "situation" ? "" : "hidden"}></div>
-    <div id="panel-conf" ${tab === "conflict" ? "" : "hidden"}>
+    <div id="panel-conf" class="${open ? "open" : ""}" ${tab === "conflict" ? "" : "hidden"}>
     <div class="facts">
       <div><span class="k">${t("since")}</span><span class="v">${start ? fmtDate(c.start) : "–"}${dur ? ` <span class="muted">(${dur})</span>` : ""}</span></div>
       ${c.start_label ? `<div class="muted small">${esc(c.start_label[state.lang])}</div>` : ""}
@@ -529,6 +546,10 @@ function renderPanel() {
       ${side(c.sides?.[1], 1)}
     </div>
     ${c.latest ? `<p class="latest"><b>${t("latestLabel")}:</b> ${esc(c.latest[state.lang])}</p>` : ""}
+    <button type="button" class="pc-toggle" aria-expanded="${open}" aria-controls="pc-more">
+      <span>${open ? t("pc_less") : t("pc_more")}</span>${CHEVRON}
+    </button>
+    <div id="pc-more" class="pc-more">
     <p class="muted">${esc(c.background[state.lang])}</p>
     ${statsHtml(c.key)}
     <div class="panel-links">
@@ -537,10 +558,11 @@ function renderPanel() {
       <a class="btn" href="#situatie?c=${esc(c.key)}">${t("sit_link")}</a>
     </div>
     ${confSystemsHtml(c.key)}
+    </div>
     </div>`;
   if (typeof renderNewsSitPanel === "function") renderNewsSitPanel();
   $("#panel").querySelectorAll("[data-party]").forEach((el) => {
-    const pick = () => { state.party = Number(el.dataset.party); renderPanel(); $("#losses-party")?.scrollIntoView({ block: "nearest", behavior: "smooth" }); };
+    const pick = () => { state.party = Number(el.dataset.party); state.panelOpen = c.key; renderPanel(); $("#losses-party")?.scrollIntoView({ block: "nearest", behavior: "smooth" }); };
     el.addEventListener("click", (e) => { if (!e.target.closest("a")) pick(); });
     el.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); pick(); } });
   });
@@ -556,7 +578,17 @@ function setPanelTab(tab) {
   $("#panel").scrollTop = 0;
   requestAnimationFrame(updateScrollHints);
 }
-$("#panel").addEventListener("click", (e) => { const b = e.target.closest("[data-ptab]"); if (b) setPanelTab(b.dataset.ptab); });
+$("#panel").addEventListener("click", (e) => {
+  const b = e.target.closest("[data-ptab]"); if (b) setPanelTab(b.dataset.ptab);
+  const tg = e.target.closest(".pc-toggle"); if (!tg) return;
+  const box = $("#panel-conf"), open = !box.classList.contains("open");
+  box.classList.toggle("open", open); tg.setAttribute("aria-expanded", open);
+  tg.querySelector("span").textContent = open ? t("pc_less") : t("pc_more");
+  state.panelOpen = open ? state.conflict : null;
+  if (!open) tg.scrollIntoView({ block: "nearest" });
+});
+// Two stacked down-chevrons; turned upside down when the section is open.
+const CHEVRON = `<svg class="chev" width="22" height="14" viewBox="0 0 22 14" aria-hidden="true"><path d="M3 2l8 5 8-5M3 7l8 5 8-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
 
 /* ------------------------------------------------------ losses per party */
 // One plain table per source (like the original layout); no verification badges here.
@@ -746,39 +778,6 @@ function renderConflictList() {
       <div class="conf-flags">${(c.sides || []).flat().filter((p) => p.flag).map((p) => `<span class="fi fi-${esc(p.flag)}" title="${esc(p.name[state.lang])}"></span>`).join("")}</div>
       ${c.latest ? `<p class="latest">${esc(c.latest[state.lang])}</p>` : `<p>${esc(c.background[state.lang])}</p>`}
     </a>`).join("");
-}
-
-/* ----------------------------------------------------------- highlights */
-function renderHighlights() {
-  const ids = byId();
-  const key = state.conflict;
-  let hls = (state.data.digest?.highlights || []).filter((h) => ids[h.id] && (!key || ids[h.id].conflicts.includes(key)));
-  if (key && hls.length < 4) {
-    // Few of the overall highlights are about this conflict: top up with its most important articles.
-    const have = new Set(hls.map((h) => h.id));
-    hls = hls.concat(rankedFor(key).filter((it) => !have.has(it.id)).slice(0, 4 - hls.length).map((it) => ({ id: it.id })));
-  }
-  const c = currentConflict();
-  $("#highlights-title").textContent = c ? `${t("highlights")}: ${c.name[state.lang]}` : t("highlights");
-  $("#highlights-section").hidden = !hls.length;
-  $("#highlights").innerHTML = hls.map((h, i) => {
-    const it = ids[h.id];
-    const why = h[state.lang] || tldr(it);
-    const more = h[`more_${state.lang}`];
-    return `<article class="hl">
-      <div class="meta"><span>${esc(it.source)}</span><span>${ago(it.published)}</span></div>
-      <a class="hl-title" href="${esc(safeUrl(it.link))}" target="_blank" rel="noopener">${esc(title(it))}</a>
-      ${why ? `<p class="why">${esc(why)}</p>` : ""}
-      <div class="hl-more" id="hl-more-${i}" hidden>
-        ${more ? `<p>${esc(more)}</p>` : ""}
-        <p><a href="${esc(safeUrl(it.link))}" target="_blank" rel="noopener">${t("read_at")} ${esc(it.source)} ↗</a></p>
-      </div>
-      <button class="link-btn" data-hl="${i}">${t("read_more")}</button>
-    </article>`;
-  }).join("");
-  document.querySelectorAll("[data-hl]").forEach((b) => b.addEventListener("click", () => {
-    const box = $(`#hl-more-${b.dataset.hl}`); box.hidden = !box.hidden; b.textContent = box.hidden ? t("read_more") : t("read_less");
-  }));
 }
 
 /* ------------------------------------------------------------ all news */
