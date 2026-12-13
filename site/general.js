@@ -135,7 +135,7 @@ async function renderGeneralPage() {
   $("#conf-heading").innerHTML = iso ? `${gFlag(iso)} ${esc(gName(iso))}` : esc(t("world"));
   $("#conf-reset").hidden = !iso;
   $("#news-col-title").textContent = iso ? t("g_news_country", gName(iso)) : t("g_news_world");
-  ["#highlights-section", "#field-section", "#timeline", "#signals", "#briefing"].forEach((s) => { const el = $(s); if (el) el.hidden = true; });
+  ["#field-section", "#timeline", "#signals", "#briefing"].forEach((s) => { const el = $(s); if (el) el.hidden = true; });
   if (!GEN.data) { $("#conf-news").innerHTML = `<p class="muted">${t("g_loading")}</p>`; $("#panel").innerHTML = ""; }
   await genLoad();
   if (state.tab !== "news" || state.mode !== "general" || state.gcountry !== iso) return;
@@ -454,7 +454,7 @@ function genModeToggle() {
     if (state.mode === "general") { renderGeneralPage(); return; }
     if (GEN.layer) { genClearMap(); GEN.for = undefined; $("#news-layers").hidden = true; $(".col-map").classList.remove("with-layers"); }
     $("#news-col-title").textContent = t("conflict_news");
-    ["#highlights-section", "#timeline", "#signals"].forEach((s) => { const el = $(s); if (el) el.hidden = false; });
+    ["#timeline", "#signals"].forEach((s) => { const el = $(s); if (el) el.hidden = false; });
     base();
     // the conflict view of the map flies back to the world when nothing is picked
   };
