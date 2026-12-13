@@ -72,5 +72,24 @@
     "source": "Al Jazeera"
    }
   ]
+ },
+ {
+  "date": "2026-12-13",
+  "count": 2,
+  "fighting": 2,
+  "top": [
+   {
+    "title_en": "Syrian activist returns to Sednaya prison where he was detained",
+    "title_nl": "Syrian activist keert terug naar Sednaya-gevangenis waar hij werd vastgehouden",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/12-12-sv-omar-alshogre-returns-saydnaya-prison-syria?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Who should be responsible for ISIL-linked detainees?",
+    "title_nl": "Wie moet verantwoordelijk zijn voor ISIL-gerelateerde gevangenen?",
+    "link": "https://www.aljazeera.com/video/inside-story/2026/12/12/who-should-be-responsible-for-isil-linked-detainees?traffic_source=rss",
+    "source": "Al Jazeera"
+   }
+  ]
  }
 ]

@@ -159,5 +159,42 @@
     "source": "The Defense Post"
    }
   ]
+ },
+ {
+  "date": "2026-12-13",
+  "count": 15,
+  "fighting": 15,
+  "top": [
+   {
+    "title_en": "Dozens die as Saudi-led air strikes escalate across Yemen",
+    "title_nl": "Tientallen sterven door door Saudi geleide luchtaanvallen in Jemen",
+    "link": "https://www.dawn.com/news/2050887/dozens-die-as-saudi-led-air-strikes-escalate-across-yemen",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "Iran war live: Tehran says air defences rebuilt; Israel kills 9 in Gaza",
+    "title_nl": "Iran oorlog live: Teheran zegt luchtdoelwitten herbouwd; Israël doodt 9 in Gaza",
+    "link": "https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Houthis claim attacks on Jeddah’s port, facilities in Saudi capital — spokesman",
+    "title_nl": "Houthi's beweren aanvallen op haven Jeddah en faciliteiten in Saoedische hoofdstad — woordvoerder",
+    "link": "https://tass.com/world/2234155",
+    "source": "TASS"
+   },
+   {
+    "title_en": "At least 55 killed in Saudi airstrike on prison in Yemen",
+    "title_nl": "Zeker 55 doden bij Saudische luchtaanval op gevangenis in Jemen",
+    "link": "https://nos.nl/l/2643550",
+    "source": "NOS Buitenland"
+   },
+   {
+    "title_en": "Four killed in drone attack on coastguard HQ in Yemen’s Aden: Authorities",
+    "title_nl": "Vier doden bij drone-aanval op kustwachtcentrale in Aden, Jemen: Autoriteiten",
+    "link": "https://www.aljazeera.com/news/2026/12/12/four-killed-in-drone-attack-on-coastguard-hq-in-yemens-aden-authorities?traffic_source=rss",
+    "source": "Al Jazeera"
+   }
+  ]
  }
 ]

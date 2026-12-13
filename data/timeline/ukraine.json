@@ -183,5 +183,42 @@
     "source": "Ukrainska Pravda"
    }
   ]
+ },
+ {
+  "date": "2026-12-13",
+  "count": 86,
+  "fighting": 86,
+  "top": [
+   {
+    "title_en": "Ukrainian Partisans Claim Sabotage of Russian Military Supply Train in Rostov",
+    "title_nl": "Oekraïense Partizanen Claimen Sabotage van Russische Militaire Voorraadtrein in Rostov",
+    "link": "https://kyivindependent.com/ukrainian-partisans-claim-sabotage-of-russian-military-supply-locomotive-in-rostov/",
+    "source": "Kyiv Independent"
+   },
+   {
+    "title_en": "Trump: Putin will join G20 in Miami online, Zelensky absent",
+    "title_nl": "Trump: Poetin neemt online deel aan G20-top in Miami, Zelensky niet aanwezig",
+    "link": "https://nos.nl/l/2643580",
+    "source": "NOS Buitenland"
+   },
+   {
+    "title_en": "Trump says Zelensky must make a deal as he loses people, country",
+    "title_nl": "Trump zegt dat Zelensky een deal moet sluiten terwijl hij mensen en land verliest",
+    "link": "https://tass.com/world/2234175",
+    "source": "TASS"
+   },
+   {
+    "title_en": "Trump says Russia is G20 member, Zelensky is not",
+    "title_nl": "Trump zegt dat Rusland G20-lid is, Zelensky niet",
+    "link": "https://tass.com/world/2234173",
+    "source": "TASS"
+   },
+   {
+    "title_en": "Ukraine begins designing its own nuclear fuel production plant",
+    "title_nl": "Oekraïne begint eigen kernbrandstofproductieplant te ontwerpen",
+    "link": "https://kyivindependent.com/ukraine-begins-designing-its-own-nuclear-fuel-production-plant/",
+    "source": "Kyiv Independent"
+   }
+  ]
  }
 ]

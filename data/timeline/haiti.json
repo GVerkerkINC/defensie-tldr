@@ -61,5 +61,24 @@
     "source": "Al Jazeera"
    }
   ]
+ },
+ {
+  "date": "2026-12-13",
+  "count": 2,
+  "fighting": 2,
+  "top": [
+   {
+    "title_en": "Haiti evacuates thousands from city near capital as forces battle gangs",
+    "title_nl": "Haïti evacueert duizenden uit stad nabij hoofdstad terwijl troepen tegen bendes vechten",
+    "link": "https://www.aljazeera.com/news/2026/12/13/haiti-evacuates-thousands-from-city-near-capital-as-forces-battle-gangs?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Haitians Flee Carrefour, Criticise Government Anti‑Gang Efforts",
+    "title_nl": "Haïtiaanse vluchtelingen uit Carrefour bekritiseren anti‑bendebeleid van de regering",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/haitians-flee-carrefour-criticise-govt-anti-gang-efforts?traffic_source=rss",
+    "source": "Al Jazeera"
+   }
+  ]
  }
 ]

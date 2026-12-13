@@ -24,31 +24,31 @@
     "to": "active"
    }
   ],
-  "fighting_7d": 206
+  "fighting_7d": 204
  },
  "gaza": {
   "status": "active",
   "since": "2023-10-07",
   "history": [],
-  "fighting_7d": 16
+  "fighting_7d": 17
  },
  "lebanon": {
   "status": "active",
   "since": "2023-10-08",
   "history": [],
-  "fighting_7d": 4
+  "fighting_7d": 5
  },
  "iran": {
   "status": "active",
   "since": "2024-04-13",
   "history": [],
-  "fighting_7d": 19
+  "fighting_7d": 21
  },
  "redsea": {
   "status": "active",
   "since": "2023-11-19",
   "history": [],
-  "fighting_7d": 14
+  "fighting_7d": 17
  },
  "syria": {
   "status": "active",
@@ -66,13 +66,13 @@
   "status": "active",
   "since": "2012-01-17",
   "history": [],
-  "fighting_7d": 6
+  "fighting_7d": 8
  },
  "drc": {
   "status": "active",
   "since": "2021-11-01",
   "history": [],
-  "fighting_7d": 5
+  "fighting_7d": 6
  },
  "somalia": {
   "status": "active",
@@ -84,7 +84,7 @@
   "status": "active",
   "since": "2021-02-01",
   "history": [],
-  "fighting_7d": 7
+  "fighting_7d": 5
  },
  "taiwan": {
   "status": "active",
@@ -102,13 +102,13 @@
   "status": "active",
   "since": "1953-07-27",
   "history": [],
-  "fighting_7d": 11
+  "fighting_7d": 10
  },
  "indopak": {
   "status": "active",
   "since": "2025-05-07",
   "history": [],
-  "fighting_7d": 38
+  "fighting_7d": 45
  },
  "caribbean": {
   "status": "active",
@@ -120,7 +120,7 @@
   "status": "active",
   "since": "2021-07-07",
   "history": [],
-  "fighting_7d": 1
+  "fighting_7d": 2
  },
  "baltic": {
   "status": "active",

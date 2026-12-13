@@ -165,5 +165,42 @@
     "source": "France 24 Afrique"
    }
   ]
+ },
+ {
+  "date": "2026-12-13",
+  "count": 5,
+  "fighting": 5,
+  "top": [
+   {
+    "title_en": "Ahsan Bhoon group wins Lahore Bar Association presidency",
+    "title_nl": "Ahsan Bhoon-groep wint presidentschap van Lahore Bar Association",
+    "link": "https://www.dawn.com/news/2050847/lawyers-choose-their-leaders-in-punjab-ahsan-bhoon-group-wins-lba-president-slot",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "Festival Zamane: Bassekou Kouyaté Uses Ngoni as a Passport for Peace",
+    "title_nl": "Festival Zamane: Bassekou Kouyaté maakt van ngoni een paspoort voor vrede",
+    "link": "https://www.rfi.fr/fr/podcasts/les-p%C3%A9pites-musicales-de-rfi/20261212-festival-zamane-bassekou-kouyat%C3%A9-fait-du-ngoni-un-passeport-pour-la-paix",
+    "source": "RFI Afrique"
+   },
+   {
+    "title_en": "Expulsion of the Mahamid from Niger: “These people believe they are Nigerien”",
+    "title_nl": "Uitzetting van de Mahamid uit Niger: “Deze mensen geloven dat ze Nigers zijn”",
+    "link": "https://www.france24.com/fr/afrique/20261212-expulsion-des-mahamid-du-niger-ces-populations-sont-convaincues-qu-elles-sont-nig%C3%A9riennes",
+    "source": "France 24 Afrique"
+   },
+   {
+    "title_en": "Norbert Zongo, killed twice",
+    "title_nl": "Norbert Zongo, twee keer vermoord",
+    "link": "https://www.rfi.fr/fr/podcasts/le-regard-de-newton-ahmed-barry/20261212-norbert-zongo-deux-fois-assassin%C3%A9",
+    "source": "RFI Afrique"
+   },
+   {
+    "title_en": "Bamako: Over 3,000 participants at Mali Kura Forum to attract investment",
+    "title_nl": "Bamako: Meer dan 3.000 deelnemers aan Mali Kura‑forum om investeringen aan te trekken",
+    "link": "https://maliactu.net/bamako-forum-mali-kura-investissement-decembre-2026/",
+    "source": "maliactu.net"
+   }
+  ]
  }
 ]

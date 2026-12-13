@@ -56,5 +56,18 @@
     "source": "Al Jazeera"
    }
   ]
+ },
+ {
+  "date": "2026-12-13",
+  "count": 1,
+  "fighting": 1,
+  "top": [
+   {
+    "title_en": "Somali military helicopter crash kills 13",
+    "title_nl": "Somalisch militair helikopterongeluk eist 13 levens",
+    "link": "https://www.aljazeera.com/news/2026/12/12/somali-military-helicopter-crash-kills-13?traffic_source=rss",
+    "source": "Al Jazeera"
+   }
+  ]
  }
 ]

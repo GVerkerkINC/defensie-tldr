@@ -183,5 +183,24 @@
     "source": "RFI Afrique"
    }
   ]
+ },
+ {
+  "date": "2026-12-13",
+  "count": 2,
+  "fighting": 2,
+  "top": [
+   {
+    "title_en": "Africa: How to get medical care without going broke? The challenge of universal health coverage",
+    "title_nl": "Afrika: hoe medische zorg krijgen zonder te verzuipen? De uitdaging van universele gezondheidszorg",
+    "link": "https://www.france24.com/fr/vid%C3%A9o/20261212-afrique-comment-se-soigner-sans-se-ruiner-le-d%C3%A9fi-de-la-couverture-sant%C3%A9-universelle",
+    "source": "France 24 Afrique"
+   },
+   {
+    "title_en": "Eastern DRC: Recent fighting displaces 150,000 people, says OCHA",
+    "title_nl": "Oost-DRC: Recente gevechten verplaatsen 150.000 mensen, zegt OCHA",
+    "link": "https://www.rfi.fr/fr/afrique/20261212-est-de-la-rdc-les-combats-r%C3%A9cents-ont-d%C3%A9plac%C3%A9-150-000-personnes-selon-ocha",
+    "source": "RFI Afrique"
+   }
+  ]
  }
 ]

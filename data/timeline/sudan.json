@@ -147,5 +147,42 @@
     "source": "Taipei Times"
    }
   ]
+ },
+ {
+  "date": "2026-12-13",
+  "count": 5,
+  "fighting": 5,
+  "top": [
+   {
+    "title_en": "The daily struggle of Sudanese families to access safe drinking water",
+    "title_nl": "De dagelijkse strijd van Soedanese gezinnen om veilig drinkwater te krijgen",
+    "link": "https://www.aljazeera.com/features/2026/12/12/the-daily-struggle-of-sudanese-families-to-access-safe-drinking-water?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "UN Renews Sudan Arms Embargo for Two Months Without Drone Curbs",
+    "title_nl": "VN verlengt wapenembargo voor Soedan met twee maanden, zonder drone‑beperkingen",
+    "link": "https://thedefensepost.com/2026/12/12/un-renews-sudan-arms-embargo-for-two-months-without-drone-curbs/",
+    "source": "The Defense Post"
+   },
+   {
+    "title_en": "IMF approves $1.2bn disbursement for Pakistan, urges reform momentum amid high economic risks",
+    "title_nl": "IMF keurt $1,2 mrd uitbetaling voor Pakistan goed en dringt aan op hervormingsimpuls te midden van hoge economische risico's",
+    "link": "https://www.dawn.com/news/2050661/imf-approves-12bn-disbursement-for-pakistan-urges-reform-momentum-amid-high-economic-risks",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "IMF board clears $1.2bn disbursement for Pakistan under two programmes",
+    "title_nl": "IMF-raad keurt $1,2 mrd uitbetaling voor Pakistan onder twee programma's goed",
+    "link": "https://www.dawn.com/news/2050661/imf-board-clears-12bn-disbursement-for-pakistan-under-two-programmes",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "Work resumes to unearth medieval church in Sudan",
+    "title_nl": "Werk hervat om middeleeuwse kerk in Soedan op te graven",
+    "link": "https://www.taipeitimes.com/News/world/archives/2026/12/12/2003869351",
+    "source": "Taipei Times"
+   }
+  ]
  }
 ]

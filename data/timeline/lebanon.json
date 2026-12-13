@@ -153,5 +153,36 @@
     "source": "Al Jazeera"
    }
   ]
+ },
+ {
+  "date": "2026-12-13",
+  "count": 4,
+  "fighting": 4,
+  "top": [
+   {
+    "title_en": "US to come up with Lebanon Sovereignty Initiative by late December — TV",
+    "title_nl": "VS lanceert Libanese Soevereiniteitsinitiatief eind december — TV",
+    "link": "https://tass.com/world/2234165",
+    "source": "TASS"
+   },
+   {
+    "title_en": "Why are tensions between Hezbollah and Lebanon’s government escalating?",
+    "title_nl": "Spanningen tussen Hezbollah en Libanese regering nemen toe",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/why-are-tensions-between-hezbollah-and-lebanons-government-escalating?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Hezbollah supporters block Beirut roads ahead of march",
+    "title_nl": "Hezbollah-ondersteuners blokkeren wegen in Beiroet vóór mars",
+    "link": "https://www.aljazeera.com/news/2026/12/12/hezbollah-supporters-close-beirut-roads-overnight-before-planned-march?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "New premier is a fragile promise of change in Israel",
+    "title_nl": "Nieuwe premier is een fragiele belofte van verandering in Israël",
+    "link": "https://www1.folha.uol.com.br/opiniao/2026/12/novo-premie-e-promessa-fragil-de-mudanca-em-israel.shtml",
+    "source": "folha.uol.com.br"
+   }
+  ]
  }
 ]
