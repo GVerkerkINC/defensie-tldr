@@ -16,6 +16,7 @@ Object.assign(I18N.nl, {
   g_most: "Meeste nieuws", g_mostly: "Vooral", g_proc: "Aankopen en contracten", g_proc_all: "Alle aankopen", g_ex: "Oefeningen",
   g_ex_now: "Nu en binnenkort", g_pick: "Klik op een land op de kaart voor het landprofiel.",
   g_sources_ok: (a, b) => `${a} van ${b} officiële bronnen leverden nieuws.`,
+  g_none_period: "Geen nieuws in deze periode. Kies een langere periode op de tijdbalk boven de kaart.",
   g_dev: "Recente ontwikkelingen", g_dev_ai: "AI-samenvatting van het nieuws van de laatste twee weken", g_dev_none: "Nog geen samenvatting; de belangrijkste berichten:",
   g_figures: "Kerncijfers", g_budget: "Defensie-uitgaven", g_gdp: "van het bbp", g_pers: "Militairen", g_imports: "Wapenimport (TIV, 5 jr)", g_exports: "Wapenexport (TIV, 5 jr)",
   g_news7: "Berichten (7 d)", g_sys: "Wapensystemen", g_sys_made: "Eigen productie", g_sys_used: "In gebruik", g_sys_ordered: "Besteld",
@@ -24,7 +25,7 @@ Object.assign(I18N.nl, {
   g_t_system: "Systeem", g_t_qty: "Aantal", g_t_status: "Status", g_t_date: "Datum", g_t_value: "Bedrag", g_t_buyer: "Land",
   g_st_announced: "aangekondigd", g_st_approved: "goedgekeurd", g_st_signed: "getekend", g_st_delivered: "geleverd",
   g_layers: "Lagen", g_l_bubbles: "Berichten per land", g_l_pins: "Plaatsen uit artikelen", g_l_places: "Industrie en bases", g_l_ex: "Oefeningen",
-  g_leg_size: "grootte = aantal berichten (7 d)", g_leg_pin: "plaats uit artikel", g_none_proc: "Geen aankopen gemeld in de laatste 30 dagen.",
+  g_leg_size: "grootte = aantal berichten in de gekozen periode", g_leg_pin: "plaats uit artikel", g_none_proc: "Geen aankopen gemeld in de laatste 30 dagen.",
   g_place_sys: "Wapensystemen van dit bedrijf", g_place_news: "In het nieuws", g_pop_sys: "Wapensystemen",
   g_kind_industry: "Industrie", g_kind_base: "Kazerne / basis", g_kind_naval: "Marinebasis", g_kind_air: "Vliegbasis", g_kind_hq: "Hoofdkwartier",
   g_articles: (n) => `${n} bericht${n === 1 ? "" : "en"}`, g_from: "Bron", g_esc: "Esc of nogmaals klikken = terug naar het overzicht",
@@ -40,6 +41,7 @@ Object.assign(I18N.en, {
   g_most: "Most news", g_mostly: "Mostly", g_proc: "Procurement and contracts", g_proc_all: "All procurement", g_ex: "Exercises",
   g_ex_now: "Now and coming up", g_pick: "Click a country on the map for its profile.",
   g_sources_ok: (a, b) => `${a} of ${b} official sources returned news.`,
+  g_none_period: "No news in this period. Pick a longer period on the time bar above the map.",
   g_dev: "Recent developments", g_dev_ai: "AI summary of the news of the last two weeks", g_dev_none: "No summary yet; the main stories:",
   g_figures: "Key figures", g_budget: "Military expenditure", g_gdp: "of GDP", g_pers: "Armed forces", g_imports: "Arms imports (TIV, 5 yr)", g_exports: "Arms exports (TIV, 5 yr)",
   g_news7: "Articles (7 d)", g_sys: "Weapon systems", g_sys_made: "Own production", g_sys_used: "In service", g_sys_ordered: "Ordered",
@@ -48,7 +50,7 @@ Object.assign(I18N.en, {
   g_t_system: "System", g_t_qty: "Qty", g_t_status: "Status", g_t_date: "Date", g_t_value: "Value", g_t_buyer: "Country",
   g_st_announced: "announced", g_st_approved: "approved", g_st_signed: "signed", g_st_delivered: "delivered",
   g_layers: "Layers", g_l_bubbles: "Articles per country", g_l_pins: "Places in articles", g_l_places: "Industry and bases", g_l_ex: "Exercises",
-  g_leg_size: "size = number of articles (7 d)", g_leg_pin: "place in article", g_none_proc: "No procurement reported in the last 30 days.",
+  g_leg_size: "size = number of articles in the chosen period", g_leg_pin: "place in article", g_none_proc: "No procurement reported in the last 30 days.",
   g_place_sys: "Weapon systems from this company", g_place_news: "In the news", g_pop_sys: "Weapon systems",
   g_kind_industry: "Industry", g_kind_base: "Barracks / base", g_kind_naval: "Naval base", g_kind_air: "Air base", g_kind_hq: "Headquarters",
   g_articles: (n) => `${n} article${n === 1 ? "" : "s"}`, g_from: "Source", g_esc: "Esc or click again = back to the overview",
@@ -62,7 +64,7 @@ const NATO_POS = [50.88, 4.42];
 
 const GEN = {
   data: null, loading: null, world: null, worldLoading: null,
-  layer: null, shapes: null, pins: null, shapeOf: {}, compare: null, for: undefined,
+  layer: null, shapes: null, bubbles: null, pins: null, shapeOf: {}, compare: null, for: undefined,
   show: Object.assign({ bubbles: true, pins: true, places: false, ex: true }, JSON.parse(localStorage.getItem("genLayers") || "{}")),
 };
 
@@ -92,9 +94,10 @@ const daysAgoIso = (n) => new Date(Date.now() - n * 864e5).toISOString();
 function genArticles(iso) {
   const D = GEN.data, out = [];
   for (const it of D.items || []) if (!iso || (it.countries || []).includes(iso)) out.push({ ...it, official: it.official !== false, g: true });
-  const news = state.data?.items || [];
+  // with a period longer than news.json covers, the time slider (reader.js) adds older days from the archive
+  const news = typeof timeItems === "function" ? timeItems() : state.data?.items || [];
   for (const it of news) {
-    const m = D.media?.[it.id];
+    const m = D.media?.[it.id] || (it.archived ? archMedia(it) : null);
     if (!m || (iso && !m.c.includes(iso))) continue;
     out.push({ ...it, countries: m.c, topic: m.t, place: m.p || null, official: it.stype === "official" });
   }
@@ -105,6 +108,31 @@ function genArticles(iso) {
     if (seen.has(k)) return false;
     seen.add(k); return true;
   });
+}
+
+// Countries and kind of an archived article, by the same rule as media_items() in scripts/general.py:
+// war reporting stays in the Conflict view unless it is about buying, industry, exercises, policy or personnel.
+function archMedia(it) {
+  const c = it.countries || [], tp = it.topic || "other";
+  if (!c.length || ((it.conflicts || []).length && (tp === "deployment" || tp === "other"))) return null;
+  return { c, t: tp };
+}
+
+// In the period of the time slider above the map (reader.js); without the slider, everything
+const genInTime = (it) => typeof inWindow !== "function" || inWindow(it.published);
+
+// Articles per country in the period of the time slider, with the most common kind of news (like counts() in general.py)
+function genCounts() {
+  const out = {};
+  for (const it of genArticles(null)) {
+    if (!genInTime(it)) continue;
+    for (const c of it.countries || []) {
+      const v = (out[c] ||= { n: 0, kinds: {} });
+      v.n++; v.kinds[it.topic || "other"] = (v.kinds[it.topic || "other"] || 0) + 1;
+    }
+  }
+  for (const v of Object.values(out)) v.top = Object.entries(v.kinds).sort((a, b) => b[1] - a[1])[0][0];
+  return out;
 }
 
 // Featured image; without one (or when it fails to load) a band in the colour of the kind of news,
@@ -149,15 +177,18 @@ async function renderGeneralPage() {
   await genLoad();
   if (state.tab !== "news" || state.mode !== "general" || state.gcountry !== iso) return;
   genNews(); genPanel(); genMap(GEN.for !== iso); GEN.for = iso;
+  // a period longer than news.json covers: older days from the archive (reader.js)
+  if (typeof tLoadDays === "function") tLoadDays(() => timeApply(true));
   requestAnimationFrame(updateScrollHints);
   renderFilters(); renderNews();
 }
 
 function genNews() {
-  const iso = state.gcountry, list = genArticles(iso);
+  const iso = state.gcountry, all = genArticles(iso), list = all.filter(genInTime);
   const off = list.filter((it) => it.official), press = list.filter((it) => !it.official);
   const box = $("#conf-news");
-  if (!list.length) { box.innerHTML = `<p class="empty">${esc(GEN.data.empty ? t("g_nodata") : t("g_none"))}</p>`; return; }
+  if (typeof TIME !== "undefined") { TIME.count.news.list = list.length; TIME.count.news.map = null; renderTimeBars(); }
+  if (!list.length) { box.innerHTML = `<p class="empty">${esc(GEN.data.empty ? t("g_nodata") : all.length ? t("g_none_period") : t("g_none"))}</p>`; return; }
   const lim = iso ? 40 : 25;
   box.innerHTML = (off.length ? `<h3 class="sub-h g-sub">${t("g_official")}</h3>` + off.slice(0, lim).map(genCard).join("") : "") +
     (press.length ? `<h3 class="sub-h g-sub">${t("g_press")}</h3>` + press.slice(0, lim).map(genCard).join("") : "");
@@ -327,23 +358,12 @@ function genMap(fit) {
       l.on("mouseover", () => { if (c !== state.gcountry) l.setStyle({ fillColor: "#2f81f7", fillOpacity: 0.12, weight: 1, opacity: 0.8 }); });
       l.on("mouseout", () => { if (c !== state.gcountry) GEN.shapes.resetStyle(l); });
       l.on("click", () => go(c === state.gcountry ? "#algemeen" : `#algemeen/${c}`));
-      l.bindTooltip(() => `${esc(gName(c))}${D.counts?.[c] ? ` · ${t("g_articles", D.counts[c].n)}` : ""}`, { sticky: true });
+      l.bindTooltip(() => `${esc(gName(c))}${GEN.counts?.[c] ? ` · ${t("g_articles", GEN.counts[c].n)}` : ""}`, { sticky: true });
     },
   }).addTo(GEN.layer);
 
-  if (GEN.show.bubbles) {
-    for (const [c, v] of Object.entries(D.counts || {})) {
-      if (c === sel) continue;
-      const pos = c === "nato" ? NATO_POS : labelPoint(c);
-      if (!pos) continue;
-      const col = TOPIC_COLORS[v.top] || TOPIC_COLORS.other;
-      const r = 8 + Math.min(16, Math.sqrt(v.n) * 2.6);
-      L.marker(pos, { icon: L.divIcon({ className: "g-bubble", iconSize: [r * 2, r * 2], iconAnchor: [r, r],
-        html: `<span style="--c:${col};width:${r * 2}px;height:${r * 2}px;opacity:${sel ? 0.55 : 0.92}">${v.n}</span>` }), zIndexOffset: 100 })
-        .bindTooltip(`${esc(gName(c))} · ${t("g_articles", v.n)} · ${esc(t("g_mostly"))}: ${esc(t("topic_" + v.top))}`)
-        .on("click", () => go(`#algemeen/${c}`)).addTo(GEN.layer);
-    }
-  }
+  GEN.bubbles = L.layerGroup().addTo(GEN.layer);
+  genDrawBubbles();
   GEN.pins = L.layerGroup().addTo(GEN.layer);
   genDrawPins();
   map.on("zoomend", genZoomPins);
@@ -366,6 +386,33 @@ function genMap(fit) {
   }
 }
 
+// A bubble per country: the number of articles in the period of the time slider, coloured by the most common kind
+function genDrawBubbles() {
+  if (!GEN.bubbles) return;
+  GEN.bubbles.clearLayers();
+  GEN.counts = genCounts();
+  if (!GEN.show.bubbles) return;
+  const sel = state.gcountry;
+  for (const [c, v] of Object.entries(GEN.counts)) {
+    if (c === sel) continue;
+    const pos = c === "nato" ? NATO_POS : labelPoint(c);
+    if (!pos) continue;
+    const col = TOPIC_COLORS[v.top] || TOPIC_COLORS.other;
+    const r = 8 + Math.min(16, Math.sqrt(v.n) * 2.6);
+    L.marker(pos, { icon: L.divIcon({ className: "g-bubble", iconSize: [r * 2, r * 2], iconAnchor: [r, r],
+      html: `<span style="--c:${col};width:${r * 2}px;height:${r * 2}px;opacity:${sel ? 0.55 : 0.92}">${v.n}</span>` }), zIndexOffset: 100 })
+      .bindTooltip(`${esc(gName(c))} · ${t("g_articles", v.n)} · ${esc(t("g_mostly"))}: ${esc(t("topic_" + v.top))}`)
+      .on("click", () => go(`#algemeen/${c}`)).addTo(GEN.bubbles);
+  }
+}
+
+// The time slider moved (reader.js): list, bubbles and pins follow; ▶ Afspelen only redraws the map
+function genTimeApply(full) {
+  if (!GEN.data || !GEN.layer) return;
+  if (full) genNews();
+  genDrawBubbles(); genDrawPins();
+}
+
 // Bounds of a country's largest part (without overseas territories such as the Caribbean Netherlands)
 function mainBounds(iso) {
   const f = (GEN.world.features || []).find((x) => x.properties.iso === iso);
@@ -385,7 +432,7 @@ function labelPoint(iso) {
 
 function genZoomPins() { if (state.mode === "general" && !state.gcountry) genDrawPins(); }
 
-// Pins: places named in articles (last 14 days), exercises, and the fixed industry/bases layer.
+// Pins: places named in articles (in the period of the time slider), exercises, and the fixed industry/bases layer.
 // On the world view only from zoom level 5, so Europe does not fill up with overlapping pins.
 // Catalogue systems as chips that open the system page (used in the map's cards)
 function popSysChips(ids, label) {
@@ -423,10 +470,9 @@ function genDrawPins() {
     }
   }
   if (GEN.show.pins) {
-    const since = daysAgoIso(14);
     const byPlace = {};
     for (const it of genArticles(iso)) {
-      if (!it.place || it.published < since) continue;
+      if (!it.place || !genInTime(it)) continue;
       const k = `${it.place.lat.toFixed(2)},${it.place.lon.toFixed(2)}`;
       (byPlace[k] ||= { place: it.place, items: [] }).items.push(it);
     }
