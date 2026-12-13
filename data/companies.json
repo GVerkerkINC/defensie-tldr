@@ -29,7 +29,8 @@
      "type_nl": "Langeafstands-luchtverdedigingsradar",
      "type_en": "Long-range air defence radar",
      "status": "prod",
-     "built": "~50"
+     "built": "~50",
+     "sys": "ground-master-400"
     },
     {
      "name": "SAMP/T NG (radar)",
@@ -42,11 +43,44 @@
      "note_en": "with MBDA (Eurosam)"
     },
     {
-     "name": "Starstreak / LMM",
-     "sub": "missiles",
-     "type_nl": "Lichte luchtdoelraketten",
-     "type_en": "Light air defence missiles",
-     "status": "prod"
+     "name": "Starstreak",
+     "sub": "sam",
+     "type_nl": "Luchtdoelraket voor korte afstand",
+     "type_en": "Short-range air defence missile",
+     "status": "prod",
+     "sys": "starstreak"
+    },
+    {
+     "name": "Sea Fire",
+     "sub": "radar_ew",
+     "type_nl": "Digitale AESA-scheepsradar (FDI)",
+     "type_en": "Digital AESA naval radar (FDI)",
+     "status": "prod",
+     "sys": "sea-fire"
+    },
+    {
+     "name": "Herakles",
+     "sub": "radar_ew",
+     "type_nl": "Multifunctionele scheepsradar (FREMM)",
+     "type_en": "Multifunction naval radar (FREMM)",
+     "status": "prod",
+     "sys": "herakles"
+    },
+    {
+     "name": "Ground Master 200",
+     "sub": "radar_ew",
+     "type_nl": "Mobiele luchtverdedigingsradar",
+     "type_en": "Mobile air defence radar",
+     "status": "prod",
+     "sys": "ground-master-200"
+    },
+    {
+     "name": "LMM (Martlet)",
+     "sub": "sam",
+     "type_nl": "Lichte multirole-raket",
+     "type_en": "Light multirole missile",
+     "status": "prod",
+     "sys": "lmm"
     }
    ],
    "shares_m": 205.7
@@ -258,7 +292,8 @@
      "built": "10",
      "order": "~6",
      "note_nl": "Block 2 voor nieuwe Nederlandse en Duitse fregatten",
-     "note_en": "Block 2 for new Dutch and German frigates"
+     "note_en": "Block 2 for new Dutch and German frigates",
+     "sys": "apar"
     },
     {
      "name": "Ground Master 200 MM/C",
@@ -267,15 +302,17 @@
      "type_en": "Mobile air defence radar",
      "status": "prod",
      "built": "~60",
-     "order": "~20"
+     "order": "~20",
+     "sys": "ground-master-200"
     },
     {
-     "name": "NS50 / NS100 / NS200",
+     "name": "NS50 / NS100",
      "sub": "radar_ew",
      "type_nl": "Middelgrote marineradar",
      "type_en": "Medium naval radar",
      "status": "prod",
-     "built": "~40"
+     "built": "~40",
+     "sys": "ns100"
     },
     {
      "name": "Goalkeeper",
@@ -283,7 +320,41 @@
      "type_nl": "Nabijheidsverdediging voor schepen",
      "type_en": "Ship close-in weapon system",
      "status": "ended",
-     "built": "~70"
+     "built": "~70",
+     "sys": "goalkeeper"
+    },
+    {
+     "name": "SMART-S Mk2",
+     "sub": "radar_ew",
+     "type_nl": "3D-zoekradar voor fregatten en korvetten",
+     "type_en": "3D surveillance radar for frigates and corvettes",
+     "status": "prod",
+     "sys": "smart-s",
+     "built": "~40"
+    },
+    {
+     "name": "Sea Master 400",
+     "sub": "radar_ew",
+     "type_nl": "AESA-radar met vaste vlakken (I-MAST)",
+     "type_en": "Fixed-face AESA radar (I-MAST)",
+     "status": "prod",
+     "sys": "sea-master-400"
+    },
+    {
+     "name": "NS200",
+     "sub": "radar_ew",
+     "type_nl": "4D AESA-radar voor grote schepen",
+     "type_en": "4D AESA radar for large ships",
+     "status": "prod",
+     "sys": "ns200"
+    },
+    {
+     "name": "Squire",
+     "sub": "radar_ew",
+     "type_nl": "Draagbare grondbewakingsradar",
+     "type_en": "Man-portable ground surveillance radar",
+     "status": "prod",
+     "sys": "squire"
     }
    ]
   },
@@ -312,7 +383,8 @@
      "type_nl": "Anti-onderzeebootfregat (NL en BE)",
      "type_en": "Anti-submarine frigate (NL and BE)",
      "status": "prod",
-     "order": "4"
+     "order": "4",
+     "sys": "asw-frigate"
     },
     {
      "name": "F126 (Niedersachsen-klasse)",
@@ -322,7 +394,8 @@
      "status": "prod",
      "order": "~6",
      "note_nl": "vertraagd; Duitsland zocht in 2025 hulp bij NVL/Rheinmetall",
-     "note_en": "delayed; Germany brought in NVL/Rheinmetall in 2025"
+     "note_en": "delayed; Germany brought in NVL/Rheinmetall in 2025",
+     "sys": "f126"
     },
     {
      "name": "Holland-klasse",
@@ -330,7 +403,8 @@
      "type_nl": "Oceaangaand patrouilleschip",
      "type_en": "Offshore patrol vessel",
      "status": "ended",
-     "built": "4"
+     "built": "4",
+     "sys": "holland-class"
     }
    ]
   },
@@ -486,7 +560,8 @@
      "sub": "mbt",
      "type_nl": "Nieuwe gevechtstank",
      "type_en": "New main battle tank",
-     "status": "dev"
+     "status": "dev",
+     "sys": "kf51-panther"
     }
    ],
    "shares_m": 45.8
@@ -554,7 +629,8 @@
      "type_nl": "Beschermd patrouillevoertuig",
      "type_en": "Protected patrol vehicle",
      "status": "prod",
-     "built": "~1.000"
+     "built": "~1.000",
+     "sys": "dingo-2"
     }
    ]
   },
@@ -581,7 +657,8 @@
      "type_en": "Air defence radar (incl. IRIS-T SLM)",
      "status": "prod",
      "built": "~40",
-     "order": "~50"
+     "order": "~50",
+     "sys": "trml-4d"
     },
     {
      "name": "TRS-4D",
@@ -589,7 +666,8 @@
      "type_nl": "Marineradar",
      "type_en": "Naval radar",
      "status": "prod",
-     "built": "~30"
+     "built": "~30",
+     "sys": "trs-4d"
     },
     {
      "name": "Kalætron",
@@ -667,7 +745,8 @@
      "type_nl": "Exportonderzeeboot",
      "type_en": "Export submarine",
      "status": "prod",
-     "built": "~15"
+     "built": "~15",
+     "sys": "type-214"
     },
     {
      "name": "MEKO A-200",
@@ -675,7 +754,8 @@
      "type_nl": "Fregat",
      "type_en": "Frigate",
      "status": "prod",
-     "built": "~10"
+     "built": "~10",
+     "sys": "meko-a200"
     }
    ],
    "shares_m": 63.5
@@ -715,14 +795,16 @@
      "type_nl": "Tank- en transportvliegtuig",
      "type_en": "Tanker-transport",
      "status": "prod",
-     "built": "~70"
+     "built": "~70",
+     "sys": "a330-mrtt"
     },
     {
      "name": "Eurodrone",
      "sub": "uav",
      "type_nl": "Middelgrote drone",
      "type_en": "Medium-altitude drone",
-     "status": "dev"
+     "status": "dev",
+     "sys": "eurodrone"
     }
    ]
   },
@@ -768,7 +850,8 @@
      "type_en": "Nuclear attack submarine",
      "status": "prod",
      "built": "~4",
-     "order": "~2"
+     "order": "~2",
+     "sys": "suffren"
     },
     {
      "name": "FDI",
@@ -777,7 +860,8 @@
      "type_en": "Frigate",
      "status": "prod",
      "built": "~2",
-     "order": "~7"
+     "order": "~7",
+     "sys": "fdi"
     },
     {
      "name": "Scorpène",
@@ -786,7 +870,8 @@
      "type_en": "Export submarine",
      "status": "prod",
      "built": "~15",
-     "order": "~6"
+     "order": "~6",
+     "sys": "scorpene"
     }
    ]
   },
@@ -823,7 +908,8 @@
      "type_nl": "Gevechtsvliegtuig",
      "type_en": "Combat aircraft",
      "status": "ended",
-     "built": "601"
+     "built": "601",
+     "sys": "mirage-2000"
     }
    ],
    "shares_m": 78.4
@@ -872,14 +958,24 @@
      "type_nl": "Lucht-luchtraket",
      "type_en": "Air-to-air missile",
      "status": "prod",
-     "countries": 8
+     "countries": 8,
+     "sys": "meteor"
     },
     {
      "name": "Brimstone",
      "sub": "missiles",
      "type_nl": "Precisieraket",
      "type_en": "Precision missile",
-     "status": "prod"
+     "status": "prod",
+     "sys": "brimstone"
+    },
+    {
+     "name": "CAMM / Sea Ceptor",
+     "sub": "sam",
+     "type_nl": "Luchtdoelraket (Sky Sabre, Sea Ceptor)",
+     "type_en": "Air defence missile (Sky Sabre, Sea Ceptor)",
+     "status": "prod",
+     "sys": "camm"
     }
    ]
   },
@@ -913,7 +1009,8 @@
      "type_en": "Guided bomb",
      "status": "prod",
      "note_nl": "~1.200 per jaar (doel 2025)",
-     "note_en": "~1,200 a year (2025 target)"
+     "note_en": "~1,200 a year (2025 target)",
+     "sys": "aasm-hammer"
     },
     {
      "name": "Patroller",
@@ -951,7 +1048,8 @@
      "type_nl": "Gevechtstank",
      "type_en": "Main battle tank",
      "status": "ended",
-     "built": "~860"
+     "built": "~860",
+     "sys": "leclerc"
     },
     {
      "name": "VBCI",
@@ -959,7 +1057,8 @@
      "type_nl": "Infanteriegevechtsvoertuig",
      "type_en": "Infantry fighting vehicle",
      "status": "prod",
-     "built": "~630"
+     "built": "~630",
+     "sys": "vbci"
     }
    ]
   },
@@ -998,7 +1097,8 @@
      "type_en": "Nuclear attack submarine",
      "status": "prod",
      "built": "~6",
-     "order": "1"
+     "order": "1",
+     "sys": "astute"
     },
     {
      "name": "Dreadnought-klasse",
@@ -1032,6 +1132,14 @@
      "type_en": "Wheeled howitzer (Bofors)",
      "status": "prod",
      "sys": "archer"
+    },
+    {
+     "name": "SAMPSON",
+     "sub": "radar_ew",
+     "type_nl": "Multifunctionele scheepsradar (Type 45)",
+     "type_en": "Multifunction naval radar (Type 45)",
+     "status": "prod",
+     "sys": "sampson"
     }
    ],
    "shares_m": 3010
@@ -1060,7 +1168,8 @@
      "status": "prod",
      "order": "~10",
      "note_nl": "VK 5, Polen 3, Indonesië 2",
-     "note_en": "UK 5, Poland 3, Indonesia 2"
+     "note_en": "UK 5, Poland 3, Indonesia 2",
+     "sys": "type-31"
     },
     {
      "name": "Queen Elizabeth-klasse",
@@ -1068,7 +1177,8 @@
      "type_nl": "Vliegdekschip (eindassemblage)",
      "type_en": "Aircraft carrier (final assembly)",
      "status": "ended",
-     "built": "2"
+     "built": "2",
+     "sys": "queen-elizabeth"
     }
    ],
    "shares_m": 505
@@ -1113,7 +1223,8 @@
      "type_nl": "Terugstootloos wapen",
      "type_en": "Recoilless weapon",
      "status": "prod",
-     "countries": 40
+     "countries": 40,
+     "sys": "carl-gustaf"
     },
     {
      "name": "GlobalEye",
@@ -1122,14 +1233,16 @@
      "type_en": "Airborne early warning",
      "status": "prod",
      "built": "~6",
-     "order": "~6"
+     "order": "~6",
+     "sys": "globaleye"
     },
     {
      "name": "Giraffe",
      "sub": "radar_ew",
      "type_nl": "Luchtverdedigingsradar",
      "type_en": "Air defence radar",
-     "status": "prod"
+     "status": "prod",
+     "sys": "giraffe"
     }
    ],
    "shares_m": 544
@@ -1150,7 +1263,8 @@
      "type_nl": "Onderzeeboot",
      "type_en": "Submarine",
      "status": "prod",
-     "order": "2"
+     "order": "2",
+     "sys": "a26"
     },
     {
      "name": "Gotland-klasse",
@@ -1166,7 +1280,8 @@
      "type_nl": "Stealthkorvet",
      "type_en": "Stealth corvette",
      "status": "ended",
-     "built": "5"
+     "built": "5",
+     "sys": "visby"
     }
    ]
   },
@@ -1197,7 +1312,8 @@
      "type_nl": "Amfibisch rupsvoertuig",
      "type_en": "Amphibious tracked vehicle",
      "status": "prod",
-     "built": "~1.000"
+     "built": "~1.000",
+     "sys": "bvs10"
     }
    ]
   },
@@ -1383,7 +1499,8 @@
      "type_nl": "Draagbare luchtdoelraket",
      "type_en": "Man-portable air defence missile",
      "status": "prod",
-     "countries": 8
+     "countries": 8,
+     "sys": "piorun"
     },
     {
      "name": "Grot",
@@ -1406,7 +1523,8 @@
      "sub": "artillery",
      "type_nl": "Pantserhouwitser (HSW)",
      "type_en": "Self-propelled howitzer (HSW)",
-     "status": "prod"
+     "status": "prod",
+     "sys": "krab"
     }
    ]
   },
@@ -1427,7 +1545,8 @@
      "type_en": "Self-propelled howitzer",
      "status": "prod",
      "built": "~180",
-     "order": "~150"
+     "order": "~150",
+     "sys": "krab"
     },
     {
      "name": "Borsuk",
@@ -1436,7 +1555,8 @@
      "type_en": "Infantry fighting vehicle",
      "status": "prod",
      "built": "~20",
-     "order": "~110"
+     "order": "~110",
+     "sys": "borsuk"
     },
     {
      "name": "Rak",
@@ -1470,14 +1590,16 @@
      "type_nl": "Zware helikopter",
      "type_en": "Heavy helicopter",
      "status": "prod",
-     "built": "~200"
+     "built": "~200",
+     "sys": "aw101"
     },
     {
      "name": "AW149",
      "sub": "helicopter",
      "type_nl": "Middelzware helikopter",
      "type_en": "Medium helicopter",
-     "status": "prod"
+     "status": "prod",
+     "sys": "aw149"
     },
     {
      "name": "M-346",
@@ -1541,7 +1663,8 @@
      "status": "prod",
      "order": "~2",
      "note_nl": "programma in 2025 ingekort",
-     "note_en": "programme cut back in 2025"
+     "note_en": "programme cut back in 2025",
+     "sys": "constellation"
     }
    ],
    "shares_m": 324
@@ -1569,7 +1692,8 @@
      "type_nl": "Fregat",
      "type_en": "Frigate",
      "status": "prod",
-     "order": "5"
+     "order": "5",
+     "sys": "f-110"
     },
     {
      "name": "S-80 Plus",
@@ -1578,7 +1702,8 @@
      "type_en": "Submarine",
      "status": "prod",
      "built": "~1",
-     "order": "~3"
+     "order": "~3",
+     "sys": "s-80"
     },
     {
      "name": "Álvaro de Bazán (F-100)",
@@ -1730,7 +1855,8 @@
      "type_en": "Patriot interceptor",
      "status": "prod",
      "note_nl": "~600 per jaar (2025)",
-     "note_en": "~600 a year (2025)"
+     "note_en": "~600 a year (2025)",
+     "sys": "patriot"
     },
     {
      "name": "THAAD",
@@ -1742,6 +1868,14 @@
      "built": "~9",
      "unit_nl": "batterijen",
      "unit_en": "batteries"
+    },
+    {
+     "name": "Aegis / SPY-1",
+     "sub": "radar_ew",
+     "type_nl": "Gevechtssysteem en scheepsradar",
+     "type_en": "Combat system and naval radar",
+     "status": "prod",
+     "sys": "spy-1"
     }
    ],
    "shares_m": 233
@@ -1798,7 +1932,40 @@
      "type_nl": "Lucht-luchtraket",
      "type_en": "Air-to-air missile",
      "status": "prod",
-     "countries": 40
+     "countries": 40,
+     "sys": "amraam"
+    },
+    {
+     "name": "Stinger",
+     "sub": "sam",
+     "type_nl": "Draagbare luchtdoelraket",
+     "type_en": "Man-portable air defence missile",
+     "status": "prod",
+     "sys": "stinger"
+    },
+    {
+     "name": "AN/SPY-6",
+     "sub": "radar_ew",
+     "type_nl": "Scheepsradar voor lucht- en raketverdediging",
+     "type_en": "Naval air and missile defence radar",
+     "status": "prod",
+     "sys": "spy-6"
+    },
+    {
+     "name": "LTAMDS",
+     "sub": "radar_ew",
+     "type_nl": "Nieuwe Patriot-radar",
+     "type_en": "New Patriot radar",
+     "status": "prod",
+     "sys": "ltamds"
+    },
+    {
+     "name": "Phalanx",
+     "sub": "sam",
+     "type_nl": "Nabijheidsverdediging voor schepen",
+     "type_en": "Ship close-in weapon system",
+     "status": "prod",
+     "sys": "phalanx"
     }
    ],
    "shares_m": 1340
@@ -1836,7 +2003,8 @@
      "sub": "ballistic",
      "type_nl": "Nieuwe intercontinentale raket",
      "type_en": "New intercontinental missile",
-     "status": "dev"
+     "status": "dev",
+     "sys": "sentinel"
     },
     {
      "name": "IBCS",
@@ -1879,7 +2047,8 @@
      "status": "prod",
      "order": "~2",
      "note_nl": "12 gepland",
-     "note_en": "12 planned"
+     "note_en": "12 planned",
+     "sys": "columbia"
     }
    ]
   },
@@ -1900,7 +2069,8 @@
      "type_en": "Nuclear aircraft carrier",
      "status": "prod",
      "built": "1",
-     "order": "3"
+     "order": "3",
+     "sys": "ford"
     },
     {
      "name": "Virginia-klasse",
@@ -1982,7 +2152,8 @@
      "sub": "fighter",
      "type_nl": "Volgende generatie gevechtsvliegtuig",
      "type_en": "Next-generation fighter",
-     "status": "dev"
+     "status": "dev",
+     "sys": "f-47"
     }
    ],
    "shares_m": 760
@@ -2012,14 +2183,16 @@
      "type_nl": "Gewapende drone",
      "type_en": "Armed drone",
      "status": "prod",
-     "built": "~200"
+     "built": "~200",
+     "sys": "mq-1c"
     },
     {
      "name": "YFQ-42A",
      "sub": "uav",
      "type_nl": "Onbemande begeleider voor jachtvliegtuigen",
      "type_en": "Collaborative combat aircraft",
-     "status": "dev"
+     "status": "dev",
+     "sys": "yfq-42a"
     }
    ]
   },
@@ -2059,7 +2232,8 @@
      "sub": "uav",
      "type_nl": "Onbemande begeleider voor jachtvliegtuigen",
      "type_en": "Collaborative combat aircraft",
-     "status": "dev"
+     "status": "dev",
+     "sys": "yfq-44a"
     }
    ]
   },
@@ -2102,7 +2276,8 @@
      "type_nl": "Infanteriegevechtsvoertuig",
      "type_en": "Infantry fighting vehicle",
      "status": "prod",
-     "order": "129"
+     "order": "129",
+     "sys": "redback"
     }
    ],
    "shares_m": 51.6
@@ -2169,7 +2344,8 @@
      "type_en": "Light combat aircraft",
      "status": "prod",
      "built": "~200",
-     "order": "~70"
+     "order": "~70",
+     "sys": "fa-50"
     },
     {
      "name": "Surion",
@@ -2207,7 +2383,8 @@
      "built": "~9",
      "order": "~3",
      "note_nl": "Australië koos in 2025 een verbeterde versie",
-     "note_en": "Australia picked an upgraded version in 2025"
+     "note_en": "Australia picked an upgraded version in 2025",
+     "sys": "mogami"
     },
     {
      "name": "Taigei-klasse",
@@ -2216,7 +2393,8 @@
      "type_en": "Submarine",
      "status": "prod",
      "built": "~4",
-     "order": "~3"
+     "order": "~3",
+     "sys": "taigei"
     },
     {
      "name": "Type 10",
@@ -2270,14 +2448,16 @@
      "sub": "sam",
      "type_nl": "Luchtverdediging",
      "type_en": "Air defence",
-     "status": "prod"
+     "status": "prod",
+     "sys": "barak-mx"
     },
     {
      "name": "Harop",
      "sub": "loitering",
      "type_nl": "Kamikazedrone",
      "type_en": "Loitering munition",
-     "status": "prod"
+     "status": "prod",
+     "sys": "harop"
     }
    ]
   },
@@ -2331,7 +2511,8 @@
      "sub": "afv",
      "type_nl": "Actieve bescherming voor tanks",
      "type_en": "Tank active protection",
-     "status": "prod"
+     "status": "prod",
+     "sys": "trophy"
     }
    ]
   },
@@ -2368,7 +2549,8 @@
      "type_nl": "Verkenningsdrone",
      "type_en": "Reconnaissance drone",
      "status": "prod",
-     "countries": 20
+     "countries": 20,
+     "sys": "hermes-900"
     },
     {
      "name": "ATMOS",
@@ -2420,7 +2602,8 @@
      "sub": "uav",
      "type_nl": "Onbemand gevechtsvliegtuig",
      "type_en": "Unmanned combat aircraft",
-     "status": "dev"
+     "status": "dev",
+     "sys": "kizilelma"
     }
    ]
   },
@@ -2445,7 +2628,8 @@
      "sub": "sam",
      "type_nl": "Luchtverdediging",
      "type_en": "Air defence",
-     "status": "prod"
+     "status": "prod",
+     "sys": "hisar"
     },
     {
      "name": "Korkut",
@@ -2459,7 +2643,8 @@
      "sub": "sam",
      "type_nl": "Gelaagde luchtverdediging",
      "type_en": "Layered air defence",
-     "status": "dev"
+     "status": "dev",
+     "sys": "hisar"
     }
    ],
    "shares_m": 4560
@@ -2491,7 +2676,8 @@
      "type_en": "Light attack aircraft",
      "status": "prod",
      "built": "~260",
-     "countries": 20
+     "countries": 20,
+     "sys": "a-29"
     }
    ],
    "shares_m": 735
@@ -2521,7 +2707,8 @@
      "type_en": "Light combat aircraft",
      "status": "prod",
      "built": "~40",
-     "order": "~180"
+     "order": "~180",
+     "sys": "tejas"
     },
     {
      "name": "Su-30MKI (licentie)",
@@ -2690,7 +2877,8 @@
      "type_en": "Ballistic missile submarine",
      "status": "prod",
      "built": "8",
-     "order": "~2"
+     "order": "~2",
+     "sys": "borei"
     },
     {
      "name": "Yasen-klasse",
@@ -2699,7 +2887,8 @@
      "type_en": "Nuclear attack submarine",
      "status": "prod",
      "built": "~5",
-     "order": "~4"
+     "order": "~4",
+     "sys": "yasen"
     }
    ]
   },
@@ -2755,7 +2944,8 @@
      "type_nl": "Gevechtsvliegtuig",
      "type_en": "Combat aircraft",
      "status": "prod",
-     "built": "~600"
+     "built": "~600",
+     "sys": "j-10"
     },
     {
      "name": "Y-20",
@@ -2763,7 +2953,8 @@
      "type_nl": "Transportvliegtuig",
      "type_en": "Transport aircraft",
      "status": "prod",
-     "built": "~100"
+     "built": "~100",
+     "sys": "y-20"
     },
     {
      "name": "Wing Loong",
@@ -2771,7 +2962,8 @@
      "type_nl": "Gewapende drone",
      "type_en": "Armed drone",
      "status": "prod",
-     "countries": 10
+     "countries": 10,
+     "sys": "wing-loong"
     }
    ]
   },
@@ -2791,7 +2983,8 @@
      "type_nl": "Gevechtsvliegtuig",
      "type_en": "Combat aircraft",
      "status": "prod",
-     "built": "~300"
+     "built": "~300",
+     "sys": "j-16"
     },
     {
      "name": "J-15",
@@ -2806,7 +2999,8 @@
      "sub": "fighter",
      "type_nl": "Stealth-gevechtsvliegtuig",
      "type_en": "Stealth combat aircraft",
-     "status": "dev"
+     "status": "dev",
+     "sys": "j-35"
     }
    ]
   },
@@ -2839,7 +3033,8 @@
      "status": "prod",
      "built": "~30",
      "note_nl": "samen met Dalian",
-     "note_en": "with Dalian"
+     "note_en": "with Dalian",
+     "sys": "type-052d"
     },
     {
      "name": "Fujian",
@@ -2847,7 +3042,8 @@
      "type_nl": "Vliegdekschip",
      "type_en": "Aircraft carrier",
      "status": "prod",
-     "built": "1"
+     "built": "1",
+     "sys": "fujian"
     }
    ]
   },
@@ -2883,14 +3079,16 @@
      "type_en": "Wheeled howitzer",
      "status": "prod",
      "note_nl": "~20 per maand (2025)",
-     "note_en": "~20 a month (2025)"
+     "note_en": "~20 a month (2025)",
+     "sys": "bohdana"
     },
     {
      "name": "Stugna-P",
      "sub": "antitank",
      "type_nl": "Antitankraket",
      "type_en": "Anti-tank missile",
-     "status": "prod"
+     "status": "prod",
+     "sys": "stugna-p"
     }
    ]
   },

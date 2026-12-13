@@ -109,6 +109,10 @@
     "antitank": {
      "en": "Anti-tank weapons",
      "nl": "Antitankwapens"
+    },
+    "air_launched": {
+     "en": "Air-launched missiles and bombs",
+     "nl": "Lucht-lucht- en lucht-grondwapens"
     }
    }
   }
@@ -209,6 +213,32 @@
     "challenger 3",
     "challenger-2",
     "challenger-3"
+   ],
+   "used_in": {}
+  },
+  {
+   "id": "kf51-panther",
+   "name": "KF51 Panther",
+   "wiki": "Panther_KF51",
+   "sub": "mbt",
+   "origin": "de",
+   "aliases": [
+    "kf51",
+    "panther kf51",
+    "kf51 panther",
+    "kf-51"
+   ],
+   "used_in": {}
+  },
+  {
+   "id": "leclerc",
+   "name": "Leclerc",
+   "wiki": "Leclerc_tank",
+   "sub": "mbt",
+   "origin": "fr",
+   "aliases": [
+    "leclerc",
+    "leclerc xlr"
    ],
    "used_in": {}
   },
@@ -318,6 +348,60 @@
    "used_in": {}
   },
   {
+   "id": "vbci",
+   "name": "VBCI",
+   "wiki": "VBCI",
+   "sub": "afv",
+   "origin": "fr",
+   "aliases": [
+    "vbci",
+    "vbci philoctète"
+   ],
+   "used_in": {}
+  },
+  {
+   "id": "redback",
+   "name": "AS21 Redback",
+   "wiki": "Redback_(infantry_fighting_vehicle)",
+   "sub": "afv",
+   "origin": "kr",
+   "aliases": [
+    "redback",
+    "as21",
+    "as21 redback"
+   ],
+   "used_in": {}
+  },
+  {
+   "id": "borsuk",
+   "name": "Borsuk",
+   "wiki": "Borsuk_(infantry_fighting_vehicle)",
+   "sub": "afv",
+   "origin": "pl",
+   "aliases": [
+    "borsuk",
+    "ciwpz borsuk"
+   ],
+   "used_in": {}
+  },
+  {
+   "id": "trophy",
+   "name": "Trophy APS",
+   "wiki": "Trophy_(countermeasure)",
+   "sub": "afv",
+   "origin": "il",
+   "aliases": [
+    "trophy aps",
+    "trophy active protection",
+    "windbreaker"
+   ],
+   "used_in": {
+    "gaza": [
+     "il"
+    ]
+   }
+  },
+  {
    "id": "jltv",
    "name": "JLTV",
    "wiki": "Joint_Light_Tactical_Vehicle",
@@ -328,6 +412,37 @@
     "joint light tactical vehicle"
    ],
    "used_in": {}
+  },
+  {
+   "id": "dingo-2",
+   "name": "Dingo 2",
+   "wiki": "ATF_Dingo",
+   "sub": "light",
+   "origin": "de",
+   "aliases": [
+    "dingo 2",
+    "atf dingo",
+    "dingo-2"
+   ],
+   "used_in": {}
+  },
+  {
+   "id": "bvs10",
+   "name": "BvS10 / Beowulf",
+   "wiki": "BvS_10",
+   "sub": "light",
+   "origin": "se",
+   "aliases": [
+    "bvs10",
+    "bvs 10",
+    "beowulf",
+    "viking vehicle"
+   ],
+   "used_in": {
+    "ukraine": [
+     "ua"
+    ]
+   }
   },
   {
    "id": "pzh-2000",
@@ -433,6 +548,39 @@
     "rch155"
    ],
    "used_in": {}
+  },
+  {
+   "id": "krab",
+   "name": "AHS Krab",
+   "wiki": "AHS_Krab",
+   "sub": "artillery",
+   "origin": "pl",
+   "aliases": [
+    "krab howitzer",
+    "ahs krab",
+    "krab"
+   ],
+   "used_in": {
+    "ukraine": [
+     "ua"
+    ]
+   }
+  },
+  {
+   "id": "bohdana",
+   "name": "Bohdana",
+   "wiki": "2S22_Bohdana",
+   "sub": "artillery",
+   "origin": "ua",
+   "aliases": [
+    "bohdana",
+    "2s22"
+   ],
+   "used_in": {
+    "ukraine": [
+     "ua"
+    ]
+   }
   },
   {
    "id": "himars",
@@ -692,6 +840,198 @@
    "used_in": {}
   },
   {
+   "id": "goalkeeper",
+   "name": "Goalkeeper",
+   "wiki": "Goalkeeper_CIWS",
+   "sub": "sam",
+   "origin": "nl",
+   "aliases": [
+    "goalkeeper",
+    "goalkeeper ciws"
+   ],
+   "used_in": {}
+  },
+  {
+   "id": "starstreak",
+   "name": "Starstreak",
+   "wiki": "Starstreak",
+   "sub": "sam",
+   "origin": "gb",
+   "aliases": [
+    "starstreak",
+    "stormer hvm"
+   ],
+   "used_in": {
+    "ukraine": [
+     "ua"
+    ]
+   }
+  },
+  {
+   "id": "lmm",
+   "name": "LMM (Martlet)",
+   "wiki": "Lightweight_Multirole_Missile",
+   "sub": "sam",
+   "origin": "gb",
+   "aliases": [
+    "lightweight multirole missile",
+    "martlet missile",
+    "lmm missile",
+    "lmm martlet"
+   ],
+   "used_in": {
+    "ukraine": [
+     "ua"
+    ]
+   }
+  },
+  {
+   "id": "phalanx",
+   "name": "Phalanx CIWS",
+   "wiki": "Phalanx_CIWS",
+   "sub": "sam",
+   "origin": "us",
+   "aliases": [
+    "phalanx",
+    "phalanx ciws",
+    "c-ram",
+    "centurion c-ram"
+   ],
+   "used_in": {
+    "redsea": [
+     "us",
+     "gb"
+    ]
+   }
+  },
+  {
+   "id": "stinger",
+   "name": "Stinger",
+   "wiki": "FIM-92_Stinger",
+   "sub": "sam",
+   "origin": "us",
+   "aliases": [
+    "stinger",
+    "fim-92",
+    "stinger missile",
+    "avenger air defense"
+   ],
+   "used_in": {
+    "ukraine": [
+     "ua"
+    ]
+   }
+  },
+  {
+   "id": "piorun",
+   "name": "Piorun",
+   "wiki": "Piorun_(missile)",
+   "sub": "sam",
+   "origin": "pl",
+   "aliases": [
+    "piorun",
+    "grom missile"
+   ],
+   "used_in": {
+    "ukraine": [
+     "ua"
+    ]
+   }
+  },
+  {
+   "id": "camm",
+   "name": "CAMM (Sky Sabre)",
+   "wiki": "CAMM_(missile_family)",
+   "sub": "sam",
+   "origin": "gb",
+   "aliases": [
+    "camm",
+    "sky sabre",
+    "sea ceptor",
+    "land ceptor",
+    "camm-er"
+   ],
+   "used_in": {
+    "redsea": [
+     "gb"
+    ]
+   }
+  },
+  {
+   "id": "tor",
+   "name": "Tor",
+   "wiki": "Tor_missile_system",
+   "sub": "sam",
+   "origin": "ru",
+   "aliases": [
+    "tor-m1",
+    "tor-m2",
+    "tor m2",
+    "9k330",
+    "9k331",
+    "9k332",
+    "sa-15 gauntlet",
+    "tor missile system"
+   ],
+   "used_in": {
+    "ukraine": [
+     "ru",
+     "ua"
+    ]
+   }
+  },
+  {
+   "id": "hq-9",
+   "name": "HQ-9",
+   "wiki": "HQ-9",
+   "sub": "sam",
+   "origin": "cn",
+   "aliases": [
+    "hq-9",
+    "hq-9b",
+    "fd-2000",
+    "hongqi-9"
+   ],
+   "used_in": {
+    "indopak": [
+     "pk"
+    ]
+   }
+  },
+  {
+   "id": "hisar",
+   "name": "Hisar / Siper",
+   "wiki": "Hisar_(missile)",
+   "sub": "sam",
+   "origin": "tr",
+   "aliases": [
+    "hisar-a",
+    "hisar-o",
+    "hisar a",
+    "hisar o",
+    "siper",
+    "steel dome",
+    "çelik kubbe"
+   ],
+   "used_in": {}
+  },
+  {
+   "id": "barak-mx",
+   "name": "Barak MX",
+   "wiki": "Barak_8",
+   "sub": "sam",
+   "origin": "il",
+   "aliases": [
+    "barak mx",
+    "barak-8",
+    "barak 8",
+    "barak-mx",
+    "lrsam",
+    "mrsam"
+   ],
+   "used_in": {}
+  },
+  {
    "id": "krasukha",
    "name": "Krasukha",
    "wiki": "Krasukha_(electronic_warfare_system)",
@@ -728,6 +1068,312 @@
     "tpy-2"
    ],
    "used_in": {}
+  },
+  {
+   "id": "apar",
+   "name": "APAR",
+   "wiki": "Active_Phased_Array_Radar",
+   "sub": "radar_ew",
+   "origin": "nl",
+   "aliases": [
+    "apar",
+    "active phased array radar",
+    "apar block 2"
+   ],
+   "used_in": {}
+  },
+  {
+   "id": "smart-s",
+   "name": "SMART-S Mk2",
+   "wiki": "SMART-S_Mk2",
+   "sub": "radar_ew",
+   "origin": "nl",
+   "aliases": [
+    "smart-s",
+    "smart s mk2",
+    "smart-s mk2"
+   ],
+   "used_in": {}
+  },
+  {
+   "id": "ns100",
+   "name": "NS50 / NS100",
+   "wiki": "Thales_NS100",
+   "sub": "radar_ew",
+   "origin": "nl",
+   "aliases": [
+    "ns100",
+    "ns-100",
+    "ns50",
+    "ns-50",
+    "ns 100"
+   ],
+   "used_in": {}
+  },
+  {
+   "id": "ns200",
+   "name": "NS200",
+   "wiki": "Thales_NS200",
+   "sub": "radar_ew",
+   "origin": "nl",
+   "aliases": [
+    "ns200",
+    "ns-200",
+    "ns 200"
+   ],
+   "used_in": {}
+  },
+  {
+   "id": "sea-master-400",
+   "name": "Sea Master 400",
+   "wiki": "Thales_Sea_Master_400",
+   "sub": "radar_ew",
+   "origin": "nl",
+   "aliases": [
+    "sea master 400",
+    "seamaster 400",
+    "sm400",
+    "sm 400",
+    "i-mast 400",
+    "i-mast"
+   ],
+   "used_in": {}
+  },
+  {
+   "id": "ground-master-200",
+   "name": "Ground Master 200",
+   "wiki": "Ground_Master_200_Multi_Mission",
+   "sub": "radar_ew",
+   "origin": "fr",
+   "aliases": [
+    "ground master 200",
+    "gm200",
+    "gm 200",
+    "gm200 mm/c",
+    "ground master 200 mm/c"
+   ],
+   "used_in": {
+    "ukraine": [
+     "ua"
+    ]
+   }
+  },
+  {
+   "id": "ground-master-400",
+   "name": "Ground Master 400",
+   "wiki": "Ground_Master_400",
+   "sub": "radar_ew",
+   "origin": "fr",
+   "aliases": [
+    "ground master 400",
+    "gm400",
+    "gm 400",
+    "gm400 alpha",
+    "gm403"
+   ],
+   "used_in": {}
+  },
+  {
+   "id": "squire",
+   "name": "Squire",
+   "wiki": "Squire_(radar)",
+   "sub": "radar_ew",
+   "origin": "nl",
+   "aliases": [
+    "squire radar",
+    "squire grondradar"
+   ],
+   "used_in": {}
+  },
+  {
+   "id": "sea-fire",
+   "name": "Sea Fire",
+   "wiki": "Sea_Fire_(radar)",
+   "sub": "radar_ew",
+   "origin": "fr",
+   "aliases": [
+    "sea fire 500",
+    "seafire",
+    "sea fire radar"
+   ],
+   "used_in": {}
+  },
+  {
+   "id": "herakles",
+   "name": "Herakles",
+   "wiki": "Herakles_(radar)",
+   "sub": "radar_ew",
+   "origin": "fr",
+   "aliases": [
+    "herakles radar",
+    "herakles"
+   ],
+   "used_in": {}
+  },
+  {
+   "id": "spy-1",
+   "name": "AN/SPY-1 (Aegis)",
+   "wiki": "AN/SPY-1",
+   "sub": "radar_ew",
+   "origin": "us",
+   "aliases": [
+    "an/spy-1",
+    "spy-1",
+    "spy-1d",
+    "aegis radar",
+    "aegis combat system"
+   ],
+   "used_in": {
+    "redsea": [
+     "us"
+    ]
+   }
+  },
+  {
+   "id": "spy-6",
+   "name": "AN/SPY-6",
+   "wiki": "AN/SPY-6",
+   "sub": "radar_ew",
+   "origin": "us",
+   "aliases": [
+    "an/spy-6",
+    "spy-6",
+    "amdr",
+    "air and missile defense radar"
+   ],
+   "used_in": {}
+  },
+  {
+   "id": "sampson",
+   "name": "SAMPSON",
+   "wiki": "SAMPSON",
+   "sub": "radar_ew",
+   "origin": "gb",
+   "aliases": [
+    "sampson radar",
+    "sampson"
+   ],
+   "used_in": {
+    "redsea": [
+     "gb"
+    ]
+   }
+  },
+  {
+   "id": "trml-4d",
+   "name": "TRML-4D",
+   "wiki": "TRML-4D",
+   "sub": "radar_ew",
+   "origin": "de",
+   "aliases": [
+    "trml-4d",
+    "trml 4d"
+   ],
+   "used_in": {
+    "ukraine": [
+     "ua"
+    ]
+   }
+  },
+  {
+   "id": "trs-4d",
+   "name": "TRS-4D",
+   "wiki": "TRS-4D",
+   "sub": "radar_ew",
+   "origin": "de",
+   "aliases": [
+    "trs-4d",
+    "trs 4d"
+   ],
+   "used_in": {}
+  },
+  {
+   "id": "giraffe",
+   "name": "Giraffe",
+   "wiki": "Giraffe_radar",
+   "sub": "radar_ew",
+   "origin": "se",
+   "aliases": [
+    "giraffe radar",
+    "giraffe 4a",
+    "giraffe amb",
+    "giraffe 1x"
+   ],
+   "used_in": {}
+  },
+  {
+   "id": "ltamds",
+   "name": "LTAMDS",
+   "wiki": "Lower_Tier_Air_and_Missile_Defense_Sensor",
+   "sub": "radar_ew",
+   "origin": "us",
+   "aliases": [
+    "ltamds",
+    "lower tier air and missile defense sensor",
+    "an/mpq-80"
+   ],
+   "used_in": {}
+  },
+  {
+   "id": "firefinder",
+   "name": "AN/TPQ-36/37 Firefinder",
+   "wiki": "AN/TPQ-36_Firefinder_radar",
+   "sub": "radar_ew",
+   "origin": "us",
+   "aliases": [
+    "an/tpq-36",
+    "an/tpq-37",
+    "tpq-36",
+    "tpq-37",
+    "firefinder radar",
+    "an/tpq-50",
+    "an/tpq-53",
+    "tpq-53"
+   ],
+   "used_in": {
+    "ukraine": [
+     "ua"
+    ]
+   }
+  },
+  {
+   "id": "nebo-m",
+   "name": "Nebo-M",
+   "wiki": "Nebo-M",
+   "sub": "radar_ew",
+   "origin": "ru",
+   "aliases": [
+    "nebo-m",
+    "nebo m",
+    "55zh6m",
+    "nebo-svu"
+   ],
+   "used_in": {
+    "ukraine": [
+     "ru"
+    ]
+   }
+  },
+  {
+   "id": "elm-2084",
+   "name": "EL/M-2084",
+   "wiki": "EL/M-2084",
+   "sub": "radar_ew",
+   "origin": "il",
+   "aliases": [
+    "el/m-2084",
+    "elm-2084",
+    "elm 2084",
+    "mmr radar"
+   ],
+   "used_in": {
+    "gaza": [
+     "il"
+    ],
+    "lebanon": [
+     "il"
+    ]
+   }
   },
   {
    "id": "f-16",
@@ -902,6 +1548,189 @@
    "used_in": {}
   },
   {
+   "id": "mirage-2000",
+   "name": "Mirage 2000",
+   "wiki": "Dassault_Mirage_2000",
+   "sub": "fighter",
+   "origin": "fr",
+   "aliases": [
+    "mirage 2000",
+    "mirage-2000",
+    "mirage 2000-5",
+    "mirage 2000d"
+   ],
+   "used_in": {
+    "ukraine": [
+     "ua"
+    ],
+    "indopak": [
+     "in"
+    ]
+   }
+  },
+  {
+   "id": "fa-50",
+   "name": "FA-50",
+   "wiki": "KAI_T-50_Golden_Eagle",
+   "sub": "fighter",
+   "origin": "kr",
+   "aliases": [
+    "fa-50",
+    "fa-50pl",
+    "t-50 golden eagle",
+    "ta-50"
+   ],
+   "used_in": {}
+  },
+  {
+   "id": "j-10",
+   "name": "J-10",
+   "wiki": "Chengdu_J-10",
+   "sub": "fighter",
+   "origin": "cn",
+   "aliases": [
+    "j-10",
+    "j-10c",
+    "j-10ce",
+    "chengdu j-10"
+   ],
+   "used_in": {
+    "indopak": [
+     "pk"
+    ]
+   }
+  },
+  {
+   "id": "j-16",
+   "name": "J-16",
+   "wiki": "Shenyang_J-16",
+   "sub": "fighter",
+   "origin": "cn",
+   "aliases": [
+    "j-16",
+    "shenyang j-16"
+   ],
+   "used_in": {
+    "taiwan": [
+     "cn"
+    ],
+    "scs": [
+     "cn"
+    ]
+   }
+  },
+  {
+   "id": "j-35",
+   "name": "J-35",
+   "wiki": "Shenyang_J-35",
+   "sub": "fighter",
+   "origin": "cn",
+   "aliases": [
+    "j-35",
+    "j-35a",
+    "fc-31"
+   ],
+   "used_in": {}
+  },
+  {
+   "id": "tejas",
+   "name": "HAL Tejas",
+   "wiki": "HAL_Tejas",
+   "sub": "fighter",
+   "origin": "in",
+   "aliases": [
+    "tejas",
+    "lca tejas",
+    "tejas mk1a"
+   ],
+   "used_in": {}
+  },
+  {
+   "id": "mig-29",
+   "name": "MiG-29",
+   "wiki": "Mikoyan_MiG-29",
+   "sub": "fighter",
+   "origin": "ru",
+   "aliases": [
+    "mig-29",
+    "mig 29",
+    "mig-29s",
+    "mig-29smt"
+   ],
+   "used_in": {
+    "ukraine": [
+     "ua",
+     "ru"
+    ]
+   }
+  },
+  {
+   "id": "su-25",
+   "name": "Su-25",
+   "wiki": "Sukhoi_Su-25",
+   "sub": "fighter",
+   "origin": "ru",
+   "aliases": [
+    "su-25",
+    "su 25",
+    "frogfoot"
+   ],
+   "used_in": {
+    "ukraine": [
+     "ua",
+     "ru"
+    ]
+   }
+  },
+  {
+   "id": "tu-95",
+   "name": "Tu-95",
+   "wiki": "Tupolev_Tu-95",
+   "sub": "fighter",
+   "origin": "ru",
+   "aliases": [
+    "tu-95",
+    "tu-95ms",
+    "tu 95",
+    "bear bomber"
+   ],
+   "used_in": {
+    "ukraine": [
+     "ru"
+    ]
+   }
+  },
+  {
+   "id": "tu-22m3",
+   "name": "Tu-22M3",
+   "wiki": "Tupolev_Tu-22M",
+   "sub": "fighter",
+   "origin": "ru",
+   "aliases": [
+    "tu-22m3",
+    "tu-22m",
+    "tu 22m3",
+    "backfire"
+   ],
+   "used_in": {
+    "ukraine": [
+     "ru"
+    ]
+   }
+  },
+  {
+   "id": "f-47",
+   "name": "F-47",
+   "wiki": "Boeing_F-47",
+   "sub": "fighter",
+   "origin": "us",
+   "aliases": [
+    "f-47",
+    "ngad fighter"
+   ],
+   "used_in": {}
+  },
+  {
    "id": "c-390",
    "name": "C-390 Millennium",
    "wiki": "Embraer_C-390_Millennium",
@@ -962,6 +1791,91 @@
    "aliases": [
     "e-7",
     "wedgetail"
+   ],
+   "used_in": {}
+  },
+  {
+   "id": "a-50",
+   "name": "A-50",
+   "wiki": "Beriev_A-50",
+   "sub": "support_aircraft",
+   "origin": "ru",
+   "aliases": [
+    "a-50",
+    "a-50u",
+    "beriev a-50",
+    "mainstay"
+   ],
+   "used_in": {
+    "ukraine": [
+     "ru"
+    ]
+   }
+  },
+  {
+   "id": "a330-mrtt",
+   "name": "A330 MRTT",
+   "wiki": "Airbus_A330_MRTT",
+   "sub": "support_aircraft",
+   "origin": "eu",
+   "aliases": [
+    "a330 mrtt",
+    "mrtt",
+    "kc-30a",
+    "voyager tanker"
+   ],
+   "used_in": {}
+  },
+  {
+   "id": "globaleye",
+   "name": "GlobalEye",
+   "wiki": "Saab_GlobalEye",
+   "sub": "support_aircraft",
+   "origin": "se",
+   "aliases": [
+    "globaleye",
+    "saab globaleye",
+    "erieye er"
+   ],
+   "used_in": {}
+  },
+  {
+   "id": "e-3",
+   "name": "E-3 Sentry (AWACS)",
+   "wiki": "Boeing_E-3_Sentry",
+   "sub": "support_aircraft",
+   "origin": "us",
+   "aliases": [
+    "e-3 sentry",
+    "e-3a",
+    "awacs",
+    "nato awacs"
+   ],
+   "used_in": {}
+  },
+  {
+   "id": "y-20",
+   "name": "Y-20",
+   "wiki": "Xi'an_Y-20",
+   "sub": "support_aircraft",
+   "origin": "cn",
+   "aliases": [
+    "y-20",
+    "kunpeng",
+    "y-20u"
+   ],
+   "used_in": {}
+  },
+  {
+   "id": "a-29",
+   "name": "A-29 Super Tucano",
+   "wiki": "Embraer_EMB_314_Super_Tucano",
+   "sub": "support_aircraft",
+   "origin": "br",
+   "aliases": [
+    "super tucano",
+    "a-29",
+    "emb 314"
    ],
    "used_in": {}
   },
@@ -1050,6 +1964,32 @@
    "used_in": {}
   },
   {
+   "id": "aw101",
+   "name": "AW101",
+   "wiki": "AgustaWestland_AW101",
+   "sub": "helicopter",
+   "origin": "it",
+   "aliases": [
+    "aw101",
+    "merlin helicopter",
+    "ch-149 cormorant",
+    "aw-101"
+   ],
+   "used_in": {}
+  },
+  {
+   "id": "aw149",
+   "name": "AW149",
+   "wiki": "AgustaWestland_AW149",
+   "sub": "helicopter",
+   "origin": "it",
+   "aliases": [
+    "aw149",
+    "aw-149"
+   ],
+   "used_in": {}
+  },
+  {
    "id": "tb2",
    "name": "Bayraktar TB2",
    "wiki": "Baykar_Bayraktar_TB2",
@@ -1120,6 +2060,108 @@
    "used_in": {}
   },
   {
+   "id": "eurodrone",
+   "name": "Eurodrone",
+   "wiki": "Eurodrone",
+   "sub": "uav",
+   "origin": "eu",
+   "aliases": [
+    "eurodrone",
+    "euromale",
+    "male rpas"
+   ],
+   "used_in": {}
+  },
+  {
+   "id": "mq-1c",
+   "name": "MQ-1C Gray Eagle",
+   "wiki": "General_Atomics_MQ-1C_Gray_Eagle",
+   "sub": "uav",
+   "origin": "us",
+   "aliases": [
+    "gray eagle",
+    "mq-1c",
+    "grey eagle"
+   ],
+   "used_in": {}
+  },
+  {
+   "id": "yfq-42a",
+   "name": "YFQ-42A",
+   "wiki": "General_Atomics_YFQ-42A",
+   "sub": "uav",
+   "origin": "us",
+   "aliases": [
+    "yfq-42a",
+    "yfq-42",
+    "collaborative combat aircraft",
+    "cca drone"
+   ],
+   "used_in": {}
+  },
+  {
+   "id": "yfq-44a",
+   "name": "YFQ-44A Fury",
+   "wiki": "Anduril_YFQ-44A_Fury",
+   "sub": "uav",
+   "origin": "us",
+   "aliases": [
+    "yfq-44a",
+    "yfq-44",
+    "anduril fury"
+   ],
+   "used_in": {}
+  },
+  {
+   "id": "hermes-900",
+   "name": "Hermes 900",
+   "wiki": "Elbit_Hermes_900",
+   "sub": "uav",
+   "origin": "il",
+   "aliases": [
+    "hermes 900",
+    "hermes 450",
+    "hermes-900",
+    "hermes-450",
+    "zik drone"
+   ],
+   "used_in": {
+    "gaza": [
+     "il"
+    ],
+    "lebanon": [
+     "il"
+    ]
+   }
+  },
+  {
+   "id": "kizilelma",
+   "name": "Bayraktar Kızılelma",
+   "wiki": "Baykar_Bayraktar_Kızılelma",
+   "sub": "uav",
+   "origin": "tr",
+   "aliases": [
+    "kizilelma",
+    "kızılelma",
+    "bayraktar kizilelma"
+   ],
+   "used_in": {}
+  },
+  {
+   "id": "wing-loong",
+   "name": "Wing Loong II",
+   "wiki": "CAIG_Wing_Loong_II",
+   "sub": "uav",
+   "origin": "cn",
+   "aliases": [
+    "wing loong",
+    "wing loong ii",
+    "wing loong 2",
+    "gj-2"
+   ],
+   "used_in": {}
+  },
+  {
    "id": "shahed-136",
    "name": "Shahed-136 / Geran-2",
    "wiki": "HESA_Shahed_136",
@@ -1164,6 +2206,23 @@
     "switchblade"
    ],
    "used_in": {}
+  },
+  {
+   "id": "harop",
+   "name": "Harop",
+   "wiki": "IAI_Harop",
+   "sub": "loitering",
+   "origin": "il",
+   "aliases": [
+    "harop",
+    "harpy drone",
+    "iai harop"
+   ],
+   "used_in": {
+    "indopak": [
+     "in"
+    ]
+   }
   },
   {
    "id": "magura-v5",
@@ -1258,8 +2317,7 @@
    "sub": "surface",
    "origin": "fr",
    "aliases": [
-    "fremm",
-    "constellation-class"
+    "fremm"
    ],
    "used_in": {}
   },
@@ -1273,6 +2331,209 @@
     "type 055",
     "type-055",
     "renhai"
+   ],
+   "used_in": {}
+  },
+  {
+   "id": "asw-frigate",
+   "name": "ASW frigate (Netherlands/Belgium)",
+   "wiki": "Anti-Submarine_Warfare_Frigate",
+   "sub": "surface",
+   "origin": "nl",
+   "aliases": [
+    "asw-fregat",
+    "asw frigate",
+    "aswf",
+    "anti-submarine warfare frigate"
+   ],
+   "used_in": {}
+  },
+  {
+   "id": "f126",
+   "name": "F126 (Niedersachsen class)",
+   "wiki": "F126_frigate",
+   "sub": "surface",
+   "origin": "de",
+   "aliases": [
+    "f126",
+    "niedersachsen-klasse",
+    "niedersachsen class"
+   ],
+   "used_in": {}
+  },
+  {
+   "id": "meko-a200",
+   "name": "MEKO A-200",
+   "wiki": "MEKO_A-200",
+   "sub": "surface",
+   "origin": "de",
+   "aliases": [
+    "meko a-200",
+    "meko a200",
+    "meko-a200",
+    "al aziz class"
+   ],
+   "used_in": {}
+  },
+  {
+   "id": "fdi",
+   "name": "FDI (Amiral Ronarc'h class)",
+   "wiki": "Frégate_de_défense_et_d'intervention",
+   "sub": "surface",
+   "origin": "fr",
+   "aliases": [
+    "fdi frigate",
+    "fdi hn",
+    "amiral ronarc'h",
+    "frégate de défense et d'intervention",
+    "kimon"
+   ],
+   "used_in": {}
+  },
+  {
+   "id": "type-31",
+   "name": "Type 31 (Inspiration class)",
+   "wiki": "Type_31_frigate",
+   "sub": "surface",
+   "origin": "gb",
+   "aliases": [
+    "type 31",
+    "arrowhead 140",
+    "inspiration-class",
+    "hms venturer",
+    "miecznik"
+   ],
+   "used_in": {}
+  },
+  {
+   "id": "queen-elizabeth",
+   "name": "Queen Elizabeth class",
+   "wiki": "Queen_Elizabeth-class_aircraft_carrier",
+   "sub": "surface",
+   "origin": "gb",
+   "aliases": [
+    "queen elizabeth-class",
+    "hms queen elizabeth",
+    "hms prince of wales",
+    "queen elizabeth class"
+   ],
+   "used_in": {}
+  },
+  {
+   "id": "visby",
+   "name": "Visby class",
+   "wiki": "Visby-class_corvette",
+   "sub": "surface",
+   "origin": "se",
+   "aliases": [
+    "visby-class",
+    "visby class",
+    "visby corvette"
+   ],
+   "used_in": {
+    "baltic": [
+     "se"
+    ]
+   }
+  },
+  {
+   "id": "constellation",
+   "name": "Constellation class",
+   "wiki": "Constellation-class_frigate",
+   "sub": "surface",
+   "origin": "us",
+   "aliases": [
+    "constellation-class",
+    "constellation class",
+    "ffg-62",
+    "uss constellation"
+   ],
+   "used_in": {}
+  },
+  {
+   "id": "f-110",
+   "name": "F-110 (Bonifaz class)",
+   "wiki": "Bonifaz-class_frigate",
+   "sub": "surface",
+   "origin": "es",
+   "aliases": [
+    "f-110",
+    "f110",
+    "bonifaz class",
+    "bonifaz-klasse"
+   ],
+   "used_in": {}
+  },
+  {
+   "id": "ford",
+   "name": "Gerald R. Ford class",
+   "wiki": "Gerald_R._Ford-class_aircraft_carrier",
+   "sub": "surface",
+   "origin": "us",
+   "aliases": [
+    "ford-class",
+    "gerald r. ford",
+    "uss gerald r. ford",
+    "uss gerald ford",
+    "cvn-78"
+   ],
+   "used_in": {
+    "caribbean": [
+     "us"
+    ]
+   }
+  },
+  {
+   "id": "type-052d",
+   "name": "Type 052D (Luyang III)",
+   "wiki": "Type_052D_destroyer",
+   "sub": "surface",
+   "origin": "cn",
+   "aliases": [
+    "type 052d",
+    "luyang iii",
+    "052d destroyer"
+   ],
+   "used_in": {
+    "taiwan": [
+     "cn"
+    ],
+    "scs": [
+     "cn"
+    ]
+   }
+  },
+  {
+   "id": "fujian",
+   "name": "Fujian (Type 003)",
+   "wiki": "Chinese_aircraft_carrier_Fujian",
+   "sub": "surface",
+   "origin": "cn",
+   "aliases": [
+    "fujian carrier",
+    "type 003",
+    "fujian aircraft carrier",
+    "cv-18"
+   ],
+   "used_in": {
+    "taiwan": [
+     "cn"
+    ],
+    "scs": [
+     "cn"
+    ]
+   }
+  },
+  {
+   "id": "mogami",
+   "name": "Mogami class",
+   "wiki": "Mogami-class_frigate",
+   "sub": "surface",
+   "origin": "jp",
+   "aliases": [
+    "mogami-class",
+    "mogami class",
+    "mogami frigate"
    ],
    "used_in": {}
   },
@@ -1351,6 +2612,145 @@
    "used_in": {}
   },
   {
+   "id": "astute",
+   "name": "Astute class",
+   "wiki": "Astute-class_submarine",
+   "sub": "submarine",
+   "origin": "gb",
+   "aliases": [
+    "astute-class",
+    "astute class",
+    "hms astute",
+    "hms anson"
+   ],
+   "used_in": {}
+  },
+  {
+   "id": "suffren",
+   "name": "Suffren class (Barracuda)",
+   "wiki": "Suffren-class_submarine",
+   "sub": "submarine",
+   "origin": "fr",
+   "aliases": [
+    "suffren-class",
+    "barracuda class",
+    "suffren class"
+   ],
+   "used_in": {}
+  },
+  {
+   "id": "scorpene",
+   "name": "Scorpène",
+   "wiki": "Scorpène-class_submarine",
+   "sub": "submarine",
+   "origin": "fr",
+   "aliases": [
+    "scorpène",
+    "scorpene",
+    "kalvari class",
+    "riachuelo"
+   ],
+   "used_in": {}
+  },
+  {
+   "id": "a26",
+   "name": "A26 (Blekinge class)",
+   "wiki": "Blekinge-class_submarine",
+   "sub": "submarine",
+   "origin": "se",
+   "aliases": [
+    "a26",
+    "blekinge-klasse",
+    "blekinge class"
+   ],
+   "used_in": {
+    "baltic": [
+     "se"
+    ]
+   }
+  },
+  {
+   "id": "s-80",
+   "name": "S-80 Plus (Isaac Peral class)",
+   "wiki": "S-80_Plus-class_submarine",
+   "sub": "submarine",
+   "origin": "es",
+   "aliases": [
+    "s-80",
+    "s-80 plus",
+    "isaac peral"
+   ],
+   "used_in": {}
+  },
+  {
+   "id": "columbia",
+   "name": "Columbia class",
+   "wiki": "Columbia-class_submarine",
+   "sub": "submarine",
+   "origin": "us",
+   "aliases": [
+    "columbia-class",
+    "columbia class",
+    "ssbn-826"
+   ],
+   "used_in": {}
+  },
+  {
+   "id": "borei",
+   "name": "Borei class",
+   "wiki": "Borei-class_submarine",
+   "sub": "submarine",
+   "origin": "ru",
+   "aliases": [
+    "borei",
+    "borei-class",
+    "borey",
+    "project 955"
+   ],
+   "used_in": {}
+  },
+  {
+   "id": "yasen",
+   "name": "Yasen class",
+   "wiki": "Yasen-class_submarine",
+   "sub": "submarine",
+   "origin": "ru",
+   "aliases": [
+    "yasen",
+    "yasen-m",
+    "yasen-class",
+    "project 885"
+   ],
+   "used_in": {}
+  },
+  {
+   "id": "taigei",
+   "name": "Taigei class",
+   "wiki": "Taigei-class_submarine",
+   "sub": "submarine",
+   "origin": "jp",
+   "aliases": [
+    "taigei",
+    "taigei-class"
+   ],
+   "used_in": {}
+  },
+  {
+   "id": "type-214",
+   "name": "Type 214",
+   "wiki": "Type_214_submarine",
+   "sub": "submarine",
+   "origin": "de",
+   "aliases": [
+    "type 214",
+    "type-214",
+    "son won-il class",
+    "reis class",
+    "papanikolis"
+   ],
+   "used_in": {}
+  },
+  {
    "id": "ropucha",
    "name": "Ropucha-class landing ship",
    "wiki": "Ropucha-class_landing_ship",
@@ -1364,6 +2764,40 @@
      "ru"
     ]
    }
+  },
+  {
+   "id": "holland-class",
+   "name": "Holland class",
+   "wiki": "Holland-class_offshore_patrol_vessel",
+   "sub": "other_ship",
+   "origin": "nl",
+   "aliases": [
+    "holland-klasse",
+    "holland-class",
+    "zr.ms. holland",
+    "zr.ms. zeeland",
+    "zr.ms. friesland",
+    "zr.ms. groningen"
+   ],
+   "used_in": {
+    "caribbean": [
+     "nl"
+    ]
+   }
+  },
+  {
+   "id": "karel-doorman-jss",
+   "name": "Zr.Ms. Karel Doorman (JSS)",
+   "wiki": "HNLMS_Karel_Doorman_(A833)",
+   "sub": "other_ship",
+   "origin": "nl",
+   "aliases": [
+    "joint support ship",
+    "karel doorman jss",
+    "zr.ms. karel doorman (a833)",
+    "a833"
+   ],
+   "used_in": {}
   },
   {
    "id": "iskander",
@@ -1427,6 +2861,19 @@
    "aliases": [
     "prsm",
     "precision strike missile"
+   ],
+   "used_in": {}
+  },
+  {
+   "id": "sentinel",
+   "name": "LGM-35 Sentinel",
+   "wiki": "LGM-35_Sentinel",
+   "sub": "ballistic",
+   "origin": "us",
+   "aliases": [
+    "lgm-35",
+    "sentinel icbm",
+    "gbsd"
    ],
    "used_in": {}
   },
@@ -1597,6 +3044,105 @@
     "spike er"
    ],
    "used_in": {}
+  },
+  {
+   "id": "carl-gustaf",
+   "name": "Carl Gustaf",
+   "wiki": "Carl_Gustaf_8.4cm_recoilless_rifle",
+   "sub": "antitank",
+   "origin": "se",
+   "aliases": [
+    "carl gustaf",
+    "carl-gustaf",
+    "m4 carl gustaf",
+    "maaws"
+   ],
+   "used_in": {
+    "ukraine": [
+     "ua"
+    ]
+   }
+  },
+  {
+   "id": "stugna-p",
+   "name": "Stugna-P",
+   "wiki": "Stugna-P",
+   "sub": "antitank",
+   "origin": "ua",
+   "aliases": [
+    "stugna-p",
+    "stugna p",
+    "skif atgm"
+   ],
+   "used_in": {
+    "ukraine": [
+     "ua"
+    ]
+   }
+  },
+  {
+   "id": "amraam",
+   "name": "AIM-120 AMRAAM",
+   "wiki": "AIM-120_AMRAAM",
+   "sub": "air_launched",
+   "origin": "us",
+   "aliases": [
+    "amraam",
+    "aim-120",
+    "aim-120d",
+    "aim-120c"
+   ],
+   "used_in": {
+    "ukraine": [
+     "ua"
+    ]
+   }
+  },
+  {
+   "id": "meteor",
+   "name": "Meteor",
+   "wiki": "Meteor_(missile)",
+   "sub": "air_launched",
+   "origin": "eu",
+   "aliases": [
+    "meteor missile",
+    "meteor bvraam",
+    "mbda meteor"
+   ],
+   "used_in": {}
+  },
+  {
+   "id": "brimstone",
+   "name": "Brimstone",
+   "wiki": "Brimstone_(missile)",
+   "sub": "air_launched",
+   "origin": "gb",
+   "aliases": [
+    "brimstone missile",
+    "brimstone"
+   ],
+   "used_in": {
+    "ukraine": [
+     "ua"
+    ]
+   }
+  },
+  {
+   "id": "aasm-hammer",
+   "name": "AASM Hammer",
+   "wiki": "AASM_Hammer",
+   "sub": "air_launched",
+   "origin": "fr",
+   "aliases": [
+    "aasm hammer",
+    "aasm",
+    "hammer bomb"
+   ],
+   "used_in": {
+    "ukraine": [
+     "ua"
+    ]
+   }
   }
  ]
 }
