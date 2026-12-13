@@ -370,7 +370,8 @@
     "as21",
     "as21 redback"
    ],
-   "used_in": {}
+   "used_in": {},
+   "no_photo": true
   },
   {
    "id": "borsuk",
@@ -865,7 +866,8 @@
     "ukraine": [
      "ua"
     ]
-   }
+   },
+   "no_photo": true
   },
   {
    "id": "lmm",
@@ -883,7 +885,8 @@
     "ukraine": [
      "ua"
     ]
-   }
+   },
+   "no_photo": true
   },
   {
    "id": "phalanx",
@@ -955,7 +958,8 @@
     "redsea": [
      "gb"
     ]
-   }
+   },
+   "no_photo": true
   },
   {
    "id": "tor",
@@ -1121,7 +1125,8 @@
     "ns-200",
     "ns 200"
    ],
-   "used_in": {}
+   "used_in": {},
+   "no_photo": true
   },
   {
    "id": "sea-master-400",
@@ -1183,7 +1188,8 @@
     "squire radar",
     "squire grondradar"
    ],
-   "used_in": {}
+   "used_in": {},
+   "no_photo": true
   },
   {
    "id": "sea-fire",
@@ -1196,7 +1202,8 @@
     "seafire",
     "sea fire radar"
    ],
-   "used_in": {}
+   "used_in": {},
+   "no_photo": true
   },
   {
    "id": "herakles",
@@ -1273,7 +1280,8 @@
     "ukraine": [
      "ua"
     ]
-   }
+   },
+   "no_photo": true
   },
   {
    "id": "trs-4d",
@@ -1285,7 +1293,8 @@
     "trs-4d",
     "trs 4d"
    ],
-   "used_in": {}
+   "used_in": {},
+   "no_photo": true
   },
   {
    "id": "giraffe",
@@ -1312,7 +1321,8 @@
     "lower tier air and missile defense sensor",
     "an/mpq-80"
    ],
-   "used_in": {}
+   "used_in": {},
+   "no_photo": true
   },
   {
    "id": "firefinder",
@@ -2373,7 +2383,8 @@
     "meko-a200",
     "al aziz class"
    ],
-   "used_in": {}
+   "used_in": {},
+   "no_photo": true
   },
   {
    "id": "fdi",
@@ -2680,7 +2691,8 @@
     "s-80 plus",
     "isaac peral"
    ],
-   "used_in": {}
+   "used_in": {},
+   "no_photo": true
   },
   {
    "id": "columbia",

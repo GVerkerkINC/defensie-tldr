@@ -514,7 +514,7 @@ def write_systems(doc, items):
                     "aliases": s.get("aliases", []),
                     "conflicts": conflicts,
                     "articles": [it["id"] for it in rel][:12],
-                    "image": images.get(s["id"]) or (details.get(s["id"]) or {}).get("image"),
+                    "image": None if s.get("no_photo") else images.get(s["id"]) or (details.get(s["id"]) or {}).get("image"),
                     "detail": details.get(s["id"]),
                     "wd": wikidata.get(s["id"])})
     SYSTEMS_OUT.parent.mkdir(parents=True, exist_ok=True)
