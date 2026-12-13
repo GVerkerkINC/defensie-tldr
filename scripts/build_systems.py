@@ -171,15 +171,29 @@ def generate(system):
     res["operators"] = list({o["iso2"]: o for o in ops}.values())
     if not img:
         img = find_image(system, art)
+    if system.get("no_photo"):
+        img = None
     return {**res, "image": img, "wiki_url": art["url"], "generated": date.today().isoformat(),
             "source": "Wikipedia (CC BY-SA), summarised with AI", "v": CARD_VERSION}
 
 
-SKIP_IMG = re.compile(r"flag|logo|emblem|insignia|roundel|map|icon|seal|coat|commons-logo|\.svg$", re.I)
+SKIP_IMG = re.compile(r"flag|logo|emblem|insignia|roundel|map|icon|seal|coat|commons-logo|users|operators|locator|"
+                      r"\.svg$", re.I)
+# A word that must also match in a Commons search, per catalogue group, so a short name such as "NS200" or
+# "Squire" does not pick up a motorcycle or a person with the same name.
+GROUP_WORDS = {"land": "military vehicle", "airdef": "radar OR missile OR air defence", "air": "aircraft OR helicopter",
+               "unmanned": "drone OR UAV", "naval": "ship OR submarine OR frigate OR navy", "missiles": "missile"}
 
 
-def find_image(system, art=None):
-    """Fallback when the article has no lead photo: a free photo used in the article, else a Commons search."""
+def _norm(text):
+    return re.sub(r"[^a-z0-9]", "", text.lower())
+
+
+def find_image(system, art=None, group=None):
+    """Fallback when the article has no lead photo: a free photo used in the article, else a Commons search.
+
+    The Commons search is strict: the search must also match a word for the kind of system (radar, ship, ...)
+    and the file name must contain the system's name, so look-alike names don't match unrelated subjects."""
     names = []
     try:
         res = api("https://en.wikipedia.org/w/api.php", action="query", prop="images", titles=system["wiki"],
@@ -190,9 +204,12 @@ def find_image(system, art=None):
     names = [n for n in names if re.search(r"\.(jpe?g|png)$", n, re.I) and not SKIP_IMG.search(n)]
     if len(names) < 3:
         try:
+            words = GROUP_WORDS.get(group or "", "military")
             res = api("https://commons.wikimedia.org/w/api.php", action="query", list="search", srnamespace="6",
-                      srsearch=f'"{system["name"]}" filetype:bitmap', srlimit="10")
-            names += [r["title"].split(":", 1)[1] for r in res["query"]["search"] if not SKIP_IMG.search(r["title"])]
+                      srsearch=f'"{system["name"]}" ({words}) filetype:bitmap', srlimit="10")
+            keys = [_norm(k) for k in [system["name"], *system.get("aliases", [])] if len(_norm(k)) >= 3]
+            names += [r["title"].split(":", 1)[1] for r in res["query"]["search"]
+                      if not SKIP_IMG.search(r["title"]) and any(k in _norm(r["title"]) for k in keys)]
         except Exception as ex:  # noqa: BLE001
             log(f"  commons search failed: {ex}")
     for n in names[:8]:
@@ -206,10 +223,16 @@ def find_image(system, art=None):
     return None
 
 
-def update_images(systems):
-    """Fetch a freely licensed Commons photo for every system (no AI needed), in batched requests."""
+def update_images(systems, groups=None):
+    """Fetch a freely licensed Commons photo for every system (no AI needed), in batched requests.
+
+    A system with "no_photo": true in data/systems.json gets none (used where the lookup found a wrong photo)."""
     images = json.loads(IMAGES.read_text(encoding="utf-8")) if IMAGES.exists() else {}
-    todo = [s for s in systems if not images.get(s["id"])]
+    for s in systems:
+        if s.get("no_photo"):
+            images.pop(s["id"], None)
+    group_of = {sub: g for g, v in (groups or {}).items() for sub in v.get("subs", {})}
+    todo = [s for s in systems if not images.get(s["id"]) and not s.get("no_photo")]
     if not todo:
         return
     # The API takes at most 50 titles per request: look them up in batches.
@@ -239,7 +262,7 @@ def update_images(systems):
     for s in todo:
         name = page_img.get(final(s["wiki"].replace("_", " "))) or page_img.get(final(s["wiki"]))
         try:
-            images[s["id"]] = commons_image(name) or find_image(s)
+            images[s["id"]] = commons_image(name) or find_image(s, group=group_of.get(s["sub"]))
         except Exception as ex:  # noqa: BLE001
             log(f"image {s['id']} failed: {ex}")
             continue
@@ -248,8 +271,9 @@ def update_images(systems):
 
 
 def main():
-    systems = json.loads((ROOT / "data" / "systems.json").read_text(encoding="utf-8"))["systems"]
-    update_images(systems)
+    catalogue = json.loads((ROOT / "data" / "systems.json").read_text(encoding="utf-8"))
+    systems = catalogue["systems"]
+    update_images(systems, catalogue["groups"])
     if os.environ.get("IMAGES_ONLY"):
         return
     details = json.loads(DETAIL.read_text(encoding="utf-8")) if DETAIL.exists() else {}

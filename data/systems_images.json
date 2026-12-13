@@ -741,13 +741,6 @@
   "license": "CC BY-SA 4.0",
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
  },
- "redback": {
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/2007_Seoul_Air_Show_025.JPG/960px-2007_Seoul_Air_Show_025.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "page": "https://commons.wikimedia.org/wiki/File:2007_Seoul_Air_Show_025.JPG",
-  "artist": "Rheo1905",
-  "license": "CC BY-SA 3.0",
-  "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
- },
  "borsuk": {
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/BWP_Borsuk_-_221114-Z-YU201-1007.jpg/960px-BWP_Borsuk_-_221114-Z-YU201-1007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "page": "https://commons.wikimedia.org/wiki/File:BWP_Borsuk_-_221114-Z-YU201-1007.jpg",
@@ -797,20 +790,6 @@
   "license": "CC BY-SA 3.0",
   "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
  },
- "starstreak": {
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/CJOAX_fires_150417-A-BG594-015.jpg/960px-CJOAX_fires_150417-A-BG594-015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "page": "https://commons.wikimedia.org/wiki/File:CJOAX_fires_150417-A-BG594-015.jpg",
-  "artist": "Capt. Joseph Bush",
-  "license": "Public domain",
-  "license_url": null
- },
- "lmm": {
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Martlet_Users.png/960px-Martlet_Users.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "page": "https://commons.wikimedia.org/wiki/File:Martlet_Users.png",
-  "artist": "TruncateVirus99",
-  "license": "CC BY-SA 4.0",
-  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
- },
  "phalanx": {
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Phalanx_CIWS_Block_1B_Full_Sized_USS_Elrod_FFG-55.jpg/960px-Phalanx_CIWS_Block_1B_Full_Sized_USS_Elrod_FFG-55.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "page": "https://commons.wikimedia.org/wiki/File:Phalanx_CIWS_Block_1B_Full_Sized_USS_Elrod_FFG-55.jpg",
@@ -831,13 +810,6 @@
   "artist": "U.S. Army photo by Paolo Bovo",
   "license": "Public domain",
   "license_url": null
- },
- "camm": {
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/CAMM_users.png/960px-CAMM_users.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "page": "https://commons.wikimedia.org/wiki/File:CAMM_users.png",
-  "artist": "C. Complojer",
-  "license": "CC0",
-  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
  },
  "tor": {
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Tor-M1_SAM_%282%29.jpg/960px-Tor-M1_SAM_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -876,13 +848,6 @@
   "license_url": null
  },
  "ns100": null,
- "ns200": {
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Bajaj_Pulsar_200_NS.jpg/960px-Bajaj_Pulsar_200_NS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "page": "https://commons.wikimedia.org/wiki/File:Bajaj_Pulsar_200_NS.jpg",
-  "artist": "25 Cents FC",
-  "license": "CC BY-SA 3.0",
-  "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
- },
  "sea-master-400": null,
  "ground-master-200": {
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Ground_Master_200_MM_at_Eurosatory.jpg/960px-Ground_Master_200_MM_at_Eurosatory.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -897,20 +862,6 @@
   "artist": "MKFI",
   "license": "Public domain",
   "license_url": null
- },
- "squire": {
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Larry_Ryan_Squire_Head_Shot2008.jpg/960px-Larry_Ryan_Squire_Head_Shot2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "page": "https://commons.wikimedia.org/wiki/File:Larry_Ryan_Squire_Head_Shot2008.jpg",
-  "artist": "Larry R. Squire's property, he was sent",
-  "license": "CC BY-SA 3.0",
-  "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
- },
- "sea-fire": {
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/PANG-render_127b.png/960px-PANG-render_127b.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "page": "https://commons.wikimedia.org/wiki/File:PANG-render_127b.png",
-  "artist": "Rama",
-  "license": "CC BY-SA 3.0 fr",
-  "license_url": "https://creativecommons.org/licenses/by-sa/3.0/fr/deed.en"
  },
  "herakles": {
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Herakles_radar-IMG_1180.JPG/960px-Herakles_radar-IMG_1180.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -940,33 +891,12 @@
   "license": "CC BY-SA 3.0",
   "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
  },
- "trml-4d": {
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/MAN_truck_of_the_Royal_Netherlands_Army_with_TRML_-Telefunken_Radar_Mobil_Luftraum%C3%BCberwachung%2C_pic1.JPG/960px-MAN_truck_of_the_Royal_Netherlands_Army_with_TRML_-Telefunken_Radar_Mobil_Luftraum%C3%BCberwachung%2C_pic1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "page": "https://commons.wikimedia.org/wiki/File:MAN_truck_of_the_Royal_Netherlands_Army_with_TRML_-Telefunken_Radar_Mobil_Luftraum%C3%BCberwachung,_pic1.JPG",
-  "artist": "Alf van Beem",
-  "license": "CC0",
-  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
- },
- "trs-4d": {
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/MAN_truck_of_the_Royal_Netherlands_Army_with_TRML_-Telefunken_Radar_Mobil_Luftraum%C3%BCberwachung%2C_pic1.JPG/960px-MAN_truck_of_the_Royal_Netherlands_Army_with_TRML_-Telefunken_Radar_Mobil_Luftraum%C3%BCberwachung%2C_pic1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "page": "https://commons.wikimedia.org/wiki/File:MAN_truck_of_the_Royal_Netherlands_Army_with_TRML_-Telefunken_Radar_Mobil_Luftraum%C3%BCberwachung,_pic1.JPG",
-  "artist": "Alf van Beem",
-  "license": "CC0",
-  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
- },
  "giraffe": {
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Giraffe_AFB-radar.jpg/960px-Giraffe_AFB-radar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "page": "https://commons.wikimedia.org/wiki/File:Giraffe_AFB-radar.jpg",
   "artist": "Duch.seb",
   "license": "CC BY-SA 3.0",
   "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
- },
- "ltamds": {
-  "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Patriot_missile_launch_b.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-  "page": "https://commons.wikimedia.org/wiki/File:Patriot_missile_launch_b.jpg",
-  "artist": "Bernd vdB",
-  "license": "Public domain",
-  "license_url": null
  },
  "firefinder": {
   "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/7f/AN_TPQ-36.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
@@ -1186,13 +1116,6 @@
   "license": "CC BY 3.0",
   "license_url": "https://creativecommons.org/licenses/by/3.0"
  },
- "meko-a200": {
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/TCG_Oru%C3%A7_Reis_%28F245%29.jpg/960px-TCG_Oru%C3%A7_Reis_%28F245%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "page": "https://commons.wikimedia.org/wiki/File:TCG_Oru%C3%A7_Reis_(F245).jpg",
-  "artist": "This image photographed by Brian Burnell with permission was uploaded to Commons by George Hutchinson.To see his entire ",
-  "license": "CC BY-SA 3.0",
-  "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
- },
  "fdi": {
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/French_frigate_Amiral_Ronarc%27h_-_08.jpg/960px-French_frigate_Amiral_Ronarc%27h_-_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "page": "https://commons.wikimedia.org/wiki/File:French_frigate_Amiral_Ronarc%27h_-_08.jpg",
@@ -1279,13 +1202,6 @@
   "license_url": "https://creativecommons.org/licenses/by/2.5/in/deed.en"
  },
  "a26": null,
- "s-80": {
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Whale_Watching%2C_Cartagena_Spain_-_Flickr_-_A_Guy_Named_Nyal.jpg/960px-Whale_Watching%2C_Cartagena_Spain_-_Flickr_-_A_Guy_Named_Nyal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "page": "https://commons.wikimedia.org/wiki/File:Whale_Watching,_Cartagena_Spain_-_Flickr_-_A_Guy_Named_Nyal.jpg",
-  "artist": "A Guy Named Nyal",
-  "license": "CC BY-SA 2.0",
-  "license_url": "https://creativecommons.org/licenses/by-sa/2.0"
- },
  "columbia": {
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Artist_rendering_of_a_Columbia-class_ballistic_missile_submarine%2C_2019_%28190306-N-N0101-125%29.jpg/960px-Artist_rendering_of_a_Columbia-class_ballistic_missile_submarine%2C_2019_%28190306-N-N0101-125%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "page": "https://commons.wikimedia.org/wiki/File:Artist_rendering_of_a_Columbia-class_ballistic_missile_submarine,_2019_(190306-N-N0101-125).jpg",
