@@ -31,6 +31,7 @@ import feedparser
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import build  # noqa: E402  (http_get, clean, llm_json, find_image, log, set_output)
 import gfields  # noqa: E402
+import images  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
@@ -420,6 +421,8 @@ def main():
                 it["place"] = {k: p[k] for k in ("name", "lat", "lon")}
     items = [it for it in items if it.get("relevant", True)]
     tag_systems(items)
+    # featured images: most articles come via Google News, whose feed has none (og:image of the page)
+    n_img = images.enrich(items, limit=int(os.environ.get("GENERAL_MAX_IMAGES", "80")), log=log)
 
     news_items, media = media_items()
     for it in news_items:  # countries for the developments summary (AI from build.py, else keywords)
@@ -443,7 +446,7 @@ def main():
                     **({"company": p["company"]} if p.get("company") else {})}
                    for p in json.loads((DATA / "places.json").read_text(encoding="utf-8"))["places"]],
     }
-    changed = FORCE or bool(new_ids) or n_ai > 0 or out["developments"] != prev.get("developments") \
+    changed = FORCE or bool(new_ids) or n_ai > 0 or n_img > 0 or out["developments"] != prev.get("developments") \
         or out["media"] != prev.get("media") or out["places"] != prev.get("places") or not prev
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")

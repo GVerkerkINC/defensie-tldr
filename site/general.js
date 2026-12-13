@@ -107,10 +107,19 @@ function genArticles(iso) {
   });
 }
 
+// Featured image; without one (or when it fails to load) a band in the colour of the kind of news,
+// with the flag and name of the source, so every card in the column has the same shape.
+function genMedia(it) {
+  const iso = it.src_iso || (it.countries || [])[0];
+  const ph = `<span class="g-ph">${iso ? gFlag(iso) : ""}<span>${esc(it.source || "")}</span></span>`;
+  const img = it.image ? `<img src="${esc(safeUrl(it.image))}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('g-noimg');this.remove()">` : "";
+  return `<div class="g-media${img ? "" : " g-noimg"}" style="--c:${TOPIC_COLORS[it.topic] || TOPIC_COLORS.other}">${ph}${img}</div>`;
+}
+
 function genCard(it) {
   const translated = it.lang && it.lang !== state.lang && it.ai;
   return `<article class="card g-card">
-    ${it.image ? `<img src="${esc(safeUrl(it.image))}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">` : ""}
+    ${genMedia(it)}
     <div class="card-body">
       <div class="meta"><span>${it.official ? `<span class="g-off">${esc(t("g_official_badge"))}</span> ` : ""}${esc(it.source)}${!it.g && typeof stypeBadge === "function" && !it.official ? stypeBadge(it) : ""}</span><span class="meta-r">${it.place && typeof locPlaceBtn === "function" ? locPlaceBtn(it.place, `data-g-pan="${it.place.lat},${it.place.lon}"`) : ""}${ago(it.published)}</span></div>
       <h3><a href="${esc(safeUrl(it.link))}" target="_blank" rel="noopener">${esc(gTitle(it))}</a></h3>
