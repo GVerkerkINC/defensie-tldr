@@ -408,7 +408,7 @@ function timeBarHtml(id) {
 }
 
 function renderTimeBars() {
-  const show = state.tab === "news" && state.mode !== "general";
+  const show = state.tab === "news";
   const nb = $("#time-bar");
   if (nb) {
     nb.hidden = !show;
@@ -421,7 +421,9 @@ function renderTimeBars() {
 
 // What the slider changes: the dots on the map and the news list next to it
 function timeApply(full) {
-  if (state.tab === "news" && state.mode !== "general") {
+  // Algemeen (general.js): the news list, the bubbles per country and the pins from articles
+  if (state.tab === "news" && state.mode === "general") { if (typeof genTimeApply === "function") genTimeApply(full); }
+  else if (state.tab === "news") {
     if (full && typeof renderConflictNews === "function") renderConflictNews();
     if (typeof SV !== "undefined" && SV.news.map && state.conflict && SV.news.for === state.conflict) { V = SV.news; redrawPosts(); }
   } else if (state.tab === "situation" && typeof SV !== "undefined" && SV.sit.map) { V = SV.sit; redrawPosts(); }
