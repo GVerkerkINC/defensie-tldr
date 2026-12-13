@@ -20329,5 +20329,795 @@
   "generated": "2026-12-12",
   "source": "Wikipedia (CC BY-SA), summarised with AI",
   "v": 2
+ },
+ "kh-101": {
+  "type_en": "Air-launched cruise missile",
+  "type_nl": "Luchtgelanceerde kruisraket",
+  "manufacturer": "Raduga",
+  "in_service": "2010s",
+  "role_en": "The Kh-101 is an air-launched cruise missile designed to replace the Kh-55 with a stealthier, aerodynamically lifting airframe. It is utilized to strike fixed targets at long stand-off ranges using digital terrain-following and satellite navigation, with claimed capabilities against small moving targets. The missile has been deployed operationally by Russian forces in both the Syrian Civil War and the Russo-Ukrainian War.",
+  "role_nl": "De Ch-101 is een luchtgelanceerde kruisraket die is ontworpen om de Ch-55 te vervangen met een stealthier, aerodynamisch liftend casco. Het wapen wordt ingezet om vaste doelen op lange afstand te treffen via digitale terreinvolging en satellietnavigatie, met geclaimde capaciteiten tegen kleine bewegende doelen. De raket is door Russische strijdkrachten operationeel gebruikt tijdens de Syrische Burgeroorlog en de Russisch-Oekraïense Oorlog.",
+  "specs": [
+   {
+    "label_en": "Length",
+    "label_nl": "Lengte",
+    "value": "7.45 m (24.4 ft)"
+   },
+   {
+    "label_en": "Launch weight",
+    "label_nl": "Startgewicht",
+    "value": "2,200–2,400 kg (4,900–5,300 lb)"
+   },
+   {
+    "label_en": "Cruising speed",
+    "label_nl": "Kruissnelheid",
+    "value": "700–720 km/h (Mach 0.57 – Mach 0.59)"
+   },
+   {
+    "label_en": "Maximum speed",
+    "label_nl": "Maximale snelheid",
+    "value": "970 km/h (Mach 0.79) / Mach 0.8"
+   },
+   {
+    "label_en": "Operational range",
+    "label_nl": "Operationeel bereik",
+    "value": "Around 3,500 km"
+   },
+   {
+    "label_en": "Flight altitude",
+    "label_nl": "Vlieghoogte",
+    "value": "30–70 m"
+   }
+  ],
+  "subsystems": [
+   {
+    "group": "propulsion",
+    "name": "TRDD-50A",
+    "desc_en": "Turbofan engine that powers the missile during flight.",
+    "desc_nl": "Turbofanmotor die de raket tijdens de vlucht aandrijft.",
+    "details": [
+     {
+      "label_en": "Thrust",
+      "label_nl": "Stuwkracht",
+      "value": "450 kgf"
+     }
+    ]
+   },
+   {
+    "group": "sensors",
+    "name": "Navigation and guidance suite",
+    "desc_en": "Uses pre-downloaded digital mapping for terrain following and satellite/inertial guidance to correct trajectory, with terminal optical tracking.",
+    "desc_nl": "Maakt gebruik van voorgeprogrammeerde digitale kaarten voor terreinvolging en satelliet-/traagheidsnavigatie voor koerscorrecties, met optische eindfasegeleiding.",
+    "details": [
+     {
+      "label_en": "Trajectory correction",
+      "label_nl": "Trajectcorrectie",
+      "value": "GLONASS / INS"
+     },
+     {
+      "label_en": "Accuracy",
+      "label_nl": "Nauwkeurigheid",
+      "value": "6–10 m"
+     },
+     {
+      "label_en": "Terminal guidance",
+      "label_nl": "Eindfasegeleiding",
+      "value": "Terminal electro-optical sensor or imaging infrared system"
+     }
+    ]
+   },
+   {
+    "group": "weapons",
+    "name": "Kh-101 conventional warhead",
+    "desc_en": "Conventional warhead configurations used on the base Kh-101 missile.",
+    "desc_nl": "Conventionele oorlogskopconfiguraties die gebruikt worden op de standaard Ch-101-raket.",
+    "details": [
+     {
+      "label_en": "Standard warhead weight",
+      "label_nl": "Standaardkopgewicht",
+      "value": "400 kg (880 lb)"
+     },
+     {
+      "label_en": "Warhead types",
+      "label_nl": "Oorlogskoptypes",
+      "value": "High-explosive, penetrating, or cluster"
+     },
+     {
+      "label_en": "Dual-warhead variant",
+      "label_nl": "Dubbele-kopvariant",
+      "value": "Second HE warhead with steel fragments (total weight approx. 800 kg)"
+     }
+    ]
+   },
+   {
+    "group": "weapons",
+    "name": "Kh-102 nuclear warhead",
+    "desc_en": "Strategic nuclear warhead fitted to the Kh-102 variant.",
+    "desc_nl": "Strategische nucleaire oorlogskop gemonteerd op de Ch-102-variant.",
+    "details": [
+     {
+      "label_en": "Yield",
+      "label_nl": "Opbrengst",
+      "value": "250 kt"
+     }
+    ]
+   },
+   {
+    "group": "protection",
+    "name": "Countermeasure and EW suite",
+    "desc_en": "Defensive countermeasures designed to protect the missile against air defenses during flight.",
+    "desc_nl": "Verdedigingsmiddelen ontworpen om de raket tijdens de vlucht te beschermen tegen luchtverdediging.",
+    "details": [
+     {
+      "label_en": "Electronic warfare",
+      "label_nl": "Elektronische oorlogsvoering",
+      "value": "Onboard EW defence system (fitted as of late 2018)"
+     },
+     {
+      "label_en": "Decoys",
+      "label_nl": "Lokmiddelen",
+      "value": "Flares released in flight (used since January 2023)"
+     }
+    ]
+   }
+  ],
+  "strengths_en": [
+   "Long operational range of approximately 3,500 km provides substantial stand-off launch capability.",
+   "Low-altitude flight profile of 30–70 m and lifting body design provide greater stealth compared to the Kh-55.",
+   "Integrated onboard self-defense systems include electronic warfare equipment and flare dispensers."
+  ],
+  "strengths_nl": [
+   "Groot operationeel bereik van circa 3.500 km maakt lanceringen op aanzienlijke veilige afstand mogelijk.",
+   "Vliegprofiel op lage hoogte (30–70 m) en een liftend rompontwerp bieden meer stealth ten opzichte van de Ch-55.",
+   "Geïntegreerde zelfverdedigingssystemen omvatten elektronische oorlogsvoering en flare-afwerpsystemen."
+  ],
+  "weaknesses_en": [
+   "Subsonic flight speed (cruising at Mach 0.57–0.59, maximum Mach 0.79–0.8) makes it vulnerable to interception.",
+   "Increasing total warhead weight to 800 kg reduces the missile's range due to lower fuel capacity."
+  ],
+  "weaknesses_nl": [
+   "Subsonische vliegsnelheid (kruissnelheid Mach 0,57–0,59, maximaal Mach 0,79–0,8) vergroot de kwetsbaarheid voor onderschepping.",
+   "Verhoging van het totale gewicht van de oorlogskop naar 800 kg vermindert het bereik door lagere brandstofcapaciteit."
+  ],
+  "operators": [
+   {
+    "iso2": "ru",
+    "country_en": "Russia",
+    "country_nl": "Rusland",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   }
+  ],
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/H101_missile.jpg/960px-H101_missile.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:H101_missile.jpg",
+   "artist": "Vslv",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "wiki_url": "https://en.wikipedia.org/wiki/Kh-101",
+  "generated": "2026-12-13",
+  "source": "Wikipedia (CC BY-SA), summarised with AI",
+  "v": 2
+ },
+ "neptune": {
+  "type_en": "Subsonic cruise missile",
+  "type_nl": "Subsone kruisvluchtwapen",
+  "manufacturer": "Luch Design Bureau",
+  "in_service": "2021–present",
+  "role_en": "The R-360 Neptune is a Ukrainian subsonic cruise missile designed to defeat surface warships and transport vessels with displacements of up to 9,000 tonnes. Operated as a mobile coastal defence system positioned up to 25 kilometres inland, it can engage ships operating individually or within convoys. The system has also been adapted with dedicated guidance systems for precision strikes against land targets, including radar and air defence installations. It remains in active operational service with Ukrainian armed forces for maritime and land-attack operations.",
+  "role_nl": "De R-360 Neptun is een Oekraïens subsone kruisvluchtwapen ontworpen voor het uitschakelen van oppervlakteschepen en transportschepen met een waterverplaatsing tot 9.000 ton. Het fungeert als een mobiel kustverdedigingssysteem dat tot 25 kilometer landinwaarts kan worden opgesteld en schepen in konvooi of individueel kan aanvallen. Het systeem is tevens aangepast met specifieke geleidingssystemen voor aanvallen op landdoelen, zoals radar- en luchtverdedigingsinstallaties. Het is actief in operationele dienst bij de Oekraïense strijdkrachten voor zowel maritieme acties als landaanvallen.",
+  "specs": [
+   {
+    "label_en": "Missile length",
+    "label_nl": "Raketlengte",
+    "value": "5.05 m"
+   },
+   {
+    "label_en": "Total weight",
+    "label_nl": "Totaalgewicht",
+    "value": "870 kg"
+   },
+   {
+    "label_en": "Warhead weight",
+    "label_nl": "Gewicht springkop",
+    "value": "150 kg"
+   },
+   {
+    "label_en": "Maximum range",
+    "label_nl": "Maximaal bereik",
+    "value": "about 300 km"
+   },
+   {
+    "label_en": "Speed",
+    "label_nl": "Snelheid",
+    "value": "Subsonic"
+   },
+   {
+    "label_en": "Target displacement limit",
+    "label_nl": "Maximale waterverplaatsing doel",
+    "value": "up to 9,000 tonnes"
+   }
+  ],
+  "subsystems": [
+   {
+    "group": "propulsion",
+    "name": "Solid-fuel booster rocket",
+    "desc_en": "Launches the missile out of its container and into the air before falling away once its propellant is expended.",
+    "desc_nl": "Lanceert de raket uit de container de lucht in en valt af zodra de brandstof is opgebruikt.",
+    "details": [
+     {
+      "label_en": "Type",
+      "label_nl": "Type",
+      "value": "Solid-fuel rocket motor"
+     }
+    ]
+   },
+   {
+    "group": "propulsion",
+    "name": "Motor Sich MS400",
+    "desc_en": "A jet engine that takes over flight propulsion after the booster stage separates, providing continuous cruise thrust.",
+    "desc_nl": "Een straalmotor die de voortstuwing overneemt nadat de boostertrap is afgeworpen en zorgt voor kruissnelheid.",
+    "details": [
+     {
+      "label_en": "Characteristics",
+      "label_nl": "Kenmerken",
+      "value": "High thrust-to-weight ratio"
+     }
+    ]
+   },
+   {
+    "group": "weapons",
+    "name": "High-explosive warhead",
+    "desc_en": "The primary payload intended to destroy naval vessels up to 9,000 tonnes as well as fortified land installations.",
+    "desc_nl": "De primaire explosieve lading bedoeld om marineschepen tot 9.000 ton en versterkte landdoelen te vernietigen.",
+    "details": [
+     {
+      "label_en": "Weight",
+      "label_nl": "Gewicht",
+      "value": "150 kg"
+     }
+    ]
+   },
+   {
+    "group": "sensors",
+    "name": "Neptune guidance and targeting system",
+    "desc_en": "Substantially upgraded electronics and targeting equipment compared to the Kh-35, including all-weather guidance and specialized land-attack seekers.",
+    "desc_nl": "Aanzienlijk verbeterde elektronica en doelzoekapparatuur ten opzichte van de Ch-35, inclusief weersonafhankelijke geleiding en speciale zoekers voor landaanvallen.",
+    "details": [
+     {
+      "label_en": "Targeting capability",
+      "label_nl": "Doelzoekcapaciteit",
+      "value": "All-weather anti-ship and land attack"
+     }
+    ]
+   },
+   {
+    "group": "other",
+    "name": "USPU-360 mobile launcher",
+    "desc_en": "A truck-mounted launcher vehicle carrying four Neptune missiles in individual transport and launch containers.",
+    "desc_nl": "Een mobiel lanceervoertuig op een vrachtwagenchassis dat vier Neptun-raketten in afzonderlijke transport- en lanceercontainers vervoert.",
+    "details": [
+     {
+      "label_en": "Chassis",
+      "label_nl": "Chassis",
+      "value": "Tatra T815-7 (prototype: KrAZ 7634)"
+     },
+     {
+      "label_en": "Capacity",
+      "label_nl": "Capaciteit",
+      "value": "4 missiles"
+     }
+    ]
+   },
+   {
+    "group": "other",
+    "name": "TZM-360 transport and reload vehicle",
+    "desc_en": "A dedicated logistical support vehicle designed to transport reserve missile containers and reload the launcher vehicle.",
+    "desc_nl": "Een logistiek ondersteuningsvoertuig ontworpen om reserve-raketcontainers te vervoeren en het lanceervoertuig te herladen.",
+    "details": [
+     {
+      "label_en": "Chassis",
+      "label_nl": "Chassis",
+      "value": "Tatra T815-7"
+     }
+    ]
+   },
+   {
+    "group": "communications",
+    "name": "RCP-360 command and control vehicle",
+    "desc_en": "A mobile battery command post responsible for mission coordination, communications, and fire control processing.",
+    "desc_nl": "Een mobiele commandopost voor de batterij, verantwoordelijk voor missiecoördinatie, communicatie en vuurleidingsverwerking.",
+    "details": [
+     {
+      "label_en": "Chassis",
+      "label_nl": "Chassis",
+      "value": "Tatra T815-7"
+     }
+    ]
+   }
+  ],
+  "strengths_en": [
+   "Combat-proven efficacy against major surface warships, including the sinking of the cruiser Moskva.",
+   "Mobile coastal defence deployment allows firing positions up to 25 km inland from the coast.",
+   "Adaptable design successfully modified for land-attack roles, including striking air-defence radars.",
+   "Features substantially improved range, targeting, and electronics compared to the Soviet Kh-35 baseline."
+  ],
+  "strengths_nl": [
+   "In de strijd bewezen effectiviteit tegen grote oppervlakteschepen, waaronder het tot zinken brengen van de kruiser Moskva.",
+   "Mobiele opstelling voor kustverdediging maakt vuurposities tot 25 km landinwaarts mogelijk.",
+   "Aanpasbaar ontwerp dat met succes is gemodificeerd voor landaanvallen, waaronder het treffen van luchtverdedigingsradars.",
+   "Beschikt over aanzienlijk verbeterd bereik, doelzoekers en elektronica vergeleken met de Sovjet-basis Ch-35."
+  ],
+  "weaknesses_en": [
+   "Subsonic flight profile gives air defence systems more potential interception reaction time.",
+   "Extensive battery footprint requires multiple specialised vehicles for launchers, reloading, and command.",
+   "Original baseline system required development of a completely new guidance package to strike land targets."
+  ],
+  "weaknesses_nl": [
+   "Subsone vliegsnelheid geeft luchtverdedigingssystemen relatief meer reactietijd voor onderschepping.",
+   "Omvangrijke batterijsamenstelling vereist meerdere gespecialiseerde voertuigen voor lancering, herladen en commando.",
+   "Oorspronkelijk basissysteem vereiste de ontwikkeling van een geheel nieuw geleidingssysteem om landdoelen te kunnen bestrijken."
+  ],
+  "operators": [
+   {
+    "iso2": "ua",
+    "country_en": "Ukraine",
+    "country_nl": "Oekraïne",
+    "quantity": null,
+    "year": 2021,
+    "status": "current"
+   }
+  ],
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Neptune_R-360_missile%2C_Kyiv_2021%2C_05.jpg/960px-Neptune_R-360_missile%2C_Kyiv_2021%2C_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Neptune_R-360_missile,_Kyiv_2021,_05.jpg",
+   "artist": "VoidWanderer",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "wiki_url": "https://en.wikipedia.org/wiki/R-360_Neptune",
+  "generated": "2026-12-13",
+  "source": "Wikipedia (CC BY-SA), summarised with AI",
+  "v": 2
+ },
+ "nlaw": {
+  "type_en": "Anti-tank guided missile system",
+  "type_nl": "Geleid antitankraketsysteem",
+  "manufacturer": "Saab Bofors Dynamics / Team MBT LAW UK (including Thales Air Defence)",
+  "in_service": "2009–present",
+  "role_en": "The NLAW is a lightweight, shoulder-fired, single-use line of sight missile system designed for infantry use. It operates as a fire-and-forget weapon guided by predicted line of sight. Today, it is deployed against armoured vehicles using overfly top attack, as well as against non-armoured vehicles, structures, and helicopters via direct attack.",
+  "role_nl": "De NLAW is een lichtgewicht, schouderafgevuurd antitankraketsysteem voor eenmalig gebruik, ontworpen voor infanteristen. Het werkt als een fire-and-forget-wapen dat wordt geleid via een voorspelde gezichtslijn. Tegenwoordig wordt het ingezet tegen gepantserde voertuigen met een aanval van bovenaf (OTA), en tegen niet-gepantserde voertuigen, bouwwerken en helikopters via een directe aanval.",
+  "specs": [
+   {
+    "label_en": "Calibre",
+    "label_nl": "Kaliber",
+    "value": "102 mm"
+   },
+   {
+    "label_en": "Guidance system",
+    "label_nl": "Geleidingssysteem",
+    "value": "Predicted line of sight (PLOS)"
+   },
+   {
+    "label_en": "Launch system",
+    "label_nl": "Lanceersysteem",
+    "value": "Soft-launch"
+   },
+   {
+    "label_en": "Attack modes",
+    "label_nl": "Aanvalsmodi",
+    "value": "Overfly top attack (OTA) / Direct attack (DA)"
+   },
+   {
+    "label_en": "Operation type",
+    "label_nl": "Inzttype",
+    "value": "Fire-and-forget, disposable (single-use)"
+   }
+  ],
+  "subsystems": [
+   {
+    "group": "sensors",
+    "name": "Predicted Line of Sight (PLOS) guidance",
+    "desc_en": "Guides the missile toward target trajectories using predicted line of sight tracking.",
+    "desc_nl": "Geleidt de raket naar de doeltrajectorie met behulp van voorspelde gezichtslijnmeting.",
+    "details": [
+     {
+      "label_en": "Guidance type",
+      "label_nl": "Geleidingstype",
+      "value": "Predicted line of sight (PLOS)"
+     },
+     {
+      "label_en": "Targeting",
+      "label_nl": "Doelvolging",
+      "value": "Line of sight (LOS)"
+     }
+    ]
+   },
+   {
+    "group": "weapons",
+    "name": "High-Explosive Anti-Tank (HEAT) warhead",
+    "desc_en": "Engages armoured and soft targets using overfly top attack or direct attack profiles.",
+    "desc_nl": "Schakelt gepantserde en ongepantserde doelen uit via een aanval van bovenaf of directe inslag.",
+    "details": [
+     {
+      "label_en": "Warhead type",
+      "label_nl": "Koptype",
+      "value": "High-Explosive Anti-Tank (HEAT)"
+     },
+     {
+      "label_en": "Calibre",
+      "label_nl": "Kaliber",
+      "value": "102 mm"
+     },
+     {
+      "label_en": "Attack modes",
+      "label_nl": "Aanvalsmodi",
+      "value": "Overfly top attack (OTA), direct attack (DA)"
+     }
+    ]
+   },
+   {
+    "group": "propulsion",
+    "name": "Soft-launch motor",
+    "desc_en": "Ejects the missile safely from the shoulder-fired launcher.",
+    "desc_nl": "Werpt de raket veilig uit vanuit de schouderlanceerder.",
+    "details": [
+     {
+      "label_en": "Type",
+      "label_nl": "Type",
+      "value": "Soft-launch system"
+     }
+    ]
+   }
+  ],
+  "strengths_en": [
+   "Fire-and-forget capability allows operators to seek cover immediately after firing.",
+   "Dual attack modes enable overfly top attack on tanks as well as direct attack against structures, soft-skinned vehicles, and helicopters.",
+   "Soft-launch system enables shoulder-fired deployment suitable for infantry.",
+   "Lightweight and disposable single-use design simplifies field handling."
+  ],
+  "strengths_nl": [
+   "Fire-and-forget-capaciteit stelt schutters in staat direct na lancering dekking te zoeken.",
+   "Biedt dubbele aanvalsmodi: overfly top attack tegen tanks en directe aanval tegen bouwwerken, ongepantserde voertuigen en helikopters.",
+   "Soft-launch-systeem maakt schouderlancering door infanteristen mogelijk.",
+   "Lichtgewicht wegwerpontwerp voor eenmalig gebruik vereenvoudigt het hanteren te velde."
+  ],
+  "weaknesses_en": [
+   "Disposable, single-use configuration means launchers cannot be reloaded in the field.",
+   "Relies on line of sight (LOS) tracking prior to launch.",
+   "Guidance is limited to predicted line of sight rather than inflight terminal tracking."
+  ],
+  "weaknesses_nl": [
+   "Wegwerpconfiguratie voor eenmalig gebruik betekent dat lanceerinrichtingen te velde niet herladen kunnen worden.",
+   "Afhankelijk van een directe gezichtslijn (LOS) voorafgaand aan de lancering.",
+   "Geleiding is gebaseerd op een voorspelde gezichtslijn in plaats van actieve doelzoeking tijdens de vlucht."
+  ],
+  "operators": [
+   {
+    "iso2": "fi",
+    "country_en": "Finland",
+    "country_nl": "Finland",
+    "quantity": ">3,000",
+    "year": 2023,
+    "status": "current"
+   },
+   {
+    "iso2": "id",
+    "country_en": "Indonesia",
+    "country_nl": "Indonesië",
+    "quantity": "600",
+    "year": 2013,
+    "status": "current"
+   },
+   {
+    "iso2": "my",
+    "country_en": "Malaysia",
+    "country_nl": "Maleisië",
+    "quantity": "500",
+    "year": 2020,
+    "status": "current"
+   },
+   {
+    "iso2": "se",
+    "country_en": "Sweden",
+    "country_nl": "Zweden",
+    "quantity": "5,000",
+    "year": 2022,
+    "status": "current"
+   },
+   {
+    "iso2": "ch",
+    "country_en": "Switzerland",
+    "country_nl": "Zwitserland",
+    "quantity": "4,000",
+    "year": 2017,
+    "status": "current"
+   },
+   {
+    "iso2": "ua",
+    "country_en": "Ukraine",
+    "country_nl": "Oekraïne",
+    "quantity": ">5,000",
+    "year": 2023,
+    "status": "current"
+   },
+   {
+    "iso2": "gb",
+    "country_en": "United Kingdom",
+    "country_nl": "Verenigd Koninkrijk",
+    "quantity": "21,000",
+    "year": 2022,
+    "status": "current"
+   },
+   {
+    "iso2": "fr",
+    "country_en": "France",
+    "country_nl": "Frankrijk",
+    "quantity": null,
+    "year": 2026,
+    "status": "ordered"
+   },
+   {
+    "iso2": "lu",
+    "country_en": "Luxembourg",
+    "country_nl": "Luxemburg",
+    "quantity": "100",
+    "year": null,
+    "status": "former"
+   }
+  ],
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/NLAW_Kokonaisturvallisuus_2015_01_%28cropped%29.JPG/960px-NLAW_Kokonaisturvallisuus_2015_01_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:NLAW_Kokonaisturvallisuus_2015_01_(cropped).JPG",
+   "artist": "MKFI",
+   "license": "Public domain",
+   "license_url": null
+  },
+  "wiki_url": "https://en.wikipedia.org/wiki/NLAW",
+  "generated": "2026-12-13",
+  "source": "Wikipedia (CC BY-SA), summarised with AI",
+  "v": 2
+ },
+ "spike": {
+  "type_en": "Anti-tank guided missile",
+  "type_nl": "Antitankgeleide raketsysteem",
+  "manufacturer": "Rafael Advanced Defense Systems",
+  "in_service": "2024 (sixth generation)",
+  "role_en": "Spike is an Israeli fire-and-forget anti-tank guided missile and anti-personnel missile equipped with a tandem-charge high-explosive anti-tank warhead. It is available in man-portable, vehicle-launched, helicopter-launched, and maritime variants, allowing infantry, vehicles, aircraft, and naval units to engage armored threats and targets of opportunity. Operating in both fire-and-forget and fire, observe and update modes, it provides precision strike capabilities in various combat environments, including urban warfare.",
+  "role_nl": "Spike is een Israëlisch 'fire-and-forget' antitankgeleid raket- en antipersoneelswapen voorzien van een holle-lading tandemtopstuk. Het systeem is beschikbaar in draagbare, voertuig-, helikopter- en maritieme varianten, waardoor infanterie, voertuigen, vliegtuigen en vaartuigen gepantserde doelen kunnen bestrijden. Dankzij zowel 'fire-and-forget' als 'fire, observe and update' bedieningsmodi biedt het nauwkeurige aanvalsmogelijkheden in diverse gevechtsomstandigheden, waaronder stedelijke oorlogsvoering.",
+  "specs": [
+   {
+    "label_en": "System Weight (Long Range)",
+    "label_nl": "Systeemgewicht (Lange Afstand)",
+    "value": "26 kg (57 lb)"
+   }
+  ],
+  "subsystems": [
+   {
+    "group": "sensors",
+    "name": "Imaging Infrared Seeker",
+    "desc_en": "The missile is equipped with an imaging infrared seeker that also serves as the sight for the launcher.",
+    "desc_n": "De raket is uitgerust met een infraroodzoeker die tevens dienstdoet als richtkijker voor de lanceerinrichting.",
+    "details": [
+     {
+      "label_en": "Type",
+      "label_nl": "Type",
+      "value": "Imaging infrared seeker"
+     }
+    ]
+   },
+   {
+    "group": "weapons",
+    "name": "Tandem HEAT Warhead",
+    "desc_en": "Uses a tandem warhead consisting of a precursor shaped charge and a primary shaped charge to defeat reactive and underlying armor.",
+    "desc_nl": "Maakt gebruik van een tandemkop bestaande uit een initiële holle lading en een primaire holle lading om reactieve en onderliggende pantsering te doorbreken.",
+    "details": [
+     {
+      "label_en": "Warhead Type",
+      "label_nl": "Koptype",
+      "value": "Tandem-charge high-explosive anti-tank (HEAT)"
+     }
+    ]
+   },
+   {
+    "group": "propulsion",
+    "name": "Soft Launch Motor",
+    "desc_en": "Features a soft launch capability where the motor fires after the missile has left the launcher, allowing operation from confined spaces.",
+    "desc_nl": "Beschikt over een 'soft launch'-capaciteit waarbij de motor ontsteekt nadat de raket de lanceerinrichting heeft verlaten, wat inzet vanuit krappe ruimtes mogelijk maakt.",
+    "details": []
+   },
+   {
+    "group": "communications",
+    "name": "Fiber-Optic Wire / RF Link",
+    "desc_en": "Connects the missile to the launch position to allow target tracking, target switching, and observation beyond line of sight.",
+    "desc_nl": "Verbindt de raket met de lanceerpositie om doelvolging, doelwisseling en observatie buiten de zichtlijn mogelijk te maken.",
+    "details": [
+     {
+      "label_en": "Guidance Link",
+      "label_nl": "Besturingsverbinding",
+      "value": "Trailing fiber-optic wire or RF link (NLOS variant)"
+     }
+    ]
+   }
+  ],
+  "strengths_en": [
+   "Fire-and-forget and lock-on after launch capabilities",
+   "Soft launch motor allows firing from confined spaces in urban warfare",
+   "Tandem-charge warhead effective against explosive reactive armor",
+   "Versatile platform compatibility across infantry, vehicles, helicopters, and maritime vessels"
+  ],
+  "strengths_nl": [
+   "Fire-and-forget- en lock-on after launch-mogelijkheden",
+   "Soft-launchmotor maakt afvuren vanuit krappe ruimtes in stedelijke oorlogsvoering mogelijk",
+   "Tandem-ladingkop is effectief tegen explosief reactief pantser",
+   "Veelzijdige platformcompatibiliteit voor infanterie, voertuigen, helikopters en vaartuigen"
+  ],
+  "weaknesses_en": [
+   "Initial testing issues reported with some batches failing to function properly",
+   "Dependency on optical wires or links for certain extended range operations"
+  ],
+  "weaknesses_nl": [
+   "Eerste testproblemen gemeld waarbij sommige batches niet naar behoren functioneerden",
+   "Afhankelijkheid van optische kabels of verbindingen voor bepaalde operaties met een groter bereik"
+  ],
+  "operators": [
+   {
+    "iso2": "au",
+    "country_en": "Australia",
+    "country_nl": "Australië",
+    "quantity": null,
+    "year": 2018,
+    "status": "current"
+   },
+   {
+    "iso2": "az",
+    "country_en": "Azerbaijan",
+    "country_nl": "Azerbeidzjan",
+    "quantity": "605",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "be",
+    "country_en": "Belgium",
+    "country_nl": "België",
+    "quantity": "240",
+    "year": 2013,
+    "status": "current"
+   },
+   {
+    "iso2": "bg",
+    "country_en": "Bulgaria",
+    "country_nl": "Bulgarije",
+    "quantity": null,
+    "year": 2022,
+    "status": "current"
+   },
+   {
+    "iso2": "br",
+    "country_en": "Brazil",
+    "country_nl": "Brazilië",
+    "quantity": "100",
+    "year": 2021,
+    "status": "current"
+   },
+   {
+    "iso2": "ca",
+    "country_en": "Canada",
+    "country_nl": "Canada",
+    "quantity": null,
+    "year": 2016,
+    "status": "current"
+   },
+   {
+    "iso2": "cl",
+    "country_en": "Chile",
+    "country_nl": "Chili",
+    "quantity": "3500",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "co",
+    "country_en": "Colombia",
+    "country_nl": "Colombia",
+    "quantity": "195",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "hr",
+    "country_en": "Croatia",
+    "country_nl": "Kroatië",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "cy",
+    "country_en": "Cyprus",
+    "country_nl": "Cyprus",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "cz",
+    "country_en": "Czech Republic",
+    "country_nl": "Tsjechië",
+    "quantity": "500",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "dk",
+    "country_en": "Denmark",
+    "country_nl": "Denemarken",
+    "quantity": null,
+    "year": 2021,
+    "status": "current"
+   },
+   {
+    "iso2": "ee",
+    "country_en": "Estonia",
+    "country_nl": "Estland",
+    "quantity": "518",
+    "year": 2022,
+    "status": "current"
+   },
+   {
+    "iso2": "fi",
+    "country_en": "Finland",
+    "country_nl": "Finland",
+    "quantity": "1000",
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "de",
+    "country_en": "Germany",
+    "country_nl": "Duitsland",
+    "quantity": "4326",
+    "year": 2024,
+    "status": "current"
+   },
+   {
+    "iso2": "gr",
+    "country_en": "Greece",
+    "country_nl": "Griekenland",
+    "quantity": null,
+    "year": 2023,
+    "status": "current"
+   },
+   {
+    "iso2": "hu",
+    "country_en": "Hungary",
+    "country_nl": "Hongarije",
+    "quantity": null,
+    "year": null,
+    "status": "current"
+   },
+   {
+    "iso2": "in",
+    "country_en": "India",
+    "country_nl": "India",
+    "quantity": "8356",
+    "year": 2014,
+    "status": "current"
+   }
+  ],
+  "image": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/86/SPIKE_ATGM.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:SPIKE_ATGM.jpg",
+   "artist": "Dave1185 (talk)",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0"
+  },
+  "wiki_url": "https://en.wikipedia.org/wiki/Spike_(missile)",
+  "generated": "2026-12-13",
+  "source": "Wikipedia (CC BY-SA), summarised with AI",
+  "v": 2
  }
 }
