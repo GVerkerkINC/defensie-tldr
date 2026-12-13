@@ -511,6 +511,7 @@ def write_systems(doc, items):
                 news_conf.setdefault(c, set()).add(it["source"])
         conflicts = sorted(set(s["used_in"]) | {c for c, srcs in news_conf.items() if len(srcs) >= 2})
         out.append({**{k: s[k] for k in ("id", "name", "sub", "origin", "used_in", "wiki")},
+                    "aliases": s.get("aliases", []),
                     "conflicts": conflicts,
                     "articles": [it["id"] for it in rel][:12],
                     "image": images.get(s["id"]) or (details.get(s["id"]) or {}).get("image"),

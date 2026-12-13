@@ -129,10 +129,11 @@
     <div id="sys-list-view">
       <div class="section-head">
         <h1 data-i18n="systems_title"></h1>
-        <input id="sys-search" type="search" autocomplete="off">
+        <input id="sys-search" type="search" autocomplete="off" enterkeyhint="search" aria-label="Zoeken">
       </div>
       <p class="muted" data-i18n="systems_intro"></p>
       <div id="sys-conflicts" class="filters"></div>
+      <p id="sys-count" class="muted small" aria-live="polite"></p>
       <div id="sys-groups"></div>
     </div>
     <div id="sys-detail" hidden></div>
