@@ -13,7 +13,15 @@
     "hengelo"
    ],
    "systems": [
-    "smart-l"
+    "smart-l",
+    "apar",
+    "smart-s",
+    "ns100",
+    "ns200",
+    "sea-master-400",
+    "ground-master-200",
+    "squire",
+    "goalkeeper"
    ],
    "company": "thales-nl"
   },
@@ -29,7 +37,11 @@
     "vlissingen"
    ],
    "systems": [
-    "de-zeven-provincien"
+    "de-zeven-provincien",
+    "asw-frigate",
+    "holland-class",
+    "karel-doorman-jss",
+    "f126"
    ],
    "company": "damen-naval"
   },
@@ -240,7 +252,8 @@
    "systems": [
     "lynx",
     "boxer",
-    "skynex"
+    "skynex",
+    "kf51-panther"
    ],
    "company": "rheinmetall"
   },
@@ -275,7 +288,8 @@
     "pzh-2000",
     "rch-155",
     "boxer",
-    "gepard"
+    "gepard",
+    "dingo-2"
    ],
    "company": "knds-de"
   },
@@ -288,7 +302,11 @@
    "aliases": [
     "hensoldt"
    ],
-   "company": "hensoldt"
+   "company": "hensoldt",
+   "systems": [
+    "trml-4d",
+    "trs-4d"
+   ]
   },
   {
    "name": "Diehl Defence, Überlingen",
@@ -316,7 +334,9 @@
     "thyssenkrupp marine"
    ],
    "systems": [
-    "type-212"
+    "type-212",
+    "type-214",
+    "meko-a200"
    ],
    "company": "tkms"
   },
@@ -331,7 +351,9 @@
     "manching"
    ],
    "systems": [
-    "eurofighter"
+    "eurofighter",
+    "a330-mrtt",
+    "eurodrone"
    ],
    "company": "airbus-ds"
   },
@@ -367,7 +389,10 @@
    ],
    "systems": [
     "samp-t",
-    "smart-l"
+    "smart-l",
+    "ground-master-400",
+    "sea-fire",
+    "herakles"
    ],
    "company": "thales"
   },
@@ -382,7 +407,10 @@
    ],
    "systems": [
     "fremm",
-    "orka"
+    "orka",
+    "suffren",
+    "fdi",
+    "scorpene"
    ],
    "company": "naval-group"
   },
@@ -397,7 +425,8 @@
     "rafale production"
    ],
    "systems": [
-    "rafale"
+    "rafale",
+    "mirage-2000"
    ],
    "company": "dassault"
   },
@@ -412,7 +441,10 @@
    ],
    "systems": [
     "storm-shadow",
-    "samp-t"
+    "samp-t",
+    "meteor",
+    "brimstone",
+    "camm"
    ],
    "company": "mbda"
   },
@@ -425,7 +457,10 @@
    "aliases": [
     "safran"
    ],
-   "company": "safran"
+   "company": "safran",
+   "systems": [
+    "aasm-hammer"
+   ]
   },
   {
    "name": "KNDS France (Nexter), Versailles",
@@ -438,7 +473,9 @@
     "knds france"
    ],
    "systems": [
-    "caesar"
+    "caesar",
+    "leclerc",
+    "vbci"
    ],
    "company": "knds-fr"
   },
@@ -462,7 +499,10 @@
     "barrow-in-furness",
     "barrow"
    ],
-   "company": "bae"
+   "company": "bae",
+   "systems": [
+    "astute"
+   ]
   },
   {
    "name": "BAE Systems, Glasgow (Govan)",
@@ -490,7 +530,11 @@
     "rosyth",
     "babcock"
    ],
-   "company": "babcock"
+   "company": "babcock",
+   "systems": [
+    "type-31",
+    "queen-elizabeth"
+   ]
   },
   {
    "name": "HMNB Clyde, Faslane",
@@ -556,7 +600,10 @@
    ],
    "systems": [
     "gripen",
-    "nlaw"
+    "nlaw",
+    "carl-gustaf",
+    "globaleye",
+    "giraffe"
    ],
    "company": "saab"
   },
@@ -570,7 +617,11 @@
     "kockums",
     "karlskrona"
    ],
-   "company": "kockums"
+   "company": "kockums",
+   "systems": [
+    "a26",
+    "visby"
+   ]
   },
   {
    "name": "BAE Systems Hägglunds, Örnsköldsvik",
@@ -584,7 +635,8 @@
     "örnsköldsvik"
    ],
    "systems": [
-    "cv90"
+    "cv90",
+    "bvs10"
    ],
    "company": "bae-hagglunds"
   },
@@ -654,7 +706,10 @@
     "pgz",
     "polska grupa zbrojeniowa"
    ],
-   "company": "pgz"
+   "company": "pgz",
+   "systems": [
+    "piorun"
+   ]
   },
   {
    "name": "Huta Stalowa Wola",
@@ -666,7 +721,11 @@
     "huta stalowa wola",
     "stalowa wola"
    ],
-   "company": "hsw"
+   "company": "hsw",
+   "systems": [
+    "krab",
+    "borsuk"
+   ]
   },
   {
    "name": "Rzeszów (logistiek hub Oekraïne)",
@@ -688,7 +747,11 @@
    "aliases": [
     "leonardo"
    ],
-   "company": "leonardo"
+   "company": "leonardo",
+   "systems": [
+    "aw101",
+    "aw149"
+   ]
   },
   {
    "name": "Fincantieri, Trieste",
@@ -714,7 +777,11 @@
     "navantia",
     "ferrol"
    ],
-   "company": "navantia"
+   "company": "navantia",
+   "systems": [
+    "f-110",
+    "s-80"
+   ]
   },
   {
    "name": "Indra, Madrid",
@@ -794,7 +861,9 @@
    ],
    "systems": [
     "tomahawk",
-    "javelin"
+    "javelin",
+    "stinger",
+    "amraam"
    ],
    "company": "rtx"
   },
@@ -824,7 +893,8 @@
     "groton"
    ],
    "systems": [
-    "virginia"
+    "virginia",
+    "columbia"
    ],
    "company": "gd-eb"
   },
@@ -839,7 +909,8 @@
     "huntington ingalls"
    ],
    "systems": [
-    "virginia"
+    "virginia",
+    "ford"
    ],
    "company": "newport-news"
   },
@@ -855,7 +926,8 @@
    ],
    "systems": [
     "f-15",
-    "f-18"
+    "f-18",
+    "f-47"
    ],
    "company": "boeing"
   },
@@ -869,7 +941,9 @@
     "general atomics"
    ],
    "systems": [
-    "mq-9"
+    "mq-9",
+    "mq-1c",
+    "yfq-42a"
    ],
    "company": "general-atomics"
   },
@@ -882,7 +956,10 @@
    "aliases": [
     "anduril"
    ],
-   "company": "anduril"
+   "company": "anduril",
+   "systems": [
+    "yfq-44a"
+   ]
   },
   {
    "name": "Pentagon, Arlington",
@@ -968,7 +1045,8 @@
     "kf-21"
    ],
    "systems": [
-    "kf-21"
+    "kf-21",
+    "fa-50"
    ],
    "company": "kai"
   },
@@ -982,7 +1060,11 @@
     "mitsubishi heavy",
     "mhi"
    ],
-   "company": "mhi"
+   "company": "mhi",
+   "systems": [
+    "mogami",
+    "taigei"
+   ]
   },
   {
    "name": "Yokosuka",
@@ -1017,7 +1099,9 @@
    ],
    "systems": [
     "heron",
-    "arrow"
+    "arrow",
+    "barak-mx",
+    "harop"
    ],
    "company": "iai"
   },
@@ -1034,7 +1118,8 @@
    "systems": [
     "iron-dome",
     "davids-sling",
-    "spike"
+    "spike",
+    "trophy"
    ],
    "company": "rafael"
   },
@@ -1048,7 +1133,8 @@
     "elbit"
    ],
    "systems": [
-    "puls"
+    "puls",
+    "hermes-900"
    ],
    "company": "elbit"
   },
@@ -1064,7 +1150,8 @@
    ],
    "systems": [
     "tb2",
-    "akinci"
+    "akinci",
+    "kizilelma"
    ],
    "company": "baykar"
   },
@@ -1077,7 +1164,10 @@
    "aliases": [
     "aselsan"
    ],
-   "company": "aselsan"
+   "company": "aselsan",
+   "systems": [
+    "hisar"
+   ]
   },
   {
    "name": "Embraer, São José dos Campos",
@@ -1089,7 +1179,8 @@
     "embraer"
    ],
    "systems": [
-    "c-390"
+    "c-390",
+    "a-29"
    ],
    "company": "embraer"
   },
@@ -1103,7 +1194,10 @@
     "hindustan aeronautics",
     "hal tejas"
    ],
-   "company": "hal"
+   "company": "hal",
+   "systems": [
+    "tejas"
+   ]
   },
   {
    "name": "Austal, Henderson",
@@ -1167,7 +1261,11 @@
     "sevmash",
     "severodvinsk"
    ],
-   "company": "sevmash"
+   "company": "sevmash",
+   "systems": [
+    "borei",
+    "yasen"
+   ]
   },
   {
    "name": "Alabuga (Shahed-productie)",
@@ -1216,7 +1314,10 @@
     "aviation industry corporation of china"
    ],
    "systems": [
-    "j-20"
+    "j-20",
+    "j-10",
+    "y-20",
+    "wing-loong"
    ],
    "company": "avic"
   },
@@ -1230,7 +1331,11 @@
     "shenyang aircraft",
     "j-35"
    ],
-   "company": "shenyang"
+   "company": "shenyang",
+   "systems": [
+    "j-16",
+    "j-35"
+   ]
   },
   {
    "name": "CSSC Jiangnan Shipyard, Shanghai",
@@ -1243,7 +1348,9 @@
     "cssc"
    ],
    "systems": [
-    "type-055"
+    "type-055",
+    "type-052d",
+    "fujian"
    ],
    "company": "jiangnan"
   },
@@ -1268,7 +1375,9 @@
     "ukrainian defense industry"
    ],
    "systems": [
-    "neptune"
+    "neptune",
+    "bohdana",
+    "stugna-p"
    ],
    "company": "ukroboronprom"
   },
