@@ -156,9 +156,27 @@
  },
  {
   "date": "2026-12-13",
-  "count": 4,
-  "fighting": 4,
+  "count": 7,
+  "fighting": 7,
   "top": [
+   {
+    "title_en": "Israel intends to seek peace with Lebanon, Syria, Palestinians — new top diplomat",
+    "title_nl": "Israël wil vrede zoeken met Libanon, Syrië, Palestijnen — nieuwe topdiplomaat",
+    "link": "https://tass.com/world/2234279",
+    "source": "TASS"
+   },
+   {
+    "title_en": "Hezbollah explosives case sparks Beirut street protests and crisis",
+    "title_nl": "Hezbollah-explosievenzaak veroorzaakt protesten op de straten van Beiroet en crisis",
+    "link": "https://www.aljazeera.com/features/2026/12/13/why-hezbollah-explosives-case-triggered-beirut-street-protests-and-crisis?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Hezbollah supporters protest in Lebanon for 12th straight day",
+    "title_nl": "Hezbollah‑aanhangers protesteren 12e opeenvolgende dag in Libanon",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/13/hezbollah-supporters-protest-in-lebanon-for-12th-straight-day?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
    {
     "title_en": "US to come up with Lebanon Sovereignty Initiative by late December — TV",
     "title_nl": "VS lanceert Libanese Soevereiniteitsinitiatief eind december — TV",
@@ -170,18 +188,6 @@
     "title_nl": "Spanningen tussen Hezbollah en Libanese regering nemen toe",
     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/why-are-tensions-between-hezbollah-and-lebanons-government-escalating?traffic_source=rss",
     "source": "Al Jazeera"
-   },
-   {
-    "title_en": "Hezbollah supporters block Beirut roads ahead of march",
-    "title_nl": "Hezbollah-ondersteuners blokkeren wegen in Beiroet vóór mars",
-    "link": "https://www.aljazeera.com/news/2026/12/12/hezbollah-supporters-close-beirut-roads-overnight-before-planned-march?traffic_source=rss",
-    "source": "Al Jazeera"
-   },
-   {
-    "title_en": "New premier is a fragile promise of change in Israel",
-    "title_nl": "Nieuwe premier is een fragiele belofte van verandering in Israël",
-    "link": "https://www1.folha.uol.com.br/opiniao/2026/12/novo-premie-e-promessa-fragil-de-mudanca-em-israel.shtml",
-    "source": "folha.uol.com.br"
    }
   ]
  }

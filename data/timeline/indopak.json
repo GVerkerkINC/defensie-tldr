@@ -186,37 +186,37 @@
  },
  {
   "date": "2026-12-13",
-  "count": 30,
-  "fighting": 30,
+  "count": 60,
+  "fighting": 60,
   "top": [
    {
-    "title_en": "Canada, India agree to slash or eliminate most tariffs: Carney",
-    "title_nl": "Canada, India agree to slash or eliminate most tariffs: Carney",
-    "link": "https://www.dawn.com/news/2050935/canada-india-agree-to-slash-or-eliminate-most-tariffs-carney",
+    "title_en": "Canada, India to slash or eliminate most tariffs",
+    "title_nl": "Canada, India willen de meeste tarieven verlagen of afschaffen",
+    "link": "https://www.taipeitimes.com/News/front/archives/2026/12/14/2003869420",
+    "source": "Taipei Times"
+   },
+   {
+    "title_en": "Reconnecting Taiwan and India",
+    "title_nl": "Herverbinden van Taiwan en India",
+    "link": "https://www.taipeitimes.com/News/editorials/archives/2026/12/14/2003869408",
+    "source": "Taipei Times"
+   },
+   {
+    "title_en": "Escaped tiger captured in India after frantic search",
+    "title_nl": "Ontsnapte tijger in India gevangen na hectische zoektocht",
+    "link": "https://www.taipeitimes.com/News/world/archives/2026/12/14/2003869445",
+    "source": "Taipei Times"
+   },
+   {
+    "title_en": "MQM-P attendance in National Assembly session uncertain after agenda change",
+    "title_nl": "Onzekerheid over MQM-P deelname aan parlementaire zitting na wijziging agenda",
+    "link": "https://www.dawn.com/news/2050982/mqm-p-attendance-in-na-session-uncertain-as-partys-call-attention-notice-dropped-from-agenda",
     "source": "Dawn"
    },
    {
-    "title_en": "Trouble in Kashmir, Faisal Blasts US, Ticketless Travel Crackdown",
-    "title_nl": "Problemen in Kasjmir, Faisal Bekritiseert VS, Boete voor Gratis Treinreizen",
-    "link": "https://www.dawn.com/news/2050604/broken-record-trouble-in-kashmir-faisal-blasts-the-us-and-ticketless-travel",
-    "source": "Dawn"
-   },
-   {
-    "title_en": "19 arrested in Punjab for fraud using Amitabh’s show name",
-    "title_nl": "19 gearresteerd in Punjab voor fraude met Amitabh’s showsnaam",
-    "link": "https://www.dawn.com/news/2050845/19-arrested-in-punjab-for-defrauding-people-using-amitabhs-show-name",
-    "source": "Dawn"
-   },
-   {
-    "title_en": "Pakistan Prime Minister Visits Moscow",
-    "title_nl": "Pakistaanse premier bezoekt Moskou",
-    "link": "https://www.dawn.com/news/2050874/islamabads-moscow-outreach",
-    "source": "Dawn"
-   },
-   {
-    "title_en": "IMF approves $1.2 bn disbursement to Pakistan",
-    "title_nl": "IMF keurt uitbetaling van $1,2 mrd aan Pakistan goed",
-    "link": "https://www.dawn.com/news/2050872/imf-funds",
+    "title_en": "MQM-P attendance in NA session uncertain as notice dropped from agenda",
+    "title_nl": "MQM-P deelname aan NA-sessie onzeker nu agenda‑punt verwijderd",
+    "link": "https://www.dawn.com/news/2050982/mqm-p-attendance-in-na-session-uncertain-as-partys-call-to-attention-notice-dropped-from-agenda",
     "source": "Dawn"
    }
   ]

@@ -75,9 +75,27 @@
  },
  {
   "date": "2026-12-13",
-  "count": 2,
-  "fighting": 2,
+  "count": 5,
+  "fighting": 5,
   "top": [
+   {
+    "title_en": "Israel intends to seek peace with Lebanon, Syria, Palestinians — new top diplomat",
+    "title_nl": "Israël wil vrede zoeken met Libanon, Syrië, Palestijnen — nieuwe topdiplomaat",
+    "link": "https://tass.com/world/2234279",
+    "source": "TASS"
+   },
+   {
+    "title_en": "Israel Uncovers Syria Arms Smuggling Ring Involving Soldiers",
+    "title_nl": "Israël ontdekt Syrische wapen-smokkering met betrokken soldaten",
+    "link": "https://thedefensepost.com/2026/12/13/israel-uncovers-syria-arms-smuggling-ring-involving-soldiers/",
+    "source": "The Defense Post"
+   },
+   {
+    "title_en": "Syrians celebrate two years of freedom, but economic recovery is slow",
+    "title_nl": "Syriërs vieren twee jaar vrijheid, maar economisch herstel verloopt traag",
+    "link": "https://nos.nl/l/2643615",
+    "source": "NOS Buitenland"
+   },
    {
     "title_en": "Syrian activist returns to Sednaya prison where he was detained",
     "title_nl": "Syrian activist keert terug naar Sednaya-gevangenis waar hij werd vastgehouden",

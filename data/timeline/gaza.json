@@ -186,38 +186,38 @@
  },
  {
   "date": "2026-12-13",
-  "count": 10,
-  "fighting": 10,
+  "count": 21,
+  "fighting": 21,
   "top": [
    {
-    "title_en": "Israeli strikes reportedly kill 10 in Gaza",
-    "title_nl": "Israëlische aanvallen doden naar verluidt 10 in Gaza",
-    "link": "https://www.taipeitimes.com/News/world/archives/2026/12/13/2003869392",
-    "source": "Taipei Times"
-   },
-   {
-    "title_en": "Baby Saved from Dead Mother’s Womb After Israeli Airstrike in Gaza",
-    "title_nl": "Baby gered uit buik dode moeder na Israëlische luchtaanval in Gaza",
-    "link": "https://nos.nl/l/2643572",
-    "source": "NOS Buitenland"
-   },
-   {
-    "title_en": "Infant born by C-section after Israeli strike kills mother, medics say",
-    "title_nl": "Infant geboren via keizersnede na Israëlische aanval die moeder doodt, medici melden",
-    "link": "https://www.dawn.com/news/2050781/gazan-infant-delivered-by-c-section-after-israeli-strike-kills-mother-medics-say",
+    "title_en": "Gaza civil defence says Israeli strikes kill four, including a child",
+    "title_nl": "Gaza civiele verdediging meldt vier doden door Israëlische aanvallen, waaronder een kind",
+    "link": "https://www.dawn.com/news/2050979/gaza-civil-defence-says-israeli-strikes-kill-4-including-young-girl",
     "source": "Dawn"
    },
    {
-    "title_en": "Gaza doctors deliver baby after Israeli strike kills pregnant mother",
-    "title_nl": "Gaza-arts leveren baby na Israëlische aanval die zwangere moeder doodt",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/gaza-doctors-deliver-baby-after-israeli-strike-kills-pregnant-mother?traffic_source=rss",
+    "title_en": "Israel FM Lapid says violent West Bank settlers are ‘terrorists’",
+    "title_nl": "Israël FM Lapid noemt gewelddadige Westelijke Jordaanoever-settlers ‘terroristen’",
+    "link": "https://www.aljazeera.com/news/2026/12/13/israel-fm-lapid-says-violent-west-bank-settlers-are?traffic_source=rss",
     "source": "Al Jazeera"
    },
    {
-    "title_en": "Palestinian Triathlete Abdelrahman Tantish Aims for 2028 Olympics",
-    "title_nl": "Palestijnse triatleet Abdelrahman Tantish richt zich op Olympische Spelen 2028",
-    "link": "https://www.aljazeera.com/sports/2026/12/12/palestinian-triathlete-abdelrahman-tantish?traffic_source=rss",
+    "title_en": "Israeli forces kill Palestinian girl as deadly attacks continue in Gaza",
+    "title_nl": "Israëlische troepen doden Palestijns meisje terwijl dodelijke aanvallen doorgaan in Gaza",
+    "link": "https://www.aljazeera.com/news/2026/12/13/israeli-forces-kill-palestinian-girl-as-deadly-attacks-continue-in-gaza?traffic_source=rss",
     "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Eisenkot takes over as strikes hit Gaza's shrinking 'kill zone'",
+    "title_nl": "Eisenkot neemt over terwijl aanvallen Gaza's krimpende 'dodenvoetstreek' raken",
+    "link": "https://www.aljazeera.com/news/2026/12/13/eisenkot-takes-over-as-autopilot-strikes-hit-gazas-shrinking-kill?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Israel intends to seek peace with Lebanon, Syria, Palestinians — new top diplomat",
+    "title_nl": "Israël wil vrede zoeken met Libanon, Syrië, Palestijnen — nieuwe topdiplomaat",
+    "link": "https://tass.com/world/2234279",
+    "source": "TASS"
    }
   ]
  }
