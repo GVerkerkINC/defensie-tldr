@@ -1140,8 +1140,12 @@ $("#arch-list").addEventListener("click", (e) => {
 
 renderStatic();
 initMap();
+// Wait for the scripts after this one too (general.js, countries.js …): they add labels such as the
+// Conflict | Algemeen switch. A cached news.json can otherwise arrive first and leave raw keys on screen.
+const scriptsLoaded = new Promise((ok) => document.readyState === "loading" ? document.addEventListener("DOMContentLoaded", ok, { once: true }) : ok());
 Promise.all([
   fetch("data/news.json", { cache: "no-cache" }).then((r) => r.json()),
   fetch("data/systems.json", { cache: "no-cache" }).then((r) => r.json()).catch(() => null),
+  scriptsLoaded,
 ]).then(([d, s]) => { state.data = d; state.systems = s; renderStatic(); route(); })
   .catch(() => { $("#conf-news").innerHTML = `<p class="empty">${t("loadError")}</p>`; });
