@@ -118,6 +118,8 @@ table.stats td:not(:first-child) { text-align: right; font-variant-numeric: tabu
 .conf p.latest { color: var(--text); }
 
 /* news */
+#sys-search { min-width: 320px; }
+#sys-count:empty { display: none; }
 #search, #sys-search { background: var(--panel); border: 1px solid var(--line); color: var(--text); border-radius: 8px; padding: 8px 12px; min-width: 240px; }
 .filters, .chips-row { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
 .chip { background: var(--panel); border: 1px solid var(--line); color: var(--text); border-radius: 999px; padding: 5px 12px; cursor: pointer; font-size: .85rem; text-decoration: none; display: inline-flex; align-items: center; gap: 6px; }

@@ -142,6 +142,7 @@ const I18N = {
     sys_conf_list: "Wapensystemen in dit conflict", sys_more: (n) => `+${n} meer`,
     used_by: "Ingezet door",
     no_systems: "Geen systemen gevonden.",
+    sys_search: "Zoek op naam, fabrikant, land of type…", sys_found: (n, all) => `${n} van ${all} systemen gevonden`, sys_q_clear: "× Zoekopdracht wissen",
     back_systems: "← Alle wapensystemen",
     origin: "Herkomst", manufacturer: "Fabrikant", in_service: "In dienst",
     role: "Toepassing", specs: "Kerngegevens", subsystems: "Subsystemen",
@@ -301,6 +302,7 @@ const I18N = {
     sys_conf_list: "Weapon systems in this conflict", sys_more: (n) => `+${n} more`,
     used_by: "Used by",
     no_systems: "No systems found.",
+    sys_search: "Search by name, manufacturer, country or type…", sys_found: (n, all) => `${n} of ${all} systems found`, sys_q_clear: "× Clear search",
     back_systems: "← All weapon systems",
     origin: "Origin", manufacturer: "Manufacturer", in_service: "In service",
     role: "Role", specs: "Key data", subsystems: "Subsystems",
@@ -398,7 +400,7 @@ function renderStatic() {
   document.querySelectorAll("[data-i18n]").forEach((el) => { el.textContent = t(el.dataset.i18n); });
   document.querySelectorAll(".lang button").forEach((b) => b.classList.toggle("on", b.dataset.lang === state.lang));
   $("#search").placeholder = t("search");
-  $("#sys-search").placeholder = t("search");
+  $("#sys-search").placeholder = t("sys_search");
   $("#more").textContent = t("more");
   $("#conf-reset").textContent = t("back_world");
   if (typeof applyMapTheme === "function") applyMapTheme();
@@ -957,6 +959,31 @@ function sideFlags(s, key) {
   return isos.map((iso) => flag(iso)).join("");
 }
 
+// Search text per system: name, aliases, type, category, manufacturer and country of origin, in NL and EN.
+const fold = (s) => String(s || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+// Adjectives so "Russische tank" or "German howitzer" also match on the country of origin.
+const DEMONYM = { us: "amerikaanse american usa vs", ru: "russische russian", de: "duitse german", fr: "franse french", nl: "nederlandse dutch",
+  gb: "britse engelse british uk", il: "israelische israeli", cn: "chinese", se: "zweedse swedish", kr: "zuid-koreaanse koreaanse south korean",
+  eu: "europese european", ua: "oekraiense ukrainian", tr: "turkse turkish", pl: "poolse polish", no: "noorse norwegian", br: "braziliaanse brazilian",
+  it: "italiaanse italian", es: "spaanse spanish", jp: "japanse japanese", fi: "finse finnish", in: "indiase indian", ir: "iraanse iranian", su: "sovjet soviet" };
+const sysHay = new Map();
+function sysHaystack(s) {
+  if (sysHay.has(s.id)) return sysHay.get(s.id);
+  const D = s.detail || {}, W = s.wd || {}, G = state.systems.groups, g = G[sysGroupOf(s.sub)];
+  const isos = [...new Set([s.origin, ...(W.origin || [])].filter(Boolean))];
+  const names = (iso, lang) => { try { return new Intl.DisplayNames([lang], { type: "region" }).of(iso.toUpperCase()); } catch { return ""; } };
+  const parts = [s.name, s.id.replace(/-/g, " "), ...(s.aliases || []), D.type_nl, D.type_en, D.manufacturer, ...(W.manufacturer || []),
+    g?.nl, g?.en, g?.subs[s.sub]?.nl, g?.subs[s.sub]?.en, ...isos.flatMap((i) => [i, names(i, "nl"), names(i, "en"), DEMONYM[i]])];
+  const h = fold(parts.filter(Boolean).join(" | "));
+  sysHay.set(s.id, h);
+  return h;
+}
+// Every word of the query must occur somewhere ("duitse tank" style queries need not be exact).
+function sysMatch(q) {
+  const words = fold(q).split(/\s+/).filter(Boolean);
+  return (s) => !words.length || words.every((w) => sysHaystack(s).includes(w));
+}
+
 function renderSystemsPage() {
   if (!state.systems) return;
   if (state.system) return renderSystemDetail();
@@ -965,14 +992,15 @@ function renderSystemsPage() {
   const confWith = d.conflicts.filter((c) => S.systems.some((s) => s.conflicts.includes(c.key)));
   // Default: the whole catalogue. The conflict chips are an optional filter on top of it.
   const cur = d.conflicts.find((c) => c.key === state.sysConflict);
+  const hits = S.systems.filter(sysMatch(state.sysQ));
   if (state.sysConflict && !cur) state.sysConflict = null;
   $("#sys-conflicts").innerHTML = `<span class="filter-label muted small">${t("sys_filter")}</span>` +
-    [`<a class="chip ${!state.sysConflict ? "on" : ""}" href="#systemen">${t("sys_all")}<small>${S.systems.length}</small></a>`,
-    ...confWith.map((c) => `<a class="chip ${state.sysConflict === c.key ? "on" : ""}" href="#systemen/c=${esc(c.key)}">${esc(c.name[state.lang])}<small>${S.systems.filter((s) => s.conflicts.includes(c.key)).length}</small></a>`)].join("") +
+    [`<a class="chip ${!state.sysConflict ? "on" : ""}" href="#systemen">${t("sys_all")}<small>${hits.length}</small></a>`,
+    ...confWith.filter((c) => !state.sysQ.trim() || c.key === state.sysConflict || hits.some((s) => s.conflicts.includes(c.key))).map((c) => `<a class="chip ${state.sysConflict === c.key ? "on" : ""}" href="#systemen/c=${esc(c.key)}">${esc(c.name[state.lang])}<small>${hits.filter((s) => s.conflicts.includes(c.key)).length}</small></a>`)].join("") +
     (cur ? `<p class="sys-filter-note small"><b>${esc(t("sys_in_conf", S.systems.filter((s) => s.conflicts.includes(cur.key)).length, cur.name[state.lang]))}</b> · <a class="link-btn" href="#systemen">${t("sys_clear")}</a></p>` : "");
-  const q = state.sysQ.trim().toLowerCase();
-  const list = S.systems.filter((s) => (!state.sysConflict || s.conflicts.includes(state.sysConflict)) &&
-    (!q || (s.name + " " + (s.detail?.type_en || "") + " " + (s.detail?.type_nl || "")).toLowerCase().includes(q)));
+  const list = hits.filter((s) => !state.sysConflict || s.conflicts.includes(state.sysConflict));
+  const q = state.sysQ.trim();
+  $("#sys-count").innerHTML = q ? `${esc(t("sys_found", list.length, S.systems.length))} · <button type="button" class="link-btn" id="sys-q-clear">${t("sys_q_clear")}</button>` : "";
   let html = "";
   for (const [g, gv] of Object.entries(S.groups)) {
     const inG = list.filter((s) => gv.subs[s.sub]);
@@ -1064,6 +1092,11 @@ document.querySelectorAll(".lang button").forEach((b) => b.addEventListener("cli
 $("#conf-reset").addEventListener("click", () => go(state.mode === "general" ? "#algemeen" : "#"));
 $("#search").addEventListener("input", (e) => { state.q = e.target.value; state.shown = PAGE; renderNews(); });
 $("#sys-search").addEventListener("input", (e) => { state.sysQ = e.target.value; renderSystemsPage(); });
+$("#sys-search").addEventListener("keydown", (e) => { if (e.key === "Escape" && e.target.value) { e.target.value = ""; state.sysQ = ""; renderSystemsPage(); } });
+$("#sys-list-view").addEventListener("click", (e) => {
+  if (!e.target.closest("#sys-q-clear")) return;
+  $("#sys-search").value = ""; state.sysQ = ""; renderSystemsPage(); $("#sys-search").focus();
+});
 $("#more").addEventListener("click", () => { state.shown += PAGE; renderNews(); });
 $("#filters").addEventListener("click", (e) => { const b = e.target.closest("[data-cat]"); if (b) { state.cat = b.dataset.cat; state.shown = PAGE; renderFilters(); renderNews(); } });
 $("#news").addEventListener("click", (e) => { const b = e.target.closest(".tag[data-cat]"); if (b) { state.cat = b.dataset.cat; state.shown = PAGE; renderFilters(); renderNews(); } });
