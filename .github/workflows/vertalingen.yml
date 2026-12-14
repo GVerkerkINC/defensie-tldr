@@ -2,14 +2,14 @@ name: Vertalingen (Lees meer)
 
 # Articles for "Lees meer" are translated in advance by a scheduled Claude Code task. This workflow
 # does the parts that need the open internet, which that task does not have:
-#  - every hour: fetch the full text of new articles into todo/ on the branch claude/vertalingen
-#  - when the Claude Code task added translations (nl/) in the last hour: deploy the site
-#    (the site also picks them up on every other deploy, which happens about every 15 minutes)
+#  - every 2 hours: fetch the full text of new articles into todo/ on the branch claude/vertalingen
+#  - new translations (nl/) are deployed with the next build (every 2 hours); no extra build is
+#    started for them, to save Actions minutes
 # See scripts/fulltext.py and the README ("Lees meer: vertalingen vooraf").
 
 on:
   schedule:
-    - cron: "41 * * * *"
+    - cron: "5 */2 * * *"   # every 2 hours, just before the build at :15 picks the translations up
   workflow_dispatch:
 
 permissions:
@@ -45,19 +45,6 @@ jobs:
             (cd "$RUNNER_TEMP/vt" && git checkout --orphan vt-new && git rm -rfq . && mkdir -p todo nl && touch todo/.keep nl/.keep)
           fi
           python scripts/fulltext.py queue --data "$RUNNER_TEMP/data" --store "$RUNNER_TEMP/vt"
-          # new translations since the last run: deploy them now instead of with the next news update
-          fresh=$(python - "$RUNNER_TEMP/vt" <<'PY'
-          import json, sys, pathlib, datetime as d
-          cut = (d.datetime.now(d.timezone.utc) - d.timedelta(minutes=65)).strftime("%Y-%m-%dT%H:%M:%SZ")
-          n = 0
-          for p in pathlib.Path(sys.argv[1], "nl").glob("*.json"):
-              try: n += json.loads(p.read_text()).get("at", "") >= cut
-              except ValueError: pass
-          print(n)
-          PY
-          )
-          echo "translations in the last hour: $fresh"
-          if [ "$fresh" -gt 0 ]; then gh workflow run build.yml --repo "${{ github.repository }}" --ref main -f news_only=true -f fulltext=true || true; fi
           cd "$RUNNER_TEMP/vt"
           git add -A
           if git diff --cached --quiet; then echo "nothing new"; exit 0; fi

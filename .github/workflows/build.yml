@@ -3,10 +3,18 @@ name: Build and deploy
 on:
   schedule:
     # Changing these lines re-registers the schedule (needed after the repo moved to GVerkerkINC).
-    - cron: "17 * * * *"   # hourly: rebuild if the feeds have new articles or summaries are missing
+    - cron: "17 */2 * * *" # every 2 hours: rebuild if the feeds have new articles or summaries are missing
     - cron: "5 5 * * *"    # daily full rebuild (06:05 Dutch winter time)
+  # A merge to main rebuilds the site, except for changes that don't affect it (docs, other
+  # workflows, the scheduler Worker). Every run counts against the Actions minutes.
   push:
     branches: [main]
+    paths:
+      - "**"
+      - "!**.md"
+      - "!cloudflare/**"
+      - "!.github/**"
+      - ".github/workflows/build.yml"
   workflow_dispatch:
     inputs:
       daily:
@@ -113,9 +121,21 @@ jobs:
 
       # Algemeen: defence news per country from the official defence websites (data/official_sources.json)
       # and the news feeds above, with countries, kind of news, places, procurements and exercises.
+      # The slowest step (about 4 minutes). In the 2-hourly scheduled runs it only runs every 6 hours
+      # (00, 06, 12 and 18 UTC) to save Actions minutes; manual, push and daily runs always run it.
+      - name: Decide on general news
+        id: general_check
+        if: inputs.news_only != true
+        run: |
+          if [ "${{ github.event_name == 'schedule' || inputs.scheduled == true }}" = "true" ] && [ "${{ github.event.schedule != '5 5 * * *' && inputs.daily != true }}" = "true" ] && [ $((10#$(date -u +%H) % 6)) -ne 0 ]; then
+            echo "run=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          fi
+
       - name: General defence news per country
         id: general
-        if: inputs.news_only != true
+        if: inputs.news_only != true && steps.general_check.outputs.run == 'true'
         continue-on-error: true
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}

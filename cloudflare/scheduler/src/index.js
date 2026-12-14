@@ -1,14 +1,16 @@
-// Every 15 minutes (UTC):
-//   always            news check (check.yml), which starts a news-only build when the feeds have new articles
-//   :15 every hour    hourly build (build.yml, scheduled mode: only rebuilds what changed)
-//   05:15             daily build instead (status, timelines, timeline events)
-//   03:30             weapon-system cards (systems.yml)
-//   Monday 04:30      reference data for the Landen tab (reference.yml)
+// Every 15 minutes (UTC) this Worker wakes up, but to stay within the free GitHub Actions minutes
+// of a private repository it starts only a few workflows:
+//   :15 every even hour   build (build.yml, scheduled mode: only rebuilds what changed)
+//   06:15                 daily build instead (status, timelines, timeline events)
+//   03:30                 weapon-system cards (systems.yml)
+//   Monday 04:30          reference data for the Landen tab (reference.yml)
+// The separate news check (check.yml) every 15 minutes is no longer started: each run is billed as a
+// full minute and the news-only builds it started cost about 4 hours of Actions time per day.
 export function plan(date) {
   const h = date.getUTCHours(), m = date.getUTCMinutes(), monday = date.getUTCDay() === 1;
   const slot = m - (m % 15);
-  const jobs = [["check.yml", {}]];
-  if (slot === 15) jobs.push(["build.yml", h === 5 ? { daily: "true" } : { scheduled: "true" }]);
+  const jobs = [];
+  if (slot === 15 && h % 2 === 0) jobs.push(["build.yml", h === 6 ? { daily: "true" } : { scheduled: "true" }]);
   if (h === 3 && slot === 30) jobs.push(["systems.yml", {}]);
   if (monday && h === 4 && slot === 30) jobs.push(["reference.yml", {}]);
   return jobs;

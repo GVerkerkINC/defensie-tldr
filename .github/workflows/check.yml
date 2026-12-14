@@ -3,9 +3,10 @@ name: Check for news
 # Light check every 15 minutes: fetches only the RSS feeds and, when there are new articles,
 # starts "Build and deploy" in news-only mode (new articles and their summaries; the rest of
 # the site keeps the data from the hourly run). Minute 17 is left to the hourly build.
+# No longer scheduled: every run is billed as a full Actions minute, and with the news-only builds
+# it started it used about 4 hours of Actions time per day. The 2-hourly build picks up new
+# articles instead. Can still be started by hand.
 on:
-  schedule:
-    - cron: "2,32,47 * * * *"
   workflow_dispatch:
 
 permissions:
