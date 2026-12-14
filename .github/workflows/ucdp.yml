@@ -30,6 +30,15 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Debug (temporary)
+        env:
+          T: ${{ secrets.UCDP_ACCESS_TOKEN }}
+        run: |
+          echo "token length ${#T}, has newline: $(printf %s "$T" | grep -c '' ), has space: $(case "$T" in *" "*) echo yes;; *) echo no;; esac)"
+          curl -s -o /tmp/a -w "with token: %{http_code}\n" -H "x-ucdp-access-token: $(printf %s "$T" | tr -d '[:space:]')" "https://ucdpapi.pcr.uu.se/api/gedevents/26.1?pagesize=1"; head -c 300 /tmp/a; echo
+          curl -s -o /tmp/b -w "without token: %{http_code}\n" "https://ucdpapi.pcr.uu.se/api/gedevents/26.1?pagesize=1"; head -c 300 /tmp/b; echo
+        continue-on-error: true
+
       - name: Fetch new UCDP releases
         env:
           UCDP_ACCESS_TOKEN: ${{ secrets.UCDP_ACCESS_TOKEN }}

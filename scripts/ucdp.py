@@ -154,7 +154,7 @@ def save(version, rows, info):
 
 
 def fetch():
-    token = os.environ.get("UCDP_ACCESS_TOKEN") or os.environ.get("UCDP_TOKEN")
+    token = (os.environ.get("UCDP_ACCESS_TOKEN") or os.environ.get("UCDP_TOKEN") or "").strip()
     if not token:
         log("ucdp: no UCDP_ACCESS_TOKEN, nothing to do")
         return
@@ -210,6 +210,7 @@ def fetch():
     except Budget:
         log(f"ucdp: stopped at the limit of {MAX_REQUESTS} requests for one run; the rest follows tomorrow")
     meta["checked"] = today.isoformat()
+    DIR.mkdir(parents=True, exist_ok=True)
     META.write_text(json.dumps(meta, indent=1) + "\n", encoding="utf-8")
     log(f"ucdp: {client.used} requests")
 
