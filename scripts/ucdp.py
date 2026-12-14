@@ -86,7 +86,7 @@ class Client:
     def __init__(self, token):
         self.token, self.used = token, 0
 
-    def get(self, url):
+    def get(self, url, probe=False):
         """One request. Returns the parsed JSON, or None for 404 (release not out yet)."""
         url = re.sub(r"^http://", "https://", url)
         if not url.startswith(API):  # never send the token anywhere else
@@ -99,15 +99,16 @@ class Client:
             with urllib.request.urlopen(req, timeout=90) as r:
                 return json.loads(r.read())
         except urllib.error.HTTPError as ex:
-            if ex.code in (400, 404):
-                log(f"ucdp: HTTP {ex.code} for {url}")
+            body = re.sub(r"\s+", " ", ex.read(300).decode("utf-8", "replace"))
+            log(f"ucdp: HTTP {ex.code} for {url}: {body}")
+            if ex.code in (400, 404) or (probe and ex.code == 500):  # this API answers 500 for an unknown version
                 return None
             raise RuntimeError(f"HTTP {ex.code} for {url}") from None
 
     def events(self, version, **params):
         """All events of a release for the given filters, following the pages. None = release not found."""
         url = API + version + "?" + urllib.parse.urlencode({"pagesize": PAGESIZE, **params}, safe=",")
-        rows, page = [], self.get(url)
+        rows, page = [], self.get(url, probe=True)
         if page is None:
             return None
         while True:
@@ -170,7 +171,7 @@ def fetch():
             if (DIR / f"{v}.json").exists():
                 final = v
                 break
-            if client.get(API + v + "?pagesize=1") is None:
+            if client.get(API + v + "?pagesize=1", probe=True) is None:
                 continue
             rows = []
             for country, start in sorted(since.items()):
