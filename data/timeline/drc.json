@@ -208,5 +208,18 @@
     "source": "RFI Afrique"
    }
   ]
+ },
+ {
+  "date": "2026-12-14",
+  "count": 1,
+  "fighting": 1,
+  "top": [
+   {
+    "title_en": "DRC: Recommendations for next CENI ahead of elections",
+    "title_nl": "DRC: Aanbevelingen voor volgende CENI vóór verkiezingen",
+    "link": "https://www.rfi.fr/fr/afrique/20261213-rdc-ce-que-la-symocel-recommande-pour-la-prochaine-c%C3%A9ni-en-vue-des-prochaines-%C3%A9lections",
+    "source": "RFI Afrique"
+   }
+  ]
  }
 ]

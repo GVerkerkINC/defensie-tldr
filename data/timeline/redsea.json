@@ -196,5 +196,42 @@
     "source": "Dawn"
    }
   ]
+ },
+ {
+  "date": "2026-12-14",
+  "count": 8,
+  "fighting": 8,
+  "top": [
+   {
+    "title_en": "Trump ‘not happy’ with Houthi targeting of Saudi Arabia",
+    "title_nl": "Trump ‘niet blij’ met Houthi-aanvallen op Saoedi-Arabië",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/trump-not-happy-with-houthi-targeting-of-saudi-arabia?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "US to tell Houthis that strikes on Saudi Arabia are unacceptable — Trump",
+    "title_nl": "VS zal Houthi's vertellen dat aanvallen op Saoedi-Arabië onaanvaardbaar zijn — Trump",
+    "link": "https://tass.com/world/2234369",
+    "source": "TASS"
+   },
+   {
+    "title_en": "Houthi drone downed near Riyadh as fighting in Yemen’s Taiz intensifies",
+    "title_nl": "Houthi-drone neergehaald bij Riyad terwijl gevechten in Taiz, Jemen, oplopen",
+    "link": "https://www.aljazeera.com/news/2026/12/13/houthi-drone-downed-near-riyadh-as-fighting-in-yemens-taiz-intensifies?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Houthis Claim Five Attacks on Saudi Pipeline, Jeddah Port and Riyadh",
+    "title_nl": "Houthi's beweren vijf aanvallen op Saoedische pijpleiding, haven Jeddah en Riyad",
+    "link": "https://thedefensepost.com/2026/12/13/houthis-claim-five-attacks-on-saudi-pipeline-jeddah-port-riyadh/",
+    "source": "The Defense Post"
+   },
+   {
+    "title_en": "2026: The year in pictures",
+    "title_nl": "2026: Het jaar in beelden",
+    "link": "https://www.aljazeera.com/gallery/2026/12/13/2026-the-year-in-pictures?traffic_source=rss",
+    "source": "Al Jazeera"
+   }
+  ]
  }
 ]

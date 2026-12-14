@@ -220,5 +220,42 @@
     "source": "TASS"
    }
   ]
+ },
+ {
+  "date": "2026-12-14",
+  "count": 21,
+  "fighting": 21,
+  "top": [
+   {
+    "title_en": "Trump to host Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago next week",
+    "title_nl": "Trump ontvangt Israëlische premier Gadi Eisenkot volgende week in Mar-a-Lago",
+    "link": "https://www.aljazeera.com/news/2026/12/14/trump-to-host-israeli-prime-minister-gadi-eisenkot-at-mar-a-lago-next-week?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Gaza civil defence says Israeli strikes kill four, including a child",
+    "title_nl": "Gaza civiele verdediging meldt vier doden door Israëlische aanvallen, waaronder een kind",
+    "link": "https://www.dawn.com/news/2050979/gaza-civil-defence-says-israeli-strikes-kill-4-including-young-girl",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "مقتل 7 فلسطينيين في غارات على غزة ، والحكومة الإسرائيلية الجديدة تعيد ترتيب المشهد الدبلوماسي والأمني",
+    "title_nl": "Zeven Palestijnen gedood in bombardementen op Gaza, nieuwe Israëlische regering herschikt diplomatieke en veiligheidsomgeving",
+    "link": "https://www.bbc.com/arabic/articles/cm9w94r52n8jo",
+    "source": "bbc.com"
+   },
+   {
+    "title_en": "Neue Regierung in Israel verspricht Kurswechsel",
+    "title_nl": "Nieuwe regering in Israël belooft koerswijziging",
+    "link": "http://www.fnp.de/politik/neue-regierung-in-israel-verspricht-kurswechsel-zr-94636322.html",
+    "source": "fnp.de"
+   },
+   {
+    "title_en": "Politischer Neuanfang : Neue Regierung in Israel verspricht Kurswechsel",
+    "title_nl": "Politiek nieuw begin: Nieuwe regering in Israël belooft koerswijziging",
+    "link": "https://www.rnz.de/politik/nachrichten_artikel,-Politischer-Neuanfang-Neue-Regierung-in-Israel-verspricht-Kurswechsel-_arid,2510096.html",
+    "source": "rnz.de"
+   }
+  ]
  }
 ]

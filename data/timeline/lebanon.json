@@ -190,5 +190,42 @@
     "source": "Al Jazeera"
    }
   ]
+ },
+ {
+  "date": "2026-12-14",
+  "count": 5,
+  "fighting": 5,
+  "top": [
+   {
+    "title_en": "Israel announces the return of its ambassador to Spain",
+    "title_nl": "Israel kondigt terugkeer van zijn ambassadeur naar Spanje aan",
+    "link": "https://www.latribunadealbacete.es/noticia/zde2b2d4a-1c8e-426e-95c030064c4796a7/202612/israel-anuncia-el-regreso-de-su-embajadora-a-espana",
+    "source": "latribunadealbacete.es"
+   },
+   {
+    "title_en": "Israel intends to seek peace with Lebanon, Syria, Palestinians — new top diplomat",
+    "title_nl": "Israël wil vrede zoeken met Libanon, Syrië, Palestijnen — nieuwe topdiplomaat",
+    "link": "https://tass.com/world/2234279",
+    "source": "TASS"
+   },
+   {
+    "title_en": "Hezbollah explosives case sparks Beirut street protests and crisis",
+    "title_nl": "Hezbollah-explosievenzaak veroorzaakt protesten op de straten van Beiroet en crisis",
+    "link": "https://www.aljazeera.com/features/2026/12/13/why-hezbollah-explosives-case-triggered-beirut-street-protests-and-crisis?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Hezbollah supporters protest in Lebanon for 12th straight day",
+    "title_nl": "Hezbollah‑aanhangers protesteren 12e opeenvolgende dag in Libanon",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/13/hezbollah-supporters-protest-in-lebanon-for-12th-straight-day?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "US to come up with Lebanon Sovereignty Initiative by late December — TV",
+    "title_nl": "VS lanceert Libanese Soevereiniteitsinitiatief eind december — TV",
+    "link": "https://tass.com/world/2234165",
+    "source": "TASS"
+   }
+  ]
  }
 ]

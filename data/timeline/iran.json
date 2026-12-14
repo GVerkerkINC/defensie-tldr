@@ -220,5 +220,42 @@
     "source": "TASS"
    }
   ]
+ },
+ {
+  "date": "2026-12-14",
+  "count": 20,
+  "fighting": 20,
+  "top": [
+   {
+    "title_en": "Analysis: The endless origins of the Iran conflict",
+    "title_nl": "Analyse: De eindeloze oorsprong van het Iran-conflict",
+    "link": "https://www.dawn.com/news/2051075/an-endless-war",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "Democrats’ actions could lead to US defeat in conflict with Iran — Trump",
+    "title_nl": "Democraten kunnen leiden tot Amerikaanse nederlaag in conflict met Iran — Trump",
+    "link": "https://tass.com/world/2234365",
+    "source": "TASS"
+   },
+   {
+    "title_en": "Trump suggests US could intensify military operations against Iran",
+    "title_nl": "Trump suggereert dat de VS militaire operaties tegen Iran kunnen opvoeren",
+    "link": "https://tass.com/world/2234363",
+    "source": "TASS"
+   },
+   {
+    "title_en": "Trump to host Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago next week",
+    "title_nl": "Trump ontvangt Israëlische premier Gadi Eisenkot volgende week in Mar-a-Lago",
+    "link": "https://www.aljazeera.com/news/2026/12/14/trump-to-host-israeli-prime-minister-gadi-eisenkot-at-mar-a-lago-next-week?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Iran war live: Araghchi says Tehran will never surrender to US pressure",
+    "title_nl": "Iran oorlog live: Araghchi zegt Teheran zal nooit toegeven aan Amerikaanse druk",
+    "link": "https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib?traffic_source=rss",
+    "source": "Al Jazeera"
+   }
+  ]
  }
 ]

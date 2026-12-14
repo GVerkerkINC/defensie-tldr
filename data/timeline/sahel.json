@@ -202,5 +202,36 @@
     "source": "France 24 Afrique"
    }
   ]
+ },
+ {
+  "date": "2026-12-14",
+  "count": 4,
+  "fighting": 4,
+  "top": [
+   {
+    "title_en": "70th ordinary summit of ECOWAS",
+    "title_nl": "70e gewone top van de ECOWAS",
+    "link": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261213-70%C3%A8me-sommet-ordinaire-de-la-cedeao",
+    "source": "France 24 Afrique"
+   },
+   {
+    "title_en": "Iran’s FM makes historic Libya visit in push for African ties",
+    "title_nl": "Iranië FM maakt historisch Libisch bezoek om Afrikaanse banden te versterken",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/13/irans-fm-makes-historic-libya-visit-in-push-for-african-ties?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Iran seeks ties with Libya and Niger, experts say",
+    "title_nl": "Iran zoekt banden met Libië en Niger, volgens experts",
+    "link": "https://www.aljazeera.com/news/2026/12/13/araghchi-visits-libya-niger-why-is-iran-courting-tripoli-and-the-sahel?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Ahsan Bhoon group wins Lahore Bar Association presidency",
+    "title_nl": "Ahsan Bhoon-groep wint presidentschap van Lahore Bar Association",
+    "link": "https://www.dawn.com/news/2050847/lawyers-choose-their-leaders-in-punjab-ahsan-bhoon-group-wins-lba-president-slot",
+    "source": "Dawn"
+   }
+  ]
  }
 ]

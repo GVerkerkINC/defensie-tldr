@@ -220,5 +220,42 @@
     "source": "Dawn"
    }
   ]
+ },
+ {
+  "date": "2026-12-14",
+  "count": 50,
+  "fighting": 50,
+  "top": [
+   {
+    "title_en": "Two miners killed, 48 trapped in coal mine explosion in India",
+    "title_nl": "Twee mijnwerkers omgekomen, 48 vastgelopen bij mijnuitbarsting in India",
+    "link": "https://tass.com/emergencies/2234387",
+    "source": "TASS"
+   },
+   {
+    "title_en": "Naqvi doubts ACC's future, says it must serve a purpose",
+    "title_nl": "Naqvi betwijfelt toekomst van ACC, zegt dat het een doel moet dienen",
+    "link": "https://www.dawn.com/news/2050965/acc-should-exist-only-if-it-serves-a-purpose-naqvi-casts-doubt-on-asian-cricket-bodys-future",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "Two journeys, one shared resolve: voices from polio survivors",
+    "title_nl": "Two journeys, one shared resolve: voices from polio survivors",
+    "link": "https://www.dawn.com/news/2051104/two-journeys-one-shared-resolve-voices-from-polio-survivors",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "Finance: Why monetary policy fails to decelerate food prices",
+    "title_nl": "Finance: Why monetary policy fails to decelerate food prices",
+    "link": "https://www.dawn.com/news/2051078/finance-why-monetary-policy-fails-to-decelerate-food-prices",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "Sugar production shutdown fears mount in Sindh",
+    "title_nl": "Zekerheid over stillegging van suikerproductie in Sindh groeit",
+    "link": "https://www.dawn.com/news/2051110/sugar-production-shutdown-fears-mount-in-sindh",
+    "source": "Dawn"
+   }
+  ]
  }
 ]

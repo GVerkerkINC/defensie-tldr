@@ -220,5 +220,42 @@
     "source": "Ukrainska Pravda"
    }
   ]
+ },
+ {
+  "date": "2026-12-14",
+  "count": 66,
+  "fighting": 66,
+  "top": [
+   {
+    "title_en": "Xi Jinping, Merz discuss Ukraine crisis during meeting in Miami",
+    "title_nl": "Xi Jinping en Merz bespreken Oekraïense crisis tijdens bijeenkomst in Miami",
+    "link": "https://tass.com/world/2234373",
+    "source": "TASS"
+   },
+   {
+    "title_en": "Nigeria becomes deadliest country worldwide after Ukraine, report shows",
+    "title_nl": "Nigeria is wereldwijd het dodelijkste land na Oekraïne, blijkt uit rapport",
+    "link": "https://nos.nl/l/2643746",
+    "source": "NOS Buitenland"
+   },
+   {
+    "title_en": "Russia set to step up hybrid attacks on NATO, UK spies say",
+    "title_nl": "Rusland zal hybride aanvallen op de NAVO opvoeren, zegt Britse inlichtingendienst",
+    "link": "https://ukdefencejournal.org.uk/russia-set-to-step-up-hybrid-attacks-on-nato-uk-spies-say/",
+    "source": "UK Defence Journal"
+   },
+   {
+    "title_en": "Ukrainian forces attack DPR settlements 14 times over past day",
+    "title_nl": "Oekraïense troepen vallen 14 keer op DPR-settlements in de afgelopen dag",
+    "link": "https://tass.com/defense/2234345",
+    "source": "TASS"
+   },
+   {
+    "title_en": "Media investigation identifies nearly 292,000 Russian soldiers killed in Ukraine",
+    "title_nl": "Mediaonderzoek identificeert bijna 292.000 Russische soldaten gedood in Oekraïne",
+    "link": "https://kyivindependent.com/media-investigation-identifies-nearly-292-000-russian-soldiers-killed-in-ukraine/",
+    "source": "Kyiv Independent"
+   }
+  ]
  }
 ]

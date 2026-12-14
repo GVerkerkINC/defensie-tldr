@@ -208,5 +208,24 @@
     "source": "TASS"
    }
   ]
+ },
+ {
+  "date": "2026-12-14",
+  "count": 2,
+  "fighting": 2,
+  "top": [
+   {
+    "title_en": "Global popularity of K-dramas puts South Korean makers under pressure",
+    "title_nl": "Wereldwijde populariteit van K-drama's zet Zuid-Koreaanse makers onder druk",
+    "link": "https://nos.nl/l/2643680",
+    "source": "NOS Buitenland"
+   },
+   {
+    "title_en": "North Korea threatens Japan’s glide‑missile bases",
+    "title_nl": "Noord‑Korea dreigt Japanse glide‑raketbases aan te vallen",
+    "link": "https://thedefensepost.com/2026/12/13/north-korea-threatens-to-aim-strategic-weapons-at-japans-glide-missile-bases/",
+    "source": "The Defense Post"
+   }
+  ]
  }
 ]

@@ -87,5 +87,36 @@
     "source": "Al Jazeera"
    }
   ]
+ },
+ {
+  "date": "2026-12-14",
+  "count": 4,
+  "fighting": 4,
+  "top": [
+   {
+    "title_en": "Somalia relaunches its national airline after a 35-year hiatus",
+    "title_nl": "Somalië herstart nationale luchtvaartmaatschappij na 35 jaar",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/13/somalia-relaunches-its-national-airline-after-a-35-year-hiatus?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Somalia relaunches national airline after 35-year absence",
+    "title_nl": "Somalië lanceert nationale luchtvaartmaatschappij opnieuw na 35 jaar",
+    "link": "https://www.aljazeera.com/news/2026/12/13/somalia-relaunches-national-airline-after-35-year-absence-from-the-skies?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Uganda Army Chief Demands Turkey Leave Somalia Over Baidoa Claims",
+    "title_nl": "Ugandese legerchef eist dat Turkije Somalië verlaat na Baidoa-claims",
+    "link": "https://thedefensepost.com/2026/12/13/uganda-army-chief-demands-turkey-leave-somalia-over-baidoa-claims/",
+    "source": "The Defense Post"
+   },
+   {
+    "title_en": "Uganda Withdraws Remaining Air Crew from Somalia After Crash",
+    "title_nl": "Oeganda trekt resterende luchtbemanning terug uit Somalië na crash",
+    "link": "https://thedefensepost.com/2026/12/13/uganda-withdraws-remaining-military-air-crew-from-somalia/",
+    "source": "The Defense Post"
+   }
+  ]
  }
 ]

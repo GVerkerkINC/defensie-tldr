@@ -220,5 +220,36 @@
     "source": "The Defense Post"
    }
   ]
+ },
+ {
+  "date": "2026-12-14",
+  "count": 4,
+  "fighting": 4,
+  "top": [
+   {
+    "title_en": "Denmark Runs Entire Military Exercise With AI for First Time",
+    "title_nl": "Denemarken voert voor het eerst volledige militaire oefening met AI uit",
+    "link": "https://thedefensepost.com/2026/12/13/denmark-runs-entire-military-exercise-with-ai-for-first-time/",
+    "source": "The Defense Post"
+   },
+   {
+    "title_en": "Poland urges NATO to intercept Russian missiles and drones over Ukraine",
+    "title_nl": "Polen dringt NATO aan om Russische raketten en drones over Oekraïne af te vangen",
+    "link": "https://kyivindependent.com/before-someone-dies-poland-presses-nato-to-intercept-russian-missiles-drones-over-ukraine/",
+    "source": "Kyiv Independent"
+   },
+   {
+    "title_en": "Polish foreign minister calls for support for shooting down missiles over Ukraine \"before anyone is killed\"",
+    "title_nl": "Polen minister van Buitenlandse Zaken vraagt steun voor het neerhalen van raketten over Oekraïne \"voordat iemand wordt gedood\"",
+    "link": "https://www.pravda.com.ua/eng/news/2026/12/13/8067534/",
+    "source": "Ukrainska Pravda"
+   },
+   {
+    "title_en": "Poland seeks to block Ukraine's EU accession talks over agriculture",
+    "title_nl": "Polen wil Oekraïens EU-toetredingsonderhandelingen over landbouw blokkeren",
+    "link": "https://tass.com/world/2234169",
+    "source": "TASS"
+   }
+  ]
  }
 ]

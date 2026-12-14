@@ -184,5 +184,30 @@
     "source": "The Defense Post"
    }
   ]
+ },
+ {
+  "date": "2026-12-14",
+  "count": 3,
+  "fighting": 3,
+  "top": [
+   {
+    "title_en": "War reshapes business, trade and economy in Sudan",
+    "title_nl": "Oorlog hervormt bedrijfsleven, handel en economie in Soedan",
+    "link": "https://www.aljazeera.com/economy/2026/12/13/how-war-is-reshaping-business-trade-and-the-economy-in-sudan?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Sudan Accuses UAE and Ethiopia of Backing RSF Border Buildup at UN",
+    "title_nl": "Soedan beschuldigt VAE en Ethiopië van steun aan RSF‑opbouw bij de grens op de VN",
+    "link": "https://thedefensepost.com/2026/12/13/sudan-accuses-ethiopia-uae-at-un-of-backing-rsf-border-buildup/",
+    "source": "The Defense Post"
+   },
+   {
+    "title_en": "Photos: Drought and war leave Darfur struggling for survival",
+    "title_nl": "Foto's: Droogte en oorlog maken Darfur tot overleven gedwongen",
+    "link": "https://www.aljazeera.com/gallery/2026/12/13/photos-drought-and-war-leave-darfur-struggling-for-survival?traffic_source=rss",
+    "source": "Al Jazeera"
+   }
+  ]
  }
 ]
