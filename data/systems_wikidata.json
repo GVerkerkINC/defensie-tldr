@@ -43,6 +43,14 @@
     "former": false
    },
    {
+    "iso2": "id",
+    "former": false
+   },
+   {
+    "iso2": "nl",
+    "former": false
+   },
+   {
     "iso2": "no",
     "former": false
    },
@@ -109,6 +117,10 @@
   "qid": "Q173684",
   "operators": [
    {
+    "iso2": "au",
+    "former": false
+   },
+   {
     "iso2": "eg",
     "former": false
    },
@@ -147,6 +159,100 @@
   "length": "32 ft",
   "range": "426 km"
  },
+ "k2-black-panther": {
+  "qid": "Q495177",
+  "operators": [
+   {
+    "iso2": "kr",
+    "former": false
+   },
+   {
+    "iso2": "pl",
+    "former": false
+   }
+  ],
+  "manufacturer": [
+   "Hyundai Rotem"
+  ],
+  "origin": [
+   "kr"
+  ],
+  "service_entry": "2014",
+  "produced": "260",
+  "mass": "56 t",
+  "length": "10.8 m",
+  "speed": "70 km/h"
+ },
+ "challenger": {
+  "qid": "Q234676",
+  "operators": [
+   {
+    "iso2": "gb",
+    "former": false
+   },
+   {
+    "iso2": "om",
+    "former": false
+   },
+   {
+    "iso2": "ua",
+    "former": false
+   }
+  ],
+  "manufacturer": [
+   "Alvis plc",
+   "BAE Systems Platforms & Services",
+   "Alvis Car and Engineering Company Ltd",
+   "Vickers"
+  ],
+  "origin": [
+   "gb"
+  ],
+  "service_entry": "1998",
+  "produced": "447",
+  "mass": "62.5 t",
+  "length": "8.3 m"
+ },
+ "kf51-panther": {
+  "qid": "Q112507107",
+  "manufacturer": [
+   "Rheinmetall AG"
+  ],
+  "origin": [
+   "de"
+  ],
+  "mass": "59 t",
+  "length": "7.8 m"
+ },
+ "leclerc": {
+  "qid": "Q242398",
+  "operators": [
+   {
+    "iso2": "ae",
+    "former": false
+   },
+   {
+    "iso2": "fr",
+    "former": false
+   },
+   {
+    "iso2": "jo",
+    "former": false
+   }
+  ],
+  "manufacturer": [
+   "KNDS France"
+  ],
+  "origin": [
+   "fr"
+  ],
+  "service_entry": "1993",
+  "produced": "862",
+  "mass": "56 t",
+  "length": "9.9 m",
+  "speed": "72 km/h",
+  "range": "550 km"
+ },
  "cv90": {
   "qid": "Q659630",
   "operators": [
@@ -164,6 +270,10 @@
    },
    {
     "iso2": "fi",
+    "former": false
+   },
+   {
+    "iso2": "nl",
     "former": false
    },
    {
@@ -219,20 +329,112 @@
   "mass": "18.7 t",
   "length": "7.1 m"
  },
- "himars": {
-  "qid": "Q2495802",
+ "boxer": {
+  "qid": "Q28216",
   "manufacturer": [
-   "Lockheed Martin Missiles and Fire Control",
-   "Lockheed Martin",
-   "BAE Systems"
+   "Krauss-Maffei Wegmann"
+  ],
+  "origin": [
+   "de",
+   "nl"
+  ],
+  "service_entry": "2011",
+  "produced": "539",
+  "mass": "24 t",
+  "length": "7.9 m",
+  "speed": "103 km/h",
+  "range": "1,100 km"
+ },
+ "patria-amv": {
+  "qid": "Q1521659",
+  "manufacturer": [
+   "Patria"
+  ],
+  "origin": [
+   "fi"
+  ],
+  "produced": "1,300"
+ },
+ "lynx": {
+  "qid": "Q24885889",
+  "origin": [
+   "de"
+  ]
+ },
+ "stryker": {
+  "qid": "Q612829",
+  "manufacturer": [
+   "General Dynamics Land Systems",
+   "General Dynamics",
+   "ACDelco",
+   "Caterpillar Inc."
+  ],
+  "origin": [
+   "ca",
+   "us"
+  ],
+  "service_entry": "2002",
+  "length": "7 m"
+ },
+ "vbci": {
+  "qid": "Q1422707",
+  "manufacturer": [
+   "KNDS France"
+  ],
+  "origin": [
+   "fr"
+  ],
+  "produced": "510"
+ },
+ "borsuk": {
+  "qid": "Q86673026",
+  "manufacturer": [
+   "Huta Stalowa Wola"
+  ],
+  "origin": [
+   "pl"
+  ]
+ },
+ "trophy": {
+  "qid": "Q1156840",
+  "origin": [
+   "il"
+  ]
+ },
+ "jltv": {
+  "qid": "Q3370627",
+  "operators": [
+   {
+    "iso2": "us",
+    "former": false
+   }
+  ],
+  "manufacturer": [
+   "Oshkosh Corporation"
   ],
   "origin": [
    "us"
   ],
-  "produced": "540",
-  "mass": "11 t",
-  "length": "7,000 mm",
-  "speed": "85 km/h"
+  "service_entry": "2019"
+ },
+ "dingo-2": {
+  "qid": "Q298861",
+  "manufacturer": [
+   "KraussMaffei"
+  ],
+  "origin": [
+   "de"
+  ]
+ },
+ "bvs10": {
+  "qid": "Q5003653",
+  "manufacturer": [
+   "BAE Systems"
+  ],
+  "origin": [
+   "gb",
+   "se"
+  ]
  },
  "pzh-2000": {
   "qid": "Q156968",
@@ -260,6 +462,10 @@
    },
    {
     "iso2": "fr",
+    "former": false
+   },
+   {
+    "iso2": "id",
     "former": false
    },
    {
@@ -301,6 +507,154 @@
   ],
   "service_entry": "1989"
  },
+ "k9-thunder": {
+  "qid": "Q488232",
+  "manufacturer": [
+   "Hanwha Aerospace"
+  ],
+  "origin": [
+   "kr"
+  ],
+  "service_entry": "1999",
+  "mass": "47 t",
+  "length": "12 m",
+  "speed": "67 km/h"
+ },
+ "archer": {
+  "qid": "Q713001",
+  "manufacturer": [
+   "BAE Systems AB"
+  ],
+  "origin": [
+   "se"
+  ],
+  "service_entry": "2016",
+  "mass": "30 t",
+  "length": "14.1 m"
+ },
+ "m777": {
+  "qid": "Q1068971",
+  "operators": [
+   {
+    "iso2": "au",
+    "former": false
+   },
+   {
+    "iso2": "ca",
+    "former": false
+   },
+   {
+    "iso2": "ua",
+    "former": false
+   },
+   {
+    "iso2": "us",
+    "former": false
+   }
+  ],
+  "manufacturer": [
+   "BAE Systems Platforms & Services"
+  ],
+  "origin": [
+   "gb"
+  ],
+  "service_entry": "2005",
+  "mass": "9,300 lb"
+ },
+ "rch-155": {
+  "qid": "Q114006911",
+  "manufacturer": [
+   "Krauss-Maffei Wegmann"
+  ],
+  "origin": [
+   "de"
+  ]
+ },
+ "krab": {
+  "qid": "Q389052",
+  "operators": [
+   {
+    "iso2": "pl",
+    "former": false
+   },
+   {
+    "iso2": "ua",
+    "former": false
+   }
+  ],
+  "manufacturer": [
+   "Huta Stalowa Wola"
+  ],
+  "origin": [
+   "pl"
+  ],
+  "service_entry": "2012",
+  "produced": "186",
+  "mass": "48 t",
+  "length": "12.1 m",
+  "speed": "60 km/h",
+  "range": "400 km"
+ },
+ "bohdana": {
+  "qid": "Q56043004",
+  "manufacturer": [
+   "Kharkiv Tractor Plant"
+  ],
+  "origin": [
+   "ua"
+  ],
+  "service_entry": "2018",
+  "range": "42 km"
+ },
+ "himars": {
+  "qid": "Q2495802",
+  "manufacturer": [
+   "Lockheed Martin Missiles and Fire Control",
+   "Lockheed Martin",
+   "BAE Systems"
+  ],
+  "origin": [
+   "us"
+  ],
+  "produced": "540",
+  "mass": "11 t",
+  "length": "7,000 mm",
+  "speed": "85 km/h"
+ },
+ "m270": {
+  "qid": "Q328978",
+  "manufacturer": [
+   "Lockheed Martin",
+   "Diehl Defence"
+  ],
+  "origin": [
+   "us"
+  ],
+  "service_entry": "1983",
+  "mass": "25.2 t",
+  "range": "42,000 m"
+ },
+ "chunmoo": {
+  "qid": "Q24000264",
+  "manufacturer": [
+   "Hanwha Aerospace"
+  ],
+  "origin": [
+   "kr"
+  ],
+  "service_entry": "2015",
+  "mass": "31 t",
+  "length": "9 m"
+ },
+ "puls": {
+  "qid": "Q30527744",
+  "manufacturer": [
+   "IMI Systems"
+  ],
+  "origin": [
+   "il"
+  ]
+ },
  "patriot": {
   "qid": "Q339025",
   "manufacturer": [
@@ -318,6 +672,10 @@
   "qid": "Q2590112",
   "operators": [
    {
+    "iso2": "au",
+    "former": false
+   },
+   {
     "iso2": "cl",
     "former": false
    },
@@ -330,7 +688,15 @@
     "former": false
    },
    {
+    "iso2": "id",
+    "former": false
+   },
+   {
     "iso2": "lt",
+    "former": false
+   },
+   {
+    "iso2": "nl",
     "former": false
    },
    {
@@ -415,6 +781,315 @@
   "mass": "90 kg",
   "length": "3 m"
  },
+ "samp-t": {
+  "qid": "Q3737338",
+  "manufacturer": [
+   "Thales Group"
+  ],
+  "origin": [
+   "fr"
+  ]
+ },
+ "thaad": {
+  "qid": "Q523156",
+  "operators": [
+   {
+    "iso2": "us",
+    "former": false
+   }
+  ],
+  "manufacturer": [
+   "Lockheed Martin Missiles and Fire Control"
+  ],
+  "origin": [
+   "us"
+  ],
+  "service_entry": "2008"
+ },
+ "arrow": {
+  "qid": "Q671836",
+  "operators": [
+   {
+    "iso2": "il",
+    "former": false
+   }
+  ],
+  "manufacturer": [
+   "Israel Aerospace Industries Ltd"
+  ],
+  "origin": [
+   "il"
+  ],
+  "service_entry": "2000",
+  "range": "150 km"
+ },
+ "davids-sling": {
+  "qid": "Q64158",
+  "manufacturer": [
+   "Rafael Advanced Defense Systems"
+  ],
+  "origin": [
+   "il"
+  ],
+  "service_entry": "2015"
+ },
+ "skynex": {
+  "qid": "Q116946337",
+  "operators": [
+   {
+    "iso2": "ua",
+    "former": false
+   }
+  ],
+  "manufacturer": [
+   "Rheinmetall AG"
+  ],
+  "origin": [
+   "de"
+  ]
+ },
+ "gepard": {
+  "qid": "Q695759",
+  "manufacturer": [
+   "KraussMaffei"
+  ],
+  "produced": "430"
+ },
+ "s-300": {
+  "qid": "Q48446",
+  "manufacturer": [
+   "Kalinin Machine-Building Plant",
+   "Aviatek"
+  ],
+  "origin": [
+   "ru",
+   "su"
+  ],
+  "service_entry": "1978"
+ },
+ "pantsir": {
+  "qid": "Q1424781",
+  "operators": [
+   {
+    "iso2": "dz",
+    "former": false
+   },
+   {
+    "iso2": "iq",
+    "former": false
+   },
+   {
+    "iso2": "ru",
+    "former": false
+   }
+  ],
+  "manufacturer": [
+   "Ulyanovsk Mechanical Plant"
+  ],
+  "origin": [
+   "ru"
+  ],
+  "service_entry": "2012",
+  "produced": "200",
+  "mass": "90 kg",
+  "length": "3.2 m",
+  "speed": "1,300 m/s"
+ },
+ "buk": {
+  "qid": "Q950158",
+  "operators": [
+   {
+    "iso2": "ru",
+    "former": false
+   }
+  ],
+  "origin": [
+   "su"
+  ],
+  "service_entry": "1979",
+  "length": "5.5 m"
+ },
+ "goalkeeper": {
+  "qid": "Q966810",
+  "manufacturer": [
+   "Thales Group"
+  ],
+  "origin": [
+   "nl"
+  ],
+  "service_entry": "1980"
+ },
+ "starstreak": {
+  "qid": "Q2302329",
+  "operators": [
+   {
+    "iso2": "gb",
+    "former": false
+   },
+   {
+    "iso2": "th",
+    "former": false
+   },
+   {
+    "iso2": "za",
+    "former": false
+   }
+  ],
+  "manufacturer": [
+   "Thales Air Defence"
+  ],
+  "origin": [
+   "gb"
+  ],
+  "service_entry": "1997",
+  "produced": "7,000"
+ },
+ "lmm": {
+  "qid": "Q2408804",
+  "operators": [
+   {
+    "iso2": "gb",
+    "former": false
+   }
+  ],
+  "manufacturer": [
+   "Thales Air Defence"
+  ],
+  "origin": [
+   "gb"
+  ],
+  "service_entry": "2015",
+  "mass": "13 kg"
+ },
+ "phalanx": {
+  "qid": "Q852083",
+  "manufacturer": [
+   "Raytheon"
+  ],
+  "origin": [
+   "us"
+  ],
+  "service_entry": "1980"
+ },
+ "stinger": {
+  "qid": "Q223697",
+  "manufacturer": [
+   "General Dynamics",
+   "Raytheon"
+  ],
+  "origin": [
+   "us"
+  ],
+  "service_entry": "1981",
+  "mass": "15.2 kg",
+  "length": "1.5 m",
+  "speed": "748 m/s"
+ },
+ "piorun": {
+  "qid": "Q104639638",
+  "operators": [
+   {
+    "iso2": "ee",
+    "former": false
+   },
+   {
+    "iso2": "no",
+    "former": false
+   },
+   {
+    "iso2": "pl",
+    "former": false
+   },
+   {
+    "iso2": "ua",
+    "former": false
+   },
+   {
+    "iso2": "us",
+    "former": false
+   }
+  ],
+  "manufacturer": [
+   "Mesko"
+  ],
+  "origin": [
+   "pl"
+  ],
+  "service_entry": "2019",
+  "mass": "10.5 kg",
+  "length": "1,596 mm"
+ },
+ "camm": {
+  "qid": "Q5153280",
+  "operators": [
+   {
+    "iso2": "cl",
+    "former": false
+   },
+   {
+    "iso2": "gb",
+    "former": false
+   },
+   {
+    "iso2": "nz",
+    "former": false
+   },
+   {
+    "iso2": "pk",
+    "former": false
+   },
+   {
+    "iso2": "pl",
+    "former": false
+   }
+  ],
+  "manufacturer": [
+   "MBDA"
+  ],
+  "origin": [
+   "gb",
+   "it"
+  ],
+  "service_entry": "2016"
+ },
+ "tor": {
+  "qid": "Q756212",
+  "manufacturer": [
+   "Izhevsk Electromechanical Plant"
+  ],
+  "origin": [
+   "ru",
+   "su"
+  ],
+  "service_entry": "1986",
+  "mass": "167 kg",
+  "length": "3.5 m",
+  "speed": "850 m/s",
+  "range": "12 km"
+ },
+ "hq-9": {
+  "qid": "Q169261",
+  "manufacturer": [
+   "China Aerospace Science and Industry Corporation Limited"
+  ],
+  "origin": [
+   "cn"
+  ],
+  "service_entry": "1997",
+  "length": "6.8 m"
+ },
+ "barak-mx": {
+  "qid": "Q16695097",
+  "manufacturer": [
+   "Rafael Advanced Defense Systems"
+  ],
+  "origin": [
+   "il",
+   "in"
+  ],
+  "service_entry": "2015",
+  "length": "4.5 m"
+ },
  "krasukha": {
   "qid": "Q20118705",
   "manufacturer": [
@@ -426,6 +1101,133 @@
  },
  "smart-l": {
   "qid": "Q1076323"
+ },
+ "an-tpy-2": {
+  "qid": "Q929252",
+  "origin": [
+   "us"
+  ]
+ },
+ "apar": {
+  "qid": "Q296094",
+  "manufacturer": [
+   "Thales Nederland",
+   "Sanmina Corporation"
+  ]
+ },
+ "smart-s": {
+  "qid": "Q7391061",
+  "manufacturer": [
+   "Thales Nederlands BV"
+  ],
+  "origin": [
+   "nl"
+  ]
+ },
+ "ground-master-200": {
+  "qid": "Q110975414",
+  "manufacturer": [
+   "Thales Group"
+  ],
+  "origin": [
+   "fr"
+  ]
+ },
+ "ground-master-400": {
+  "qid": "Q5610868",
+  "manufacturer": [
+   "ThalesRaytheonSystems"
+  ],
+  "origin": [
+   "fr"
+  ]
+ },
+ "herakles": {
+  "qid": "Q17149796"
+ },
+ "spy-1": {
+  "qid": "Q1322778"
+ },
+ "spy-6": {
+  "qid": "Q4032949",
+  "operators": [
+   {
+    "iso2": "us",
+    "former": false
+   }
+  ]
+ },
+ "sampson": {
+  "qid": "Q4048685"
+ },
+ "trml-4d": {
+  "qid": "Q1963654"
+ },
+ "trs-4d": {
+  "qid": "Q1963654"
+ },
+ "giraffe": {
+  "qid": "Q657284",
+  "origin": [
+   "se"
+  ]
+ },
+ "ltamds": {
+  "qid": "Q123112771",
+  "operators": [
+   {
+    "iso2": "us",
+    "former": false
+   }
+  ],
+  "manufacturer": [
+   "Northrop Grumman Corporation"
+  ]
+ },
+ "firefinder": {
+  "qid": "Q830117",
+  "operators": [
+   {
+    "iso2": "au",
+    "former": false
+   },
+   {
+    "iso2": "lk",
+    "former": false
+   },
+   {
+    "iso2": "pt",
+    "former": false
+   },
+   {
+    "iso2": "tr",
+    "former": false
+   },
+   {
+    "iso2": "ua",
+    "former": false
+   },
+   {
+    "iso2": "us",
+    "former": false
+   }
+  ],
+  "manufacturer": [
+   "Northrop Grumman Corporation",
+   "ThalesRaytheonSystems"
+  ]
+ },
+ "nebo-m": {
+  "qid": "Q16525003"
+ },
+ "elm-2084": {
+  "qid": "Q12411167",
+  "manufacturer": [
+   "Elta"
+  ],
+  "origin": [
+   "il"
+  ]
  },
  "f-16": {
   "qid": "Q100026",
@@ -463,6 +1265,10 @@
     "former": false
    },
    {
+    "iso2": "id",
+    "former": false
+   },
+   {
     "iso2": "il",
     "former": false
    },
@@ -484,6 +1290,10 @@
    },
    {
     "iso2": "ma",
+    "former": false
+   },
+   {
+    "iso2": "nl",
     "former": false
    },
    {
@@ -549,6 +1359,10 @@
   "qid": "Q29261",
   "operators": [
    {
+    "iso2": "au",
+    "former": false
+   },
+   {
     "iso2": "gb",
     "former": false
    },
@@ -566,6 +1380,10 @@
    },
    {
     "iso2": "kr",
+    "former": false
+   },
+   {
+    "iso2": "nl",
     "former": false
    },
    {
@@ -614,6 +1432,966 @@
   "length": "23.3 m",
   "wingspan": "14.7 m"
  },
+ "rafale": {
+  "qid": "Q190973",
+  "operators": [
+   {
+    "iso2": "eg",
+    "former": false
+   },
+   {
+    "iso2": "fr",
+    "former": false
+   },
+   {
+    "iso2": "id",
+    "former": false
+   },
+   {
+    "iso2": "in",
+    "former": false
+   },
+   {
+    "iso2": "qa",
+    "former": false
+   }
+  ],
+  "manufacturer": [
+   "Dassault Aviation"
+  ],
+  "origin": [
+   "fr"
+  ],
+  "service_entry": "2002",
+  "produced": "313",
+  "length": "15.3 m",
+  "wingspan": "10.9 m",
+  "range": "1,850 km"
+ },
+ "eurofighter": {
+  "qid": "Q151384",
+  "operators": [
+   {
+    "iso2": "at",
+    "former": false
+   },
+   {
+    "iso2": "de",
+    "former": false
+   },
+   {
+    "iso2": "es",
+    "former": false
+   },
+   {
+    "iso2": "gb",
+    "former": false
+   },
+   {
+    "iso2": "it",
+    "former": false
+   },
+   {
+    "iso2": "om",
+    "former": false
+   },
+   {
+    "iso2": "sa",
+    "former": false
+   }
+  ],
+  "manufacturer": [
+   "Eurofighter Jagdflugzeug GmbH"
+  ],
+  "origin": [
+   "de",
+   "es",
+   "gb",
+   "it"
+  ],
+  "service_entry": "2003",
+  "produced": "926",
+  "mass": "23.4 t",
+  "length": "16 m",
+  "wingspan": "10.9 m",
+  "range": "1,389 km"
+ },
+ "gripen": {
+  "qid": "Q150088",
+  "operators": [
+   {
+    "iso2": "cz",
+    "former": false
+   },
+   {
+    "iso2": "gb",
+    "former": false
+   },
+   {
+    "iso2": "hu",
+    "former": false
+   },
+   {
+    "iso2": "se",
+    "former": false
+   },
+   {
+    "iso2": "th",
+    "former": false
+   },
+   {
+    "iso2": "za",
+    "former": false
+   }
+  ],
+  "manufacturer": [
+   "Saab Group"
+  ],
+  "origin": [
+   "se"
+  ],
+  "service_entry": "1997",
+  "produced": "264",
+  "wingspan": "8.4 m"
+ },
+ "f-15": {
+  "qid": "Q29251",
+  "operators": [
+   {
+    "iso2": "il",
+    "former": false
+   },
+   {
+    "iso2": "jp",
+    "former": false
+   },
+   {
+    "iso2": "kr",
+    "former": false
+   },
+   {
+    "iso2": "sa",
+    "former": false
+   },
+   {
+    "iso2": "sg",
+    "former": false
+   },
+   {
+    "iso2": "us",
+    "former": false
+   }
+  ],
+  "manufacturer": [
+   "McDonnell Douglas",
+   "Boeing"
+  ],
+  "origin": [
+   "us"
+  ],
+  "service_entry": "1976",
+  "produced": "1,198",
+  "length": "19.4 m",
+  "wingspan": "13 m"
+ },
+ "f-18": {
+  "qid": "Q46397",
+  "operators": [
+   {
+    "iso2": "au",
+    "former": false
+   },
+   {
+    "iso2": "es",
+    "former": false
+   },
+   {
+    "iso2": "us",
+    "former": false
+   }
+  ],
+  "manufacturer": [
+   "McDonnell Douglas",
+   "Boeing Defense, Space & Security",
+   "Boeing"
+  ],
+  "service_entry": "1983",
+  "produced": "1,480",
+  "length": "17.1 m",
+  "range": "531 km"
+ },
+ "su-35": {
+  "qid": "Q245275",
+  "operators": [
+   {
+    "iso2": "cn",
+    "former": false
+   },
+   {
+    "iso2": "ru",
+    "former": false
+   }
+  ],
+  "manufacturer": [
+   "Sukhoi",
+   "Komsomolsk-on-Amur Aircraft Production Association"
+  ],
+  "service_entry": "2014",
+  "length": "21.9 m",
+  "wingspan": "15.3 m"
+ },
+ "j-20": {
+  "qid": "Q560319",
+  "operators": [
+   {
+    "iso2": "cn",
+    "former": false
+   }
+  ],
+  "manufacturer": [
+   "Chengdu Aircraft Industry Group"
+  ],
+  "origin": [
+   "cn"
+  ],
+  "service_entry": "2017",
+  "length": "23 m",
+  "wingspan": "15 m",
+  "range": "6,000 km"
+ },
+ "kf-21": {
+  "qid": "Q495218",
+  "operators": [
+   {
+    "iso2": "kr",
+    "former": false
+   }
+  ],
+  "manufacturer": [
+   "Korea Aerospace Industries",
+   "Indonesian Aerospace"
+  ],
+  "origin": [
+   "kr"
+  ],
+  "mass": "11.8 t",
+  "length": "16.9 m",
+  "wingspan": "11.2 m",
+  "speed": "2,200 km/h",
+  "range": "2,900 km"
+ },
+ "b-21": {
+  "qid": "Q22960692",
+  "operators": [
+   {
+    "iso2": "us",
+    "former": false
+   }
+  ],
+  "manufacturer": [
+   "Northrop Grumman Corporation"
+  ],
+  "origin": [
+   "us"
+  ]
+ },
+ "mirage-2000": {
+  "qid": "Q200038",
+  "operators": [
+   {
+    "iso2": "ae",
+    "former": false
+   },
+   {
+    "iso2": "br",
+    "former": false
+   },
+   {
+    "iso2": "eg",
+    "former": false
+   },
+   {
+    "iso2": "fr",
+    "former": false
+   },
+   {
+    "iso2": "gr",
+    "former": false
+   },
+   {
+    "iso2": "in",
+    "former": false
+   },
+   {
+    "iso2": "pe",
+    "former": false
+   },
+   {
+    "iso2": "qa",
+    "former": false
+   },
+   {
+    "iso2": "tw",
+    "former": false
+   }
+  ],
+  "manufacturer": [
+   "Dassault Aviation"
+  ],
+  "service_entry": "1984",
+  "produced": "601",
+  "length": "14.4 m",
+  "wingspan": "9 m"
+ },
+ "fa-50": {
+  "qid": "Q482600",
+  "operators": [
+   {
+    "iso2": "id",
+    "former": false
+   },
+   {
+    "iso2": "iq",
+    "former": false
+   },
+   {
+    "iso2": "kr",
+    "former": false
+   },
+   {
+    "iso2": "ph",
+    "former": false
+   },
+   {
+    "iso2": "pl",
+    "former": false
+   },
+   {
+    "iso2": "th",
+    "former": false
+   }
+  ],
+  "manufacturer": [
+   "Korea Aerospace Industries"
+  ],
+  "origin": [
+   "kr"
+  ],
+  "service_entry": "2005",
+  "produced": "200",
+  "mass": "6,470 kg",
+  "length": "13.1 m",
+  "wingspan": "9.4 m",
+  "speed": "1,837 km/h",
+  "range": "1,851 km"
+ },
+ "j-10": {
+  "qid": "Q635779",
+  "operators": [
+   {
+    "iso2": "cn",
+    "former": false
+   }
+  ],
+  "manufacturer": [
+   "Chengdu Aircraft Industry Group"
+  ],
+  "origin": [
+   "cn"
+  ],
+  "service_entry": "2005",
+  "produced": "468"
+ },
+ "j-16": {
+  "qid": "Q7482884",
+  "operators": [
+   {
+    "iso2": "cn",
+    "former": false
+   }
+  ],
+  "manufacturer": [
+   "Shenyang Aircraft Corporation"
+  ],
+  "origin": [
+   "cn"
+  ]
+ },
+ "j-35": {
+  "qid": "Q762551",
+  "manufacturer": [
+   "Shenyang Aircraft Corporation"
+  ],
+  "origin": [
+   "cn"
+  ]
+ },
+ "tejas": {
+  "qid": "Q175940",
+  "operators": [
+   {
+    "iso2": "in",
+    "former": false
+   }
+  ],
+  "manufacturer": [
+   "Hindustan Aeronautics Limited"
+  ],
+  "origin": [
+   "in"
+  ],
+  "service_entry": "2016"
+ },
+ "mig-29": {
+  "qid": "Q130681",
+  "operators": [
+   {
+    "iso2": "az",
+    "former": false
+   },
+   {
+    "iso2": "bd",
+    "former": false
+   },
+   {
+    "iso2": "dd",
+    "former": true
+   },
+   {
+    "iso2": "dz",
+    "former": false
+   },
+   {
+    "iso2": "pl",
+    "former": false
+   },
+   {
+    "iso2": "ro",
+    "former": true
+   },
+   {
+    "iso2": "ru",
+    "former": false
+   },
+   {
+    "iso2": "su",
+    "former": false
+   },
+   {
+    "iso2": "ua",
+    "former": false
+   }
+  ],
+  "manufacturer": [
+   "Russian Aircraft Corporation MiG",
+   "Dux Factory",
+   "Sokol",
+   "Soviet Union"
+  ],
+  "origin": [
+   "su"
+  ],
+  "service_entry": "1983",
+  "produced": "1,600",
+  "length": "17.4 m",
+  "wingspan": "11.4 m"
+ },
+ "su-25": {
+  "qid": "Q192137",
+  "operators": [
+   {
+    "iso2": "am",
+    "former": false
+   },
+   {
+    "iso2": "ao",
+    "former": false
+   },
+   {
+    "iso2": "az",
+    "former": false
+   },
+   {
+    "iso2": "by",
+    "former": false
+   },
+   {
+    "iso2": "ru",
+    "former": false
+   },
+   {
+    "iso2": "sd",
+    "former": false
+   },
+   {
+    "iso2": "su",
+    "former": false
+   },
+   {
+    "iso2": "ua",
+    "former": false
+   }
+  ],
+  "manufacturer": [
+   "Sukhoi",
+   "Tbilisi Aircraft Manufacturing",
+   "Ulan-Ude Aviation Plant"
+  ],
+  "origin": [
+   "ge",
+   "ru",
+   "su"
+  ],
+  "service_entry": "1981",
+  "produced": "1,320",
+  "length": "14.5 m",
+  "wingspan": "14.3 m",
+  "range": "1,000 km"
+ },
+ "tu-95": {
+  "qid": "Q181815",
+  "operators": [
+   {
+    "iso2": "ru",
+    "former": false
+   },
+   {
+    "iso2": "su",
+    "former": false
+   },
+   {
+    "iso2": "ua",
+    "former": false
+   }
+  ],
+  "manufacturer": [
+   "Tupolev",
+   "Aviakor",
+   "Taganrog aviation"
+  ],
+  "origin": [
+   "su"
+  ],
+  "service_entry": "1956",
+  "produced": "500",
+  "length": "46.2 m",
+  "wingspan": "50.1 m"
+ },
+ "tu-22m3": {
+  "qid": "Q204944",
+  "operators": [
+   {
+    "iso2": "in",
+    "former": false
+   },
+   {
+    "iso2": "ru",
+    "former": false
+   },
+   {
+    "iso2": "su",
+    "former": false
+   },
+   {
+    "iso2": "ua",
+    "former": false
+   }
+  ],
+  "manufacturer": [
+   "Tupolev",
+   "Kazan Aircraft Production Association"
+  ],
+  "origin": [
+   "su"
+  ],
+  "service_entry": "1976",
+  "produced": "497",
+  "length": "39.5 m",
+  "wingspan": "34.3 m"
+ },
+ "f-47": {
+  "qid": "Q133456727",
+  "operators": [
+   {
+    "iso2": "us",
+    "former": false
+   }
+  ],
+  "manufacturer": [
+   "Boeing Defense, Space & Security"
+  ],
+  "origin": [
+   "us"
+  ],
+  "produced": "185",
+  "range": "1,850 km"
+ },
+ "c-390": {
+  "qid": "Q975281",
+  "operators": [
+   {
+    "iso2": "br",
+    "former": false
+   },
+   {
+    "iso2": "hu",
+    "former": false
+   },
+   {
+    "iso2": "pt",
+    "former": false
+   }
+  ],
+  "manufacturer": [
+   "Embraer"
+  ],
+  "origin": [
+   "br"
+  ],
+  "service_entry": "2018",
+  "produced": "13",
+  "length": "35.2 m",
+  "wingspan": "35 m",
+  "speed": "470 kn",
+  "range": "2,722 km"
+ },
+ "a400m": {
+  "qid": "Q6496",
+  "operators": [
+   {
+    "iso2": "be",
+    "former": false
+   },
+   {
+    "iso2": "de",
+    "former": false
+   },
+   {
+    "iso2": "es",
+    "former": false
+   },
+   {
+    "iso2": "fr",
+    "former": false
+   },
+   {
+    "iso2": "gb",
+    "former": false
+   },
+   {
+    "iso2": "id",
+    "former": false
+   },
+   {
+    "iso2": "kz",
+    "former": false
+   },
+   {
+    "iso2": "my",
+    "former": false
+   },
+   {
+    "iso2": "tr",
+    "former": false
+   }
+  ],
+  "manufacturer": [
+   "Airbus Military"
+  ],
+  "origin": [
+   "de",
+   "es",
+   "fr"
+  ],
+  "service_entry": "2013",
+  "produced": "80",
+  "mass": "78.6 t",
+  "length": "45.1 m",
+  "wingspan": "42.4 m",
+  "speed": "750 km/h",
+  "range": "3,300 km"
+ },
+ "c-130": {
+  "qid": "Q182027",
+  "operators": [
+   {
+    "iso2": "ao",
+    "former": false
+   },
+   {
+    "iso2": "ar",
+    "former": false
+   },
+   {
+    "iso2": "at",
+    "former": false
+   },
+   {
+    "iso2": "au",
+    "former": false
+   },
+   {
+    "iso2": "bd",
+    "former": false
+   },
+   {
+    "iso2": "be",
+    "former": false
+   },
+   {
+    "iso2": "bo",
+    "former": false
+   },
+   {
+    "iso2": "br",
+    "former": false
+   },
+   {
+    "iso2": "bw",
+    "former": false
+   },
+   {
+    "iso2": "dz",
+    "former": false
+   },
+   {
+    "iso2": "es",
+    "former": true
+   },
+   {
+    "iso2": "se",
+    "former": false
+   },
+   {
+    "iso2": "za",
+    "former": false
+   }
+  ],
+  "manufacturer": [
+   "Lockheed Corporation",
+   "Lockheed Martin"
+  ],
+  "origin": [
+   "us"
+  ],
+  "service_entry": "1956",
+  "produced": "2,600",
+  "length": "29.8 m",
+  "wingspan": "40.4 m"
+ },
+ "p-8": {
+  "qid": "Q611401",
+  "operators": [
+   {
+    "iso2": "au",
+    "former": false
+   },
+   {
+    "iso2": "de",
+    "former": false
+   },
+   {
+    "iso2": "gb",
+    "former": false
+   },
+   {
+    "iso2": "in",
+    "former": false
+   },
+   {
+    "iso2": "kr",
+    "former": false
+   },
+   {
+    "iso2": "no",
+    "former": false
+   },
+   {
+    "iso2": "nz",
+    "former": false
+   },
+   {
+    "iso2": "us",
+    "former": false
+   }
+  ],
+  "manufacturer": [
+   "Boeing Defense, Space & Security"
+  ],
+  "origin": [
+   "us"
+  ],
+  "service_entry": "2013",
+  "mass": "85.8 t",
+  "length": "39.5 m",
+  "wingspan": "37.6 m"
+ },
+ "e-7": {
+  "qid": "Q889373",
+  "operators": [
+   {
+    "iso2": "au",
+    "former": false
+   }
+  ],
+  "manufacturer": [
+   "Boeing"
+  ],
+  "service_entry": "2012",
+  "produced": "14",
+  "length": "33.6 m",
+  "wingspan": "35.8 m",
+  "range": "6,482 km"
+ },
+ "a-50": {
+  "qid": "Q499185",
+  "operators": [
+   {
+    "iso2": "in",
+    "former": false
+   },
+   {
+    "iso2": "ru",
+    "former": false
+   },
+   {
+    "iso2": "su",
+    "former": false
+   }
+  ],
+  "manufacturer": [
+   "Beriev",
+   "Tashkent Mechanical Plant"
+  ],
+  "origin": [
+   "su"
+  ],
+  "service_entry": "1989",
+  "produced": "40",
+  "mass": "75 t",
+  "length": "49.6 m",
+  "wingspan": "50.5 m",
+  "range": "7,500 km"
+ },
+ "a330-mrtt": {
+  "qid": "Q6492",
+  "operators": [
+   {
+    "iso2": "ae",
+    "former": false
+   },
+   {
+    "iso2": "au",
+    "former": false
+   },
+   {
+    "iso2": "be",
+    "former": false
+   },
+   {
+    "iso2": "fr",
+    "former": false
+   },
+   {
+    "iso2": "gb",
+    "former": false
+   },
+   {
+    "iso2": "kr",
+    "former": false
+   },
+   {
+    "iso2": "sa",
+    "former": false
+   },
+   {
+    "iso2": "sg",
+    "former": false
+   }
+  ],
+  "service_entry": "2011",
+  "produced": "55",
+  "mass": "125 t",
+  "length": "58.8 m",
+  "wingspan": "60.3 m",
+  "speed": "913 km/h",
+  "range": "14,800 km"
+ },
+ "globaleye": {
+  "qid": "Q25245646",
+  "operators": [
+   {
+    "iso2": "ae",
+    "former": false
+   }
+  ],
+  "manufacturer": [
+   "Saab Group"
+  ],
+  "produced": "5",
+  "length": "30.3 m",
+  "wingspan": "28.7 m"
+ },
+ "e-3": {
+  "qid": "Q261384",
+  "operators": [
+   {
+    "iso2": "us",
+    "former": false
+   }
+  ],
+  "manufacturer": [
+   "Boeing Defense, Space & Security",
+   "Westinghouse Electric Corporation"
+  ],
+  "origin": [
+   "us"
+  ],
+  "service_entry": "1977",
+  "produced": "68",
+  "length": "46.6 m",
+  "wingspan": "44.4 m",
+  "range": "9,250 km"
+ },
+ "y-20": {
+  "qid": "Q1654128",
+  "operators": [
+   {
+    "iso2": "cn",
+    "former": false
+   }
+  ],
+  "manufacturer": [
+   "Xi'an Aircraft Industrial Corporation"
+  ],
+  "origin": [
+   "cn"
+  ],
+  "service_entry": "2016",
+  "produced": "96",
+  "length": "47 m",
+  "wingspan": "45 m"
+ },
+ "a-29": {
+  "qid": "Q949427",
+  "operators": [
+   {
+    "iso2": "ao",
+    "former": false
+   },
+   {
+    "iso2": "br",
+    "former": false
+   },
+   {
+    "iso2": "ng",
+    "former": false
+   }
+  ],
+  "manufacturer": [
+   "Embraer"
+  ]
+ },
  "ka-52": {
   "qid": "Q269250",
   "operators": [
@@ -657,6 +2435,10 @@
     "former": false
    },
    {
+    "iso2": "nl",
+    "former": false
+   },
+   {
     "iso2": "us",
     "former": false
    }
@@ -674,6 +2456,228 @@
   "produced": "2,000",
   "length": "14.7 m",
   "range": "257 nmi"
+ },
+ "nh90": {
+  "qid": "Q629539",
+  "operators": [
+   {
+    "iso2": "au",
+    "former": false
+   },
+   {
+    "iso2": "be",
+    "former": false
+   },
+   {
+    "iso2": "de",
+    "former": false
+   },
+   {
+    "iso2": "nl",
+    "former": false
+   },
+   {
+    "iso2": "no",
+    "former": false
+   }
+  ],
+  "manufacturer": [
+   "Airbus Helicopters",
+   "NHIndustries"
+  ],
+  "origin": [
+   "de",
+   "es",
+   "fr",
+   "it",
+   "nl"
+  ]
+ },
+ "ch-47": {
+  "qid": "Q209613",
+  "operators": [
+   {
+    "iso2": "eg",
+    "former": false
+   },
+   {
+    "iso2": "gb",
+    "former": false
+   },
+   {
+    "iso2": "gr",
+    "former": false
+   },
+   {
+    "iso2": "nl",
+    "former": false
+   },
+   {
+    "iso2": "tr",
+    "former": false
+   },
+   {
+    "iso2": "us",
+    "former": false
+   }
+  ],
+  "manufacturer": [
+   "Boeing Defense, Space & Security",
+   "Boeing",
+   "Pennsylvania",
+   "AgustaWestland"
+  ],
+  "origin": [
+   "us"
+  ],
+  "service_entry": "1962",
+  "produced": "1,200",
+  "length": "30.1 m"
+ },
+ "uh-60": {
+  "qid": "Q189491",
+  "operators": [
+   {
+    "iso2": "ar",
+    "former": false
+   },
+   {
+    "iso2": "au",
+    "former": false
+   },
+   {
+    "iso2": "bh",
+    "former": false
+   },
+   {
+    "iso2": "cl",
+    "former": false
+   },
+   {
+    "iso2": "lt",
+    "former": false
+   },
+   {
+    "iso2": "mx",
+    "former": false
+   },
+   {
+    "iso2": "se",
+    "former": false
+   },
+   {
+    "iso2": "us",
+    "former": false
+   }
+  ],
+  "manufacturer": [
+   "Sikorsky Aircraft Corporation"
+  ],
+  "service_entry": "1979",
+  "produced": "4,000"
+ },
+ "mi-8": {
+  "qid": "Q155635",
+  "operators": [
+   {
+    "iso2": "af",
+    "former": false
+   },
+   {
+    "iso2": "al",
+    "former": false
+   },
+   {
+    "iso2": "am",
+    "former": false
+   },
+   {
+    "iso2": "az",
+    "former": false
+   },
+   {
+    "iso2": "ba",
+    "former": false
+   },
+   {
+    "iso2": "bd",
+    "former": false
+   },
+   {
+    "iso2": "bt",
+    "former": false
+   },
+   {
+    "iso2": "by",
+    "former": false
+   },
+   {
+    "iso2": "cg",
+    "former": false
+   },
+   {
+    "iso2": "dd",
+    "former": false
+   },
+   {
+    "iso2": "de",
+    "former": false
+   },
+   {
+    "iso2": "et",
+    "former": false
+   },
+   {
+    "iso2": "ru",
+    "former": false
+   }
+  ],
+  "manufacturer": [
+   "Mil Moscow Helicopter Plant",
+   "Kazan Helicopters",
+   "Ulan-Ude Aviation Plant"
+  ],
+  "origin": [
+   "su"
+  ],
+  "service_entry": "1965",
+  "produced": "12,000",
+  "length": "18.2 m"
+ },
+ "aw101": {
+  "qid": "Q398881",
+  "operators": [
+   {
+    "iso2": "dz",
+    "former": false
+   },
+   {
+    "iso2": "no",
+    "former": false
+   }
+  ],
+  "manufacturer": [
+   "AgustaWestland",
+   "Agusta",
+   "Leonardo"
+  ],
+  "origin": [
+   "gb",
+   "it"
+  ],
+  "service_entry": "2000",
+  "length": "22.8 m",
+  "range": "833 km"
+ },
+ "aw149": {
+  "qid": "Q1043921",
+  "manufacturer": [
+   "AgustaWestland",
+   "Leonardo"
+  ],
+  "origin": [
+   "it"
+  ]
  },
  "tb2": {
   "qid": "Q17501733",
@@ -739,6 +2743,10 @@
     "former": false
    },
    {
+    "iso2": "nl",
+    "former": false
+   },
+   {
     "iso2": "pl",
     "former": false
    },
@@ -769,6 +2777,145 @@
   "length": "11 m",
   "wingspan": "20.1 m",
   "range": "1,000 nmi"
+ },
+ "akinci": {
+  "qid": "Q60594362",
+  "operators": [
+   {
+    "iso2": "az",
+    "former": false
+   },
+   {
+    "iso2": "bf",
+    "former": false
+   },
+   {
+    "iso2": "et",
+    "former": false
+   },
+   {
+    "iso2": "kg",
+    "former": false
+   },
+   {
+    "iso2": "ly",
+    "former": false
+   },
+   {
+    "iso2": "pk",
+    "former": false
+   },
+   {
+    "iso2": "sa",
+    "former": false
+   },
+   {
+    "iso2": "tr",
+    "former": false
+   }
+  ],
+  "origin": [
+   "tr"
+  ],
+  "service_entry": "2021",
+  "produced": "110",
+  "mass": "6,000 kg",
+  "length": "12.2 m",
+  "wingspan": "20 m",
+  "speed": "361 km/h",
+  "range": "7,500 km"
+ },
+ "orlan-10": {
+  "qid": "Q4336510",
+  "operators": [
+   {
+    "iso2": "ru",
+    "former": false
+   }
+  ],
+  "origin": [
+   "ru"
+  ],
+  "service_entry": "2013",
+  "produced": "200"
+ },
+ "heron": {
+  "qid": "Q595582",
+  "operators": [
+   {
+    "iso2": "il",
+    "former": false
+   }
+  ],
+  "manufacturer": [
+   "Israel Aerospace Industries Ltd"
+  ],
+  "length": "8.5 m",
+  "wingspan": "16.6 m"
+ },
+ "eurodrone": {
+  "qid": "Q24932772",
+  "manufacturer": [
+   "Airbus Defence and Space GmbH",
+   "Airbus Defence and Space S.A.U.",
+   "Leonardo"
+  ],
+  "origin": [
+   "de",
+   "it"
+  ]
+ },
+ "mq-1c": {
+  "qid": "Q387188",
+  "operators": [
+   {
+    "iso2": "us",
+    "former": false
+   }
+  ],
+  "manufacturer": [
+   "General Atomics Aeronautical Systems"
+  ]
+ },
+ "hermes-900": {
+  "qid": "Q1325361",
+  "operators": [
+   {
+    "iso2": "il",
+    "former": false
+   }
+  ],
+  "manufacturer": [
+   "Elbit Systems Ltd."
+  ],
+  "origin": [
+   "il"
+  ],
+  "service_entry": "2011",
+  "length": "8.3 m",
+  "wingspan": "15 m"
+ },
+ "kizilelma": {
+  "qid": "Q108017597",
+  "operators": [
+   {
+    "iso2": "tr",
+    "former": false
+   }
+  ],
+  "origin": [
+   "tr"
+  ],
+  "service_entry": "2026",
+  "length": "14.5 m",
+  "wingspan": "10 m",
+  "speed": "1,100 km/h"
+ },
+ "wing-loong": {
+  "qid": "Q85749808",
+  "manufacturer": [
+   "Chengdu Aircraft Industry Group"
+  ]
  },
  "shahed-136": {
   "qid": "Q109044360",
@@ -813,6 +2960,38 @@
   ],
   "service_entry": "2019"
  },
+ "switchblade": {
+  "qid": "Q2867416",
+  "manufacturer": [
+   "AeroVironment"
+  ],
+  "origin": [
+   "us"
+  ],
+  "service_entry": "2012"
+ },
+ "harop": {
+  "qid": "Q1332553",
+  "operators": [
+   {
+    "iso2": "az",
+    "former": false
+   },
+   {
+    "iso2": "in",
+    "former": false
+   }
+  ],
+  "manufacturer": [
+   "Israel Aerospace Industries Ltd"
+  ],
+  "origin": [
+   "il"
+  ],
+  "length": "2.5 m",
+  "wingspan": "3 m",
+  "range": "1,000 km"
+ },
  "arleigh-burke": {
   "qid": "Q674909",
   "operators": [
@@ -854,6 +3033,12 @@
  },
  "de-zeven-provincien": {
   "qid": "Q1179475",
+  "operators": [
+   {
+    "iso2": "nl",
+    "former": false
+   }
+  ],
   "manufacturer": [
    "Damen Schelde Naval Shipbuilding"
   ],
@@ -862,6 +3047,306 @@
   ],
   "produced": "4",
   "speed": "29 kn"
+ },
+ "type-26": {
+  "qid": "Q1475619",
+  "operators": [
+   {
+    "iso2": "gb",
+    "former": false
+   }
+  ],
+  "manufacturer": [
+   "BAE Systems Maritime – Naval Ships"
+  ],
+  "origin": [
+   "gb"
+  ],
+  "service_entry": "2020",
+  "produced": "0",
+  "length": "150 m"
+ },
+ "fremm": {
+  "qid": "Q1380284",
+  "operators": [
+   {
+    "iso2": "eg",
+    "former": false
+   },
+   {
+    "iso2": "fr",
+    "former": false
+   },
+   {
+    "iso2": "it",
+    "former": false
+   },
+   {
+    "iso2": "ma",
+    "former": false
+   }
+  ],
+  "manufacturer": [
+   "Fincantieri",
+   "Naval Group"
+  ],
+  "origin": [
+   "fr"
+  ],
+  "produced": "20"
+ },
+ "type-055": {
+  "qid": "Q15729915",
+  "operators": [
+   {
+    "iso2": "cn",
+    "former": false
+   }
+  ],
+  "manufacturer": [
+   "Jiangnan Shipyard",
+   "Dalian Shipbuilding Industry Company"
+  ],
+  "origin": [
+   "cn"
+  ],
+  "produced": "8",
+  "length": "180 m",
+  "speed": "30 kn"
+ },
+ "f126": {
+  "qid": "Q1917619",
+  "operators": [
+   {
+    "iso2": "de",
+    "former": false
+   }
+  ],
+  "origin": [
+   "de"
+  ],
+  "produced": "0",
+  "length": "166 m",
+  "speed": "26 kn"
+ },
+ "meko-a200": {
+  "qid": "Q1657442",
+  "operators": [
+   {
+    "iso2": "au",
+    "former": false
+   },
+   {
+    "iso2": "gr",
+    "former": false
+   },
+   {
+    "iso2": "nz",
+    "former": false
+   },
+   {
+    "iso2": "pt",
+    "former": false
+   },
+   {
+    "iso2": "tr",
+    "former": false
+   }
+  ],
+  "manufacturer": [
+   "Blohm+Voss"
+  ],
+  "origin": [
+   "de"
+  ],
+  "produced": "34"
+ },
+ "fdi": {
+  "qid": "Q20724657",
+  "operators": [
+   {
+    "iso2": "fr",
+    "former": false
+   },
+   {
+    "iso2": "gr",
+    "former": false
+   }
+  ],
+  "manufacturer": [
+   "Naval Group"
+  ],
+  "origin": [
+   "fr"
+  ],
+  "produced": "1",
+  "mass": "4,460 t",
+  "length": "122 m",
+  "range": "5,000 nmi"
+ },
+ "type-31": {
+  "qid": "Q26883455",
+  "operators": [
+   {
+    "iso2": "gb",
+    "former": false
+   },
+   {
+    "iso2": "id",
+    "former": false
+   },
+   {
+    "iso2": "pl",
+    "former": false
+   }
+  ],
+  "manufacturer": [
+   "Babcock International"
+  ],
+  "origin": [
+   "gb"
+  ],
+  "service_entry": "2020",
+  "produced": "0",
+  "mass": "5,700 t",
+  "length": "139 m",
+  "speed": "28 kn"
+ },
+ "queen-elizabeth": {
+  "qid": "Q948494",
+  "operators": [
+   {
+    "iso2": "gb",
+    "former": false
+   }
+  ],
+  "manufacturer": [
+   "BAE Systems Maritime – Naval Ships",
+   "Thales Group",
+   "Babcock International"
+  ],
+  "origin": [
+   "gb"
+  ],
+  "service_entry": "2017",
+  "produced": "2"
+ },
+ "visby": {
+  "qid": "Q762384",
+  "operators": [
+   {
+    "iso2": "se",
+    "former": false
+   }
+  ],
+  "manufacturer": [
+   "Kockums"
+  ],
+  "origin": [
+   "se"
+  ],
+  "produced": "5",
+  "length": "72 m"
+ },
+ "constellation": {
+  "qid": "Q38017896",
+  "operators": [
+   {
+    "iso2": "us",
+    "former": false
+   }
+  ],
+  "manufacturer": [
+   "Marinette Marine"
+  ],
+  "origin": [
+   "us"
+  ],
+  "produced": "0",
+  "length": "151 m"
+ },
+ "f-110": {
+  "qid": "Q5480343",
+  "operators": [
+   {
+    "iso2": "es",
+    "former": false
+   }
+  ],
+  "manufacturer": [
+   "Navantia"
+  ],
+  "origin": [
+   "es"
+  ],
+  "produced": "0",
+  "length": "145 m"
+ },
+ "ford": {
+  "qid": "Q287632",
+  "operators": [
+   {
+    "iso2": "us",
+    "former": false
+   }
+  ],
+  "manufacturer": [
+   "Newport News Shipbuilding"
+  ],
+  "origin": [
+   "us"
+  ],
+  "produced": "1",
+  "length": "337 m",
+  "speed": "30 kn"
+ },
+ "type-052d": {
+  "qid": "Q3492255",
+  "operators": [
+   {
+    "iso2": "cn",
+    "former": false
+   }
+  ],
+  "manufacturer": [
+   "Jiangnan Shipyard",
+   "Dalian Shipbuilding Industry Company"
+  ],
+  "origin": [
+   "cn"
+  ],
+  "produced": "30",
+  "length": "155 m",
+  "speed": "30 kn"
+ },
+ "fujian": {
+  "qid": "Q29654179",
+  "operators": [
+   {
+    "iso2": "cn",
+    "former": false
+   }
+  ],
+  "manufacturer": [
+   "Jiangnan Shipyard"
+  ]
+ },
+ "mogami": {
+  "qid": "Q28689027",
+  "operators": [
+   {
+    "iso2": "jp",
+    "former": false
+   }
+  ],
+  "manufacturer": [
+   "Mitsubishi Heavy Industries Nagasaki Shipyard & Machinery",
+   "Mitsubishi Heavy Industries Maritime Systems"
+  ],
+  "origin": [
+   "jp"
+  ],
+  "produced": "12"
  },
  "kilo-sub": {
   "qid": "Q55520",
@@ -900,6 +3385,229 @@
   "produced": "57",
   "length": "72.6 m"
  },
+ "virginia": {
+  "qid": "Q633556",
+  "operators": [
+   {
+    "iso2": "us",
+    "former": false
+   }
+  ],
+  "manufacturer": [
+   "General Dynamics Electric Boat"
+  ],
+  "origin": [
+   "us"
+  ],
+  "length": "115 m",
+  "speed": "25 kn"
+ },
+ "walrus": {
+  "qid": "Q1516486",
+  "operators": [
+   {
+    "iso2": "nl",
+    "former": false
+   }
+  ],
+  "manufacturer": [
+   "Rotterdamsche Droogdok Maatschappij"
+  ],
+  "origin": [
+   "nl"
+  ]
+ },
+ "orka": {
+  "qid": "Q124985421",
+  "operators": [
+   {
+    "iso2": "nl",
+    "former": false
+   }
+  ],
+  "manufacturer": [
+   "Naval Group"
+  ],
+  "origin": [
+   "nl"
+  ]
+ },
+ "type-212": {
+  "qid": "Q310512",
+  "operators": [
+   {
+    "iso2": "it",
+    "former": false
+   }
+  ],
+  "origin": [
+   "de"
+  ],
+  "service_entry": "2002",
+  "length": "56 m"
+ },
+ "astute": {
+  "qid": "Q121982",
+  "operators": [
+   {
+    "iso2": "gb",
+    "former": false
+   }
+  ],
+  "manufacturer": [
+   "BAE Systems Submarines"
+  ],
+  "origin": [
+   "gb"
+  ],
+  "service_entry": "2010",
+  "produced": "5",
+  "length": "97 m"
+ },
+ "suffren": {
+  "qid": "Q808804",
+  "operators": [
+   {
+    "iso2": "fr",
+    "former": false
+   }
+  ],
+  "manufacturer": [
+   "Naval Group"
+  ],
+  "origin": [
+   "fr"
+  ],
+  "length": "99.5 m"
+ },
+ "scorpene": {
+  "qid": "Q1152494",
+  "operators": [
+   {
+    "iso2": "cl",
+    "former": false
+   }
+  ],
+  "manufacturer": [
+   "Naval Group"
+  ],
+  "origin": [
+   "fr"
+  ]
+ },
+ "a26": {
+  "qid": "Q3544849",
+  "operators": [
+   {
+    "iso2": "se",
+    "former": false
+   }
+  ],
+  "manufacturer": [
+   "Kockums"
+  ],
+  "origin": [
+   "se"
+  ],
+  "length": "66.1 m"
+ },
+ "s-80": {
+  "qid": "Q913332",
+  "operators": [
+   {
+    "iso2": "es",
+    "former": false
+   }
+  ],
+  "manufacturer": [
+   "Navantia"
+  ],
+  "origin": [
+   "es"
+  ],
+  "length": "81 m"
+ },
+ "columbia": {
+  "qid": "Q9332304",
+  "operators": [
+   {
+    "iso2": "us",
+    "former": false
+   }
+  ],
+  "origin": [
+   "us"
+  ]
+ },
+ "borei": {
+  "qid": "Q640482",
+  "operators": [
+   {
+    "iso2": "ru",
+    "former": false
+   }
+  ],
+  "manufacturer": [
+   "Sevmash"
+  ],
+  "origin": [
+   "ru"
+  ],
+  "length": "170 m"
+ },
+ "yasen": {
+  "qid": "Q1193363",
+  "operators": [
+   {
+    "iso2": "ru",
+    "former": false
+   }
+  ],
+  "origin": [
+   "ru"
+  ],
+  "length": "119 m"
+ },
+ "taigei": {
+  "qid": "Q28690650",
+  "operators": [
+   {
+    "iso2": "jp",
+    "former": false
+   }
+  ],
+  "manufacturer": [
+   "Mitsubishi Heavy Industries Kobe Shipyard & Machinery Works",
+   "Kawasaki Heavy Industries Ship & Offshore Structure Company"
+  ],
+  "origin": [
+   "jp"
+  ]
+ },
+ "type-214": {
+  "qid": "Q494403",
+  "operators": [
+   {
+    "iso2": "gr",
+    "former": false
+   },
+   {
+    "iso2": "kr",
+    "former": false
+   },
+   {
+    "iso2": "pt",
+    "former": false
+   }
+  ],
+  "manufacturer": [
+   "Howaldtswerke-Deutsche Werft"
+  ],
+  "origin": [
+   "de"
+  ],
+  "length": "65 m"
+ },
  "ropucha": {
   "qid": "Q932860",
   "operators": [
@@ -929,6 +3637,37 @@
   "produced": "28",
   "length": "112 m"
  },
+ "holland-class": {
+  "qid": "Q1624733",
+  "operators": [
+   {
+    "iso2": "nl",
+    "former": false
+   }
+  ],
+  "manufacturer": [
+   "Damen Group"
+  ],
+  "origin": [
+   "nl"
+  ],
+  "produced": "4"
+ },
+ "karel-doorman-jss": {
+  "qid": "Q2349364",
+  "operators": [
+   {
+    "iso2": "nl",
+    "former": false
+   }
+  ],
+  "manufacturer": [
+   "Damen Group"
+  ],
+  "service_entry": "2015",
+  "length": "190 m",
+  "speed": "18 kn"
+ },
  "iskander": {
   "qid": "Q483042",
   "operators": [
@@ -954,6 +3693,44 @@
    "us"
   ],
   "service_entry": "1990"
+ },
+ "kinzhal": {
+  "qid": "Q50379192",
+  "operators": [
+   {
+    "iso2": "ru",
+    "former": false
+   }
+  ],
+  "manufacturer": [
+   "KBM"
+  ],
+  "origin": [
+   "ru"
+  ],
+  "service_entry": "2017"
+ },
+ "oreshnik": {
+  "qid": "Q131301098",
+  "origin": [
+   "ru"
+  ]
+ },
+ "prsm": {
+  "qid": "Q109041895",
+  "manufacturer": [
+   "Lockheed Martin Missiles and Fire Control"
+  ],
+  "origin": [
+   "us"
+  ],
+  "range": "500 km"
+ },
+ "sentinel": {
+  "qid": "Q60745771",
+  "origin": [
+   "us"
+  ]
  },
  "storm-shadow": {
   "qid": "Q1200222",
@@ -1043,11 +3820,169 @@
    "ru"
   ]
  },
+ "tomahawk": {
+  "qid": "Q150115",
+  "operators": [
+   {
+    "iso2": "gb",
+    "former": false
+   },
+   {
+    "iso2": "us",
+    "former": false
+   }
+  ],
+  "manufacturer": [
+   "General Dynamics",
+   "Raytheon",
+   "McDonnell Douglas"
+  ],
+  "origin": [
+   "us"
+  ],
+  "service_entry": "1983",
+  "mass": "1,440 kg"
+ },
+ "nsm": {
+  "qid": "Q282470",
+  "operators": [
+   {
+    "iso2": "au",
+    "former": false
+   },
+   {
+    "iso2": "de",
+    "former": false
+   },
+   {
+    "iso2": "gb",
+    "former": false
+   },
+   {
+    "iso2": "my",
+    "former": false
+   },
+   {
+    "iso2": "nl",
+    "former": false
+   },
+   {
+    "iso2": "no",
+    "former": false
+   },
+   {
+    "iso2": "pl",
+    "former": false
+   },
+   {
+    "iso2": "us",
+    "former": false
+   }
+  ],
+  "manufacturer": [
+   "Kongsberg Defence & Aerospace",
+   "Raytheon Missiles & Defense"
+  ],
+  "origin": [
+   "no"
+  ],
+  "service_entry": "2012",
+  "mass": "410 kg",
+  "length": "395 cm"
+ },
+ "jassm": {
+  "qid": "Q292456",
+  "operators": [
+   {
+    "iso2": "au",
+    "former": false
+   },
+   {
+    "iso2": "fi",
+    "former": false
+   },
+   {
+    "iso2": "pl",
+    "former": false
+   },
+   {
+    "iso2": "us",
+    "former": false
+   }
+  ],
+  "manufacturer": [
+   "Lockheed Martin"
+  ],
+  "origin": [
+   "us"
+  ],
+  "service_entry": "2009"
+ },
+ "taurus": {
+  "qid": "Q1063607",
+  "operators": [
+   {
+    "iso2": "de",
+    "former": false
+   },
+   {
+    "iso2": "es",
+    "former": false
+   },
+   {
+    "iso2": "kr",
+    "former": false
+   }
+  ],
+  "manufacturer": [
+   "Saab Dynamics",
+   "MBDA"
+  ],
+  "origin": [
+   "de",
+   "se"
+  ],
+  "service_entry": "2005"
+ },
+ "kh-101": {
+  "qid": "Q3562874",
+  "manufacturer": [
+   "MKB Raduga"
+  ],
+  "origin": [
+   "ru"
+  ],
+  "service_entry": "2013",
+  "length": "7.5 m",
+  "range": "5,500 km"
+ },
+ "neptune": {
+  "qid": "Q28706540",
+  "operators": [
+   {
+    "iso2": "ua",
+    "former": false
+   }
+  ],
+  "manufacturer": [
+   "KhAZ"
+  ],
+  "origin": [
+   "ua"
+  ],
+  "service_entry": "2021",
+  "mass": "870 kg",
+  "length": "4.4 m"
+ },
  "javelin": {
   "qid": "Q634188",
   "operators": [
    {
     "iso2": "ae",
+    "former": false
+   },
+   {
+    "iso2": "au",
     "former": false
    },
    {
@@ -1072,6 +4007,10 @@
    },
    {
     "iso2": "ge",
+    "former": false
+   },
+   {
+    "iso2": "id",
     "former": false
    },
    {
@@ -1138,5 +4077,163 @@
   "produced": "50,000",
   "mass": "49.5 lb",
   "length": "1,100 mm"
+ },
+ "nlaw": {
+  "qid": "Q3112988",
+  "operators": [
+   {
+    "iso2": "ch",
+    "former": false
+   },
+   {
+    "iso2": "fi",
+    "former": false
+   },
+   {
+    "iso2": "gb",
+    "former": false
+   },
+   {
+    "iso2": "lu",
+    "former": false
+   },
+   {
+    "iso2": "sa",
+    "former": false
+   },
+   {
+    "iso2": "se",
+    "former": false
+   },
+   {
+    "iso2": "ua",
+    "former": false
+   }
+  ],
+  "manufacturer": [
+   "Thales Air Defence"
+  ],
+  "origin": [
+   "gb",
+   "se"
+  ],
+  "service_entry": "2007",
+  "mass": "12.5 kg",
+  "length": "1 m"
+ },
+ "spike": {
+  "qid": "Q1063142",
+  "manufacturer": [
+   "Rafael Advanced Defense Systems"
+  ],
+  "origin": [
+   "il"
+  ],
+  "service_entry": "1997"
+ },
+ "carl-gustaf": {
+  "qid": "Q1365812",
+  "manufacturer": [
+   "Carl Gustafs stads gevärsfaktori",
+   "Saab Dynamics"
+  ],
+  "origin": [
+   "se"
+  ],
+  "service_entry": "1948",
+  "length": "1,065 mm"
+ },
+ "stugna-p": {
+  "qid": "Q4421903",
+  "origin": [
+   "ua"
+  ]
+ },
+ "amraam": {
+  "qid": "Q293743",
+  "manufacturer": [
+   "Raytheon"
+  ],
+  "origin": [
+   "us"
+  ],
+  "service_entry": "1991",
+  "produced": "20,000",
+  "mass": "157 kg",
+  "length": "3.7 m"
+ },
+ "meteor": {
+  "qid": "Q1147665",
+  "operators": [
+   {
+    "iso2": "de",
+    "former": false
+   },
+   {
+    "iso2": "eg",
+    "former": false
+   },
+   {
+    "iso2": "gb",
+    "former": false
+   },
+   {
+    "iso2": "se",
+    "former": false
+   }
+  ],
+  "manufacturer": [
+   "MBDA"
+  ],
+  "origin": [
+   "de",
+   "es",
+   "fr",
+   "gb",
+   "it",
+   "se"
+  ],
+  "service_entry": "2016"
+ },
+ "brimstone": {
+  "qid": "Q917305",
+  "operators": [
+   {
+    "iso2": "gb",
+    "former": false
+   }
+  ],
+  "manufacturer": [
+   "MBDA"
+  ],
+  "origin": [
+   "gb"
+  ],
+  "service_entry": "2005",
+  "length": "1.8 m"
+ },
+ "aasm-hammer": {
+  "qid": "Q676888",
+  "operators": [
+   {
+    "iso2": "fr",
+    "former": false
+   },
+   {
+    "iso2": "ma",
+    "former": false
+   },
+   {
+    "iso2": "ua",
+    "former": false
+   }
+  ],
+  "manufacturer": [
+   "SAGEM"
+  ],
+  "origin": [
+   "fr"
+  ],
+  "service_entry": "2007"
  }
 }
