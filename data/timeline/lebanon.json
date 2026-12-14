@@ -193,38 +193,38 @@
  },
  {
   "date": "2026-12-14",
-  "count": 5,
-  "fighting": 5,
+  "count": 10,
+  "fighting": 10,
   "top": [
    {
-    "title_en": "Israel announces the return of its ambassador to Spain",
-    "title_nl": "Israel kondigt terugkeer van zijn ambassadeur naar Spanje aan",
-    "link": "https://www.latribunadealbacete.es/noticia/zde2b2d4a-1c8e-426e-95c030064c4796a7/202612/israel-anuncia-el-regreso-de-su-embajadora-a-espana",
-    "source": "latribunadealbacete.es"
-   },
-   {
-    "title_en": "Israel intends to seek peace with Lebanon, Syria, Palestinians — new top diplomat",
-    "title_nl": "Israël wil vrede zoeken met Libanon, Syrië, Palestijnen — nieuwe topdiplomaat",
-    "link": "https://tass.com/world/2234279",
-    "source": "TASS"
-   },
-   {
-    "title_en": "Hezbollah explosives case sparks Beirut street protests and crisis",
-    "title_nl": "Hezbollah-explosievenzaak veroorzaakt protesten op de straten van Beiroet en crisis",
-    "link": "https://www.aljazeera.com/features/2026/12/13/why-hezbollah-explosives-case-triggered-beirut-street-protests-and-crisis?traffic_source=rss",
+    "title_en": "Lebanon judge acts on Beirut port blast: Who could be held responsible?",
+    "title_nl": "Libanese rechter onderzoekt Beiroetse havenramp: Wie kan aansprakelijk worden gesteld?",
+    "link": "https://www.aljazeera.com/news/2026/12/14/lebanon-judge-acts-on-beirut-port-blast-who-could-be-held-responsible?traffic_source=rss",
     "source": "Al Jazeera"
    },
    {
-    "title_en": "Hezbollah supporters protest in Lebanon for 12th straight day",
-    "title_nl": "Hezbollah‑aanhangers protesteren 12e opeenvolgende dag in Libanon",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/13/hezbollah-supporters-protest-in-lebanon-for-12th-straight-day?traffic_source=rss",
+    "title_en": "Former politicians to be investigated over Beirut port explosion",
+    "title_nl": "Voormalige politici worden onderzocht naar explosie in haven van Beiroet",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/former-politicians-to-be-investigated-over-beirut-port-explosion?traffic_source=rss",
     "source": "Al Jazeera"
    },
    {
-    "title_en": "US to come up with Lebanon Sovereignty Initiative by late December — TV",
-    "title_nl": "VS lanceert Libanese Soevereiniteitsinitiatief eind december — TV",
-    "link": "https://tass.com/world/2234165",
+    "title_en": "Hezbollah supporters block Central Bank building in Beirut",
+    "title_nl": "Hezbollah‑ondersteuners blokkeren gebouw van Centrale Bank in Beiroet",
+    "link": "https://tass.com/world/2234761",
     "source": "TASS"
+   },
+   {
+    "title_en": "Hezbollah supporters block access to Lebanon’s central bank",
+    "title_nl": "Hezbollah‑ondersteuners blokkeren toegang tot Libanese centrale bank",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/hezbollah-supporters-block-access-to-lebanons-central-bank?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Lebanon judge summons former PM and others over Beirut port blast",
+    "title_nl": "Libanese rechter dagvaardt ex-premier en anderen over explosie in haven van Beiroet",
+    "link": "https://www.aljazeera.com/news/2026/12/14/lebanon-judge-summons-former-pm-dozens-others-over-beirut-port-blast?traffic_source=rss",
+    "source": "Al Jazeera"
    }
   ]
  }

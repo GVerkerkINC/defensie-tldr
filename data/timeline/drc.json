@@ -211,9 +211,33 @@
  },
  {
   "date": "2026-12-14",
-  "count": 1,
-  "fighting": 1,
+  "count": 5,
+  "fighting": 5,
   "top": [
+   {
+    "title_en": "DRC: President Tshisekedi denounces FRN and reaches out to opposition in national address",
+    "title_nl": "DRC: President Tshisekedi veroordeelt FRN en richt zich tot oppositie in nationale toespraak",
+    "link": "https://www.rfi.fr/fr/afrique/20261214-rdc-dans-son-discours-%C3%A0-la-nation-f%C3%A9lix-tshisekedi-d%C3%A9nonce-le-frn-et-tend-la-main-%C3%A0-l-opposition",
+    "source": "RFI Afrique"
+   },
+   {
+    "title_en": "Several killed as five-storey building collapses in DR Congo",
+    "title_nl": "Meerdere doden door instorting van vijf verdiepingen tellend gebouw in DR Congo",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/several-killed-as-five-storey-building-collapses-in-dr-congo?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "DRC: Building collapse in Bukavu kills several, leaves many missing",
+    "title_nl": "DRC: Instorting gebouw in Bukavu dodelijke slachtoffers en veel vermisten",
+    "link": "https://www.rfi.fr/fr/afrique/20261214-rdc-%C3%A0-bukavu-l-effondrement-d-un-immeuble-fait-plusieurs-morts",
+    "source": "RFI Afrique"
+   },
+   {
+    "title_en": "Rwanda: New FDLR Group Repatriated from DRC",
+    "title_nl": "Rwanda: Nieuwe FDLR-groep teruggevoerd vanuit de DRC",
+    "link": "https://www.rfi.fr/fr/afrique/20261214-rwanda-un-nouveau-groupe-de-fdlr-rapatri%C3%A9-depuis-la-rdc",
+    "source": "RFI Afrique"
+   },
    {
     "title_en": "DRC: Recommendations for next CENI ahead of elections",
     "title_nl": "DRC: Aanbevelingen voor volgende CENI vóór verkiezingen",

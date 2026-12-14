@@ -223,31 +223,37 @@
  },
  {
   "date": "2026-12-14",
-  "count": 4,
-  "fighting": 4,
+  "count": 14,
+  "fighting": 14,
   "top": [
    {
-    "title_en": "Denmark Runs Entire Military Exercise With AI for First Time",
-    "title_nl": "Denemarken voert voor het eerst volledige militaire oefening met AI uit",
-    "link": "https://thedefensepost.com/2026/12/13/denmark-runs-entire-military-exercise-with-ai-for-first-time/",
-    "source": "The Defense Post"
+    "title_en": "Russian missiles wake UK defence chief during Poland visit",
+    "title_nl": "Russische raketten wekken Britse defensiechef tijdens bezoek aan Polen",
+    "link": "https://ukdefencejournal.org.uk/russian-missiles-woke-uk-defence-chief-on-visit-to-poland/",
+    "source": "UK Defence Journal"
    },
    {
-    "title_en": "Poland urges NATO to intercept Russian missiles and drones over Ukraine",
-    "title_nl": "Polen dringt NATO aan om Russische raketten en drones over Oekraïne af te vangen",
-    "link": "https://kyivindependent.com/before-someone-dies-poland-presses-nato-to-intercept-russian-missiles-drones-over-ukraine/",
-    "source": "Kyiv Independent"
+    "title_en": "Estonian expert uses AI to decode Russia’s mysterious ‘Buzzer’ radio",
+    "title_nl": "Estse expert gebruikt AI om Rusland’s mysterieuze ‘Buzzer’-radio te ontcijferen",
+    "link": "https://meduza.io/en/feature/2026/12/14/an-estonian-expert-says-he-used-ai-to-crack-russia-s-doomsday-radio-hobbyists-who-have-tracked-the-buzzer-military-station-for-years-aren-t-so-sure",
+    "source": "Meduza"
    },
    {
-    "title_en": "Polish foreign minister calls for support for shooting down missiles over Ukraine \"before anyone is killed\"",
-    "title_nl": "Polen minister van Buitenlandse Zaken vraagt steun voor het neerhalen van raketten over Oekraïne \"voordat iemand wordt gedood\"",
-    "link": "https://www.pravda.com.ua/eng/news/2026/12/13/8067534/",
-    "source": "Ukrainska Pravda"
+    "title_en": "Russia reportedly begins restoring military infrastructure on a Gulf of Finland island 30 km from Finland’s waters",
+    "title_nl": "Rusland zou militaire infrastructuur herstellen op eiland in de Finse Golf, 30 km van Finse wateren",
+    "link": "https://meduza.io/en/news/2026/12/14/russia-reportedly-begins-restoring-military-infrastructure-on-a-gulf-of-finland-island-30-kilometers-from-finland-s-territorial-waters",
+    "source": "Meduza"
    },
    {
-    "title_en": "Poland seeks to block Ukraine's EU accession talks over agriculture",
-    "title_nl": "Polen wil Oekraïens EU-toetredingsonderhandelingen over landbouw blokkeren",
-    "link": "https://tass.com/world/2234169",
+    "title_en": "Gas Reserves in Baltic Storage Facility Drop to Six‑Year Low, TASS Reports",
+    "title_nl": "Gasvoorraden in Baltisch opslagfaciliteit dalen tot zes‑jaar laag, meldt TASS",
+    "link": "https://tass.com/economy/2234783",
+    "source": "TASS"
+   },
+   {
+    "title_en": "Moscow City Court sentences Estonian to ten years for mercenary activities",
+    "title_nl": "Moskau City Court veroordeelt Estse tot tien jaar voor huurloperaties",
+    "link": "https://tass.com/society/2234779",
     "source": "TASS"
    }
   ]

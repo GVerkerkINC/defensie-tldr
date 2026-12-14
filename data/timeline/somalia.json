@@ -90,9 +90,15 @@
  },
  {
   "date": "2026-12-14",
-  "count": 4,
-  "fighting": 4,
+  "count": 5,
+  "fighting": 5,
   "top": [
+   {
+    "title_en": "Somali Airlines Returns to the Skies After 35 Years",
+    "title_nl": "Somali Airlines keert na 35 jaar terug naar de lucht",
+    "link": "https://nos.nl/l/2643829",
+    "source": "NOS Buitenland"
+   },
    {
     "title_en": "Somalia relaunches its national airline after a 35-year hiatus",
     "title_nl": "Somalië herstart nationale luchtvaartmaatschappij na 35 jaar",

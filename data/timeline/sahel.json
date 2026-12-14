@@ -205,32 +205,38 @@
  },
  {
   "date": "2026-12-14",
-  "count": 4,
-  "fighting": 4,
+  "count": 9,
+  "fighting": 9,
   "top": [
    {
-    "title_en": "70th ordinary summit of ECOWAS",
-    "title_nl": "70e gewone top van de ECOWAS",
-    "link": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261213-70%C3%A8me-sommet-ordinaire-de-la-cedeao",
+    "title_en": "Burkina Faso trial set for journalist Norbert Zongo’s murder",
+    "title_nl": "Proces in Burkina Faso voor moord op journalist Norbert Zongo gepland",
+    "link": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-afrique-midi/20261214-meurtre-de-norbert-zongo-le-proc%C3%A8s-sera-l-occasion-de-r%C3%A9habiliter-son-combat-contre-l-impunit%C3%A9",
+    "source": "RFI Afrique"
+   },
+   {
+    "title_en": "Burkina Faso: Relatives of Norbert Zongo still demand justice 28 years later",
+    "title_nl": "Burkina Faso: Familie van Norbert Zongo eist nog steeds gerechtigheid 28 jaar later",
+    "link": "https://www.france24.com/fr/vid%C3%A9o/20261214-burkina-faso-les-proches-de-norbert-zongo-r%C3%A9clament-toujours-justice-28-ans-apr%C3%A8s",
     "source": "France 24 Afrique"
    },
    {
-    "title_en": "Iran’s FM makes historic Libya visit in push for African ties",
-    "title_nl": "Iranië FM maakt historisch Libisch bezoek om Afrikaanse banden te versterken",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/13/irans-fm-makes-historic-libya-visit-in-push-for-african-ties?traffic_source=rss",
-    "source": "Al Jazeera"
+    "title_en": "Mali: New abduction of a pro‑democracy activist by State Security",
+    "title_nl": "Mali: Nieuwe ontvoering van een pro‑democratie activist door de staatsveiligheid",
+    "link": "https://www.rfi.fr/fr/afrique/20261214-mali-nouvel-enl%C3%A8vement-d-un-militant-prod%C3%A9mocratie-par-la-s%C3%A9curit%C3%A9-d-%C3%A9tat",
+    "source": "RFI Afrique"
    },
    {
-    "title_en": "Iran seeks ties with Libya and Niger, experts say",
-    "title_nl": "Iran zoekt banden met Libië en Niger, volgens experts",
-    "link": "https://www.aljazeera.com/news/2026/12/13/araghchi-visits-libya-niger-why-is-iran-courting-tripoli-and-the-sahel?traffic_source=rss",
-    "source": "Al Jazeera"
+    "title_en": "Burkina Faso: Norbert Zongo's relatives demand justice 28 years after assassination",
+    "title_nl": "Burkina Faso: nabestaanden van Norbert Zongo eisen rechtvaardigheid 28 jaar na moord",
+    "link": "https://www.france24.com/fr/vid%C3%A9o/20261214-burkina-faso-les-proches-norbert-zongo-r%C3%A9clament-justice-28-ans-apr%C3%A8s-son-assassinat",
+    "source": "France 24 Afrique"
    },
    {
-    "title_en": "Ahsan Bhoon group wins Lahore Bar Association presidency",
-    "title_nl": "Ahsan Bhoon-groep wint presidentschap van Lahore Bar Association",
-    "link": "https://www.dawn.com/news/2050847/lawyers-choose-their-leaders-in-punjab-ahsan-bhoon-group-wins-lba-president-slot",
-    "source": "Dawn"
+    "title_en": "Ukraine backs terrorist groups to destabilize Sahel, Mali’s foreign minister says",
+    "title_nl": "Oekraïne steunt terroristische groepen om Sahel te destabiliseren, zegt Malinese minister van Buitenlandse Zaken",
+    "link": "https://tass.com/world/2234653",
+    "source": "TASS"
    }
   ]
  }

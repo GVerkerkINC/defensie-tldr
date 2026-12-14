@@ -187,9 +187,21 @@
  },
  {
   "date": "2026-12-14",
-  "count": 3,
-  "fighting": 3,
+  "count": 4,
+  "fighting": 4,
   "top": [
+   {
+    "title_en": "Sudan school meals scarce, sparking fears about children's health",
+    "title_nl": "Schoolmaaltijden in Soedan schaars, opwekt zorgen over gezondheid van kinderen",
+    "link": "https://www.aljazeera.com/features/2026/12/14/school-meals-in-sudan-become-scarce-sparking-fears-about-childrens-health?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Drone attack on Khartoum kills one",
+    "title_nl": "Droneslag op Khartoem doodt één persoon",
+    "link": "https://www.aljazeera.com/news/2026/12/14/drone-attack-on-sudans-capital-khartoum-kills-one?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
    {
     "title_en": "War reshapes business, trade and economy in Sudan",
     "title_nl": "Oorlog hervormt bedrijfsleven, handel en economie in Soedan",
@@ -201,12 +213,6 @@
     "title_nl": "Soedan beschuldigt VAE en Ethiopië van steun aan RSF‑opbouw bij de grens op de VN",
     "link": "https://thedefensepost.com/2026/12/13/sudan-accuses-ethiopia-uae-at-un-of-backing-rsf-border-buildup/",
     "source": "The Defense Post"
-   },
-   {
-    "title_en": "Photos: Drought and war leave Darfur struggling for survival",
-    "title_nl": "Foto's: Droogte en oorlog maken Darfur tot overleven gedwongen",
-    "link": "https://www.aljazeera.com/gallery/2026/12/13/photos-drought-and-war-leave-darfur-struggling-for-survival?traffic_source=rss",
-    "source": "Al Jazeera"
    }
   ]
  }

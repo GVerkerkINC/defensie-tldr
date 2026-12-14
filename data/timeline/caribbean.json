@@ -108,26 +108,14 @@
  },
  {
   "date": "2026-12-14",
-  "count": 3,
-  "fighting": 3,
+  "count": 1,
+  "fighting": 1,
   "top": [
    {
     "title_en": "Six Colombian soldiers killed in attack near Venezuelan border",
     "title_nl": "Zes Colombiaanse soldaten gedood bij aanval nabij Venezolaanse grens",
     "link": "https://www.aljazeera.com/news/2026/12/13/six-colombian-soldiers-killed-in-attack-near-venezuelan-border?traffic_source=rss",
     "source": "Al Jazeera"
-   },
-   {
-    "title_en": "Eleven Aruban SVT youths receive beret",
-    "title_nl": "Elf Arubaanse SVT‑jongeren ontvangen baret",
-    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORHdneWEzQ2VKaEN1YVBHazV3ZkhEYUZmeEFON0J6ZDV3RThhVjBoZkp1azNOZVh6YVJCOUs3T0tkbFBpWHl3NWo4RkxjT044eTI4bDh5Rk50Q3M1QjhUVHRpWnJNRm5mWFdRcndlTjZhWkhrTEJUaU5lNERsMFJpZ3dTUzhLZU5HWnhPZkdR?oc=5",
-    "source": "Aruba.nu"
-   },
-   {
-    "title_en": "Eleven Curaçao SVT youths receive beret",
-    "title_nl": "Elf Curaçaose SVT‑jongeren ontvangen baret",
-    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSFBPQ3RFTDB5RzlqQjBJYmRaRG1pbldkRGlPV3lfenFzV281dUxQcnVkQTB1SE91VFUzeU9KQUhLQUEwUnVia1lzZFdwUWpYei1nRVBkSHVEa3lRdVlMODNIUS1vU1JqWk9rcGIyVEJwQkJsWTdrVFN5RENienZ2Z3F2cTl3MUFCaTZGZGxzdTc?oc=5",
-    "source": "Curacao.nu"
    }
   ]
  }

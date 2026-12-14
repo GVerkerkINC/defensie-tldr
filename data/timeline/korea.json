@@ -211,9 +211,27 @@
  },
  {
   "date": "2026-12-14",
-  "count": 2,
-  "fighting": 2,
+  "count": 5,
+  "fighting": 5,
   "top": [
+   {
+    "title_en": "South Korea to launch free homegrown AI service, taking on foreign rivals",
+    "title_nl": "Zuid-Korea lanceert gratis eigen AI-dienst tegen buitenlandse concurrenten",
+    "link": "https://www.taipeitimes.com/News/biz/archives/2026/12/15/2003869465",
+    "source": "Taipei Times"
+   },
+   {
+    "title_en": "HD Hyundai Heavy becomes first Korean shipbuilder to earn Pentagon cyber certification",
+    "title_nl": "HD Hyundai Heavy wordt eerste Koreaanse scheepsbouwer met Pentagon‑cybercertificering",
+    "link": "https://thedefensepost.com/2026/12/14/hd-hyundai-pentagon-cyber-certification/",
+    "source": "The Defense Post"
+   },
+   {
+    "title_en": "China, Japan and South Korea bring competing interests to G20",
+    "title_nl": "China, Japan en Zuid‑Korea brengen concurrerende belangen naar de G20",
+    "link": "https://www.aljazeera.com/economy/2026/12/14/china-japan-and-south-korea-bring-competing-interests-to-g20?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
    {
     "title_en": "Global popularity of K-dramas puts South Korean makers under pressure",
     "title_nl": "Wereldwijde populariteit van K-drama's zet Zuid-Koreaanse makers onder druk",

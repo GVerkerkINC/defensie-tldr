@@ -223,38 +223,38 @@
  },
  {
   "date": "2026-12-14",
-  "count": 50,
-  "fighting": 50,
+  "count": 61,
+  "fighting": 61,
   "top": [
    {
-    "title_en": "Two miners killed, 48 trapped in coal mine explosion in India",
-    "title_nl": "Twee mijnwerkers omgekomen, 48 vastgelopen bij mijnuitbarsting in India",
-    "link": "https://tass.com/emergencies/2234387",
-    "source": "TASS"
+    "title_en": "Indian teen prodigy breaks another cricket record",
+    "title_nl": "Indische tienerprodigie breekt opnieuw een cricketrecord",
+    "link": "https://www.taipeitimes.com/News/sport/archives/2026/12/15/2003869484",
+    "source": "Taipei Times"
    },
    {
-    "title_en": "Naqvi doubts ACC's future, says it must serve a purpose",
-    "title_nl": "Naqvi betwijfelt toekomst van ACC, zegt dat het een doel moet dienen",
-    "link": "https://www.dawn.com/news/2050965/acc-should-exist-only-if-it-serves-a-purpose-naqvi-casts-doubt-on-asian-cricket-bodys-future",
+    "title_en": "US and India agree $500 bn trade deal at G20 summit",
+    "title_nl": "VS en India sluiten $500 mrd handelsdeal op G20‑top",
+    "link": "https://www.aljazeera.com/economy/2026/12/14/us-and-india-announce-trade-deal-at-g20-summit?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Hyderabad Kingsmen sign Mitchell Marsh for $8.4 m PSL contract",
+    "title_nl": "Hyderabad Kingsmen tekenen Mitchell Marsh voor $8,4 m PSL‑contract",
+    "link": "https://www.dawn.com/news/2051220/hyderabad-kingsmen-sign-mitchell-marsh-for-record-84m-psl-deal",
     "source": "Dawn"
    },
    {
-    "title_en": "Two journeys, one shared resolve: voices from polio survivors",
-    "title_nl": "Two journeys, one shared resolve: voices from polio survivors",
-    "link": "https://www.dawn.com/news/2051104/two-journeys-one-shared-resolve-voices-from-polio-survivors",
+    "title_en": "NCCIA clears PML‑N MPA Saqib Chadhar, his wife of harassment allegations against actor Momina Iqbal",
+    "title_nl": "NCCIA maakt PML‑N MPA Saqib Chadhar en zijn vrouw vrij van beschuldigingen van cyberpesten",
+    "link": "https://www.dawn.com/news/2051216/nccia-clears-pml-n-mpa-saqib-chadhar-his-wife-of-harassment-allegations-against-actor-momina-iqbal",
     "source": "Dawn"
    },
    {
-    "title_en": "Finance: Why monetary policy fails to decelerate food prices",
-    "title_nl": "Finance: Why monetary policy fails to decelerate food prices",
-    "link": "https://www.dawn.com/news/2051078/finance-why-monetary-policy-fails-to-decelerate-food-prices",
-    "source": "Dawn"
-   },
-   {
-    "title_en": "Sugar production shutdown fears mount in Sindh",
-    "title_nl": "Zekerheid over stillegging van suikerproductie in Sindh groeit",
-    "link": "https://www.dawn.com/news/2051110/sugar-production-shutdown-fears-mount-in-sindh",
-    "source": "Dawn"
+    "title_en": "India says sailors missing after attack on UAE boat near Oman",
+    "title_nl": "India meldt zeelieden vermist na aanval op VAE-boot nabij Oman",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/india-says-sailors-missing-after-attack-on-uae-boat-near-oman?traffic_source=rss",
+    "source": "Al Jazeera"
    }
   ]
  }
