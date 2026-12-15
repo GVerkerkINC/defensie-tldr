@@ -1,0 +1,45 @@
+name: UCDP conflict data
+
+# Daily: new UCDP releases (estimated deaths per conflict, party and month) into data/ucdp/.
+# A release never changes, so most days this is a few requests to see whether a new month is out.
+# Runs before the daily full build (05:05 UTC), which puts the figures on the site.
+# The token (secret UCDP_ACCESS_TOKEN) is only passed to the fetch step and never printed.
+on:
+  schedule:
+    - cron: "40 4 * * *"   # 04:40 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ucdp
+  cancel-in-progress: false
+
+jobs:
+  ucdp:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Fetch new UCDP releases
+        env:
+          UCDP_ACCESS_TOKEN: ${{ secrets.UCDP_ACCESS_TOKEN }}
+        run: python scripts/ucdp.py fetch
+
+      - name: Check the summary
+        run: python scripts/ucdp.py show
+
+      - name: Commit
+        run: |
+          git add data/ucdp
+          if git diff --cached --quiet; then echo "no changes"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update UCDP conflict data"
+          for i in 1 2 3; do git pull --rebase origin "$GITHUB_REF_NAME" && git push origin "HEAD:$GITHUB_REF_NAME" && break; sleep 5; done

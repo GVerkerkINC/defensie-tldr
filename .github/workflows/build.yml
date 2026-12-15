@@ -99,7 +99,6 @@ jobs:
           FORCE: ${{ (github.event_name != 'schedule' && inputs.news_only != true && inputs.scheduled != true) || github.event.schedule == '5 5 * * *' || inputs.daily == true }}
           NEWS_ONLY: ${{ inputs.news_only == true }}
           DAILY: ${{ github.event.schedule == '5 5 * * *' || inputs.daily == true }}
-          UCDP_TOKEN: ${{ secrets.UCDP_TOKEN }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           # optional: a Reddit "script" app, only needed when Reddit blocks the anonymous calls
           REDDIT_CLIENT_ID: ${{ secrets.REDDIT_CLIENT_ID }}

@@ -47,6 +47,9 @@ const I18N = {
     review_note: "Automatisch gedetecteerd nieuw conflict. Wordt na 7 dagen definitief als het nieuws aanhoudt.",
     view_archive: "Archief en beëindigde conflicten →",
     losses_by_party: "Verliezen per partij", losses_of: "Verliezen:",
+    ucdp_title: "Geschatte doden (UCDP)", ucdp_civ: "Burgers", ucdp_unknown: "Onbekend", ucdp_other: "Overige partijen", ucdp_total: "Totaal (beste schatting)",
+    ucdp_month: "Geschatte doden per maand", ucdp_month_civ: "waarvan burgers",
+    ucdp_note: (d) => `Wetenschappelijke schatting per gebeurtenis van het Uppsala Conflict Data Program; loopt enkele weken achter (bijgewerkt t/m ${d}). Telt geweld in de betrokken landen sinds de start van het conflict.`,
     period_since: (a, b) => `Periode: ${a} t/m ${b || "nu"} (opgeteld sinds het begin)`, period_on: (a) => `Stand op ${a}`,
     period_day: (a, b) => `+24 u = toename van ${a} op ${b}`,
     incidents: "Recente meldingen (losse incidenten)", incidents_note: "Aantallen per gebeurtenis uit nieuwsartikelen. Dit zijn geen totalen.",
@@ -207,6 +210,9 @@ const I18N = {
     review_note: "Automatically detected new conflict. Becomes permanent after 7 days if the news continues.",
     view_archive: "Archive and ended conflicts →",
     losses_by_party: "Losses per party", losses_of: "Losses:",
+    ucdp_title: "Estimated deaths (UCDP)", ucdp_civ: "Civilians", ucdp_unknown: "Unknown", ucdp_other: "Other parties", ucdp_total: "Total (best estimate)",
+    ucdp_month: "Estimated deaths per month", ucdp_month_civ: "of which civilians",
+    ucdp_note: (d) => `Research estimate per event by the Uppsala Conflict Data Program; runs a few weeks behind (updated to ${d}). Counts violence in the countries involved since the conflict started.`,
     period_since: (a, b) => `Period: ${a} to ${b || "now"} (cumulative since the start)`, period_on: (a) => `As of ${a}`,
     period_day: (a, b) => `+24 h = increase from ${a} to ${b}`,
     incidents: "Recent reports (single incidents)", incidents_note: "Numbers per event from news articles. These are not totals.",
@@ -629,6 +635,33 @@ function lossesHtml(c) {
   </div>` + incidentsHtml(L?.incidents?.[state.party]);
 }
 
+// UCDP: estimated deaths per side, civilians and a bar per month (data/ucdp via losses.py).
+function ucdpHtml(c) {
+  const u = c && state.data.stats?.losses?.[c.key]?.ucdp;
+  if (!u) return "";
+  const side = (i) => (c.sides?.[i] || []).map((p) => p.name[state.lang]).join(", ");
+  const other = (u.other || []).reduce((a, o) => a + o[1], 0);
+  const row = (label, v) => v ? `<tr><td>${esc(label)}</td><td>${num(v)}</td></tr>` : "";
+  const ms = u.monthly || [], W = 300, H = 70, hi = Math.max(1, ...ms.map((m) => m[1])), bw = W / Math.max(ms.length, 1);
+  const bars = ms.map((m, i) => {
+    const h = m[1] / hi * (H - 2), hc = m[2] / hi * (H - 2), x = (i * bw).toFixed(1), w = Math.max(bw - 0.6, 0.4).toFixed(1);
+    return `<g><title>${esc(m[0])}: ${num(m[1])} (${t("ucdp_month_civ")} ${num(m[2])})</title><rect x="${x}" y="${(H - h).toFixed(1)}" width="${w}" height="${h.toFixed(1)}" fill="#e5534b" opacity=".55"/><rect x="${x}" y="${(H - hc).toFixed(1)}" width="${w}" height="${hc.toFixed(1)}" fill="#e5534b"/></g>`;
+  }).join("");
+  const ym = (s) => new Date(s + "-15T12:00:00Z").toLocaleDateString(L10(), { month: "short", year: "numeric" });
+  return `<div class="stat-block" id="ucdp">
+    <h3>${t("ucdp_title")}</h3>
+    ${periodLine(u.since, u.through, false)}
+    <table class="stats"><tbody>
+      ${row(side(0), u.sides?.[0])}${row(side(1), u.sides?.[1])}${row(t("ucdp_other"), other)}${row(t("ucdp_civ"), u.civilians)}${row(t("ucdp_unknown"), u.unknown)}
+      <tr><td><b>${t("ucdp_total")}</b></td><td><b>${num(u.best)}</b></td></tr>
+    </tbody></table>
+    ${ms.length > 1 ? `<h4>${t("ucdp_month")}</h4><svg class="spark" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" role="img" aria-label="${t("ucdp_month")}">${bars}</svg>
+    <div class="spark-axis"><span>${ym(ms[0][0])}</span><span>max ${num(hi)}</span><span>${ym(ms.at(-1)[0])}</span></div>` : ""}
+    <p class="small muted">${t("ucdp_note", fmtDate(u.through))}</p>
+    <p class="src">${t("source")}: <a href="${esc(safeUrl(u.url))}" target="_blank" rel="noopener">UCDP, Uppsala University</a> (CC BY 4.0)</p>
+  </div>`;
+}
+
 function srcLine(block) {
   if (!block) return "";
   return `<p class="src">${t("as_of")}: ${fmtDate(block.date)} · ${t("source")}: ${(block.sources || []).map((s) => `<a href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener">${esc(s.name)}</a>`).join(", ")}</p>`;
@@ -645,7 +678,7 @@ function sparkline(series) {
 
 function statsHtml(key) {
   const s = state.data.stats || {};
-  const lp = lossesHtml(currentConflict());
+  const lp = lossesHtml(currentConflict()) + ucdpHtml(currentConflict());
   const p0 = state.party === 0;
   if (key === "ukraine") {
     const ter = s.ukraine?.territory, los = s.ukraine?.losses;

@@ -3,7 +3,7 @@
 Each figure has a kind:
   official   - published by authorities about their own side or territory (e.g. Gaza MoH)
   confirmed  - independently, visually confirmed (WarSpotting, Oryx)
-  estimated  - estimate by an independent research body (UCDP, when UCDP_TOKEN is set)
+  estimated  - estimate by an independent research body (UCDP, from data/ucdp/, see ucdp.py)
   claim      - claim by one party about the other, or a figure quoted in a news article
 
 The site never shows 0 for a missing figure: a party without figures is shown as "unknown".
@@ -14,6 +14,8 @@ import os
 import re
 import sys
 import urllib.request
+
+import ucdp as ucdp_data
 
 
 UA = "Mozilla/5.0 (compatible; DefensieTLDR/1.0)"
@@ -105,19 +107,17 @@ def gaza(stats_gaza):
 
 
 def ucdp(conflict):
-    """Best-estimate fatalities from UCDP Candidate Events (needs a free token: UCDP_TOKEN)."""
-    token, cid = os.environ.get("UCDP_TOKEN"), conflict.get("ucdp_country")
-    if not token or not cid:
-        return None
+    """UCDP best estimates since the start (data/ucdp/, fetched daily by ucdp.py): deaths per side as
+    'estimated' figures, plus the summary with civilians and the monthly series for the chart."""
     try:
-        req = urllib.request.Request(f"https://ucdpapi.pcr.uu.se/api/gedevents/25.0.1?pagesize=1000&Country={cid}",
-                                     headers={"User-Agent": UA, "x-ucdp-access-token": token})
-        rows = json.loads(urllib.request.urlopen(req, timeout=60).read()).get("Result") or []
-        best = sum(int(r.get("best") or 0) for r in rows)
-        return fig("killed", best, "estimated", "UCDP", "https://ucdp.uu.se/") if best else None
+        u = ucdp_data.summary(conflict, side_of)
     except Exception as ex:  # noqa: BLE001
         log(f"ucdp failed: {ex}")
-        return None
+        return [[], []], None
+    if not u:
+        return [[], []], None
+    return [[fig("killed", v, "estimated", "UCDP", u["url"], u["through"], since=u["since"])] if v else []
+            for v in u["sides"]], u
 
 
 def side_of(party, conflict):
@@ -168,9 +168,8 @@ def build(conflicts, items, stats):
         tot, inc = claims(items, c)
         for i, extra in enumerate(tot):
             sides[i] += extra
-        est = ucdp(c)  # UCDP counts all fatalities of the conflict, not per side
-        if est:
-            est["scope_en"], est["scope_nl"] = "All parties and civilians", "Alle partijen en burgers"
-            total.append(est)
-        result[c["key"]] = {"sides": sides, "total": total, "incidents": inc}
+        est, u = ucdp(c)
+        for i, extra in enumerate(est):
+            sides[i] += extra
+        result[c["key"]] = {"sides": sides, "total": total, "incidents": inc, "ucdp": u}
     return result
