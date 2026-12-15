@@ -239,5 +239,42 @@
     "source": "TASS"
    }
   ]
+ },
+ {
+  "date": "2026-12-15",
+  "count": 8,
+  "fighting": 8,
+  "top": [
+   {
+    "title_en": "Burkina Faso: Trial of the Norbert Zongo case to start in Q1 2027, 28 years after the events",
+    "title_nl": "Burkina Faso: Proces van de zaak Norbert Zongo start in eerste kwartaal 2027, 28 jaar na de gebeurtenissen",
+    "link": "https://www.rfi.fr/fr/afrique/20261215-burkina-faso-28-ans-apr%C3%A8s-les-faits-le-proc%C3%A8s-de-l-affaire-norbert-zongo-se-d%C3%A9roulera-au-premier-trimestre-de-2027",
+    "source": "RFI Afrique"
+   },
+   {
+    "title_en": "Burkina Faso trial set for journalist Norbert Zongo’s murder",
+    "title_nl": "Proces in Burkina Faso voor moord op journalist Norbert Zongo gepland",
+    "link": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-afrique-midi/20261214-meurtre-de-norbert-zongo-le-proc%C3%A8s-sera-l-occasion-de-r%C3%A9habiliter-son-combat-contre-l-impunit%C3%A9",
+    "source": "RFI Afrique"
+   },
+   {
+    "title_en": "Burkina Faso: Relatives of Norbert Zongo still demand justice 28 years later",
+    "title_nl": "Burkina Faso: Familie van Norbert Zongo eist nog steeds gerechtigheid 28 jaar later",
+    "link": "https://www.france24.com/fr/vid%C3%A9o/20261214-burkina-faso-les-proches-de-norbert-zongo-r%C3%A9clament-toujours-justice-28-ans-apr%C3%A8s",
+    "source": "France 24 Afrique"
+   },
+   {
+    "title_en": "Mali: New abduction of a pro‑democracy activist by State Security",
+    "title_nl": "Mali: Nieuwe ontvoering van een pro‑democratie activist door de staatsveiligheid",
+    "link": "https://www.rfi.fr/fr/afrique/20261214-mali-nouvel-enl%C3%A8vement-d-un-militant-prod%C3%A9mocratie-par-la-s%C3%A9curit%C3%A9-d-%C3%A9tat",
+    "source": "RFI Afrique"
+   },
+   {
+    "title_en": "Burkina Faso: Norbert Zongo's relatives demand justice 28 years after assassination",
+    "title_nl": "Burkina Faso: nabestaanden van Norbert Zongo eisen rechtvaardigheid 28 jaar na moord",
+    "link": "https://www.france24.com/fr/vid%C3%A9o/20261214-burkina-faso-les-proches-norbert-zongo-r%C3%A9clament-justice-28-ans-apr%C3%A8s-son-assassinat",
+    "source": "France 24 Afrique"
+   }
+  ]
  }
 ]

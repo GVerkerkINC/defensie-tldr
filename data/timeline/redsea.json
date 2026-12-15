@@ -233,5 +233,42 @@
     "source": "Al Jazeera"
    }
   ]
+ },
+ {
+  "date": "2026-12-15",
+  "count": 7,
+  "fighting": 7,
+  "top": [
+   {
+    "title_en": "Houthis claim dozens killed in Saudi-led strike on prison",
+    "title_nl": "Houthi's beweren tientallen doden bij Saoedische aanval op gevangenis",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/houthis-claim-dozens-killed-in-saudi-led-strike-on-prison?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "How do the Houthis keep attacking Saudi Arabia?",
+    "title_nl": "Hoe blijven de Houthi’s Saudi‑Arabije blijven aanvallen?",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/how-do-the-houthis-keep-attacking-saudi-arabia?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Yemen coalition launches dozens of attacks on Houthis along Taiz front",
+    "title_nl": "Jemencoalitie lanceert tientallen aanvallen op Houthi's langs front Taiz",
+    "link": "https://www.aljazeera.com/news/2026/12/14/yemen-coalition-launches-dozens-of-attacks-on-houthis-along-taiz-front?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "OPEC can handle instability from Iran and Yemen conflicts, says Al Ghais",
+    "title_nl": "OPEC kan instabiliteit door Iran‑ en Jemenconflicten aan, zegt Al Ghais",
+    "link": "https://www.aljazeera.com/news/2026/12/14/opec-can-deal-with-instability-from-conflict-in-iran-and-yemen-al-ghais?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Hospital hit in Taiz as Yemen fighting intensifies",
+    "title_nl": "Ziekenhuis getroffen in Taiz terwijl gevechten in Jemen toenemen",
+    "link": "https://www.aljazeera.com/news/2026/12/14/hospital-struck-in-taiz-as-fighting-intensifies-across-yemen?traffic_source=rss",
+    "source": "Al Jazeera"
+   }
+  ]
  }
 ]

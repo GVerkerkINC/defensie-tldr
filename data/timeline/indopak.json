@@ -257,5 +257,42 @@
     "source": "Al Jazeera"
    }
   ]
+ },
+ {
+  "date": "2026-12-15",
+  "count": 59,
+  "fighting": 59,
+  "top": [
+   {
+    "title_en": "Pakistan and Seven Countries Concerned Over Sudan's Blue Nile Escalation",
+    "title_nl": "Pakistan en zeven landen uiten zorg over escalatie in Blue Nile, Soedan",
+    "link": "https://www.dawn.com/news/2051377/pakistan-seven-other-countries-express-concern-over-military-escalation-in-sudans-blue-nile-region",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "India and US Sign $500 bn Trade Deal",
+    "title_nl": "India en VS ondertekenen handelsdeal van $500 mrd",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/india-and-us-sign-500bn-trade-deal?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Congress’s BJP complex",
+    "title_nl": "Congres’ BJP-complex",
+    "link": "https://www.dawn.com/news/2051332/congresss-bjp-complex",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "US, India sign trade deal on G20 summit sidelines",
+    "title_nl": "VS en India ondertekenen handelsdeal tijdens G20-top",
+    "link": "https://www.dawn.com/news/2051374/us-india-sign-trade-deal-on-g20-summit-sidelines",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "Senate body leans against fixed export dates for kinnow, mango",
+    "title_nl": "Senaat wijst vaste exportdata voor kinnow en mango af",
+    "link": "https://www.dawn.com/news/2051347/senate-body-leans-against-fixed-export-dates-for-kinnow-mango",
+    "source": "Dawn"
+   }
+  ]
  }
 ]

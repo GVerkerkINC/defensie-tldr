@@ -215,5 +215,36 @@
     "source": "The Defense Post"
    }
   ]
+ },
+ {
+  "date": "2026-12-15",
+  "count": 4,
+  "fighting": 4,
+  "top": [
+   {
+    "title_en": "Pakistan and Seven Countries Concerned Over Sudan's Blue Nile Escalation",
+    "title_nl": "Pakistan en zeven landen uiten zorg over escalatie in Blue Nile, Soedan",
+    "link": "https://www.dawn.com/news/2051377/pakistan-seven-other-countries-express-concern-over-military-escalation-in-sudans-blue-nile-region",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "Going days without food: Inside South Sudan’s hunger crisis",
+    "title_nl": "Dagen zonder voedsel: Inzicht in de hongercrisis in Zuid-Soedan",
+    "link": "https://www.aljazeera.com/news/2026/12/15/going-days-without-food-inside-south-sudans-hunger-crisis?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Sudan school meals scarce, sparking fears about children's health",
+    "title_nl": "Schoolmaaltijden in Soedan schaars, opwekt zorgen over gezondheid van kinderen",
+    "link": "https://www.aljazeera.com/features/2026/12/14/school-meals-in-sudan-become-scarce-sparking-fears-about-childrens-health?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Drone attack on Khartoum kills one",
+    "title_nl": "Droneslag op Khartoem doodt één persoon",
+    "link": "https://www.aljazeera.com/news/2026/12/14/drone-attack-on-sudans-capital-khartoum-kills-one?traffic_source=rss",
+    "source": "Al Jazeera"
+   }
+  ]
  }
 ]

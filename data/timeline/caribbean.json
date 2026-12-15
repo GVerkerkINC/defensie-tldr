@@ -118,5 +118,18 @@
     "source": "Al Jazeera"
    }
   ]
+ },
+ {
+  "date": "2026-12-15",
+  "count": 1,
+  "fighting": 1,
+  "top": [
+   {
+    "title_en": "Delcy Rodriguez announces Venezuela’s ‘largest’ presidential pardon",
+    "title_nl": "Delcy Rodriguez kondigt Venezuelas ‘grootste’ presidentiële gratie aan",
+    "link": "https://www.aljazeera.com/news/2026/12/15/delcy-rodriguez-announces-venezuelas-largest-presidential-pardon?traffic_source=rss",
+    "source": "Al Jazeera"
+   }
+  ]
  }
 ]

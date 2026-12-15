@@ -257,5 +257,42 @@
     "source": "TASS"
    }
   ]
+ },
+ {
+  "date": "2026-12-15",
+  "count": 12,
+  "fighting": 12,
+  "top": [
+   {
+    "title_en": "Russian missiles wake UK defence chief during Poland visit",
+    "title_nl": "Russische raketten wekken Britse defensiechef tijdens bezoek aan Polen",
+    "link": "https://ukdefencejournal.org.uk/russian-missiles-woke-uk-defence-chief-on-visit-to-poland/",
+    "source": "UK Defence Journal"
+   },
+   {
+    "title_en": "Estonian expert uses AI to decode Russia’s mysterious ‘Buzzer’ radio",
+    "title_nl": "Estse expert gebruikt AI om Rusland’s mysterieuze ‘Buzzer’-radio te ontcijferen",
+    "link": "https://meduza.io/en/feature/2026/12/14/an-estonian-expert-says-he-used-ai-to-crack-russia-s-doomsday-radio-hobbyists-who-have-tracked-the-buzzer-military-station-for-years-aren-t-so-sure",
+    "source": "Meduza"
+   },
+   {
+    "title_en": "Russia reportedly begins restoring military infrastructure on a Gulf of Finland island 30 km from Finland’s waters",
+    "title_nl": "Rusland zou militaire infrastructuur herstellen op eiland in de Finse Golf, 30 km van Finse wateren",
+    "link": "https://meduza.io/en/news/2026/12/14/russia-reportedly-begins-restoring-military-infrastructure-on-a-gulf-of-finland-island-30-kilometers-from-finland-s-territorial-waters",
+    "source": "Meduza"
+   },
+   {
+    "title_en": "Gas Reserves in Baltic Storage Facility Drop to Six‑Year Low, TASS Reports",
+    "title_nl": "Gasvoorraden in Baltisch opslagfaciliteit dalen tot zes‑jaar laag, meldt TASS",
+    "link": "https://tass.com/economy/2234783",
+    "source": "TASS"
+   },
+   {
+    "title_en": "Moscow City Court sentences Estonian to ten years for mercenary activities",
+    "title_nl": "Moskau City Court veroordeelt Estse tot tien jaar voor huurloperaties",
+    "link": "https://tass.com/society/2234779",
+    "source": "TASS"
+   }
+  ]
  }
 ]

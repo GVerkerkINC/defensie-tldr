@@ -173,5 +173,42 @@
     "source": "The Irrawaddy"
    }
   ]
+ },
+ {
+  "date": "2026-12-15",
+  "count": 5,
+  "fighting": 5,
+  "top": [
+   {
+    "title_en": "UN Probe Detects Hate Speech Spike Since Myanmar Genocide Ruling",
+    "title_nl": "VN-onderzoek detecteert toename haatzaaiende uitlatingen sinds genocide-uitspraak Myanmar",
+    "link": "https://www.irrawaddy.com/news/myanmars-crisis-the-world/un-probe-detects-hate-speech-spike-since-myanmar-genocide-ruling.html",
+    "source": "The Irrawaddy"
+   },
+   {
+    "title_en": "At Least 44 Foreign Firms Exit Myanmar Since Junta Rebrand in April",
+    "title_nl": "Minstens 44 buitenlandse bedrijven verlaten Myanmar sinds de junta‑herpositionering in april",
+    "link": "https://www.irrawaddy.com/business/at-least-44-foreign-firms-exit-myanmar-since-junta-rebrand-in-april.html",
+    "source": "The Irrawaddy"
+   },
+   {
+    "title_en": "The Wrong Kind of Technology Transfer: Criminal Industries Grow in Myanmar",
+    "title_nl": "De verkeerde vorm van technologische overdracht: criminele industrieën groeien in Myanmar",
+    "link": "https://www.irrawaddy.com/opinion/guest-column/the-wrong-kind-of-technology-transfer-how-criminal-industries-take-root-in-myanmar.html",
+    "source": "The Irrawaddy"
+   },
+   {
+    "title_en": "Wife of US scholar detained in China hopes for Trump‑Xi talks",
+    "title_nl": "Vrouw van Amerikaanse geleerde in China vast, hoopt op Trump‑Xi‑gesprekken",
+    "link": "https://www.irrawaddy.com/news/myanmars-crisis-the-world/wife-of-us-scholar-held-in-china-pins-hopes-on-trump-xi-talks.html",
+    "source": "The Irrawaddy"
+   },
+   {
+    "title_en": "1,500 migrants returned by Malaysia arrive in Myanmar",
+    "title_nl": "1.500 migranten teruggestuurd door Maleisië arriveren in Myanmar",
+    "link": "https://www.irrawaddy.com/news/myanmars-crisis-the-world/1500-migrants-sent-back-by-malaysia-arrive-in-myanmar.html",
+    "source": "The Irrawaddy"
+   }
+  ]
  }
 ]

@@ -124,5 +124,24 @@
     "source": "The Defense Post"
    }
   ]
+ },
+ {
+  "date": "2026-12-15",
+  "count": 2,
+  "fighting": 2,
+  "top": [
+   {
+    "title_en": "Pakistan and Seven Countries Concerned Over Sudan's Blue Nile Escalation",
+    "title_nl": "Pakistan en zeven landen uiten zorg over escalatie in Blue Nile, Soedan",
+    "link": "https://www.dawn.com/news/2051377/pakistan-seven-other-countries-express-concern-over-military-escalation-in-sudans-blue-nile-region",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "Somali Airlines Returns to the Skies After 35 Years",
+    "title_nl": "Somali Airlines keert na 35 jaar terug naar de lucht",
+    "link": "https://nos.nl/l/2643829",
+    "source": "NOS Buitenland"
+   }
+  ]
  }
 ]

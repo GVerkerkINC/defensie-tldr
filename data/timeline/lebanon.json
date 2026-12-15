@@ -227,5 +227,42 @@
     "source": "Al Jazeera"
    }
   ]
+ },
+ {
+  "date": "2026-12-15",
+  "count": 8,
+  "fighting": 8,
+  "top": [
+   {
+    "title_en": "Israel strikes Lebanon in first attack under new Eisenkot government",
+    "title_nl": "Israël valt Libanon aan in eerste aanval onder nieuwe Eisenkot-regering",
+    "link": "https://www.aljazeera.com/news/2026/12/15/israel-strikes-lebanon-in-first-attack-under-new-eisenkot-government?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Lebanon judge acts on Beirut port blast: Who could be held responsible?",
+    "title_nl": "Libanese rechter onderzoekt Beiroetse havenramp: Wie kan aansprakelijk worden gesteld?",
+    "link": "https://www.aljazeera.com/news/2026/12/14/lebanon-judge-acts-on-beirut-port-blast-who-could-be-held-responsible?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Former politicians to be investigated over Beirut port explosion",
+    "title_nl": "Voormalige politici worden onderzocht naar explosie in haven van Beiroet",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/former-politicians-to-be-investigated-over-beirut-port-explosion?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Hezbollah supporters block Central Bank building in Beirut",
+    "title_nl": "Hezbollah‑ondersteuners blokkeren gebouw van Centrale Bank in Beiroet",
+    "link": "https://tass.com/world/2234761",
+    "source": "TASS"
+   },
+   {
+    "title_en": "Hezbollah supporters block access to Lebanon’s central bank",
+    "title_nl": "Hezbollah‑ondersteuners blokkeren toegang tot Libanese centrale bank",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/hezbollah-supporters-block-access-to-lebanons-central-bank?traffic_source=rss",
+    "source": "Al Jazeera"
+   }
+  ]
  }
 ]

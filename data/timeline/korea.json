@@ -245,5 +245,42 @@
     "source": "The Defense Post"
    }
   ]
+ },
+ {
+  "date": "2026-12-15",
+  "count": 5,
+  "fighting": 5,
+  "top": [
+   {
+    "title_en": "North Korea Strengthens Nuclear Defence in Response to US, South Korea and Japan",
+    "title_nl": "Noord‑Korea versterkt nucleaire defensie als reactie op VS, Zuid‑Korea en Japan",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRld5SmVrQnF5S2xmeGVfT2FoZzMyaGprdXQ4Z3laQURTa1VBc0dpNjVqWERhc1B1OXZMTGc0cnhLbU1jZFdIU3hDRmd4TlpzTHd5WUV3S3V5NEpqM0lhc245ejd5YkN3NHRkWFJHUlRZOFhsWExPZnZocWoteWF4VnBnMWlkU3hrNkpmRWM0TkowU05yaGJCOFJB?oc=5",
+    "source": "Vietnam.vn"
+   },
+   {
+    "title_en": "North Korea sets nuclear programme goals, defying calls to denuclearise",
+    "title_nl": "Noord-Korea stelt nucleaire programmadelen, negeert oproepen tot denuclearisatie",
+    "link": "https://www.aljazeera.com/news/2026/12/15/north-korea-sets-nuclear-programme-goals-defying-calls-to-denuclearise?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "South Korea to launch free homegrown AI service, taking on foreign rivals",
+    "title_nl": "Zuid-Korea lanceert gratis eigen AI-dienst tegen buitenlandse concurrenten",
+    "link": "https://www.taipeitimes.com/News/biz/archives/2026/12/15/2003869465",
+    "source": "Taipei Times"
+   },
+   {
+    "title_en": "HD Hyundai Heavy becomes first Korean shipbuilder to earn Pentagon cyber certification",
+    "title_nl": "HD Hyundai Heavy wordt eerste Koreaanse scheepsbouwer met Pentagon‑cybercertificering",
+    "link": "https://thedefensepost.com/2026/12/14/hd-hyundai-pentagon-cyber-certification/",
+    "source": "The Defense Post"
+   },
+   {
+    "title_en": "China, Japan and South Korea bring competing interests to G20",
+    "title_nl": "China, Japan en Zuid‑Korea brengen concurrerende belangen naar de G20",
+    "link": "https://www.aljazeera.com/economy/2026/12/14/china-japan-and-south-korea-bring-competing-interests-to-g20?traffic_source=rss",
+    "source": "Al Jazeera"
+   }
+  ]
  }
 ]

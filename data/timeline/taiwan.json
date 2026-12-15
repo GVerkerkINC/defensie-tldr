@@ -257,5 +257,42 @@
     "source": "Taipei Times"
    }
   ]
+ },
+ {
+  "date": "2026-12-15",
+  "count": 19,
+  "fighting": 19,
+  "top": [
+   {
+    "title_en": "Taiwan to spend NT$32bn on drones",
+    "title_nl": "Taiwan besteedt NT$32 mrd aan drones",
+    "link": "https://www.taipeitimes.com/News/front/archives/2026/12/15/2003869476",
+    "source": "Taipei Times"
+   },
+   {
+    "title_en": "Tsai urges Taiwan, Japan, US to jointly protect undersea cables",
+    "title_nl": "Tsai roept Taiwan, Japan en VS op om onderzeese kabels gezamenlijk te beschermen",
+    "link": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/15/2003869494",
+    "source": "Taipei Times"
+   },
+   {
+    "title_en": "Minions add festive touch to Taiwan frigate",
+    "title_nl": "Minions geven feestelijke sfeer aan Taiwanese fregat",
+    "link": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/15/2003869495",
+    "source": "Taipei Times"
+   },
+   {
+    "title_en": "Taiwanese presence in Kumamoto expanding",
+    "title_nl": "Taiwanese aanwezigheid in Kumamoto breidt uit",
+    "link": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/15/2003869496",
+    "source": "Taipei Times"
+   },
+   {
+    "title_en": "Taiwan fire troupe wows Italian audience in show finale",
+    "title_nl": "Taiwanese vuurtroupe betovert Italiaans publiek in showfinale",
+    "link": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/15/2003869502",
+    "source": "Taipei Times"
+   }
+  ]
  }
 ]

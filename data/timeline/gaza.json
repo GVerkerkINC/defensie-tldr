@@ -257,5 +257,42 @@
     "source": "TASS"
    }
   ]
+ },
+ {
+  "date": "2026-12-15",
+  "count": 10,
+  "fighting": 10,
+  "top": [
+   {
+    "title_en": "Israeli forces arrest Al Jazeera correspondent in occupied West Bank",
+    "title_nl": "Israëlische troepen arresteren Al Jazeera-correspondent op bezet Westelijk Nabije",
+    "link": "https://www.aljazeera.com/news/2026/12/15/israeli-forces-arrest-al-jazeera-correspondent-in-occupied-west-bank?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "EU’s Kallas headed to Israel for talks with new gov’t on potential reset",
+    "title_nl": "EU‑functionaris Kallas reist naar Israël voor gesprekken over mogelijke reset",
+    "link": "https://www.aljazeera.com/news/2026/12/14/eus-kallas-headed-to-israel-for-talks-with-new-govt-on-potential-reset?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Deaths, including 7‑year‑old girl, in Israeli strike on Gaza",
+    "title_nl": "Doden, onder wie 7‑jarig meisje, bij Israëlische aanval op Gaza",
+    "link": "https://nos.nl/l/2643806",
+    "source": "NOS Buitenland"
+   },
+   {
+    "title_en": "Israel's new government launches inquiry into Oct 7 security lapses",
+    "title_nl": "Israëlse nieuwe regering start onderzoek naar beveiligingsfouten van 7 oktober",
+    "link": "https://www.dawn.com/news/2051192/israels-new-government-launches-inquiry-into-oct-7-security-lapses",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "Engineers struggle to rebuild hospitals damaged in Israel’s war on Gaza",
+    "title_nl": "Ingenieurs worstelen met het herbouwen van ziekenhuizen die beschadigd zijn door de Israëlische oorlog in Gaza",
+    "link": "https://www.aljazeera.com/features/2026/12/14/engineers-struggle-to-rebuild-hospitals-damaged-in-israels-war-on-gaza?traffic_source=rss",
+    "source": "Al Jazeera"
+   }
+  ]
  }
 ]
