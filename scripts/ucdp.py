@@ -9,7 +9,8 @@ Two parts:
 What is fetched (GED = Georeferenced Event Dataset, one row per event with deaths per side):
   - the final yearly GED release (e.g. 26.1, covering up to the end of 2025), once per release;
   - the monthly GED Candidate releases for the months after that (e.g. 26.0.10 = October 2026), once per
-    month. Each request asks only for that month (StartDate/EndDate), so a release is never counted twice.
+    month, one request per country. Each request asks only for that month (StartDate/EndDate), so a
+    release is never counted twice.
 A downloaded release never changes, so it is not fetched again. On a normal day the script makes a few
 requests to see whether a new release is out; a new month costs about 10-20 requests, a new yearly
 release a few hundred, well within the 5,000 per day (every request counts, errors too).
@@ -59,6 +60,13 @@ RULES = {
     "caribbean": [{"country": 101, "any": ["United States"]}],
     "haiti": [{"country": 41}],
 }
+# UCDP actors that belong to a side of the conflict under another name (key -> side index).
+ALIASES = {
+    "redsea": {"Government of Yemen (North Yemen)": 0},  # UCDP codes the Houthi-run government in Sanaa this way
+}
+# Conflicts whose side lists many armed groups under one name: every non-state actor that does not
+# match a named party counts for this side.
+REST = {"gaza": 1, "syria": 1, "sahel": 1, "myanmar": 1, "haiti": 1}
 # Our flags -> Gleditsch-Ward codes, to put a government side on the right side of the conflict.
 GW = {"ru": 365, "ua": 369, "kp": 731, "kr": 732, "il": 666, "us": 2, "gb": 200, "ir": 630, "sy": 652,
       "sd": 625, "ml": 432, "bf": 439, "ne": 436, "cd": 490, "so": 520, "mm": 775, "in": 750, "pk": 770,
@@ -187,7 +195,6 @@ def fetch():
         # 2. monthly candidate releases for every month after the final release, in order;
         #    stop at the first month that is not out yet
         covered = int(final.split(".")[0]) + 2000 - 1 if final else today.year - 1
-        country_list = ",".join(str(c) for c in sorted(since))
         months = []
         y, m = covered + 1, 1
         while (y, m) < (today.year, today.month):
@@ -198,11 +205,18 @@ def fetch():
             if (DIR / f"{v}.json").exists():
                 continue
             last = (dt.date(y + m // 12, m % 12 + 1, 1) - dt.timedelta(days=1)).isoformat()
-            rows = client.events(v, Country=country_list, StartDate=f"{y}-{m:02d}-01", EndDate=last)
-            if rows is None:
-                log(f"ucdp {v}: not released yet")
-                break
-            save(v, rows, {"kind": "candidate", "through": last})
+            # one request per country: a list of many countries in one filter returns only the first few
+            rows = []
+            for country in sorted(since):
+                part = client.events(v, Country=country, StartDate=f"{y}-{m:02d}-01", EndDate=last)
+                if part is None:
+                    break
+                rows += part
+            else:
+                save(v, rows, {"kind": "candidate", "through": last})
+                continue
+            log(f"ucdp {v}: not released yet")
+            break
         # candidate months now covered by the final release are no longer needed
         for f in DIR.glob("*.0.*.json"):
             if int(f.name.split(".")[0]) + 2000 <= covered:
@@ -223,7 +237,8 @@ _cache = None
 def releases():
     global _cache
     if _cache is None:
-        _cache = [load_json(f, {}) for f in sorted(DIR.glob("*.json")) if f.name != "meta.json"]
+        files = [f for f in DIR.glob("*.json") if f.name != "meta.json"]
+        _cache = [load_json(f, {}) for f in sorted(files, key=lambda f: [int(x) for x in f.stem.split(".")])]
     return _cache
 
 
@@ -238,12 +253,17 @@ def _keep(rule, a, b):
 
 def _side(actor, gw, conflict, side_of):
     """0 or 1 for the conflict's sides, None if the actor is not one of the listed parties."""
+    if actor in ALIASES.get(conflict["key"], {}):
+        return ALIASES[conflict["key"]][actor]
     codes = {int(c) for c in re.findall(r"\d+", gw or "")}
     if actor.startswith("Government of") and codes:
         for i, side in enumerate(conflict.get("sides") or []):
             if any(GW.get(m.get("flag")) in codes for m in side):
                 return i
-    return side_of(re.sub(r"^Government of ", "", actor), conflict)
+    i = side_of(re.sub(r"^Government of ", "", actor), conflict)
+    if i is None and not actor.startswith("Government of"):
+        i = REST.get(conflict["key"])
+    return i
 
 
 def summary(conflict, side_of):
@@ -261,8 +281,8 @@ def summary(conflict, side_of):
             through = rel["through"]
         for day, _, a, b, ga, gb, da, db, dc, du, bst, cnt in rows:
             for actor, gw, deaths in ((a, ga, da), (b, gb, db)):
-                if not deaths or actor == "Civilians":  # one-sided violence: already in the civilians
-                    continue
+                if not deaths or actor == "Civilians" or actor.startswith("XXX"):
+                    continue  # one-sided violence (already in the civilians) or an unidentified side
                 i = _side(actor, gw, conflict, side_of)
                 if i is None:
                     other[actor] = other.get(actor, 0) + deaths
