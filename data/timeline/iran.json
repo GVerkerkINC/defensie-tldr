@@ -297,9 +297,21 @@
  },
  {
   "date": "2026-12-16",
-  "count": 18,
-  "fighting": 18,
+  "count": 20,
+  "fighting": 20,
   "top": [
+   {
+    "title_en": "G20 summit declaration avoids mention of Ukraine war",
+    "title_nl": "G20-verklaring vermijdt vermelding van Oekraïenoorlog",
+    "link": "https://www.dawn.com/news/2051541/g20-summit-declaration-avoids-mention-of-ukraine-war",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "Quad’s consensus",
+    "title_nl": "Consensus van de Quad",
+    "link": "https://www.dawn.com/news/2051566/quads-consensus",
+    "source": "Dawn"
+   },
    {
     "title_en": "Iran war live: Tehran moves to ‘break’ US blockade as orders go out",
     "title_nl": "Iran oorlog live: Teheran zet stappen om de VS-blokade te doorbreken",
@@ -316,18 +328,6 @@
     "title_en": "What Is TRIPP, the Asia‑Europe Trade Corridor Trump Expanded at the G20?",
     "title_nl": "Wat is TRIPP, de door Trump uitgebreide Azië‑Europa handelscorridor op de G20?",
     "link": "https://www.aljazeera.com/news/2026/12/15/what-is-tripp-the-asia-europe-trade-corridor-trump-expanded-at-the-g20?traffic_source=rss",
-    "source": "Al Jazeera"
-   },
-   {
-    "title_en": "General Atomics restarts Reaper line after combat losses",
-    "title_nl": "General Atomics hervat Reaper-productie na gevechtsverliezen",
-    "link": "https://ukdefencejournal.org.uk/general-atomics-restarts-reaper-line-after-combat-losses/",
-    "source": "UK Defence Journal"
-   },
-   {
-    "title_en": "Who’s in control of the Strait of Hormuz?",
-    "title_nl": "Wie heeft de controle over de Straat van Hormuz?",
-    "link": "https://www.aljazeera.com/video/inside-story/2026/12/15/whos-in-control-of-the-strait-of-hormuz?traffic_source=rss",
     "source": "Al Jazeera"
    }
   ]

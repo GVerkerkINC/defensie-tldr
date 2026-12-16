@@ -95,9 +95,15 @@
  },
  {
   "date": "2026-12-16",
-  "count": 4,
-  "fighting": 4,
+  "count": 5,
+  "fighting": 5,
   "top": [
+   {
+    "title_en": "Three Salvadoran soldiers killed in Haiti amid anti‑gang offensive",
+    "title_nl": "Drie Salvadoreense soldaten gedood in Haïti tijdens anti‑bende offensief",
+    "link": "https://www.aljazeera.com/news/2026/12/16/three-salvadoran-soldiers-killed-in-haiti-amid-anti-gang-offensive?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
    {
     "title_en": "MOFA demurs on Haiti foreign aid question",
     "title_nl": "MOFA aarzelt over buitenlandse hulpvraag voor Haïti",

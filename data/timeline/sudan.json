@@ -249,9 +249,15 @@
  },
  {
   "date": "2026-12-16",
-  "count": 5,
-  "fighting": 5,
+  "count": 6,
+  "fighting": 6,
   "top": [
+   {
+    "title_en": "State Bank chief eyes $1.2bn from IMF this week",
+    "title_nl": "Hoofd van State Bank verwacht $1,2 mrd van IMF deze week",
+    "link": "https://www.dawn.com/news/2051533/state-bank-chief-eyes-12bn-from-imf-this-week",
+    "source": "Dawn"
+   },
    {
     "title_en": "Could regional rivalries widen Sudan’s war?",
     "title_nl": "Kunnen regionale rivaliteiten de oorlog in Soedan uitbreiden?",
@@ -275,12 +281,6 @@
     "title_nl": "Pakistan en zeven landen uiten zorg over escalatie in Blue Nile, Soedan",
     "link": "https://www.dawn.com/news/2051377/pakistan-seven-other-countries-express-concern-over-military-escalation-in-sudans-blue-nile-region",
     "source": "Dawn"
-   },
-   {
-    "title_en": "Going days without food: Inside South Sudan’s hunger crisis",
-    "title_nl": "Dagen zonder voedsel: Inzicht in de hongercrisis in Zuid-Soedan",
-    "link": "https://www.aljazeera.com/news/2026/12/15/going-days-without-food-inside-south-sudans-hunger-crisis?traffic_source=rss",
-    "source": "Al Jazeera"
    }
   ]
  }

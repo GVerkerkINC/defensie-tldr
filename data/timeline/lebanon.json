@@ -267,9 +267,15 @@
  },
  {
   "date": "2026-12-16",
-  "count": 6,
-  "fighting": 6,
+  "count": 7,
+  "fighting": 7,
   "top": [
+   {
+    "title_en": "Iraqi PM al-Zaidi orders three Kataib Hezbollah-linked brigades to disband",
+    "title_nl": "Irakese premier al-Zaidi beveelt drie Kataib Hezbollah-verbonden brigades te ontbinden",
+    "link": "https://www.aljazeera.com/news/2026/12/16/iraqi-pm-al-zaidi-orders-three-kataib-hezbollah-linked-brigades-to-disband?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
    {
     "title_en": "Hezbollah demands authorities abandon plans to disarm its units",
     "title_nl": "Hezbollah eist dat autoriteiten plannen om haar eenheden te ontwapenen afschaffen",
@@ -293,12 +299,6 @@
     "title_nl": "Hoe evolueert de regionale rol van het belegerde Hezbollah nu protesten Beirut treffen?",
     "link": "https://www.aljazeera.com/features/2026/12/15/how-is-embattled-hezbollahs-regional-role-evolving-as-protests-hit-beirut?traffic_source=rss",
     "source": "Al Jazeera"
-   },
-   {
-    "title_en": "Middle East: Israel reports attack on Hezbollah - weapons facility in Lebanon",
-    "title_nl": "Midden-Oosten: Israël meldt aanval op Hezbollah - wapenfaciliteit in Libanon",
-    "link": "https://www.welt.de/politik/ausland/article6b20b565f68742fe093ef71e/nahost-israel-meldet-angriff-auf-hisbollah-waffenanlage-im-libanon.html",
-    "source": "welt.de"
    }
   ]
  }

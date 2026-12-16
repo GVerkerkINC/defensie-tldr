@@ -24,13 +24,13 @@
     "to": "active"
    }
   ],
-  "fighting_7d": 181
+  "fighting_7d": 180
  },
  "gaza": {
   "status": "active",
   "since": "2023-10-07",
   "history": [],
-  "fighting_7d": 15
+  "fighting_7d": 16
  },
  "lebanon": {
   "status": "active",
@@ -42,13 +42,13 @@
   "status": "active",
   "since": "2024-04-13",
   "history": [],
-  "fighting_7d": 27
+  "fighting_7d": 25
  },
  "redsea": {
   "status": "active",
   "since": "2023-11-19",
   "history": [],
-  "fighting_7d": 7
+  "fighting_7d": 5
  },
  "syria": {
   "status": "active",
@@ -60,7 +60,7 @@
   "status": "active",
   "since": "2023-04-15",
   "history": [],
-  "fighting_7d": 5
+  "fighting_7d": 6
  },
  "sahel": {
   "status": "active",
@@ -90,7 +90,7 @@
   "status": "active",
   "since": "1949-12-07",
   "history": [],
-  "fighting_7d": 16
+  "fighting_7d": 17
  },
  "scs": {
   "status": "active",
@@ -108,24 +108,24 @@
   "status": "active",
   "since": "2025-05-07",
   "history": [],
-  "fighting_7d": 42
+  "fighting_7d": 52
  },
  "caribbean": {
   "status": "active",
   "since": "2025-09-02",
   "history": [],
-  "fighting_7d": 3
+  "fighting_7d": 4
  },
  "haiti": {
   "status": "active",
   "since": "2021-07-07",
   "history": [],
-  "fighting_7d": 4
+  "fighting_7d": 5
  },
  "baltic": {
   "status": "active",
   "since": "2022-02-24",
   "history": [],
-  "fighting_7d": 12
+  "fighting_7d": 11
  }
 }
