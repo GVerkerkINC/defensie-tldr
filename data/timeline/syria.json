@@ -134,5 +134,24 @@
   "count": 0,
   "fighting": 0,
   "top": []
+ },
+ {
+  "date": "2026-12-16",
+  "count": 2,
+  "fighting": 2,
+  "top": [
+   {
+    "title_en": "Syria Arrests ISIS Figure Linked to Burning of Jordanian Pilot",
+    "title_nl": "Syrië arresteert IS‑figuur gekoppeld aan brandstichting van Jordaanse piloot",
+    "link": "https://thedefensepost.com/2026/12/15/syria-arrests-isis-figure/",
+    "source": "The Defense Post"
+   },
+   {
+    "title_en": "How is embattled Hezbollah’s regional role evolving as protests hit Beirut?",
+    "title_nl": "Hoe evolueert de regionale rol van het belegerde Hezbollah nu protesten Beirut treffen?",
+    "link": "https://www.aljazeera.com/features/2026/12/15/how-is-embattled-hezbollahs-regional-role-evolving-as-protests-hit-beirut?traffic_source=rss",
+    "source": "Al Jazeera"
+   }
+  ]
  }
 ]

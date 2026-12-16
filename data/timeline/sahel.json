@@ -276,5 +276,42 @@
     "source": "France 24 Afrique"
    }
   ]
+ },
+ {
+  "date": "2026-12-16",
+  "count": 8,
+  "fighting": 8,
+  "top": [
+   {
+    "title_en": "In Nigeria, arrival of Mahamid Arab nomads expelled from Niger raises concerns",
+    "title_nl": "In Nigeria wekt aankomst van uit Niger verdreven Mahamid Arabische nomaden zorgen op",
+    "link": "https://www.rfi.fr/fr/afrique/20261215-au-nigeria-l-arriv%C3%A9e-de-nomades-arabes-mahamid-expuls%C3%A9s-du-niger-suscite-des-inqui%C3%A9tudes",
+    "source": "RFI Afrique"
+   },
+   {
+    "title_en": "Senate passes bill making non-payment of petroleum levy criminal offence punishable by 3 years in prison",
+    "title_nl": "Senaat keurt wet goed die niet‑betaling van brandstofheffing strafbaar stelt",
+    "link": "https://www.dawn.com/news/2051444/senate-passes-bill-making-non-payment-of-petroleum-levy-criminal-offence-punishable-by-3-years-in-prison",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "Mali: university teachers on strike, supporting the transition not enough",
+    "title_nl": "Mali: universitaire docenten in staking, steun aan de transitie niet genoeg",
+    "link": "https://www.rfi.fr/fr/afrique/20261215-mali-les-enseignants-chercheurs-en-gr%C3%A8ve-soutenir-la-transition-ne-suffit-pas",
+    "source": "RFI Afrique"
+   },
+   {
+    "title_en": "Expulsion of the Mahamid from Niger: “We are creating an additional crisis”",
+    "title_nl": "Uitzetting van de Mahamid uit Niger: “We creëren een extra crisis”",
+    "link": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-afrique-midi/20261215-expulsion-des-mahamid-du-niger-on-est-en-train-de-cr%C3%A9er-une-crise-suppl%C3%A9mentaire",
+    "source": "RFI Afrique"
+   },
+   {
+    "title_en": "Mali: several civilians killed in Menaka, Islamic State Sahel growing stronger",
+    "title_nl": "Mali: meerdere burgers gedood in Menaka, IS Sahel wordt sterker",
+    "link": "https://www.rfi.fr/fr/afrique/20261215-mali-plusieurs-civils-tu%C3%A9s-%C3%A0-m%C3%A9naka-le-groupe-%C3%A9tat-islamique-au-sahel-est-de-plus-en-plus-fort",
+    "source": "RFI Afrique"
+   }
+  ]
  }
 ]

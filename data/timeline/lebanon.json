@@ -264,5 +264,42 @@
     "source": "Al Jazeera"
    }
   ]
+ },
+ {
+  "date": "2026-12-16",
+  "count": 6,
+  "fighting": 6,
+  "top": [
+   {
+    "title_en": "Hezbollah demands authorities abandon plans to disarm its units",
+    "title_nl": "Hezbollah eist dat autoriteiten plannen om haar eenheden te ontwapenen afschaffen",
+    "link": "https://tass.com/world/2235533",
+    "source": "TASS"
+   },
+   {
+    "title_en": "Israel Says It Hit Hezbollah Weapons Sites in First Strike Under Eisenkot",
+    "title_nl": "Israël meldt eerste aanval op Hezbollah‑wapenlocaties in de Bekaa-vallei onder Eisenkot",
+    "link": "https://thedefensepost.com/2026/12/15/israel-hezbollah-weapons-sites/",
+    "source": "The Defense Post"
+   },
+   {
+    "title_en": "Hezbollah protesters stage sit-in at Beirut courthouse",
+    "title_nl": "Hezbollah-demonstranten houden sit-in bij rechtbank in Beiroet",
+    "link": "https://www.aljazeera.com/news/2026/12/15/hezbollah-protesters-stage-sit-in-at-beirut-courthouse?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "How is embattled Hezbollah’s regional role evolving as protests hit Beirut?",
+    "title_nl": "Hoe evolueert de regionale rol van het belegerde Hezbollah nu protesten Beirut treffen?",
+    "link": "https://www.aljazeera.com/features/2026/12/15/how-is-embattled-hezbollahs-regional-role-evolving-as-protests-hit-beirut?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Middle East: Israel reports attack on Hezbollah - weapons facility in Lebanon",
+    "title_nl": "Midden-Oosten: Israël meldt aanval op Hezbollah - wapenfaciliteit in Libanon",
+    "link": "https://www.welt.de/politik/ausland/article6b20b565f68742fe093ef71e/nahost-israel-meldet-angriff-auf-hisbollah-waffenanlage-im-libanon.html",
+    "source": "welt.de"
+   }
+  ]
  }
 ]

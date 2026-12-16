@@ -282,5 +282,42 @@
     "source": "Al Jazeera"
    }
   ]
+ },
+ {
+  "date": "2026-12-16",
+  "count": 10,
+  "fighting": 10,
+  "top": [
+   {
+    "title_en": "South Korean report questions torpedo tube provenance",
+    "title_nl": "Zuid-Koreaanse rapport betwijfelt herkomst torpedobuizen",
+    "link": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/16/2003869555",
+    "source": "Taipei Times"
+   },
+   {
+    "title_en": "South Korea Approves Additional Haeryong Land Attack Missiles for FFX Frigates",
+    "title_nl": "Zuid‑Korea keurt extra Haeryong landaanvalraketten goed voor FFX‑vlaggenschepen",
+    "link": "https://www.navalnews.com/naval-news/2026/12/south-korea-approves-additional-haeryong-land-attack-missiles-for-ffx-frigates/",
+    "source": "Naval News"
+   },
+   {
+    "title_en": "South Korea considers new military command amid wartime control talks with US",
+    "title_nl": "Zuid-Korea overweegt nieuw militair commando te midden van gesprekken over oorlogstijdse controle met VS",
+    "link": "https://www.defensenews.com/pentagon/2026/12/15/south-korea-considers-new-military-command-amid-wartime-control-talks-with-us/",
+    "source": "Defense News"
+   },
+   {
+    "title_en": "US Army Patriot Battalion in South Korea Completes IBCS Certification",
+    "title_nl": "Amerikaans Patriot-bataljon in Zuid-Korea voltooit IBCS-certificering",
+    "link": "https://thedefensepost.com/2026/12/15/us-south-korea-ibcs-certification/",
+    "source": "The Defense Post"
+   },
+   {
+    "title_en": "North Korea to bolster nuclear posture amid threats",
+    "title_nl": "Noord‑Korea versterkt nucleaire houding te midden van bedreigingen",
+    "link": "https://www.dawn.com/news/2051398/north-korea-says-will-bolster-nuclear-posture-due-to-threats",
+    "source": "Dawn"
+   }
+  ]
  }
 ]

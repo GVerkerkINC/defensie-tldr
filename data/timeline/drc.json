@@ -276,5 +276,36 @@
     "source": "RFI Afrique"
    }
   ]
+ },
+ {
+  "date": "2026-12-16",
+  "count": 4,
+  "fighting": 4,
+  "top": [
+   {
+    "title_en": "DRC‑Belgium: Questions over searches in President Tshisekedi’s family circle",
+    "title_nl": "RDC‑België: Vragen over doorzoekingen in de familiekring van president Tshisekedi",
+    "link": "https://www.rfi.fr/fr/afrique/20261215-rdc-belgique-questions-autour-des-perquisitions-dans-le-cercle-familial-du-pr%C3%A9sident-tshisekedi",
+    "source": "RFI Afrique"
+   },
+   {
+    "title_en": "DR Congo: the country's major challenges at the heart of Tshisekedi's annual speech",
+    "title_nl": "DR Congo: de grote uitdagingen van het land in de jaarlijkse toespraak van Tshisekedi",
+    "link": "https://www.france24.com/fr/vid%C3%A9o/20261215-rd-congo-les-grands-d%C3%A9fis-du-pays-au-c%C5%93ur-du-discours-annuel-de-tshisekedi",
+    "source": "France 24 Afrique"
+   },
+   {
+    "title_en": "Rwanda appoints former sanctioned mining executive as minister",
+    "title_nl": "Rwanda benoemt voormalige gesanctioneerde mijnbouwdirecteur tot minister",
+    "link": "https://www.rfi.fr/fr/afrique/20261215-rwanda-une-cadre-rwandaise-r%C3%A9cemment-sanctionn%C3%A9e-par-l-union-europ%C3%A9enne-nomm%C3%A9e-ministre",
+    "source": "RFI Afrique"
+   },
+   {
+    "title_en": "DRC cease‑fire proposal in the east faces hurdles",
+    "title_nl": "DRC‑vredesvoorstel in het oosten ondervindt obstakels",
+    "link": "https://www.rfi.fr/fr/afrique/20261215-rdc-une-proposition-de-tr%C3%AAve-%C3%A0-l-est-ne-convainc-pas-toutes-les-parties-au-conflit",
+    "source": "RFI Afrique"
+   }
+  ]
  }
 ]

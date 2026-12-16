@@ -246,5 +246,42 @@
     "source": "Al Jazeera"
    }
   ]
+ },
+ {
+  "date": "2026-12-16",
+  "count": 5,
+  "fighting": 5,
+  "top": [
+   {
+    "title_en": "Could regional rivalries widen Sudan’s war?",
+    "title_nl": "Kunnen regionale rivaliteiten de oorlog in Soedan uitbreiden?",
+    "link": "https://www.aljazeera.com/news/2026/12/16/could-regional-rivalries-widen-sudans-war?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Could Sudan’s war spill into a wider conflict in the Horn of Africa?",
+    "title_nl": "Kan de oorlog in Soedan uitbreiden naar een breder conflict in de Hoorn van Afrika?",
+    "link": "https://www.aljazeera.com/news/2026/12/15/could-sudans-war-spill-into-a-wider-conflict-in-the-horn-of-africa?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Sudan army bombs RSF headquarters in Nyala",
+    "title_nl": "Sudanese leger bomt RSF-hoofdkwartier in Nyala",
+    "link": "https://www.aljazeera.com/news/2026/12/15/sudans-army-bombs-rsf-military-headquarters-in-nyala?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Pakistan and Seven Countries Concerned Over Sudan's Blue Nile Escalation",
+    "title_nl": "Pakistan en zeven landen uiten zorg over escalatie in Blue Nile, Soedan",
+    "link": "https://www.dawn.com/news/2051377/pakistan-seven-other-countries-express-concern-over-military-escalation-in-sudans-blue-nile-region",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "Going days without food: Inside South Sudan’s hunger crisis",
+    "title_nl": "Dagen zonder voedsel: Inzicht in de hongercrisis in Zuid-Soedan",
+    "link": "https://www.aljazeera.com/news/2026/12/15/going-days-without-food-inside-south-sudans-hunger-crisis?traffic_source=rss",
+    "source": "Al Jazeera"
+   }
+  ]
  }
 ]

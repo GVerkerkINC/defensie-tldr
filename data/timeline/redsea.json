@@ -270,5 +270,36 @@
     "source": "Al Jazeera"
    }
   ]
+ },
+ {
+  "date": "2026-12-16",
+  "count": 4,
+  "fighting": 4,
+  "top": [
+   {
+    "title_en": "Aden: Between the Houthi threat and political disputes",
+    "title_nl": "Aden: Tussen de Houthi‑dreiging en politieke geschillen",
+    "link": "https://www.aljazeera.com/news-analysis/2026/12/15/aden-between-the-houthi-threat-and-political-disputes?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "How is embattled Hezbollah’s regional role evolving as protests hit Beirut?",
+    "title_nl": "Hoe evolueert de regionale rol van het belegerde Hezbollah nu protesten Beirut treffen?",
+    "link": "https://www.aljazeera.com/features/2026/12/15/how-is-embattled-hezbollahs-regional-role-evolving-as-protests-hit-beirut?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Houthis claim dozens killed in Saudi-led strike on prison",
+    "title_nl": "Houthi's beweren tientallen doden bij Saoedische aanval op gevangenis",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/houthis-claim-dozens-killed-in-saudi-led-strike-on-prison?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Iran war live: Rezaei threatens to hit ‘any location’ used for US attacks",
+    "title_nl": "Iran oorlog live: Rezaei dreigt elke locatie te raken die door de VS wordt aangevallen",
+    "link": "https://www.aljazeera.com/news/liveblog/2026/12/15/iran-war-live-rezaei-threatens-to-hit-any-location-used-for-us-attacks?traffic_source=rss",
+    "source": "Al Jazeera"
+   }
+  ]
  }
 ]

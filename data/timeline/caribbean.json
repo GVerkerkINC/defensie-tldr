@@ -131,5 +131,30 @@
     "source": "Al Jazeera"
    }
   ]
+ },
+ {
+  "date": "2026-12-16",
+  "count": 3,
+  "fighting": 3,
+  "top": [
+   {
+    "title_en": "Venezuela releases hundreds of political prisoners",
+    "title_nl": "Venezuela laat honderden politieke gevangenen vrij",
+    "link": "https://nos.nl/l/2644003",
+    "source": "NOS Buitenland"
+   },
+   {
+    "title_en": "Venezuelan political prisoners freed after mass pardon",
+    "title_nl": "Venezolaanse politieke gevangenen vrijgelaten na massale gratie",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/venezuelan-political-prisoners-freed-after-mass-pardon?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Delcy Rodriguez announces Venezuela’s ‘largest’ presidential pardon",
+    "title_nl": "Delcy Rodriguez kondigt Venezuelas ‘grootste’ presidentiële gratie aan",
+    "link": "https://www.aljazeera.com/news/2026/12/15/delcy-rodriguez-announces-venezuelas-largest-presidential-pardon?traffic_source=rss",
+    "source": "Al Jazeera"
+   }
+  ]
  }
 ]

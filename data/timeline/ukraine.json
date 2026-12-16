@@ -294,5 +294,42 @@
     "source": "TASS"
    }
   ]
+ },
+ {
+  "date": "2026-12-16",
+  "count": 159,
+  "fighting": 159,
+  "top": [
+   {
+    "title_en": "Trump claims Putin wants a peace deal, Zelensky doesn't as G20 summit concludes",
+    "title_nl": "Trump beweert dat Putin een vredesakkoord wil, Zelensky niet, terwijl G20-top eindigt",
+    "link": "https://kyivindependent.com/trump-claims-putin-wants-a-peace-deal-zelensky-doesnt-as-g20-summit-concludes/",
+    "source": "Kyiv Independent"
+   },
+   {
+    "title_en": "G20 leaders adopt declaration on private sector, AI, omit Ukraine",
+    "title_nl": "G20‑leiders nemen verklaring over private sector, AI, weglaten Oekraïne aan",
+    "link": "https://tass.com/world/2235863",
+    "source": "TASS"
+   },
+   {
+    "title_en": "Trump criticizes Zelensky’s leadership, says Kiev not seeking peace despite losing ground",
+    "title_nl": "Trump bekritiseert leiderschap van Zelensky, zegt dat Kiev geen vrede zoekt ondanks terreinverlies",
+    "link": "https://tass.com/world/2235861",
+    "source": "TASS"
+   },
+   {
+    "title_en": "Trump asks Zelensky for elections, questions if he wants to continue conflict indefinitely",
+    "title_nl": "Trump vraagt Zelensky om verkiezingen, vraagt of hij conflict eindeloos wil voortzetten",
+    "link": "https://tass.com/world/2235859",
+    "source": "TASS"
+   },
+   {
+    "title_en": "Ukraine, AI, energy security dominate final day of G20 discussions",
+    "title_nl": "Oekraïne, AI en energiezekerheid domineren laatste G20‑dag",
+    "link": "https://www.aljazeera.com/news/2026/12/15/ukraine-ai-energy-security-dominate-final-day-of-g20-discussions?traffic_source=rss",
+    "source": "Al Jazeera"
+   }
+  ]
  }
 ]

@@ -210,5 +210,42 @@
     "source": "The Irrawaddy"
    }
   ]
+ },
+ {
+  "date": "2026-12-16",
+  "count": 6,
+  "fighting": 6,
+  "top": [
+   {
+    "title_en": "Min Aung Hlaing urges Arakan Army to abandon armed struggle",
+    "title_nl": "Min Aung Hlaing dringt Arakan Army aan gewapende strijd te staken",
+    "link": "https://www.irrawaddy.com/news/politics/min-aung-hlaing-urges-aa-to-abandon-armed-struggle-as-airstrikes-continue.html",
+    "source": "The Irrawaddy"
+   },
+   {
+    "title_en": "UNSC discusses Myanmar impact; Senior AA leader in Thai custody",
+    "title_nl": "VN-Veiligheidsraad bespreekt Myanmar-impact; Senior AA-leider in Thaise hechtenis",
+    "link": "https://www.irrawaddy.com/video/the-unsc-on-myanmar-and-a-senior-aa-leader-in-thai-custody.html",
+    "source": "The Irrawaddy"
+   },
+   {
+    "title_en": "Myanmar regime retakes Kanpetlet after seven-month offensive",
+    "title_nl": "Myanmar-regime heroverd Kanpetlet na zevenmaandsoffensief",
+    "link": "https://www.irrawaddy.com/news/burma/myanmar-regime-retakes-kanpetlet-after-seven-month-offensive.html",
+    "source": "The Irrawaddy"
+   },
+   {
+    "title_en": "Myanmar tops global conflict index ahead of Gaza, Ukraine",
+    "title_nl": "Myanmar leidt wereldwijde conflictindex vóór Gaza en Oekraïne",
+    "link": "https://www.irrawaddy.com/news/myanmars-crisis-the-world/myanmar-tops-global-conflict-index-ahead-of-gaza-ukraine.html",
+    "source": "The Irrawaddy"
+   },
+   {
+    "title_en": "Kachin Forces Beat Back Myanmar Regime Advance in Battle for Bhamo",
+    "title_nl": "Kachin‑troepen slaan Myanmar‑regime terug in gevecht om Bhamo",
+    "link": "https://www.irrawaddy.com/news/war-against-the-junta/kachin-forces-beat-back-myanmar-regime-advance-in-battle-for-bhamo.html",
+    "source": "The Irrawaddy"
+   }
+  ]
  }
 ]

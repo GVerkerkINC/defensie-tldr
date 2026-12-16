@@ -294,5 +294,42 @@
     "source": "TASS"
    }
   ]
+ },
+ {
+  "date": "2026-12-16",
+  "count": 11,
+  "fighting": 11,
+  "top": [
+   {
+    "title_en": "Russian appeals court upholds 16-year treason sentence for Belgian‑Russian motorcyclist",
+    "title_nl": "Russische beroepsrechter bevestigt 16‑jaar verraadstraf voor Belgisch‑Russische motorrijder",
+    "link": "https://meduza.io/en/feature/2026/12/16/russian-appeals-court-upholds-the-16-year-treason-sentence-for-the-belgian-russian-motorcyclist-who-rode-to-st-petersburg-to-visit-his-sick-father-these-are-his-letters-from-jail",
+    "source": "Meduza"
+   },
+   {
+    "title_en": "Estonian defence plan delays ballistic missile push, outlines CV90 future",
+    "title_nl": "Estlands defensieplan vertraagt ballistische raketten, schetst CV90‑toekomst",
+    "link": "https://breakingdefense.com/2026/12/estonian-defense-plan-delays-ballistic-missile-push-outlines-cv90-future/",
+    "source": "Breaking Defense"
+   },
+   {
+    "title_en": "Ukraine peace deal would bring peak Russian threat",
+    "title_nl": "Vredesdeal voor Oekraïne zou piek Russisch gevaar brengen",
+    "link": "https://ukdefencejournal.org.uk/ukraine-peace-deal-would-bring-peak-russian-threat/",
+    "source": "UK Defence Journal"
+   },
+   {
+    "title_en": "UK having brigades in both Estonia and Ukraine ‘difficult’",
+    "title_nl": "UK vindt het ‘moeilijk’ om brigades in zowel Estland als Oekraïne te hebben",
+    "link": "https://ukdefencejournal.org.uk/uk-having-brigades-in-both-estonia-and-ukraine-difficult/",
+    "source": "UK Defence Journal"
+   },
+   {
+    "title_en": "Estonia's Updated Defense Plan Adds Light Fighter Jets, Drops CV90",
+    "title_nl": "Eestijns defensieplan voegt lichte jagers toe, schrapt CV90-aankoop",
+    "link": "https://thedefensepost.com/2026/12/15/estonias-updated-defense-plan/",
+    "source": "The Defense Post"
+   }
+  ]
  }
 ]

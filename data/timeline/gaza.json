@@ -294,5 +294,42 @@
     "source": "Al Jazeera"
    }
   ]
+ },
+ {
+  "date": "2026-12-16",
+  "count": 14,
+  "fighting": 14,
+  "top": [
+   {
+    "title_en": "Palestinian VP urges Israel to lift Gaza siege and end settler violence",
+    "title_nl": "Palestijnse VP dringt er bij Israël op aan Gaza‑belegering op te heffen en settlergeweld te stoppen",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/palestinian-vp-urges-israel-to-lift-gaza-siege-and-end-settler-violence?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Israeli forces kill Palestinian man during raid in West Bank",
+    "title_nl": "Israëlische troepen doden Palestijnse man tijdens inval op Westelijke Jordaanoever",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/israeli-forces-kill-palestinian-man-during-raid-in-the-occupied-west-bank?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "French MP decries inaction over babies dying from cold in Gaza",
+    "title_nl": "Franse parlementslid hekelt inactiviteit over baby's die in Gaza sterven aan de kou",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/french-mp-decries-inaction-over-babies-dying-from-cold-in-gaza?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "EU and Israel to reset ties as Kallas says new government wants change",
+    "title_nl": "EU en Israël willen banden resetten, Kallas zegt dat nieuwe regering verandering wil",
+    "link": "https://www.aljazeera.com/news/2026/12/15/eu-and-israel-to-reset-ties-kallas-says-new-government-wants-change?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Jerusalem Daily: Israel arrests 100 Palestinians including two journalists",
+    "title_nl": "Jerusalem Daily: Israël arresteert 100 Palestijnen, waaronder twee journalisten",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/jerusalem-daily-israel-arrests-100-palestinians-including-two-journalists?traffic_source=rss",
+    "source": "Al Jazeera"
+   }
+  ]
  }
 ]

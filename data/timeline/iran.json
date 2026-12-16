@@ -294,5 +294,42 @@
     "source": "Al Jazeera"
    }
   ]
+ },
+ {
+  "date": "2026-12-16",
+  "count": 18,
+  "fighting": 18,
+  "top": [
+   {
+    "title_en": "Iran war live: Tehran moves to ‘break’ US blockade as orders go out",
+    "title_nl": "Iran oorlog live: Teheran zet stappen om de VS-blokade te doorbreken",
+    "link": "https://www.aljazeera.com/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Medium Uncrewed Surface Vessels Could Replace Crewed Ships for Iran Blockade, Acting Navy Secretary Claims",
+    "title_nl": "Medium onbemande oppervlaktevaartuigen kunnen bemande schepen vervangen voor Iran-blokade, volgens secretaris",
+    "link": "https://www.twz.com/sea/medium-uncrewed-surface-vessels-could-replace-crewed-ships-for-iran-blockade-acting-navy-secretary-claims",
+    "source": "The War Zone"
+   },
+   {
+    "title_en": "What Is TRIPP, the Asia‑Europe Trade Corridor Trump Expanded at the G20?",
+    "title_nl": "Wat is TRIPP, de door Trump uitgebreide Azië‑Europa handelscorridor op de G20?",
+    "link": "https://www.aljazeera.com/news/2026/12/15/what-is-tripp-the-asia-europe-trade-corridor-trump-expanded-at-the-g20?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "General Atomics restarts Reaper line after combat losses",
+    "title_nl": "General Atomics hervat Reaper-productie na gevechtsverliezen",
+    "link": "https://ukdefencejournal.org.uk/general-atomics-restarts-reaper-line-after-combat-losses/",
+    "source": "UK Defence Journal"
+   },
+   {
+    "title_en": "Who’s in control of the Strait of Hormuz?",
+    "title_nl": "Wie heeft de controle over de Straat van Hormuz?",
+    "link": "https://www.aljazeera.com/video/inside-story/2026/12/15/whos-in-control-of-the-strait-of-hormuz?traffic_source=rss",
+    "source": "Al Jazeera"
+   }
+  ]
  }
 ]

@@ -92,5 +92,36 @@
   "count": 0,
   "fighting": 0,
   "top": []
+ },
+ {
+  "date": "2026-12-16",
+  "count": 4,
+  "fighting": 4,
+  "top": [
+   {
+    "title_en": "MOFA demurs on Haiti foreign aid question",
+    "title_nl": "MOFA aarzelt over buitenlandse hulpvraag voor Haïti",
+    "link": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/16/2003869558",
+    "source": "Taipei Times"
+   },
+   {
+    "title_en": "Nearly 300 killed in offensive against gangs in Haiti, UN concerned about civilians",
+    "title_nl": "Bijna 300 doden bij offensief tegen bendes in Haïti, VN bezorgd",
+    "link": "https://nos.nl/l/2644088",
+    "source": "NOS Buitenland"
+   },
+   {
+    "title_en": "UN rights chief decries death toll of nearly 300 in Haiti anti-gang drive",
+    "title_nl": "VN-rechtenhoofd veroordeelt bijna 300 doden in Haïtiaanse anti-gangcampagne",
+    "link": "https://www.aljazeera.com/news/2026/12/15/un-rights-chief-decries-death-toll-of-nearly-300-in-haiti-anti-gang-drive?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Over 17,000 Haitians forced from homes as violence escalates – UN",
+    "title_nl": "Meer dan 17.000 Haitianen ontheemd door geweld – VN",
+    "link": "https://tass.com/world/2235333",
+    "source": "TASS"
+   }
+  ]
  }
 ]

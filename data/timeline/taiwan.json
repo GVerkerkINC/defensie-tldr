@@ -294,5 +294,42 @@
     "source": "Taipei Times"
    }
   ]
+ },
+ {
+  "date": "2026-12-16",
+  "count": 16,
+  "fighting": 16,
+  "top": [
+   {
+    "title_en": "Taiwan to invest NT$3bn more in pedestrian safety",
+    "title_nl": "Taiwan investeert NT$3 mrd extra in voetgangersveiligheid",
+    "link": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/16/2003869560",
+    "source": "Taipei Times"
+   },
+   {
+    "title_en": "Cathay raises Taiwan’s GDP forecast to 13.1%",
+    "title_nl": "Cathay verhoogt het BBP-vooruitzicht van Taiwan naar 13,1%",
+    "link": "https://www.taipeitimes.com/News/biz/archives/2026/12/16/2003869527",
+    "source": "Taipei Times"
+   },
+   {
+    "title_en": "Taiwan needs reforms to meet hub aims: PwC says",
+    "title_nl": "Taiwan moet hervormingen doorvoeren om hubdoelen te bereiken, zegt PwC",
+    "link": "https://www.taipeitimes.com/News/biz/archives/2026/12/16/2003869528",
+    "source": "Taipei Times"
+   },
+   {
+    "title_en": "New phase of Israel-Taiwan ties",
+    "title_nl": "Nieuwe fase in de betrekkingen tussen Israël en Taiwan",
+    "link": "https://www.taipeitimes.com/News/editorials/archives/2026/12/16/2003869535",
+    "source": "Taipei Times"
+   },
+   {
+    "title_en": "Environmental Impact Assessment: A greener Taiwan, with a toxic catch",
+    "title_nl": "Milieueffectrapportage: Een groener Taiwan, met een giftige keerzijde",
+    "link": "https://www.taipeitimes.com/News/feat/archives/2026/12/16/2003869542",
+    "source": "Taipei Times"
+   }
+  ]
  }
 ]
