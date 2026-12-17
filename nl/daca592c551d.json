@@ -1,0 +1,26 @@
+{
+  "id": "daca592c551d",
+  "lang": "nl",
+  "from": "en",
+  "model": "claude-haiku-5-5",
+  "truncated": false,
+  "link": "https://www.defenseone.com/threats/2026/12/inside-deceptive-global-ai-powered-russian-recruiting-campaign/417874/",
+  "at": "2026-12-17T22:13:00Z",
+  "paragraphs": [
+    "Een gezamenlijk onderzoek van drie Amerikaanse AI-giganten volgde een team dat meer dan 60 online diensten gebruikte en blokkades op sociale media omzeilde.",
+    "Een misleidende campagne om buitenlandse strijders te werven voor Ruslands oorlog tegen Oekraïne maakte gebruik van AI en andere online hulpmiddelen om desinformatie te verspreiden, ondanks de inspanningen van sociale-mediabedrijven om die tegen te gaan.",
+    "De wervingscampagne werd uitgevoerd door een door Rusland gesteund team van ongeveer 50 mensen, die meer dan 60 AI-modellen, berichtenapps, sociale-mediaplatforms en andere systemen gebruikten om rekruten te lokken met nepgetuigenissen, volgens nieuwe rapporten van OpenAI en Anthropic, beide opgesteld met hulp van Meta.",
+    "Eerder dit jaar begonnen de AI-bedrijven met een onderzoek naar een mogelijke GTG, of Generative Threat Group, die zij uiteindelijk identificeerden als Skala Technologies LLC, een softwaredienstverlener die in Moskou is geregistreerd.",
+    "“Uit ons onderzoek blijkt dat het wervingsproces meestal begint met betaalde advertenties, die mensen leiden naar gesprekken met AI-chatbots die zich voordoen als mensen, en daarna met menselijke werfagenten. De werfagenten sturen doelwitten naar het downloaden van een Android-app genaamd OneClickVisa om het proces af te ronden”, aldus het rapport van Anthropic.",
+    "De bedrijven ontdekten dat het wervingsteam ongeveer 10 AI-modellen gebruikte, waaronder verschillende Amerikaanse modellen en het Chinese Qwen, om uiteenlopende, onderling verbonden taken uit te voeren: scripts schrijven en video's produceren, overtuigend klinkende getuigenissen maken, nepnieuwssites opzetten om nepreisbureaus geloofwaardigheid te geven, en spywareapps coderen om doelwitten te volgen. Uiteindelijk communiceerden Russischsprekende werfagenten via sms met potentiële slachtoffers van oplichting, en gaven ze zelfs advies over hoe grenswachten te ontlopen. In totaal vertrouwde de groep op meer dan 60 digitale platforms en diensten, zoals berichtenapps en sociale media.",
+    "Toen sociale-mediabedrijven probeerden het gedrag te stoppen door accounts te verwijderen, raadpleegden de oplichters Claude over hoe ze de controlemechanismen van de netwerken konden omzeilen, hun identiteit konden verbergen en snel vervangende accounts konden aanmaken.",
+    "De breedte van de diensten en hulpmiddelen heeft onderzoekers mogelijk geholpen de operatie in kaart te brengen.",
+    "“We hebben gezien dat dreigingsactoren AI doorgaans combineren met andere, meer traditionele technologieën, zoals websites en sociale-mediaaccounts. Dat kan inzicht geven in hun bredere activiteiten over meerdere platforms heen – zoals deze zaak laat zien”, zei Ben Nimmo, hoofdonderzoeker van het Intelligence and Investigations-team van OpenAI.",
+    "Hoewel de wervingsinspanning geavanceerd was, leverde ze volgens het rapport van Anthropic “uiterst lage opbrengsten” op. Sinds vorig jaar heeft de inspanning volgens de eigen inschatting van de werfagenten meer dan 70.000 “leads” opgeleverd, een aantal dat ook negatieve reacties op sociale-mediaberichten meetelt. Dit leidde naar verluidt tot ongeveer 70 daadwerkelijke rekruten, een opbrengst van ongeveer 0,1 procent. Veel potentiële rekruten haakten onderweg af. In september begonnen ongeveer 190 mensen aan het wervingsproces, werden er minstens 61 verwerkt voor visa en kwamen er minstens 15 in Rusland aan.",
+    "Volgens een rapport van vrijdag van het Europees Kenniscentrum voor de bestrijding van hybride dreigingen (Hybrid CoE) is de Russische uitgave aan desinformatie tussen 2020 en 2025 met 743 procent gestegen.",
+    "Ondertussen heeft de tweede regering-Trump kantoren gesloten en programma's beëindigd die bij verschillende overheidsinstanties de informatieoorlogvoering van tegenstanders volgden en tegengingen.",
+    "Daniel Kimmage, fellow bij New America en voormalig senior functionaris bij het State Department, vertelde Defense One: “We weten nog steeds niet hoeveel van deze activiteiten ze opsporen, en hoeveel andere kwaadwillende actoren onder de radar vliegen, of hoe de bedrijven hun rol als mondiale zakelijke entiteiten afwegen tegen de nationale belangen van de VS. Uiteindelijk kunnen we het probleem van kwaadwillende beïnvloeding door onze tegenstanders niet zomaar uitbesteden aan de private sector en hopen op het beste. Het moet een thuis krijgen binnen de Amerikaanse overheid, net als de andere vraagstukken die deel uitmaken van onze binnenlandse veiligheid en nationale veiligheid.",
+    "In een paper van september schreef Kimmage: “In democratieën knaagt AI aan de dragende elementen van een vrije samenleving – journalistiek, onderwijs, academisch onderzoek, het rechtssysteem en het politieke proces. In autoritaire landen versterkt AI de structuren van onderdrukking.”",
+    "VOLGENDE ARTIKEL: DHS zoekt naar verouderde versleuteling terwijl AI-vooruitgang ambtenaren zorgen baart"
+  ]
+}
