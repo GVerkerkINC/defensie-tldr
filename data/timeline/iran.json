@@ -331,5 +331,42 @@
     "source": "Al Jazeera"
    }
   ]
+ },
+ {
+  "date": "2026-12-17",
+  "count": 17,
+  "fighting": 17,
+  "top": [
+   {
+    "title_en": "R4+E4 moot to renew push for US-Iran peace process revival",
+    "title_nl": "R4+E4 bespreekt hernieuwde poging tot hervatting VS-Iran vredesproces",
+    "link": "https://www.dawn.com/news/2051811/r4e4-moot-to-renew-push-for-us-iran-peace-process-revival",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "Senators Ready to Work Through Weekend as NDAA Stalls",
+    "title_nl": "Senatoren Bereid om in het Weekend te Werken terwijl NDAA Vastloopt",
+    "link": "https://www.defensenews.com/pentagon/2026/12/16/senators-prepared-to-work-through-weekend-as-ndaa-remains-unresolved/",
+    "source": "Defense News"
+   },
+   {
+    "title_en": "Baghdad Balances US Ties and Crackdown on Iran-Backed Groups",
+    "title_nl": "Bagdad Balans Tussen VS-Relaties en Bestrijding Iran-Backed Groepen",
+    "link": "https://www.aljazeera.com/news/2026/12/17/baghdads-balancing-act-iraq-targets-armed-groups-courts-us-oil-giants?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Houthi Attack Hits Saudi Power Plant, Limited Outage",
+    "title_nl": "Houthi-aanval treft Saoedische energiecentrale, beperkte storing",
+    "link": "https://www.aljazeera.com/news/liveblog/2026/12/17/iran-war-live-houthi-attack-on-saudi-power-plant-causes-limited-outage?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Pentagon approves first conscientious objector discharge of the Iran war",
+    "title_nl": "Pentagon keurt eerste gewetensbezwaarde ontslag van Iran-oorlog goed",
+    "link": "https://www.aljazeera.com/news/2026/12/16/pentagon-approves-first-conscientious-objector-discharge-of-the-iran-war?traffic_source=rss",
+    "source": "Al Jazeera"
+   }
+  ]
  }
 ]

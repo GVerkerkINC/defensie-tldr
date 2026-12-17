@@ -319,5 +319,42 @@
     "source": "Dawn"
    }
   ]
+ },
+ {
+  "date": "2026-12-17",
+  "count": 5,
+  "fighting": 5,
+  "top": [
+   {
+    "title_en": "South Korea Launches Free ‘AI for All’ Service",
+    "title_nl": "Zuid‑Korea Lanceert Gratis ‘AI for All’-Dienst",
+    "link": "https://www.aljazeera.com/news/2026/12/17/what-is-ai-for-all-south-koreas-free-alternative-to-chatgpt?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "North Korea sent 16,000 troops to support Russia, says UK CDS",
+    "title_nl": "Noord‑Korea stuurde 16.000 troepen naar Rusland, zegt Britse CDS",
+    "link": "https://ukdefencejournal.org.uk/north-korea-sent-sixteen-thousand-troops-to-putin-cds-says/",
+    "source": "UK Defence Journal"
+   },
+   {
+    "title_en": "Seoul says it detected several ballistic missiles launched from North Korea",
+    "title_nl": "Seoel meldt detectie van meerdere ballistische raketten gelanceerd door Noord-Korea",
+    "link": "https://tass.com/world/2236223",
+    "source": "TASS"
+   },
+   {
+    "title_en": "North Korea Fires Unidentified Projectile Toward Yellow Sea",
+    "title_nl": "Noord-Korea schiet onbekend projectiel richting Gele Zee",
+    "link": "https://thedefensepost.com/2026/12/16/north-korea-projectile-yellow-sea/",
+    "source": "The Defense Post"
+   },
+   {
+    "title_en": "South Korean report questions torpedo tube provenance",
+    "title_nl": "Zuid-Koreaanse rapport betwijfelt herkomst torpedobuizen",
+    "link": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/16/2003869555",
+    "source": "Taipei Times"
+   }
+  ]
  }
 ]

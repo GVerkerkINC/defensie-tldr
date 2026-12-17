@@ -313,5 +313,42 @@
     "source": "RFI Afrique"
    }
   ]
+ },
+ {
+  "date": "2026-12-17",
+  "count": 10,
+  "fighting": 10,
+  "top": [
+   {
+    "title_en": "EU approves security mission in Sahel with initial deployment in Mauritania and Chad",
+    "title_nl": "EU keurt veiligheidsmissie in de Sahel goed met eerste inzet in Mauritanië en Tsjaad",
+    "link": "https://www.rfi.fr/fr/afrique/20261217-l-ue-approuve-une-mission-de-s%C3%A9curit%C3%A9-au-sahel-avec-un-d%C3%A9ploiement-initial-en-mauritanie-et-au-tchad",
+    "source": "RFI Afrique"
+   },
+   {
+    "title_en": "Saudi air defenses intercept two Houthi ballistic missiles",
+    "title_nl": "Saoedische luchtverdediging onderschept twee Houthi-ballistische raketten",
+    "link": "https://tass.com/world/2236591",
+    "source": "TASS"
+   },
+   {
+    "title_en": "Malian Forces Rescue 18 Chinese Hostages from Mines",
+    "title_nl": "Maliese troepen bevrijden 18 Chinese gijzelnemers uit mijnen",
+    "link": "https://www.aljazeera.com/news/2026/12/16/malian-armed-forces-rescue-18-chinese-hostages-abducted-from-mines?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Did Russia Really Deliver the \"Satan 2\" Missile to Burkina Faso?",
+    "title_nl": "Heeft Rusland echt de \"Satan 2\"-raket aan Burkina Faso geleverd?",
+    "link": "https://www.france24.com/fr/afrique/20261216-russie-a-elle-vraiment-livr%C3%A9-missile-satan-2-burkina-faso-ibrahim-traor%C3%A9",
+    "source": "France 24 Afrique"
+   },
+   {
+    "title_en": "Mali: Former Wagner and Africa Corps Fighters Describe Atrocities",
+    "title_nl": "Mali: Voormalige Wagner‑ en Africa Corps‑strijders beschrijven wreedheden",
+    "link": "https://www.rfi.fr/fr/afrique/20261216-mali-deux-anciens-combattants-de-wagner-et-de-l-africa-corps-russe-racontent-les-exactions",
+    "source": "RFI Afrique"
+   }
+  ]
  }
 ]

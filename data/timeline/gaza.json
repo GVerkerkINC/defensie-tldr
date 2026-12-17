@@ -331,5 +331,42 @@
     "source": "Al Jazeera"
    }
   ]
+ },
+ {
+  "date": "2026-12-17",
+  "count": 22,
+  "fighting": 22,
+  "top": [
+   {
+    "title_en": "Another Miserable Night in Gaza Amid Storm",
+    "title_nl": "Nog een ellendige nacht in Gaza door storm",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/another-miserable-night-in-gaza?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Netanyahu’s departure: could it bring relief to Gaza?",
+    "title_nl": "Vertrek van Netanyahu: kan het verlichting voor Gaza brengen?",
+    "link": "https://alahalygate.com/archives/374708",
+    "source": "alahalygate.com"
+   },
+   {
+    "title_en": "Pope Francis raises concern over Gaza and West Bank in call with Israeli president",
+    "title_nl": "Paulus Franciscus uit zorgen over Gaza en Westelijke Jordaanoever in gesprek met Israëlische president",
+    "link": "https://www.aljazeera.com/news/2026/12/16/pope-leo-raises-concern-over-gaza-west-bank-in-call-with-israeli-president?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Film on Hind Rajab’s killing in Gaza makes Oscars shortlist",
+    "title_nl": "Film over Hind Rajab’s dood in Gaza maakt Oscars‑kandidaatlijst",
+    "link": "https://www.aljazeera.com/news/2026/12/16/film-on-hind-rajabs-killing-in-gaza-makes-oscars-shortlist?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Death toll from Israeli shelling of UN post in Syria rises to four — TV",
+    "title_nl": "Doden door Israëlische beschieting UN-post in Syrië stijgt naar vier — TV",
+    "link": "https://tass.com/world/2236515",
+    "source": "TASS"
+   }
+  ]
  }
 ]

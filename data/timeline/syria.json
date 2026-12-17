@@ -153,5 +153,42 @@
     "source": "Al Jazeera"
    }
   ]
+ },
+ {
+  "date": "2026-12-17",
+  "count": 14,
+  "fighting": 14,
+  "top": [
+   {
+    "title_en": "Israeli attack on UN troops raises questions over Syria mission",
+    "title_nl": "Israëlische aanval op VN-troepen roept vragen op over Syriemissie",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/israeli-attack-on-un-troops-raises-questions-over-syria-mission?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Outrage after Israeli strike on UN facility in Syria kills four",
+    "title_nl": "Woede na Israëlische aanval op VN‑faciliteit in Syrië die vier doden veroorzaakt",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/outrage-after-israeli-strike-on-un-facility-in-syria-kills-four?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "UN confirms death of four peacekeepers after Israeli shelling in Syria",
+    "title_nl": "VN bevestigt dood van vier vredeshandhavers na Israëlische beschieting in Syrië",
+    "link": "https://tass.com/world/2236547",
+    "source": "TASS"
+   },
+   {
+    "title_en": "Israeli strike kills four UN peacekeepers in Syria",
+    "title_nl": "Israëlische aanval doodt vier VN‑vredeshandhavers in Syrië",
+    "link": "https://www.aljazeera.com/news/2026/12/16/israeli-strike-kills-four-un-peacekeepers-in-syria-what-we-know?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Death toll from Israeli shelling of UN post in Syria rises to four — TV",
+    "title_nl": "Doden door Israëlische beschieting UN-post in Syrië stijgt naar vier — TV",
+    "link": "https://tass.com/world/2236515",
+    "source": "TASS"
+   }
+  ]
  }
 ]

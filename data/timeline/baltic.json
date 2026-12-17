@@ -331,5 +331,42 @@
     "source": "The Defense Post"
    }
   ]
+ },
+ {
+  "date": "2026-12-17",
+  "count": 12,
+  "fighting": 12,
+  "top": [
+   {
+    "title_en": "Latvia will review revoked residence permits for exiled Russian journalists",
+    "title_nl": "Letland onderzoekt ingetrokken verblijfsvergunningen voor Russische journalisten in ballingschap",
+    "link": "https://meduza.io/en/news/2026/12/16/latvia-s-leaders-say-they-will-look-into-revoked-residence-permits-for-exiled-russian-journalists",
+    "source": "Meduza"
+   },
+   {
+    "title_en": "Britain must spell out how it would hit back, MPs say",
+    "title_nl": "Britse parlementsleden eisen duidelijke tegenreactie",
+    "link": "https://ukdefencejournal.org.uk/britain-must-spell-out-how-it-would-hit-back-mps-say/",
+    "source": "UK Defence Journal"
+   },
+   {
+    "title_en": "Latvian PM says Trump’s accusations against Zelenskyy are a smokescreen",
+    "title_nl": "Letse premier zegt dat Trump’s beschuldigingen tegen Zelenskyy een rookgordijn zijn",
+    "link": "https://www.pravda.com.ua/eng/news/2026/12/16/8068101/",
+    "source": "Ukrainska Pravda"
+   },
+   {
+    "title_en": "NATO troops near Russian, Belarusian borders double in recent years",
+    "title_nl": "NATO-troepen nabij Russische en Wit-Russische grenzen verdubbelden recent",
+    "link": "https://tass.com/politics/2236439",
+    "source": "TASS"
+   },
+   {
+    "title_en": "Polish president warns missile interceptions could draw Poland into conflict",
+    "title_nl": "Poolse president waarschuwt dat raketintercepties Polen in conflict kunnen trekken",
+    "link": "https://tass.com/world/2236329",
+    "source": "TASS"
+   }
+  ]
  }
 ]

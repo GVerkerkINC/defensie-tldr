@@ -301,5 +301,36 @@
     "source": "Al Jazeera"
    }
   ]
+ },
+ {
+  "date": "2026-12-17",
+  "count": 4,
+  "fighting": 4,
+  "top": [
+   {
+    "title_en": "Saudi air defenses intercept two Houthi ballistic missiles",
+    "title_nl": "Saoedische luchtverdediging onderschept twee Houthi-ballistische raketten",
+    "link": "https://tass.com/world/2236591",
+    "source": "TASS"
+   },
+   {
+    "title_en": "Houthi Attack Hits Saudi Power Plant, Limited Outage",
+    "title_nl": "Houthi-aanval treft Saoedische energiecentrale, beperkte storing",
+    "link": "https://www.aljazeera.com/news/liveblog/2026/12/17/iran-war-live-houthi-attack-on-saudi-power-plant-causes-limited-outage?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Houthis Attack Power Plant in Southwestern Saudi Arabia, Says Energy Ministry",
+    "title_nl": "Houthi's vallen energiecentrale in zuidwestelijk Saoedi-Arabië aan, meldt energieministerie",
+    "link": "https://tass.com/world/2236555",
+    "source": "TASS"
+   },
+   {
+    "title_en": "Satellite images show Houthi trenches near Bab al-Mandeb",
+    "title_nl": "Satellietbeelden tonen Houthi-grachten nabij Bab al-Mandeb",
+    "link": "https://www.aljazeera.com/news/2026/12/16/satellite-images-show-houthis-digging-trenches-around-bab-al-mandeb?traffic_source=rss",
+    "source": "Al Jazeera"
+   }
+  ]
  }
 ]

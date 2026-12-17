@@ -331,5 +331,42 @@
     "source": "Taipei Times"
    }
   ]
+ },
+ {
+  "date": "2026-12-17",
+  "count": 17,
+  "fighting": 17,
+  "top": [
+   {
+    "title_en": "Taiwan-Japan Economic Deal Signed",
+    "title_nl": "Taiwan-Japan Economische Deal Getekend",
+    "link": "https://www.taipeitimes.com/News/front/archives/2026/12/17/2003869604",
+    "source": "Taipei Times"
+   },
+   {
+    "title_en": "EU Issues Notice for Import of Atemoyas from Taiwan",
+    "title_nl": "EU Geeft Kennisgeving voor Import van Atemoyas uit Taiwan",
+    "link": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/17/2003869619",
+    "source": "Taipei Times"
+   },
+   {
+    "title_en": "Widespread Rain Forecast for Taiwan, Lows Near 10°C Next Week",
+    "title_nl": "Wijdverspreide Regen Verwacht voor Taiwan, Temperaturen Rond 10°C Volgende Week",
+    "link": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/17/2003869627",
+    "source": "Taipei Times"
+   },
+   {
+    "title_en": "Taipei 101 Tops Taiwan Land Value Rankings for 14th Consecutive Year",
+    "title_nl": "Taipei 101 Leidt Taiwan Landwaarderingsranglijst voor 14e Jaar Op Rij",
+    "link": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/17/2003869628",
+    "source": "Taipei Times"
+   },
+   {
+    "title_en": "Taipei Mayor Urges Fewer Cross-Strait Standoffs, MAC Responds",
+    "title_nl": "Burgemeester van Taipei Roep Op tot Minder Cross-Strait Confrontaties, MAC Reageert",
+    "link": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/17/2003869629",
+    "source": "Taipei Times"
+   }
+  ]
  }
 ]

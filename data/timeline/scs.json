@@ -78,5 +78,24 @@
   "count": 0,
   "fighting": 0,
   "top": []
+ },
+ {
+  "date": "2026-12-17",
+  "count": 2,
+  "fighting": 2,
+  "top": [
+   {
+    "title_en": "Philippine Senate to Vote on Impeaching Vice President Duterte",
+    "title_nl": "Filipijnse Senaat stemt over afzetting van vicepresident Duterte",
+    "link": "https://www.aljazeera.com/news/2026/12/16/philippine-senate-set-to-vote-on-impeaching-vice-president-sara-duterte?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Pakistani National Appointed ADB Director General for Southeast Asia",
+    "title_nl": "Pakistaanse national benoemd tot ADB-directeur voor Zuidoost-Azië",
+    "link": "https://www.dawn.com/news/2051645/pakistani-national-safdar-parvez-appointed-adb-director-general-for-southeast-asia",
+    "source": "Dawn"
+   }
+  ]
  }
 ]

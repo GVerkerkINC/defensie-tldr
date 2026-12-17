@@ -283,5 +283,42 @@
     "source": "Dawn"
    }
   ]
+ },
+ {
+  "date": "2026-12-17",
+  "count": 6,
+  "fighting": 6,
+  "top": [
+   {
+    "title_en": "US to end temporary legal status for Sudan despite humanitarian disaster",
+    "title_nl": "VS beëindigt tijdelijke legale status voor Soedan ondanks humanitaire ramp",
+    "link": "https://www.aljazeera.com/news/2026/12/16/us-to-end-temporary-legal-status-for-sudan-despite-humanitarian-disaster?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "UK Sanctions South Sudan Army Chiefs, Opposition Leaders Over Violence",
+    "title_nl": "VK sanctioneert Zuid‑Sudanese legerleiders en oppositiefiguren wegens geweld",
+    "link": "https://thedefensepost.com/2026/12/16/uk-sanctions-south-sudan/",
+    "source": "The Defense Post"
+   },
+   {
+    "title_en": "Eight Nations Warn of Military Buildups on Sudan’s Eastern Border",
+    "title_nl": "Acht landen waarschuwen voor militaire opbouw langs Soedanese oostelijke grens",
+    "link": "https://thedefensepost.com/2026/12/16/warning-military-buildups-sudan/",
+    "source": "The Defense Post"
+   },
+   {
+    "title_en": "SBP receives $1.2bn disbursement from IMF",
+    "title_nl": "SBP ontvangt $1,2 mrd uitkering van IMF",
+    "link": "https://www.dawn.com/news/2051644/sbp-receives-12bn-disbursement-from-imf",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "State Bank chief eyes $1.2bn from IMF this week",
+    "title_nl": "Hoofd van State Bank verwacht $1,2 mrd van IMF deze week",
+    "link": "https://www.dawn.com/news/2051533/state-bank-chief-eyes-12bn-from-imf-this-week",
+    "source": "Dawn"
+   }
+  ]
  }
 ]

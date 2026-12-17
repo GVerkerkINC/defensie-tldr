@@ -247,5 +247,42 @@
     "source": "The Irrawaddy"
    }
   ]
+ },
+ {
+  "date": "2026-12-17",
+  "count": 5,
+  "fighting": 5,
+  "top": [
+   {
+    "title_en": "EU Parliament Calls for More Myanmar Sanctions After Genocide Verdict",
+    "title_nl": "EU-parlement vraagt om meer sancties tegen Myanmar na genocide‑vonnis",
+    "link": "https://www.irrawaddy.com/news/myanmars-crisis-the-world/eu-parliament-calls-for-more-myanmar-sanctions-after-genocide-verdict.html",
+    "source": "The Irrawaddy"
+   },
+   {
+    "title_en": "U.S. Seeks Arrest of Chinese Internet Provider for Scammers in Myanmar",
+    "title_nl": "VS zoekt arrestatie Chinese internetprovider voor oplichters in Myanmar",
+    "link": "https://www.irrawaddy.com/news/myanmars-crisis-the-world/u-s-seeks-arrest-of-chinese-internet-provider-for-scammers-in-myanmar.html",
+    "source": "The Irrawaddy"
+   },
+   {
+    "title_en": "Pakistani National Appointed ADB Director General for Southeast Asia",
+    "title_nl": "Pakistaanse national benoemd tot ADB-directeur voor Zuidoost-Azië",
+    "link": "https://www.dawn.com/news/2051645/pakistani-national-safdar-parvez-appointed-adb-director-general-for-southeast-asia",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "Myanmar Regime Burns Villages in Push for Key Sagaing Road",
+    "title_nl": "Myanmar-regime verbrandt dorpen in aanval op belangrijke Sagaing-weg",
+    "link": "https://www.irrawaddy.com/news/burma/thousands-flee-as-myanmar-regime-burns-villages-in-push-for-key-sagaing-road.html",
+    "source": "The Irrawaddy"
+   },
+   {
+    "title_en": "Arakan Army Recaptures Strategic Village in Siege of Sittwe",
+    "title_nl": "Arakan Army heroverd strategisch dorp in belegering van Sittwe",
+    "link": "https://www.irrawaddy.com/news/war-against-the-junta/arakan-army-recaptures-strategic-village-in-siege-of-regime-held-sittwe.html",
+    "source": "The Irrawaddy"
+   }
+  ]
  }
 ]

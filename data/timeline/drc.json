@@ -307,5 +307,42 @@
     "source": "RFI Afrique"
    }
   ]
+ },
+ {
+  "date": "2026-12-17",
+  "count": 6,
+  "fighting": 6,
+  "top": [
+   {
+    "title_en": "Hundreds of Congolese Exposed to Excessive Radioactivity",
+    "title_nl": "Honderden Congolezen Blootgesteld aan Te Hoge Radioactiviteit",
+    "link": "https://www.rfi.fr/fr/afrique/20261217-des-centaines-de-congolais-expos%C3%A9s-%C3%A0-une-radioactivit%C3%A9-trop-%C3%A9lev%C3%A9e",
+    "source": "RFI Afrique"
+   },
+   {
+    "title_en": "Rwanda rejects DRC's request for official ceasefire support in the East",
+    "title_nl": "Rwanda wijst verzoek van DRC voor officiële steun aan staakt-het-vuren af",
+    "link": "https://www.france24.com/fr/vid%C3%A9o/20261216-rd-congo-le-rwanda-rejette-la-demande-de-tr%C3%AAve-de-kinshasa-dans-l-est",
+    "source": "France 24 Afrique"
+   },
+   {
+    "title_en": "Ebola in DRC: Fashion as a tool for awareness",
+    "title_nl": "Ebola in DRC: Mode als instrument voor bewustwording",
+    "link": "https://www.france24.com/fr/vid%C3%A9o/20261216-ebola-en-rdc-la-mode-comme-outil-de-sensibilisation",
+    "source": "France 24 Afrique"
+   },
+   {
+    "title_en": "EU renews sanctions against Wazalendo in DRC conflict",
+    "title_nl": "EU vernieuwt sancties tegen Wazalendo in DRC-conflict",
+    "link": "https://www.rfi.fr/fr/afrique/20261216-conflit-dans-l-est-de-la-rdc-l-ue-renouvelle-ses-sanctions-contre-les-wazalendo",
+    "source": "RFI Afrique"
+   },
+   {
+    "title_en": "DRC survey shows pessimism but Tshisekedi remains popular",
+    "title_nl": "Onderzoek in DRC toont pessimisme maar Tshisekedi blijft populair",
+    "link": "https://www.rfi.fr/fr/afrique/20261216-rdc-le-pessimisme-des-congolais-n-efface-pas-la-popularit%C3%A9-de-f%C3%A9lix-tshisekedi-selon-un-sondage",
+    "source": "RFI Afrique"
+   }
+  ]
  }
 ]

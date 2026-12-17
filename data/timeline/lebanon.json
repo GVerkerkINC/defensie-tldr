@@ -301,5 +301,42 @@
     "source": "Al Jazeera"
    }
   ]
+ },
+ {
+  "date": "2026-12-17",
+  "count": 9,
+  "fighting": 9,
+  "top": [
+   {
+    "title_en": "Rubbish fills Beirut streets amid Hezbollah protesters’ blockade",
+    "title_nl": "Vuil vult straten van Beiroet tijdens blokkade door Hezbollah-protestanten",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/rubbish-fills-beirut-streets-amid-hezbollah-protesters-blockade?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Israel mistakenly kills four UN soldiers, Middle East report says",
+    "title_nl": "Israël doodt per ongeluk vier VN-soldaten, volgens Midden-Oosten-rapport",
+    "link": "https://www.24heures.ch/direct-moyen-orient-tsahal-a-tue-par-erreur-4-soldats-de-l-onu-699417924760",
+    "source": "24heures.ch"
+   },
+   {
+    "title_en": "Hezbollah supporters in Lebanon block some roads in Beirut, continuing protests on day 16",
+    "title_nl": "Hezbollah‑ondersteuners in Libanon blokkeren wegen in Beiroet, voortzetting van protesten op dag 16",
+    "link": "https://www.aa.com.tr/tr/dunya/lubnanda-hizbullah-destekcileri-beyrutta-bazi-yollari-trafige-kapatarak-gosterilerini-16-gunde-de-surdurdu/4161953",
+    "source": "aa.com.tr"
+   },
+   {
+    "title_en": "Israel attacks UN base in Syria: 2 Nepali peacekeepers killed",
+    "title_nl": "Israël valt VN‑basis in Syrië aan: 2 Nepalese vredeshandhavers gedood",
+    "link": "https://tr.euronews.com/2026/12/16/israilden-suriyede-bm-ussune-saldiri-2-nepalli-baris-gucu-askeri-oldu",
+    "source": "tr.euronews.com"
+   },
+   {
+    "title_en": "Israeli attack hits UN post in southern Syria, two dead",
+    "title_nl": "Israëlische aanval treft VN-post in zuiden van Syrië, twee doden",
+    "link": "https://nos.nl/l/2644192",
+    "source": "NOS Buitenland"
+   }
+  ]
  }
 ]

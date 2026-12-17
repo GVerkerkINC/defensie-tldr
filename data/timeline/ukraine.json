@@ -331,5 +331,42 @@
     "source": "Kyiv Independent"
    }
   ]
+ },
+ {
+  "date": "2026-12-17",
+  "count": 194,
+  "fighting": 194,
+  "top": [
+   {
+    "title_en": "Five Civilians Injured in Ukraine Drone Attack on Ryazan",
+    "title_nl": "Vijf Burgers Gewond bij Oekraïense Dronenaanval op Ryazan",
+    "link": "https://tass.com/emergencies/2236597",
+    "source": "TASS"
+   },
+   {
+    "title_en": "AfD leader says he will travel to Moscow if party wins power",
+    "title_nl": "AfD-leider zegt dat hij naar Moskou zal reizen als partij aan de macht komt",
+    "link": "https://tass.com/world/2236593",
+    "source": "TASS"
+   },
+   {
+    "title_en": "US envoys in Belarus for Ukraine‑Russia POW swap",
+    "title_nl": "VS‑gezanten in Wit-Rusland voor Oekraïne‑Rusland krijgsgevangenen‑ruil",
+    "link": "https://www.dawn.com/news/2051794/us-envoys-in-belarus-for-ukraine-russia-pow-swap",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "G20 leaders chart own course, expose rifts with Trump",
+    "title_nl": "G20-leiders volgen eigen koers, onthullen meningsverschillen met Trump",
+    "link": "https://www.dawn.com/news/2051779/g20-leaders-chart-own-course-expose-rifts-with-trump",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "Over 75% of French people oppose France’s involvement in Ukrainian conflict — expert",
+    "title_nl": "Meer dan 75% van de Fransen verzet zich tegen Franse betrokkenheid bij Oekraïne‑conflict — expert",
+    "link": "https://tass.com/world/2236589",
+    "source": "TASS"
+   }
+  ]
  }
 ]
