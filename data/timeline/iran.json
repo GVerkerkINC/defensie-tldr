@@ -368,5 +368,42 @@
     "source": "Al Jazeera"
    }
   ]
+ },
+ {
+  "date": "2026-12-18",
+  "count": 23,
+  "fighting": 23,
+  "top": [
+   {
+    "title_en": "Indian merchant facing fraud charges acting as ‘intermediary’ in Iran talks, newspaper says",
+    "title_nl": "Indiase handelaar met fraudeaanklachten fungeert als ‘tussenpersoon’ in Iran-gesprekken, meldt krant",
+    "link": "https://www.dawn.com/news/2052053/indian-merchant-facing-fraud-charges-acting-as-intermediary-in-iran-talks-newspaper-says",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "Canada suggests Iran link to Toronto shootings, offers few details",
+    "title_nl": "Canada suggereert Iraanse link met schietincidenten in Toronto, geeft weinig details",
+    "link": "https://www.aljazeera.com/news/2026/12/18/canada-suggests-iran-link-to-toronto-shootings-offers-few-details?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
+    "title_nl": "Iranische oorlog live: Acht olietankers geraakt in Hormuz – recorddag",
+    "link": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Iranian diplomat urges US service members to refuse to take part in war against Tehran",
+    "title_nl": "Iranse diplomaat roept Amerikaanse militairen op zich te weigeren deel te nemen aan oorlog tegen Teheran",
+    "link": "https://tass.com/world/2237419",
+    "source": "TASS"
+   },
+   {
+    "title_en": "Iranian foreign minister tours western Africa to boost trade and security ties",
+    "title_nl": "Irani minister van Buitenlandse Zaken bezoekt West-Afrika om handel en veiligheid te versterken",
+    "link": "https://www.aljazeera.com/video/inside-story/2026/12/17/iranian-fm-visits-western-africa-to-build-trade-and-security-relations?traffic_source=rss",
+    "source": "Al Jazeera"
+   }
+  ]
  }
 ]

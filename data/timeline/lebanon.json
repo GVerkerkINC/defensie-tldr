@@ -338,5 +338,42 @@
     "source": "NOS Buitenland"
    }
   ]
+ },
+ {
+  "date": "2026-12-18",
+  "count": 6,
+  "fighting": 6,
+  "top": [
+   {
+    "title_en": "Dozens of Kataib Hezbollah fighters leave Iraq stronghold",
+    "title_nl": "Tientallen Kataib Hezbollah‑strijders verlaten Irakse bolwerk",
+    "link": "https://www.aljazeera.com/news/2026/12/17/dozens-of-kataib-hezbollah-fighters-leave-iraq-stronghold?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Kataib Hezbollah fighters start leaving Iraqi stronghold",
+    "title_nl": "Kataib Hezbollah‑strijders beginnen Jurf al‑Sakhar te verlaten",
+    "link": "https://thedefensepost.com/2026/12/17/kataib-hezbollah-leaving-iraqi-stronghold/",
+    "source": "The Defense Post"
+   },
+   {
+    "title_en": "Hezbollah Rejects US‑Led Plan to Support Lebanon Disarmament Drive",
+    "title_nl": "Hezbollah wijst door de VS geleide plan om Libanese ontwapeningscampagne te steunen af",
+    "link": "https://thedefensepost.com/2026/12/17/hezbollah-rejects-us-plan/",
+    "source": "The Defense Post"
+   },
+   {
+    "title_en": "Kataib Hezbollah fighters leave central Iraq after order",
+    "title_nl": "Kataib Hezbollah-vechters verlaten centraal Irak na bevel",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/kataib-hezbollah-fighters-leave-central-iraq-after-order?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Hezbollah terrorists sentenced to pay millions to mutilated Druze children victims' families",
+    "title_nl": "Hezbollah‑terroristen veroordeeld tot miljoenenbetalingen aan families van verminkte Druze‑kinderen",
+    "link": "https://www.periodistadigital.com/mundo/20261217/terroristas-hezbola-condenados-pagar-millones-mutilados-parientes-ninos-drusos-asesinados-campo-futbol-noticia-689405277911/",
+    "source": "periodistadigital.com"
+   }
+  ]
  }
 ]

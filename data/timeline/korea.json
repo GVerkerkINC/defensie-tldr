@@ -356,5 +356,36 @@
     "source": "Taipei Times"
    }
   ]
+ },
+ {
+  "date": "2026-12-18",
+  "count": 4,
+  "fighting": 4,
+  "top": [
+   {
+    "title_en": "Kim Jong Un visits father's mausoleum on death anniversary, KCNA reports",
+    "title_nl": "Kim Jong Un bezoekt mausoleum van vader op sterfdag, meldt KCNA",
+    "link": "https://tass.com/world/2237455",
+    "source": "TASS"
+   },
+   {
+    "title_en": "South Korea Identifies North Korea's Yellow Sea Launch as Ballistic Missiles",
+    "title_nl": "Zuid-Korea identificeert Noord-Koreaanse schietpartij in Gele Zee als ballistische raketten",
+    "link": "https://thedefensepost.com/2026/12/17/north-korea-yellow-sea-salvo/",
+    "source": "The Defense Post"
+   },
+   {
+    "title_en": "US and South Korea aim to set wartime command handover year by early 2027",
+    "title_nl": "VS en Zuid‑Korea willen jaar voor commandotransfer in oorlogstijd vaststellen tegen begin 2027",
+    "link": "https://thedefensepost.com/2026/12/17/us-south-korea-aim-to-name-wartime-command-handover-year-at-early-2027-talks/",
+    "source": "The Defense Post"
+   },
+   {
+    "title_en": "South Korea Launches Free ‘AI for All’ Service",
+    "title_nl": "Zuid‑Korea Lanceert Gratis ‘AI for All’-Dienst",
+    "link": "https://www.aljazeera.com/news/2026/12/17/what-is-ai-for-all-south-koreas-free-alternative-to-chatgpt?traffic_source=rss",
+    "source": "Al Jazeera"
+   }
+  ]
  }
 ]

@@ -368,5 +368,42 @@
     "source": "TASS"
    }
   ]
+ },
+ {
+  "date": "2026-12-18",
+  "count": 14,
+  "fighting": 14,
+  "top": [
+   {
+    "title_en": "Latvia Denies Entry to Latvian‑Russian Director Adolf Shapiro, Says Magazine Editor",
+    "title_nl": "Letland Weigert Toegang voor Letland‑Russische Regisseur Adolf Shapiro, Volgens Tijdschriftredacteur",
+    "link": "https://meduza.io/en/news/2026/12/18/latvia-denies-entry-to-latvian-russian-director-adolf-shapiro-riga-magazine-editor-says",
+    "source": "Meduza"
+   },
+   {
+    "title_en": "Poland’s largest energy company hit by major cyberattack ‘from the east,’ forcing closure of all its gas stations in Lithuania",
+    "title_nl": "Polen grootste energiebedrijf getroffen door grote cyberaanval vanuit het oosten, sluit alle tankstations in Litouwen",
+    "link": "https://meduza.io/en/news/2026/12/17/poland-s-largest-energy-company-hit-by-major-cyberattack-from-the-east-forcing-closure-of-all-its-gas-stations-in-lithuania",
+    "source": "Meduza"
+   },
+   {
+    "title_en": "Estonia restricts property purchases by Russians, Belarusians to counter hybrid operations",
+    "title_nl": "Estland beperkt vastgoed aankopen door Russen en WitRussen om hybride operaties tegen te gaan",
+    "link": "https://kyivindependent.com/estonia-restricts-property-purchases-by-russians-belarusians-to-counter-hybrid-operations/",
+    "source": "Kyiv Independent"
+   },
+   {
+    "title_en": "Estonia bans Russian and Belarusian citizens from buying property",
+    "title_nl": "Estland verbiedt Russische en Wit‑Russische burgers onroerend goed te kopen",
+    "link": "https://www.pravda.com.ua/eng/news/2026/12/17/8068229/",
+    "source": "Ukrainska Pravda"
+   },
+   {
+    "title_en": "All retail sites of Poland’s Orlen halted operations in Lithuania due to cyberattack",
+    "title_nl": "Alle winkelpunten van Polen Orlen stilgelegd in Litouwen door cyberaanval",
+    "link": "https://tass.com/economy/2236965",
+    "source": "TASS"
+   }
+  ]
  }
 ]

@@ -193,5 +193,42 @@
     "source": "Al Jazeera"
    }
   ]
+ },
+ {
+  "date": "2026-12-18",
+  "count": 5,
+  "fighting": 5,
+  "top": [
+   {
+    "title_en": "US strike on speedboat kills three in Caribbean Sea, military command says",
+    "title_nl": "VS-aanval op speedboot doodt drie in Caribisch gebied, militaire leiding meldt",
+    "link": "https://tass.com/world/2237467",
+    "source": "TASS"
+   },
+   {
+    "title_en": "Venezuela’s Maduro seeks dismissal of US charges, citing sovereign immunity",
+    "title_nl": "Venezuela’s Maduro vraagt afwijzing van Amerikaanse aanklachten, beroept zich op soevereine immuniteit",
+    "link": "https://www.aljazeera.com/news/2026/12/18/venezuelas-maduro-seeks-dismissal-of-us-charges-citing-sovereign-immunity?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "ICC issues arrest warrants for two Venezuelan officials over alleged crimes",
+    "title_nl": "ICC geeft arrestatiebevelen uit voor twee Venezolaanse functionarissen wegens vermeende misdrijven",
+    "link": "https://www.aljazeera.com/news/2026/12/17/icc-issues-arrest-warrants-for-two-venezuelan-officials-over-alleged-crimes?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Where does Maduro’s trial stand, and is he immune from US prosecution?",
+    "title_nl": "Waar staat Maduro's proces en is hij vrijgesteld van Amerikaanse vervolging?",
+    "link": "https://www.aljazeera.com/news/2026/12/17/where-does-maduros-trial-stand-and-is-he-immune-from-us-prosecution?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Venezuelan Shot by ICE Sentenced to Time Served, Faces Deportation",
+    "title_nl": "Venezuelaan Door ICE Gestraft, Tijd Gestraft en Risico Deportatie",
+    "link": "https://www.aljazeera.com/news/2026/12/17/venezuelan-shot-by-ice-sentenced-to-time-served-faces-deportation?traffic_source=rss",
+    "source": "Al Jazeera"
+   }
+  ]
  }
 ]

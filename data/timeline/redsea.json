@@ -332,5 +332,36 @@
     "source": "Al Jazeera"
    }
   ]
+ },
+ {
+  "date": "2026-12-18",
+  "count": 4,
+  "fighting": 4,
+  "top": [
+   {
+    "title_en": "Saudi Arabia says Houthi projectile hit Jazan power plant, cutting electricity",
+    "title_nl": "Saoedi‑Arabije meldt Houthi‑projectiel raakte Jazan-energiecentrale, stroomuitval",
+    "link": "https://thedefensepost.com/2026/12/17/saudi-arabia-says-houthi-projectile-hit-jazan-power-plant-cutting-electricity/",
+    "source": "The Defense Post"
+   },
+   {
+    "title_en": "Yemeni Forces, Houthis Clash in Taiz; Missiles Downed Over Saudi Arabia",
+    "title_nl": "Yemenitische troepen en Houthi’s botsen in Taiz; raketten neergehaald boven Saoedi-Arabië",
+    "link": "https://www.aljazeera.com/news/2026/12/17/yemeni-forces-houthis-clash-in-taiz-missiles-downed-over-saudi-arabia?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Why are the Houthis targeting Yemen’s coastguard?",
+    "title_nl": "Waarom richten de Houthi’s zich op de Jemenese kustwacht?",
+    "link": "https://www.aljazeera.com/news/2026/12/17/why-are-the-houthis-targeting-yemens-coastguard?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Saudi air defenses intercept two Houthi ballistic missiles",
+    "title_nl": "Saoedische luchtverdediging onderschept twee Houthi-ballistische raketten",
+    "link": "https://tass.com/world/2236591",
+    "source": "TASS"
+   }
+  ]
  }
 ]

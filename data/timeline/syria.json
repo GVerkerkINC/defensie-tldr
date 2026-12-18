@@ -190,5 +190,42 @@
     "source": "TASS"
    }
   ]
+ },
+ {
+  "date": "2026-12-18",
+  "count": 12,
+  "fighting": 12,
+  "top": [
+   {
+    "title_en": "UN envoys demand Israeli withdrawal from Syria after peacekeepers killed",
+    "title_nl": "VN‑gezanten eisen Israëlische terugtrekking uit Syrië na doden vredeshandhavers",
+    "link": "https://www.aljazeera.com/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "French actress Sophie Marceau supports jailed Russian director Zhenya Berkovich",
+    "title_nl": "Franse actrice Sophie Marceau steunt gearresteerde Russische regisseur Zhenya Berkovich",
+    "link": "https://meduza.io/en/news/2026/12/17/french-actress-sophie-marceau-backs-zhenya-berkovich-the-russian-theater-director-jailed-for-justifying-terrorism-over-a-play-about-women-who-joined-islamists-in-syria",
+    "source": "Meduza"
+   },
+   {
+    "title_en": "Syria records over 5,000 Israeli violations in two years — foreign minister",
+    "title_nl": "Syrië registreert meer dan 5.000 Israëlische schendingen in twee jaar — minister van Buitenlandse Zaken",
+    "link": "https://tass.com/world/2237383",
+    "source": "TASS"
+   },
+   {
+    "title_en": "Strike on UN peacekeepers: Why are Israeli troops in Syria?",
+    "title_nl": "Aanval op VN-vredesbewakers: Waarom zijn Israëlische troepen in Syrië?",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-reported-hito-israel-kills-four-un-peacekeepers-in-syria?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Israeli Artillery Strike Kills Four UN Peacekeepers in Southern Syria",
+    "title_nl": "Israëlische artillerieaanval doodt vier VN-vredesmachten in zuidelijk Syrië",
+    "link": "https://thedefensepost.com/2026/12/17/israeli-strike-kills-peacekeepers-syria/",
+    "source": "The Defense Post"
+   }
+  ]
  }
 ]

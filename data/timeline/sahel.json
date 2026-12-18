@@ -350,5 +350,42 @@
     "source": "RFI Afrique"
    }
   ]
+ },
+ {
+  "date": "2026-12-18",
+  "count": 8,
+  "fighting": 8,
+  "top": [
+   {
+    "title_en": "Burkina Faso: Did Ibrahim Traoré Really Receive Russia's Satan 2 Missiles?",
+    "title_nl": "Burkina Faso: Heeft Ibrahim Traoré Echt Rusland's Satan 2 Raket Ontvangen?",
+    "link": "https://www.france24.com/fr/%C3%A9missions/info-ou-intox/20261217-burkina-faso-ibrahim-traor%C3%A9-a-t-il-vraiment-re%C3%A7u-des-missiles-satan-2-de-la-russie",
+    "source": "France 24 Afrique"
+   },
+   {
+    "title_en": "Iranian foreign minister tours western Africa to boost trade and security ties",
+    "title_nl": "Irani minister van Buitenlandse Zaken bezoekt West-Afrika om handel en veiligheid te versterken",
+    "link": "https://www.aljazeera.com/video/inside-story/2026/12/17/iranian-fm-visits-western-africa-to-build-trade-and-security-relations?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "CDF Munir stresses indigenous production and inter‑service synergy for Pakistan defence",
+    "title_nl": "CDF Munir benadrukt eigen productie en inter‑service synergie voor defensie van Pakistan",
+    "link": "https://www.dawn.com/news/2051914/cdf-munir-emphasises-indigenous-production-inter-services-synergy-for-strengthening-defence-capabilities-ispr",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "Mali army says it freed 18 Chinese hostages, ransom alleged",
+    "title_nl": "Mali-leger zegt 18 Chinese gijzelnemers bevrijd, losgeld beweerd",
+    "link": "https://www.rfi.fr/fr/afrique/20261217-mali-l-arm%C3%A9e-affirme-avoir-lib%C3%A9r%C3%A9-dix-huit-otages-chinois-op%C3%A9ration-ou-ran%C3%A7on",
+    "source": "RFI Afrique"
+   },
+   {
+    "title_en": "Mali Special Forces Free 18 Chinese Hostages from Mining Sites",
+    "title_nl": "Mali's speciale eenheden bevrijden 18 Chinese gijzelaars van mijnbouwlocaties",
+    "link": "https://thedefensepost.com/2026/12/17/mali-freed-chinese-hostages/",
+    "source": "The Defense Post"
+   }
+  ]
  }
 ]

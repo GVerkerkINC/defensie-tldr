@@ -368,5 +368,42 @@
     "source": "TASS"
    }
   ]
+ },
+ {
+  "date": "2026-12-18",
+  "count": 12,
+  "fighting": 12,
+  "top": [
+   {
+    "title_en": "Egypt signs agreement with Board of Peace and Gaza body for police training",
+    "title_nl": "Egypte tekent overeenkomst met Board of Peace en Gaza-organisatie voor politieopleiding",
+    "link": "https://www.aljazeera.com/news/2026/12/18/egypt-signs-agreement-with-board-of-peace-gaza-body-for-police-training?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "New Israeli government approves expansion of West Bank settlements",
+    "title_nl": "Nieuwe Israëlische regering keurt uitbreiding van nederzettingen op Westelijke Jordaanoever goed",
+    "link": "https://nos.nl/l/2644408",
+    "source": "NOS Buitenland"
+   },
+   {
+    "title_en": "Israeli settlers try to burn down mosque in West Bank village Kour",
+    "title_nl": "Israëlische kolonisten proberen moskee in Westelijke Jordaanoever dorp Kour te verbranden",
+    "link": "https://www.aljazeera.com/news/2026/12/17/israeli-settlers-attempt-to-burn-down-mosque-in-occupied-west-bank?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Qatar grant aims to ease Gaza’s fuel crisis",
+    "title_nl": "Qatarese subsidie wil brandstofcrisis in Gaza verlichten",
+    "link": "https://www.aljazeera.com/news/2026/12/17/qatar-grant-aims-to-ease-gazas-fuel-crisis?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Jerusalem Daily: Floodwaters reach Gaza field hospital",
+    "title_nl": "Jeruzalem Daily: Overstromingen bereiken veldziekenhuis in Gaza",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/jerusalem-daily-floodwaters-reach-gaza-field-hospital?traffic_source=rss",
+    "source": "Al Jazeera"
+   }
+  ]
  }
 ]

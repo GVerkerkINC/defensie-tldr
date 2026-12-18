@@ -368,5 +368,42 @@
     "source": "Taipei Times"
    }
   ]
+ },
+ {
+  "date": "2026-12-18",
+  "count": 17,
+  "fighting": 17,
+  "top": [
+   {
+    "title_en": "US Bill to Speed Up Arms Deliveries to Taiwan",
+    "title_nl": "Amerikaans wetsvoorstel versnelt wapenleveringen aan Taiwan",
+    "link": "https://www.taipeitimes.com/News/front/archives/2026/12/18/2003869668",
+    "source": "Taipei Times"
+   },
+   {
+    "title_en": "US Taiwan Policy Remains Unchanged, Official Says",
+    "title_nl": "Officier stelt dat het Amerikaanse Taiwan-beleid ongewijzigd blijft",
+    "link": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/18/2003869679",
+    "source": "Taipei Times"
+   },
+   {
+    "title_en": "Cabinet Approves Taiwan Dolphin‑Protection Project",
+    "title_nl": "Kabinet keurt project voor bescherming van dolfijnen in Taiwan goed",
+    "link": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/18/2003869684",
+    "source": "Taipei Times"
+   },
+   {
+    "title_en": "US Lifts Ban on Taiwan‑Made Giant Bicycles",
+    "title_nl": "VS heft verbod op Taiwanese Giant-fietsen op",
+    "link": "https://www.taipeitimes.com/News/biz/archives/2026/12/18/2003869649",
+    "source": "Taipei Times"
+   },
+   {
+    "title_en": "Foxconn Cooperates with Police After Nvidia Chip Theft in Taiwan",
+    "title_nl": "Foxconn werkt samen met politie na diefstal van Nvidia‑chips in Taiwan",
+    "link": "https://www.taipeitimes.com/News/biz/archives/2026/12/18/2003869655",
+    "source": "Taipei Times"
+   }
+  ]
  }
 ]

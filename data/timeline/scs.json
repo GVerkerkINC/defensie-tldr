@@ -97,5 +97,42 @@
     "source": "Dawn"
    }
   ]
+ },
+ {
+  "date": "2026-12-18",
+  "count": 5,
+  "fighting": 5,
+  "top": [
+   {
+    "title_en": "Philippine Vice President Impeached Over Wealth Allegations",
+    "title_nl": "Filipijnse vicepresident afgezet wegens vermogensschandalen",
+    "link": "https://www.taipeitimes.com/News/front/archives/2026/12/18/2003869671",
+    "source": "Taipei Times"
+   },
+   {
+    "title_en": "Manila Says Chinese Forces Now Operate on Its Pacific Side",
+    "title_nl": "Manila meldt dat Chinese troepen nu op de Pacifische kant opereren",
+    "link": "https://thedefensepost.com/2026/12/17/chinese-forces-philippines-pacific-side/",
+    "source": "The Defense Post"
+   },
+   {
+    "title_en": "Philippines Senate votes to impeach Vice President Sara Duterte",
+    "title_nl": "Filipijnse Senaat stemt voor afzetting van vicepresident Sara Duterte",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/philippines-votes-to-impeach-vice-president-sara-duterte?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Philippine Vice President Sara Duterte removed by Senate",
+    "title_nl": "Filipijnse vicepresident Sara Duterte afgezet door Senaat",
+    "link": "https://nos.nl/l/2644315",
+    "source": "NOS Buitenland"
+   },
+   {
+    "title_en": "Philippine Senate votes to impeach VP Sarah Duterte",
+    "title_nl": "Filipijnse Senaat stemt voor afzetting van vicepresident Sarah Duterte",
+    "link": "https://www.aljazeera.com/news/2026/12/17/philippine-senate-votes-to-impeach-vp-sarah-duterte?traffic_source=rss",
+    "source": "Al Jazeera"
+   }
+  ]
  }
 ]
