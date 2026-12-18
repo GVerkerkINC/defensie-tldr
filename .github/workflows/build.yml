@@ -21,10 +21,6 @@ on:
         description: "Behave like the hourly schedule (started by the Cloudflare scheduler)"
         type: boolean
         default: false
-      fulltext:
-        description: "Deploy new translations for Lees meer (started by vertalingen.yml)"
-        type: boolean
-        default: false
 
 permissions:
   contents: write   # commit conflict history (data/state, data/timeline, data/conflicts_auto.json, data/archive)
@@ -76,11 +72,6 @@ jobs:
           if [ -d "$RUNNER_TEMP/state/archive" ]; then cp "$RUNNER_TEMP/state/archive/"*.json site/data/archive/ 2>/dev/null || true; fi
           # the timeline's daily copy in the repository, in case the state branch lost it
           if [ ! -f site/data/events.json ] && [ -f data/state/events.json ]; then cp data/state/events.json site/data/; fi
-          # Lees meer: articles translated in advance by the scheduled Claude Code task (scripts/fulltext.py)
-          if git fetch --depth=1 origin claude/vertalingen 2>/dev/null; then
-            mkdir -p "$RUNNER_TEMP/vt" && git archive FETCH_HEAD | tar -x -C "$RUNNER_TEMP/vt" || true
-            python scripts/fulltext.py publish --store "$RUNNER_TEMP/vt" --out site/data/fulltext || true
-          fi
 
       - name: Fetch feeds and build data
         id: build
@@ -174,7 +165,7 @@ jobs:
       - name: Decide on deploy
         id: deploy_check
         run: |
-          if [ -f site/data/news.json ] && { [ "${{ inputs.fulltext }}" = "true" ] || [ "${{ steps.build.outputs.changed }}" = "true" ] || [ "${{ steps.situation.outputs.changed }}" = "true" ] || [ "${{ steps.watch.outputs.changed }}" = "true" ] || [ "${{ steps.general.outputs.changed }}" = "true" ]; }; then
+          if [ -f site/data/news.json ] && { [ "${{ steps.build.outputs.changed }}" = "true" ] || [ "${{ steps.situation.outputs.changed }}" = "true" ] || [ "${{ steps.watch.outputs.changed }}" = "true" ] || [ "${{ steps.general.outputs.changed }}" = "true" ]; }; then
             echo "deploy=true" >> "$GITHUB_OUTPUT"
           else
             echo "deploy=false" >> "$GITHUB_OUTPUT"

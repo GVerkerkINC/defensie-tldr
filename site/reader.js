@@ -1,6 +1,8 @@
 "use strict";
 /* Reading articles on the site, and the time slider of the news map.
-   - "Lees meer": the full article, translated on request by functions/api/fulltext.js, opens inside the card.
+   - "Lees meer": the full article (fetched by functions/api/fulltext.js) opens inside the card. Where the
+     browser has a built-in translator (Chrome's Translator API) it translates on the reader's own device;
+     otherwise the server translates (Workers AI, limited per day) or shows the original text.
    - On a phone, cards from the map open in a sheet from the bottom instead of a Leaflet popup.
    - Time slider: show reports and news from the last 1 hour … 7 days; older dots are paler.
    Uses the helpers and state from app.js ($, t, esc, state, ...). */
@@ -11,6 +13,10 @@ const R_I18N = {
     loading: "Artikel ophalen en vertalen…", loading_plain: "Artikel ophalen…",
     full: "Volledige tekst", full_tr: (l) => `Volledige tekst · machinaal vertaald uit het ${l}`,
     note_tr: (s) => `Bron: ${s}. Vertaald door AI, kan fouten bevatten.`, note: (s) => `Bron: ${s}.`,
+    note_br: (s) => `Bron: ${s}. Vertaald door je browser, kan fouten bevatten.`,
+    loading_br: "Artikel ophalen en vertalen in je browser…",
+    full_orig: (l) => `Volledige tekst · origineel (${l})`,
+    untr: "Vertalen lukt nu niet. Dit is de originele tekst; gebruik eventueel de vertaalfunctie van je browser.",
     cut: "Het artikel is ingekort; de rest staat bij de bron.",
     err_paywall: "Dit artikel staat achter een betaalmuur. Lees het bij de bron.",
     err_fetch: "De volledige tekst kon niet worden opgehaald bij deze bron. Lees het bij de bron.",
@@ -28,6 +34,10 @@ const R_I18N = {
     loading: "Fetching and translating the article…", loading_plain: "Fetching the article…",
     full: "Full text", full_tr: (l) => `Full text · machine-translated from ${l}`,
     note_tr: (s) => `Source: ${s}. Translated by AI, may contain errors.`, note: (s) => `Source: ${s}.`,
+    note_br: (s) => `Source: ${s}. Translated by your browser, may contain errors.`,
+    loading_br: "Fetching the article and translating it in your browser…",
+    full_orig: (l) => `Full text · original (${l})`,
+    untr: "Translation is not available right now. This is the original text; your browser's translate feature can help.",
     cut: "The article was shortened; the rest is at the source.",
     err_paywall: "This article is behind a paywall. Read it at the source.",
     err_fetch: "The full text could not be fetched from this source. Read it at the source.",
@@ -52,7 +62,7 @@ function readBtns(it) {
   const link = it.link || it.url;
   if (!link) return "";
   const more = it.id && !it.platform && canRead(link);
-  return `<div class="rd" data-rd-id="${esc(it.id || "")}" data-rd-day="${esc((it.published || "").slice(0, 10))}" data-rd-src="${esc(it.source || "")}">
+  return `<div class="rd" data-rd-id="${esc(it.id || "")}" data-rd-day="${esc((it.published || "").slice(0, 10))}" data-rd-src="${esc(it.source || "")}" data-rd-lang="${esc((it.lang || "").slice(0, 2).toLowerCase())}">
     <div class="rd-full" hidden></div>
     <div class="rd-btns">${more ? `<button type="button" class="rd-more" data-rd-more aria-expanded="false">${esc(rt("more"))}</button>` : ""}<a class="rd-ext" href="${esc(safeUrl(link))}" target="_blank" rel="noopener">${esc(rt("ext"))} ↗</a></div>
   </div>`;
@@ -80,10 +90,14 @@ function ftHtml(d, src) {
     const msg = { paywall: "err_paywall", limit: "err_limit", ai_failed: "err_ai", no_ai: "err_ai" }[d.reason] || (d.reason === "offline" ? "err_off" : "err_fetch");
     return `<p class="rd-err">${esc(rt(msg))}</p>`;
   }
-  return `<p class="rd-label">${esc(d.translated ? rt("full_tr", langName(d.from || "en")) : rt("full"))}</p>
-    <div class="rd-text">${d.paragraphs.map((p) => `<p>${esc(p)}</p>`).join("")}</div>
+  const foreign = !d.translated && d.from && d.from !== state.lang;
+  const label = d.translated ? rt("full_tr", langName(d.from || "en")) : foreign ? rt("full_orig", langName(d.from)) : rt("full");
+  const note = d.translated ? rt(d.model === "browser" ? "note_br" : "note_tr", src) : rt("note", src);
+  return `<p class="rd-label">${esc(label)}</p>
+    ${foreign ? `<p class="rd-note">${esc(rt("untr"))}</p>` : ""}
+    <div class="rd-text"${foreign ? ` lang="${esc(d.from)}"` : ""}>${d.paragraphs.map((p) => `<p>${esc(p)}</p>`).join("")}</div>
     ${d.truncated ? `<p class="rd-note">${esc(rt("cut"))}</p>` : ""}
-    <p class="rd-note">${esc(d.translated ? rt("note_tr", src) : rt("note", src))}</p>`;
+    <p class="rd-note">${esc(note)}</p>`;
 }
 
 async function ftToggle(btn) {
@@ -102,18 +116,50 @@ async function ftToggle(btn) {
   if (full.dataset.done === state.lang) { ftResized(box); return; }
   const local = ftGet(id);
   if (local) { full.innerHTML = ftHtml(local, src); full.dataset.done = state.lang; ftResized(box); return; }
-  full.innerHTML = `<p class="rd-note">⏳ ${esc(rt("loading"))}</p><div class="rd-skel"><i></i><i></i><i></i><i></i></div>`;
+  const from = box.dataset.rdLang, to = state.lang;
+  // started right away, while the click still counts as a user action (needed to download a language model)
+  const tr = from && from !== to ? localTranslator(from, to) : null;
+  full.innerHTML = `<p class="rd-note">⏳ ${esc(rt(tr ? "loading_br" : "loading"))}</p><div class="rd-skel"><i></i><i></i><i></i><i></i></div>`;
   ftResized(box);
-  let d;
-  try {
-    const r = await fetch(`api/fulltext?id=${encodeURIComponent(id)}&day=${encodeURIComponent(box.dataset.rdDay)}&lang=${state.lang}`);
-    d = /json/.test(r.headers.get("Content-Type") || "") ? await r.json() : { ok: false, reason: "offline" };
-  } catch { d = { ok: false, reason: "offline" }; }
-  if (d.ok) ftPut(id, d);
+  const url = `api/fulltext?id=${encodeURIComponent(id)}&day=${encodeURIComponent(box.dataset.rdDay)}&lang=${to}`;
+  const get = async (u) => {
+    try {
+      const r = await fetch(u);
+      return /json/.test(r.headers.get("Content-Type") || "") ? await r.json() : { ok: false, reason: "offline" };
+    } catch { return { ok: false, reason: "offline" }; }
+  };
+  const bt = tr ? await tr : null;
+  let d = await get(bt ? url + "&orig=1" : url);
+  if (bt && d.ok && !d.translated && d.from && d.from !== to) {
+    try {
+      const out = [];
+      const t0 = Date.now();
+      for (const p of d.paragraphs) out.push(await within(bt.translate(p), Math.max(1000, 30000 - (Date.now() - t0))));
+      d = { ...d, lang: to, translated: true, model: "browser", paragraphs: out };
+    } catch { d = await get(url); }   // the browser could not translate: let the server try
+  }
+  if (bt) try { bt.destroy(); } catch { /* already gone */ }
+  if (d.ok && !d.untranslated) ftPut(id, d);
   full.innerHTML = ftHtml(d, src);
-  if (d.ok || d.reason === "paywall" || d.reason === "no_text") full.dataset.done = state.lang;
+  if ((d.ok && !d.untranslated) || d.reason === "paywall" || d.reason === "no_text") full.dataset.done = state.lang;
   if (btn.getAttribute("aria-expanded") !== "true") full.hidden = true;
   ftResized(box);
+}
+
+// Chrome's built-in Translator API: translation on the reader's own device, free and without server work.
+// Other browsers (and Chrome on a phone) don't have it; they get the server's translation instead.
+// The language model is downloaded once per browser: while that happens, this article goes to the server
+// and the next one is translated locally. Anything slow or failing also falls back to the server.
+const within = (p, ms) => Promise.race([p, new Promise((_, no) => setTimeout(() => no(new Error("timeout")), ms))]);
+async function localTranslator(from, to) {
+  if (!("Translator" in self)) return null;
+  try {
+    const opts = { sourceLanguage: from, targetLanguage: to };
+    const a = await within(Translator.availability(opts), 2000);
+    if (a === "unavailable") return null;
+    if (a !== "available") { Translator.create(opts).then((t) => t.destroy?.(), () => {}); return null; }   // start the download
+    return await within(Translator.create(opts), 4000);
+  } catch { return null; }
 }
 
 // a Leaflet popup must be re-measured when its content grows
