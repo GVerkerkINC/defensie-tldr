@@ -3,7 +3,7 @@
 // GET /api/fulltext?id=<article id>&day=<YYYY-MM-DD>&lang=nl|en[&orig=1]
 // The article is looked up by id in the site's own data (news.json, general.json, the day's archive),
 // so this endpoint only ever fetches links the site already shows; it is not an open proxy.
-// The password middleware (functions/_middleware.js) runs before this.
+// Cloudflare Access (sign-in) sits in front of the whole site, this function included.
 //
 // Translation, cheapest first:
 //  1. orig=1: the reader's browser translates on its own device (Chrome's built-in Translator API,

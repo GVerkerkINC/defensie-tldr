@@ -9,9 +9,6 @@ on:
       domain:
         description: "E-mail domain to allow (without @)"
         default: "mindef.nl"
-  push:
-    branches: [claude/project-thread-9g448e]
-    paths: [.github/workflows/access-domain.yml]
 
 permissions:
   contents: read
