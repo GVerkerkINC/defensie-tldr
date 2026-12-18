@@ -1,13 +1,17 @@
 // "Lees meer": the full text of one article, fetched from the source and translated on request.
 //
-// GET /api/fulltext?id=<article id>&day=<YYYY-MM-DD>&lang=nl|en
+// GET /api/fulltext?id=<article id>&day=<YYYY-MM-DD>&lang=nl|en[&orig=1]
 // The article is looked up by id in the site's own data (news.json, general.json, the day's archive),
 // so this endpoint only ever fetches links the site already shows; it is not an open proxy.
 // The password middleware (functions/_middleware.js) runs before this.
 //
-// Most articles are translated in advance by a scheduled Claude Code task (scripts/fulltext.py); those
-// come from /data/fulltext/<id>.json. Otherwise translation uses Cloudflare Workers AI (binding AI in wrangler.toml): its own free daily allowance,
-// separate from the Groq/Gemini keys that write the summaries. MAX_PER_DAY caps the translations.
+// Translation, cheapest first:
+//  1. orig=1: the reader's browser translates on its own device (Chrome's built-in Translator API,
+//     see site/reader.js), so this function only fetches the text. No limit, no cost.
+//  2. Cloudflare Workers AI (binding AI in wrangler.toml): its own free daily allowance, separate from
+//     the keys that write the summaries. MAX_PER_DAY caps it.
+//  3. Allowance used up or the model fails: the original text, marked with its language, so the
+//     browser's own "translate this page" can still translate it.
 // Results are kept in Cloudflare's cache for 30 days, so opening an article again costs nothing.
 // Paywalls are not bypassed: when the page has no readable text, the answer says so.
 
@@ -32,18 +36,18 @@ export async function onRequestGet({ request, env }) {
   const id = (u.searchParams.get("id") || "").slice(0, 40);
   const day = /^\d{4}-\d{2}-\d{2}$/.test(u.searchParams.get("day") || "") ? u.searchParams.get("day") : "";
   const lang = u.searchParams.get("lang") === "en" ? "en" : "nl";
+  const orig = u.searchParams.get("orig") === "1";
   if (!/^[\w-]+$/.test(id)) return json({ ok: false, reason: "bad_request" }, 400);
 
-  // 1. translated in advance by the scheduled Claude Code task (scripts/fulltext.py): no daily limit
-  if (lang === "nl") {
-    const pre = await readAsset(env, request, `/data/fulltext/${id}.json`);
-    if (pre?.ok && Array.isArray(pre.paragraphs) && pre.paragraphs.length) return json(pre);
-  }
-
   const cache = caches.default;
-  const key = new Request(`https://fulltext.defensie-tldr.internal/${CACHE_V}/${id}/${lang}`);
+  const keyFor = (k) => new Request(`https://fulltext.defensie-tldr.internal/${CACHE_V}/${id}/${k}`);
+  const key = keyFor(lang);
   const hit = await cache.match(key).catch(() => null);
   if (hit) return json({ ...(await hit.json()), cached: true });
+  if (orig) {
+    const o = await cache.match(keyFor("orig")).catch(() => null);
+    if (o) return json({ ...(await o.json()), cached: true });
+  }
 
   const item = await findItem(env, request, id, day);
   if (!item?.link) return json({ ok: false, reason: "not_found" }, 404);
@@ -74,20 +78,27 @@ export async function onRequestGet({ request, env }) {
   }
 
   const from = (item.lang || page.lang || "").slice(0, 2).toLowerCase();
-  let paragraphs = page.paragraphs, translated = false, model = null;
-  if (from !== lang) {
-    if (!env.AI) return json({ ok: false, reason: "no_ai", link });
-    if (!(await underLimit(cache))) return json({ ok: false, reason: "limit", link });
-    try {
-      ({ paragraphs, model } = await translate(env.AI, page.paragraphs, lang));
-      translated = true;
-      await countUse(cache);
-    } catch (e) {
-      return json({ ok: false, reason: "ai_failed", detail: String(e).slice(0, 120), link });
-    }
+  const base = { ok: true, id, from, truncated, link, at: new Date().toISOString() };
+  const original = { ...base, lang: from, translated: false, model: null, paragraphs: page.paragraphs };
+  if (from === lang) {
+    await cache.put(key, json(original, 200, 30 * 86400)).catch(() => {});
+    return json(original);
   }
-
-  const out = { ok: true, id, lang, from, translated, model, truncated, link, paragraphs, at: new Date().toISOString() };
+  if (orig) {
+    await cache.put(keyFor("orig"), json(original, 200, 30 * 86400)).catch(() => {});
+    return json(original);
+  }
+  // not translated now: the original text, not cached under the translation, so a later visit can still get one
+  if (!env.AI) return json({ ...original, untranslated: "no_ai" });
+  if (!(await underLimit(cache))) return json({ ...original, untranslated: "limit" });
+  let paragraphs, model;
+  try {
+    ({ paragraphs, model } = await translate(env.AI, page.paragraphs, lang));
+    await countUse(cache);
+  } catch {
+    return json({ ...original, untranslated: "ai_failed" });
+  }
+  const out = { ...base, lang, translated: true, model, paragraphs };
   await cache.put(key, json(out, 200, 30 * 86400)).catch(() => {});
   return json(out);
 }
