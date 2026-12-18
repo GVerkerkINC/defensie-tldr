@@ -21,14 +21,14 @@ GitHub starts scheduled workflows on a best-effort basis, and in this repository
 - **Scheduler:** a Cloudflare Worker (`cloudflare/scheduler/`) with a cron trigger every 15 minutes starts the GitHub workflows through the API: the news check every 15 minutes, the hourly build at :15 (`scheduled` mode, so it only rebuilds what changed), the daily build at 05:15 UTC, the system cards at 03:30 UTC and the reference data on Mondays at 04:30 UTC. Its token is the Worker secret `GITHUB_TOKEN`. The GitHub schedules stay as a backup.
 - **Site:** every build that deploys also uploads `site/` to the Cloudflare Pages project `defensie-tldr` (https://defensie-tldr.pages.dev), as long as the secret `CLOUDFLARE_API_TOKEN` is set. GitHub Pages keeps working alongside it until it is switched off.
 - **Live refresh:** the open page checks for new data every 2 minutes (`site/live.js`).
-- **Private:** `functions/_middleware.js` asks for a password on every request (pages, data files, previews) once the repository secret `SITE_PASSWORD` is set and **Set up Cloudflare** has run; any user name works. Cloudflare Access on the pages.dev domain did not take effect, hence this.
+- **Private:** Cloudflare Access sits in front of the whole site (pages, data files, `/api`, previews). The policy "Defensie TLDR toegang" lets in everyone with an `@mindef.nl` address (one-time code by e-mail) plus a few named addresses. Add another domain with **Actions → Allow an e-mail domain in Cloudflare Access**; **Check Cloudflare Access** lists the current rules.
 
 Setup, once:
 
 1. Cloudflare account (free). Note the **Account ID** (Workers & Pages overview, right-hand column).
 2. Cloudflare API token (My Profile → API Tokens → Create token → Custom token) with **Account → Cloudflare Pages → Edit** and **Account → Workers Scripts → Edit**.
 3. GitHub fine-grained token (Settings → Developer settings → Fine-grained tokens), resource owner GVerkerkINC, only this repository, permission **Actions: Read and write**.
-4. Repository secrets: `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID`, `DISPATCH_TOKEN` (the GitHub token) and `SITE_PASSWORD` (the password for the site).
+4. Repository secrets: `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID`, `DISPATCH_TOKEN` (the GitHub token).
 5. Run **Actions → Set up Cloudflare → Run workflow**. It creates the Pages project, deploys the scheduler and starts a full build.
 6. Cloudflare dashboard → Zero Trust → Access → Applications → Add → Self-hosted, domain `defensie-tldr.pages.dev` (and `*.defensie-tldr.pages.dev`), policy Allow with the e-mail addresses that may read the site.
 
@@ -62,7 +62,7 @@ Setup, once:
     3. When that allowance is used up or the model fails, the card shows the original text (marked with its language, so the browser's own "translate" feature can translate it).
   - Results are kept for 30 days in Cloudflare's cache and in the browser, so opening an article again costs nothing. Dutch articles are not translated.
   - Paywalls are not bypassed: when a page has no readable text the card says so and points to the source. Google News links are first resolved to the real article.
-  - The full text is only shown on request, behind the site password, and is not stored in the archive.
+  - The full text is only shown on request, behind the Access sign-in, and is not stored in the archive.
 - **📍 on a card** (the Android "my location" symbol): shown when the article has a dot on the news map. It opens the article's conflict, widens the time slider when the article is older than the period, zooms to the dot and opens its card. In Algemeen it goes to the article's pin.
 - **Cards on the map (computer):** the popup opens in the middle of the map field and is never taller than the map; longer text scrolls inside it.
 - **Time slider:** above the news map (and on the Situatiebeeld tab): 1 hour, 3, 6, 12, 24 hours, 2 or 7 days. It filters the dots on the map and the news list next to it; older dots are paler. ▶ Afspelen walks through the period hour by hour. Periods longer than news.json (about a day) are filled from the daily archive, which now also keeps each article's places and image.
