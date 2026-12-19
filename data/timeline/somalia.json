@@ -175,5 +175,18 @@
     "source": "Al Jazeera"
    }
   ]
+ },
+ {
+  "date": "2026-12-19",
+  "count": 1,
+  "fighting": 1,
+  "top": [
+   {
+    "title_en": "Migrant boat sinks near Lampedusa, at least 14 dead",
+    "title_nl": "Migrantenboot zinkt bij Lampedusa, zeker 14 doden",
+    "link": "https://nos.nl/l/2644488",
+    "source": "NOS Buitenland"
+   }
+  ]
  }
 ]

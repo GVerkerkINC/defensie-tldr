@@ -375,5 +375,42 @@
     "source": "periodistadigital.com"
    }
   ]
+ },
+ {
+  "date": "2026-12-19",
+  "count": 11,
+  "fighting": 11,
+  "top": [
+   {
+    "title_en": "Hezbollah supporters launch fireworks toward government headquarters",
+    "title_nl": "Hezbollah-ondersteuners lanceren vuurwerk richting regeringsgebouwen",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/hezbollah-supporters-launch-fireworks-toward-govt-headquarters?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Lebanese lawmakers blame waste crisis in Beirut on Hezbollah",
+    "title_nl": "Libanese wetgevers wijzen afvalcrisis in Beiroet toe aan Hezbollah",
+    "link": "https://tass.com/world/2238211",
+    "source": "TASS"
+   },
+   {
+    "title_en": "UN approves UNIFIL withdrawal from Lebanon after nearly 50 years",
+    "title_nl": "VN keurt terugtrekking UNIFIL uit Libanon na bijna 50 jaar goed",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-clip-unifil-withdrawal-lebanon?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Lebanon cautiously welcomes UN resolution on phased peacekeeper withdrawal",
+    "title_nl": "Libanon verwelkomt UN-resolutie over gefaseerde terugtrekking van vredeshandhavers voorzichtig",
+    "link": "https://www.aljazeera.com/news/2026/12/18/lebanon-cautiously-welcomes-un-resolution-on-phased-peacekeeper-withdrawal?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Pakistan, Turkey, Egypt and Saudi Arabia call for regional dialogue",
+    "title_nl": "Pakistan, Turkije, Egypte en Saoedi‑Arabië roepen op tot regionale dialoog",
+    "link": "https://www.dawn.com/news/2052106/pakistan-turkiye-egypt-and-saudi-arabia-underscore-importance-of-dialogue-coordination-to-promote-regional-stability",
+    "source": "Dawn"
+   }
+  ]
  }
 ]

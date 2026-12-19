@@ -339,5 +339,30 @@
     "source": "RFI Afrique"
    }
   ]
+ },
+ {
+  "date": "2026-12-19",
+  "count": 3,
+  "fighting": 3,
+  "top": [
+   {
+    "title_en": "Sudan’s displaced face medicine shortages as prices soar",
+    "title_nl": "Vluchtelingen in Soedan kampen met medicijntekorten terwijl prijzen stijgen",
+    "link": "https://www.aljazeera.com/features/2026/12/19/my-son-struggles-to-breathe-sudans-displaced-face-medicine-shortages?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Aid needs rising in Chad as tens of thousands flee Sudan conflict: UN",
+    "title_nl": "Hulpbehoefte stijgt in Tsjaad terwijl tienduizenden vluchten voor Soedanconflict: VN",
+    "link": "https://www.aljazeera.com/news/2026/12/18/aid-needs-rising-in-chad-as-tens-of-thousands-flee-sudan-conflict-un?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Migrant boat sinks near Lampedusa, at least 14 dead",
+    "title_nl": "Migrantenboot zinkt bij Lampedusa, zeker 14 doden",
+    "link": "https://nos.nl/l/2644488",
+    "source": "NOS Buitenland"
+   }
+  ]
  }
 ]

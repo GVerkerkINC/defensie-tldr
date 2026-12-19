@@ -363,5 +363,42 @@
     "source": "TASS"
    }
   ]
+ },
+ {
+  "date": "2026-12-19",
+  "count": 5,
+  "fighting": 5,
+  "top": [
+   {
+    "title_en": "‘Shielding families from collapse’: Yemeni women take on low-paid jobs",
+    "title_nl": "‘Gezinnen beschermen tegen instorting’: Jemenitische vrouwen nemen laagbetaalde banen aan",
+    "link": "https://www.aljazeera.com/economy/2026/12/19/shielding-families-from-collapse-yemeni-women-take-on-low-paid-jobs?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Houthis strike power distribution station in southwestern Saudi Arabia",
+    "title_nl": "Houthis slaan stroomverdelingsstation in zuidwestelijk Saoedi-Arabië aan",
+    "link": "https://tass.com/world/2238185",
+    "source": "TASS"
+   },
+   {
+    "title_en": "E4+R4 countries call for de‑escalation around Iran, ensure free navigation",
+    "title_nl": "E4+R4‑landen roepen op tot de‑escalatie rond Iran, waarborgen vrije scheepvaart",
+    "link": "https://tass.com/world/2238177",
+    "source": "TASS"
+   },
+   {
+    "title_en": "Houthis launch attacks on Saudi Arabia’s energy sites",
+    "title_nl": "Houthis lanceren aanvallen op Saoedische energievoorzieningen",
+    "link": "https://tass.com/world/2238117",
+    "source": "TASS"
+   },
+   {
+    "title_en": "Pakistan, Turkey, Egypt and Saudi Arabia call for regional dialogue",
+    "title_nl": "Pakistan, Turkije, Egypte en Saoedi‑Arabië roepen op tot regionale dialoog",
+    "link": "https://www.dawn.com/news/2052106/pakistan-turkiye-egypt-and-saudi-arabia-underscore-importance-of-dialogue-coordination-to-promote-regional-stability",
+    "source": "Dawn"
+   }
+  ]
  }
 ]

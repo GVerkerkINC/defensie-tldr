@@ -387,5 +387,42 @@
     "source": "The Defense Post"
    }
   ]
+ },
+ {
+  "date": "2026-12-19",
+  "count": 5,
+  "fighting": 5,
+  "top": [
+   {
+    "title_en": "Thousands of Arab nomads expelled from Niger seek refuge in Nigeria",
+    "title_nl": "Duizenden Arabische nomaden uit Niger zoeken toevlucht in Nigeria",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/thousands-of-arab-nomads-expelled-from-niger-seek-refuge-in-nigeria?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Racist discourse in Europe after old Sahel atrocity videos surface",
+    "title_nl": "Racistische retoriek in Europa na oude Sahel‑video’s",
+    "link": "https://www.rfi.fr/fr/afrique/20261218-discours-racistes-en-europe-apr%C3%A8s-la-diffusion-d-anciennes-images-d-exactions-au-sahel",
+    "source": "RFI Afrique"
+   },
+   {
+    "title_en": "Expelled Arab Nomads from Niger Face Uncertain Reception in Nigeria",
+    "title_nl": "Uitgejaagde Arabische nomaden uit Niger krijgen onzekere ontvangst in Nigeria",
+    "link": "https://www.france24.com/fr/vid%C3%A9o/20261218-niger-chass%C3%A9s-de-leur-pays-des-nomades-arabes-trouvent-un-accueil-incertain-au-nigeria",
+    "source": "France 24 Afrique"
+   },
+   {
+    "title_en": "Mali: Alassane Coulibaly, supporter of Imam Dicko, moves from state security to prison",
+    "title_nl": "Mali: Alassane Coulibaly, steunpilaar van imam Dicko, gaat van staatsveiligheid naar gevangenis",
+    "link": "https://www.rfi.fr/fr/afrique/20261218-mali-alassane-coulibaly-soutien-de-l-imam-dicko-passe-de-la-s%C3%A9curit%C3%A9-d-%C3%A9tat-%C3%A0-la-prison",
+    "source": "RFI Afrique"
+   },
+   {
+    "title_en": "Malicious AI use could threaten Russia’s cybersecurity, officials warn",
+    "title_nl": "Schadelijk gebruik van AI kan cyberbeveiliging van Rusland bedreigen, waarschuwen functionarissen",
+    "link": "https://tass.com/economy/2237727",
+    "source": "TASS"
+   }
+  ]
  }
 ]

@@ -405,5 +405,42 @@
     "source": "Al Jazeera"
    }
   ]
+ },
+ {
+  "date": "2026-12-19",
+  "count": 20,
+  "fighting": 20,
+  "top": [
+   {
+    "title_en": "Israel launches large‑scale ‘military operation’ in occupied West Bank",
+    "title_nl": "Israël start grootschalige ‘militaire operatie’ op bezet Westelijke Jordaanoever",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/israel-launches-large-scale-military-operation-in-occupied-west-bank?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Israeli army shuts roads, tightens restrictions across occupied West Bank",
+    "title_nl": "Israëlische strijdkrachten sluiten wegen, vergrenzen beweging in Westelijke Jordaanoever",
+    "link": "https://www.aljazeera.com/news/2026/12/19/israeli-army-shuts-roads-tightens-restrictions-across-occupied-west-bank?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Amid the rubble, Gaza’s ‘red gold’ strawberries grow again",
+    "title_nl": "Te midden van het puin groeien Gaza’s ‘rode goud’ aardbeien weer",
+    "link": "https://www.aljazeera.com/features/2026/12/19/amid-the-rubble-gazas-red-gold-strawberries-grow-again?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "US approves $6bn in arms sales to Israel",
+    "title_nl": "VS keurt $6 mrd aan wapenverkoop aan Israël goed",
+    "link": "https://www.dawn.com/news/2052328/us-approves-6bn-in-arms-sales-to-israel",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "Gaza supply curbs persist under new Israeli govt: aid groups",
+    "title_nl": "Beperkingen voor Gaza-hulp blijven onder nieuwe Israëlische regering: hulporganisaties",
+    "link": "https://www.dawn.com/news/2052271/gaza-supply-curbs-persist-under-new-israeli-govt-aid-groups",
+    "source": "Dawn"
+   }
+  ]
  }
 ]

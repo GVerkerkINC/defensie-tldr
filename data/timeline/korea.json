@@ -387,5 +387,42 @@
     "source": "Al Jazeera"
    }
   ]
+ },
+ {
+  "date": "2026-12-19",
+  "count": 11,
+  "fighting": 11,
+  "top": [
+   {
+    "title_en": "North Korean hackers set 2026 record in crypto theft",
+    "title_nl": "Noord-Koreaanse hackers boeken record in cryptodiefstal 2026",
+    "link": "https://nos.nl/l/2644613",
+    "source": "NOS Buitenland"
+   },
+   {
+    "title_en": "Trump threatens to pull US troops from South Korea over trade deficit",
+    "title_nl": "Trump dreigt Amerikaanse troepen uit Zuid‑Korea te halen vanwege handelstekort",
+    "link": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Trump threatens to pull US troops from South Korea, urges Seoul on trade gap",
+    "title_nl": "Trump dreigt Amerikaanse troepen uit Zuid-Korea te halen, dringt aan op handelsbalans",
+    "link": "https://www.dawn.com/news/2052333/trump-threatens-to-pull-troops-from-south-korea-presses-seoul-on-trade-gap",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "Trump threatens to pull US troops in meeting with South Korean leader",
+    "title_nl": "Trump dreigt Amerikaanse troepen terug te trekken in ontmoeting met Zuid-Koreaanse leider",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/trump-threatens-to-pull-us-troops-in-meeting-with-south-korean-leader?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "South Korea to double hacking sentences amid surge",
+    "title_nl": "Zuid-Korea verdubbelt hackingstraffen door toename",
+    "link": "https://www.taipeitimes.com/News/world/archives/2026/12/19/2003869756",
+    "source": "Taipei Times"
+   }
+  ]
  }
 ]

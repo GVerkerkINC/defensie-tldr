@@ -227,5 +227,42 @@
     "source": "The Defense Post"
    }
   ]
+ },
+ {
+  "date": "2026-12-19",
+  "count": 6,
+  "fighting": 6,
+  "top": [
+   {
+    "title_en": "‘We need justice’: Families mourn Nepali soldiers killed by Israel in Syria",
+    "title_nl": "‘We hebben gerechtigheid nodig’: Families rouwen om Nepalese soldaten gedood door Israël in Syrië",
+    "link": "https://www.aljazeera.com/features/2026/12/19/we-need-justice-families-mourn-nepali-troops-killed-by-israel-in-syria?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Syrian analysts say Israel deliberately attacked UN peacekeepers",
+    "title_nl": "Syrië-analisten: Israël viel opzettelijk VN-vredeshandhavers aan",
+    "link": "https://tass.com/world/2238189",
+    "source": "TASS"
+   },
+   {
+    "title_en": "US Envoy Tom Barrack Discusses Iraq Disarmament Plan with Al Jazeera",
+    "title_nl": "US-gezant Tom Barrack bespreekt Irak‑ontwapeningsplan met Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/18/qa-us-envoy-tom-barrack-discusses-iraqs-disarmament-plan-with-al-jazeera?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Israel strike on peacekeepers in Syria: investigation findings",
+    "title_nl": "Israëlse aanval op vredeshandhavers in Syrië: onderzoeksresultaten",
+    "link": "https://www.aljazeera.com/news/2026/12/18/israel-strike-on-peacekeepers-in-syria-what-the-investigation-shows-so-far?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Israeli Probe Blames Data Error for Shell That Killed UN Peacekeepers",
+    "title_nl": "Israëlisch onderzoek wijst datafout aan als oorzaak granaatinslag bij VN-post",
+    "link": "https://thedefensepost.com/2026/12/18/israeli-probe-shell-peacekeepers/",
+    "source": "The Defense Post"
+   }
+  ]
  }
 ]

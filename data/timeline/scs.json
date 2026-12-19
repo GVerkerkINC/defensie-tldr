@@ -134,5 +134,36 @@
     "source": "Al Jazeera"
    }
   ]
+ },
+ {
+  "date": "2026-12-19",
+  "count": 4,
+  "fighting": 4,
+  "top": [
+   {
+    "title_en": "Philippines’ ex‑VP Duterte accepts removal, asks followers not to protest",
+    "title_nl": "Filipijnse ex‑VP Duterte accepteert afzetting en vraagt volgelingen niet te protesteren",
+    "link": "https://www.aljazeera.com/news/2026/12/19/philippines-ex-vp-duterte-accepts-removal-asks-followers-not-to-protest?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Sara Duterte’s impeachment is no victory for Philippine democracy",
+    "title_nl": "Impeachment van Sara Duterte geen overwinning voor de Filipijnse democratie",
+    "link": "https://www.aljazeera.com/opinions/2026/12/18/sara-dutertes-impeachment-is-no-victory-for-philippine-democracy?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Philippines’ ousted VP Sara Duterte calls impeachment ‘no surprise’",
+    "title_nl": "Voormalig VP Sara Duterte van de Filipijnen: impeachment geen verrassing",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/philippines-ousted-vp-sara-duterte-calls-impeachment-no?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Philippine Vice President Impeached Over Wealth Allegations",
+    "title_nl": "Filipijnse vicepresident afgezet wegens vermogensschandalen",
+    "link": "https://www.taipeitimes.com/News/front/archives/2026/12/18/2003869671",
+    "source": "Taipei Times"
+   }
+  ]
  }
 ]

@@ -405,5 +405,42 @@
     "source": "Al Jazeera"
    }
   ]
+ },
+ {
+  "date": "2026-12-19",
+  "count": 17,
+  "fighting": 17,
+  "top": [
+   {
+    "title_en": "In Kenya, six Iranians convicted of drug trafficking",
+    "title_nl": "In Kenia zijn zes Iraniërs veroordeeld voor drugshandel",
+    "link": "https://www.rfi.fr/fr/afrique/20261219-au-kenya-six-iraniens-reconnus-coupables-de-trafic-de-drogue",
+    "source": "RFI Afrique"
+   },
+   {
+    "title_en": "Iran war live: Tehran accuses US of arming dissidents, seizes weapons",
+    "title_nl": "Iran live: Teheran beschuldigt VS van bewapening van dissidenten, grijpt wapens",
+    "link": "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "E4+R4 countries call for de‑escalation around Iran, ensure free navigation",
+    "title_nl": "E4+R4‑landen roepen op tot de‑escalatie rond Iran, waarborgen vrije scheepvaart",
+    "link": "https://tass.com/world/2238177",
+    "source": "TASS"
+   },
+   {
+    "title_en": "Iranian Facility Under Mount Pickaxe Said to Withstand Nuclear Strike, MP Claims",
+    "title_nl": "Iranse faciliteit onder Mount Pickaxe zou nucleaire aanval kunnen weerstaan, aldus parlementslid",
+    "link": "https://tass.com/world/2238155",
+    "source": "TASS"
+   },
+   {
+    "title_en": "Four killed in Iran after shooter opens fire on worshippers",
+    "title_nl": "Vier doden in Iran na schutter opent vuur op gebedsbezoekers",
+    "link": "https://tass.com/world/2238135",
+    "source": "TASS"
+   }
+  ]
  }
 ]

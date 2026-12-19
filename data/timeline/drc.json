@@ -381,5 +381,42 @@
     "source": "RFI Afrique"
    }
   ]
+ },
+ {
+  "date": "2026-12-19",
+  "count": 8,
+  "fighting": 8,
+  "top": [
+   {
+    "title_en": "UN extends peacekeeping mission in DR Congo for a year",
+    "title_nl": "VN breidt vredesmissie in DR Congo met een jaar uit",
+    "link": "https://www.aljazeera.com/news/2026/12/19/un-extends-peacekeeping-mission-in-dr-congo-for-a-year?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "UN peacekeeping mandate in South Kivu renewed for one year",
+    "title_nl": "VN-veiligheidsmandaat in Zuid-Kivu voor een jaar verlengd",
+    "link": "https://www.rfi.fr/fr/afrique/20261219-rdc-le-mandat-de-la-monusco-renouvel%C3%A9-pour-un-an-dans-le-sud-kivu",
+    "source": "RFI Afrique"
+   },
+   {
+    "title_en": "Ebola outbreak in DRC hampered by insecurity, WHO chief says",
+    "title_nl": "Ebola-uitbraak in DRC belemmerd door onveiligheid, WHO‑chef meldt",
+    "link": "https://www.rfi.fr/fr/afrique/20261219-%C3%A9pid%C3%A9mie-d-ebola-en-rdc-l-ins%C3%A9curit%C3%A9-influence-la-riposte-pointe-le-patron-de-l-oms-en-visite",
+    "source": "RFI Afrique"
+   },
+   {
+    "title_en": "Africa CDC Director Defends Against Accusations Ahead of Reappointment Decision",
+    "title_nl": "Africa CDC‑directeur verdedigt zich tegen beschuldigingen vóór herbenoemingsbeslissing",
+    "link": "https://www.rfi.fr/fr/afrique/20261218-africa-cdc-le-directeur-de-l-agence-sanitaire-se-d%C3%A9fend-de-multiples-accusations-avant-une-d%C3%A9cision-sur-sa-reconduction",
+    "source": "RFI Afrique"
+   },
+   {
+    "title_en": "WHO chief urges end to conflict complicating Congo’s Ebola response",
+    "title_nl": "WHO‑chef dringt aan op einde van conflict dat Congo’s ebolareactie bemoeilijkt",
+    "link": "https://www.aljazeera.com/news/2026/12/18/who-chief-urges-end-to-conflict-complicating-congos-bid-to-beat-ebola?traffic_source=rss",
+    "source": "Al Jazeera"
+   }
+  ]
  }
 ]
