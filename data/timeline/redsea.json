@@ -400,5 +400,42 @@
     "source": "Dawn"
    }
   ]
+ },
+ {
+  "date": "2026-12-20",
+  "count": 8,
+  "fighting": 8,
+  "top": [
+   {
+    "title_en": "Bab al-Mandab Strait: The Red Sea Chokepoint Explained",
+    "title_nl": "Bab al‑Mandab: de strategische doorgang van de Rode Zee uitgelegd",
+    "link": "https://thedefensepost.com/2026/12/19/bab-al-mandab-strait-the-red-sea-chokepoint-explained/",
+    "source": "The Defense Post"
+   },
+   {
+    "title_en": "Houthis Declare Jeddah, Saudi Red Sea Ports Targets, Urge Evacuation",
+    "title_nl": "Houthi’s verklaren Jeddah en Saudi‑havens in de Rode Zee tot doelen, roepen op evacuatie",
+    "link": "https://thedefensepost.com/2026/12/19/houthis-declare-jeddah-saudi-red-sea-ports-targets-urge-evacuation/",
+    "source": "The Defense Post"
+   },
+   {
+    "title_en": "Saudi Arabia intercepts three vessels carrying contraband for Houthis",
+    "title_nl": "Saoedi-Arabië onderschept drie schepen met smokkelwaar voor Houthi's",
+    "link": "https://tass.com/world/2238373",
+    "source": "TASS"
+   },
+   {
+    "title_en": "Houthis claim strikes on Saudi power stations, urge port evacuations",
+    "title_nl": "Houthi's beweren aanvallen op Saoedische energiecentrales, roepen evacuatie van havens op",
+    "link": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Saudi-led strikes hit Sanaa as Houthis target Saudi power stations",
+    "title_nl": "Saudische luchtbombardementen treffen Sanaa terwijl Houthi's Saudi-elektriciteitscentrales aanvallen",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/saudi-led-strikes-hit-sanaa-as-houthis-target-saudi-power-stations?traffic_source=rss",
+    "source": "Al Jazeera"
+   }
+  ]
  }
 ]

@@ -412,5 +412,42 @@
     "source": "Dawn"
    }
   ]
+ },
+ {
+  "date": "2026-12-20",
+  "count": 8,
+  "fighting": 8,
+  "top": [
+   {
+    "title_en": "Iraqi militias protest government disarmament order",
+    "title_nl": "Iraakse milities protesteren tegen ontwapeningsbevel van de regering",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/iraqi-militias-protest-government-disarmament-order?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit",
+    "title_nl": "Twee doden door Israëlische aanval in zuidelijk Libanon terwijl VN-vredeshandhavers vertrekken",
+    "link": "https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Displaced Iraqis Return Home as Kataib Hezbollah Withdraws",
+    "title_nl": "Vluchtelingen uit Irak keren terug nu Kataib Hezbollah zich terugtrekt",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/displaced-iraqis-return-home-as-kataib-hezbollah-withdraws?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "UNIFIL’s 48 years in Lebanon: A history of the UN’s deadliest mission",
+    "title_nl": "UNIFIL’s 48 years in Lebanon: A history of the UN’s deadliest mission",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/unifils-48-years-in-lebanon-a-history-of-the-uns-deadliest-mission?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Iraq seizes Kataib Hezbollah weapons: Inside the push to disarm groups",
+    "title_nl": "Iraq seizes Kataib Hezbollah weapons: Inside the push to disarm groups",
+    "link": "https://www.aljazeera.com/news-analysis/2026/12/19/iraq-seizes-kataib-hezbollah-weapons-inside-the-push-to-disarm-groups?traffic_source=rss",
+    "source": "Al Jazeera"
+   }
+  ]
  }
 ]

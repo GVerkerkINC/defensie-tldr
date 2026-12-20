@@ -267,5 +267,36 @@
     "source": "Al Jazeera"
    }
   ]
+ },
+ {
+  "date": "2026-12-20",
+  "count": 4,
+  "fighting": 4,
+  "top": [
+   {
+    "title_en": "US strike on alleged drug boat in Caribbean kills four",
+    "title_nl": "VS-aanval op vermeende drugsschip in het Caribisch gebied doodt vier",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/us-strike-on-alleged-drug-boat-in-caribbean-kills-four?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "US Soldier Convicted of Bets on Maduro’s Capture",
+    "title_nl": "Amerikaanse soldaat veroordeeld voor weddenschappen op gevangenneming van Maduro",
+    "link": "https://www.taipeitimes.com/News/world/archives/2026/12/20/2003869802",
+    "source": "Taipei Times"
+   },
+   {
+    "title_en": "US soldier convicted over Nicolas Maduro Polymarket bets, acquitted on others",
+    "title_nl": "Amerikaanse soldaat veroordeeld voor Polymarket‑weddenschappen op Nicolás Maduro, vrijgesproken van andere aanklachten",
+    "link": "https://www.aljazeera.com/news/2026/12/19/us-soldier-convicted-over-nicolas-maduro-polymarket-bets-acquitted-on-others?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "American commando convicted, earned thousands betting on Maduro’s fall",
+    "title_nl": "Amerikaanse commando veroordeeld, verdiende duizenden met weddenschap op val van Maduro",
+    "link": "https://nos.nl/l/2644607",
+    "source": "NOS Buitenland"
+   }
+  ]
  }
 ]

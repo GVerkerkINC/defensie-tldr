@@ -264,5 +264,36 @@
     "source": "The Defense Post"
    }
   ]
+ },
+ {
+  "date": "2026-12-20",
+  "count": 4,
+  "fighting": 4,
+  "top": [
+   {
+    "title_en": "Syria, Nepal push for independent UN probe of Israeli fire that killed 4 peacekeepers",
+    "title_nl": "Syrië, Nepal eisen onafhankelijk VN-onderzoek naar Israëlisch vuur dat 4 vredeshandhavers doodde",
+    "link": "https://www.dawn.com/news/2052367/syria-nepal-push-for-independent-un-probe-of-israeli-fire-that-killed-4-peacekeepers",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "Nepal, Syria Press Israel for Accountability over Peacekeepers’ Deaths",
+    "title_nl": "Nepal en Syrië eisen verantwoording van Israël voor doden onder vredeshandhavers",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/nepal-syria-press-israel-for-accountability-over-peacekeepers-deaths?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Nepal, Syria want ‘accountability’ after Israeli strike killed peacekeepers",
+    "title_nl": "Nepal en Syrië eisen ‘verantwoording’ na Israëlische aanval die vredeshandhavers doodde",
+    "link": "https://www.aljazeera.com/news/2026/12/19/nepal-syria-want-accountability-after-israeli-strike-killed-peacekeepers?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "‘We need justice’: Families mourn Nepali soldiers killed by Israel in Syria",
+    "title_nl": "‘We hebben gerechtigheid nodig’: Families rouwen om Nepalese soldaten gedood door Israël in Syrië",
+    "link": "https://www.aljazeera.com/features/2026/12/19/we-need-justice-families-mourn-nepali-troops-killed-by-israel-in-syria?traffic_source=rss",
+    "source": "Al Jazeera"
+   }
+  ]
  }
 ]

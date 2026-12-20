@@ -442,5 +442,42 @@
     "source": "Taipei Times"
    }
   ]
+ },
+ {
+  "date": "2026-12-20",
+  "count": 14,
+  "fighting": 14,
+  "top": [
+   {
+    "title_en": "Taiwan Hails US Space Cooperation Bill",
+    "title_nl": "Taiwan prijst Amerikaanse ruimte‑samenwerkingswet",
+    "link": "https://www.taipeitimes.com/News/front/archives/2026/12/20/2003869773",
+    "source": "Taipei Times"
+   },
+   {
+    "title_en": "Taiwan Vows to Fight Illegal Chip Transshipments",
+    "title_nl": "Taiwan belooft illegale chip‑doorsturingen te bestrijden",
+    "link": "https://www.taipeitimes.com/News/front/archives/2026/12/20/2003869774",
+    "source": "Taipei Times"
+   },
+   {
+    "title_en": "Trump Says Taiwan Barely Discussed at Xi Meet",
+    "title_nl": "Trump: Taiwan nauwelijks besproken bij ontmoeting met Xi",
+    "link": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/20/2003869783",
+    "source": "Taipei Times"
+   },
+   {
+    "title_en": "Taiwan in Time: A Poet’s Queue of Defiance",
+    "title_nl": "Taiwan in Time: Een poëzie‑rij van verzet",
+    "link": "https://www.taipeitimes.com/News/feat/archives/2026/12/20/2003869772",
+    "source": "Taipei Times"
+   },
+   {
+    "title_en": "Taiwan Indicts Two Retired Air Force Officers in China‑Linked Spy Ring",
+    "title_nl": "Taiwan vervolgt twee gepensioneerde luchtmachtofficieren in China‑gerelateerde spionagering",
+    "link": "https://thedefensepost.com/2026/12/19/taiwan-indicts-two-retired-air-force-officers-in-china-linked-spy-ring/",
+    "source": "The Defense Post"
+   }
+  ]
  }
 ]

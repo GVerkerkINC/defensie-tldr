@@ -442,5 +442,42 @@
     "source": "Kyiv Independent"
    }
   ]
+ },
+ {
+  "date": "2026-12-20",
+  "count": 80,
+  "fighting": 80,
+  "top": [
+   {
+    "title_en": "Sweden Funds Gripen Ammunition for Ukraine in $68M Aid Package",
+    "title_nl": "Zweden financiert Gripen‑munitie voor Oekraïne in hulppakket van $68 M",
+    "link": "https://thedefensepost.com/2026/12/19/sweden-funds-gripen-ammunition-for-ukraine-in-68m-aid-package/",
+    "source": "The Defense Post"
+   },
+   {
+    "title_en": "Nigeria ranks second in deadliest conflicts worldwide, says ACLED",
+    "title_nl": "Nigeria tweede in dodelijkste conflicten wereldwijd, volgens ACLED",
+    "link": "https://www.rfi.fr/fr/afrique/20261220-le-nigeria-deuxi%C3%A8me-pays-aux-conflits-les-plus-meurtriers-au-monde-selon-l-ong-acled",
+    "source": "RFI Afrique"
+   },
+   {
+    "title_en": "Pushilin: Western attempts to block Kaliningrad could lead to war with nuclear power",
+    "title_nl": "Pushilin: Westerse pogingen Kaliningrad te blokkeren kunnen leiden tot oorlog met nucleaire macht",
+    "link": "https://tass.com/politics/2238409",
+    "source": "TASS"
+   },
+   {
+    "title_en": "Russian airstrikes kill 3, injure 20 in Zaporizhzhia",
+    "title_nl": "Russische luchtaanvallen doden 3, verwonden 20 in Zaporizhzhia",
+    "link": "https://kyivindependent.com/russian-airstrikes-kill-3-injure-20-in-zaporizhzhia/",
+    "source": "Kyiv Independent"
+   },
+   {
+    "title_en": "Explosions reported near Crimean Bridge amid suspected renewed attack",
+    "title_nl": "Explosies gemeld nabij de Krimbrug te midden van vermoedelijke nieuwe aanval",
+    "link": "https://kyivindependent.com/explosions-reported-near-crimean-bridge-amid-suspected-renewed-attack/",
+    "source": "Kyiv Independent"
+   }
+  ]
  }
 ]

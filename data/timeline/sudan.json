@@ -364,5 +364,36 @@
     "source": "NOS Buitenland"
    }
   ]
+ },
+ {
+  "date": "2026-12-20",
+  "count": 4,
+  "fighting": 4,
+  "top": [
+   {
+    "title_en": "19 bodies recovered after migrant boat sinks off Lampedusa",
+    "title_nl": "19 lichamen teruggevonden na zinken van migrantenboot bij Lampedusa",
+    "link": "https://nos.nl/l/2644665",
+    "source": "NOS Buitenland"
+   },
+   {
+    "title_en": "UN Calls for Aid to Chad Amid Sudan Crisis, 90,000 Refugees Arrived in 2026",
+    "title_nl": "VN vraagt om hulp voor Tsjaad te midden van Soedanese crisis, 90.000 vluchtelingen in 2026",
+    "link": "https://www.notiziegeopolitiche.net/lonu-chiede-aiuti-per-il-ciad-in-prima-linea-della-crisi-sudanese-90-000-profughi-arrivati-nel-2026/",
+    "source": "notiziegeopolitiche.net"
+   },
+   {
+    "title_en": "Sudan’s displaced face medicine shortages as prices soar",
+    "title_nl": "Vluchtelingen in Soedan kampen met medicijntekorten terwijl prijzen stijgen",
+    "link": "https://www.aljazeera.com/features/2026/12/19/my-son-struggles-to-breathe-sudans-displaced-face-medicine-shortages?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Refugee Commission: One Million Sudanese Fled to Chad, 90,000 Arrived in 2026",
+    "title_nl": "Vluchtelingencommissie: één miljoen Soedanezen vluchtten naar Tsjaad, 90.000 arriveerden in 2026",
+    "link": "https://www.altaghyeer.info/ar/2026/12/18/%D9%85%D9%81%D9%88%D8%B6%D9%8A%D8%A9-%D8%A7%D9%84%D9%84%D8%A7%D8%AC%D8%A6%D9%8A%D9%86-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D8%B3%D9%88%D8%AF%D8%A7%D9%86%D9%8A-%D9%84%D8%AC%D8%A3%D9%88%D8%A7-%D8%A5%D9%84/",
+    "source": "altaghyeer.info"
+   }
+  ]
  }
 ]

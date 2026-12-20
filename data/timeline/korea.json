@@ -424,5 +424,42 @@
     "source": "Taipei Times"
    }
   ]
+ },
+ {
+  "date": "2026-12-20",
+  "count": 7,
+  "fighting": 7,
+  "top": [
+   {
+    "title_en": "US’ Trump Eyeing Meeting with Kim Jong-un Next Year",
+    "title_nl": "Trump van de VS overweegt volgend jaar ontmoeting met Kim Jong-un",
+    "link": "https://www.taipeitimes.com/News/front/archives/2026/12/20/2003869776",
+    "source": "Taipei Times"
+   },
+   {
+    "title_en": "Trump threatens troop pull‑out if South Korea stops paying, seeks talks with Kim Jong‑un",
+    "title_nl": "Trump dreigt troepen terug te trekken als Zuid‑Korea stopt met betalen, wil praten met Kim Jong‑un",
+    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQZ1hjeU4tWWRnc1k3RnlFNEdkSHhWN2FvNmZ3dk40TG04SmNCdUVGWGdseWlTOGFxSl9wTE1VVXBQa1o1R2NrSmRrOTZXVTBNc04xZzFPalJsSVczY2lybzlUWXAzc1NTMGQxMllSSGhmdTFUM1ZncEpGWXBXQWNIeHJhbWVVM3dTY0t5cG5CdUtja3VZd19URThOWmxFMjBUZi1Ib29OejUxZmM0ellWN1JPdEtzWUhjUkZlUkZ1VXBRY05pcmd2bEdqbFZVTnVyM1dua0JubnZDYmVkRGp3emd1SHh0dw?oc=5",
+    "source": "De Morgen"
+   },
+   {
+    "title_en": "North Korean hackers set 2026 record in crypto theft",
+    "title_nl": "Noord-Koreaanse hackers boeken record in cryptodiefstal 2026",
+    "link": "https://nos.nl/l/2644613",
+    "source": "NOS Buitenland"
+   },
+   {
+    "title_en": "Trump threatens to pull US troops from South Korea over trade deficit",
+    "title_nl": "Trump dreigt Amerikaanse troepen uit Zuid‑Korea te halen vanwege handelstekort",
+    "link": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Trump threatens to pull US troops from South Korea, urges Seoul on trade gap",
+    "title_nl": "Trump dreigt Amerikaanse troepen uit Zuid-Korea te halen, dringt aan op handelsbalans",
+    "link": "https://www.dawn.com/news/2052333/trump-threatens-to-pull-troops-from-south-korea-presses-seoul-on-trade-gap",
+    "source": "Dawn"
+   }
+  ]
  }
 ]

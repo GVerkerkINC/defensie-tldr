@@ -352,5 +352,24 @@
     "source": "The Irrawaddy"
    }
   ]
+ },
+ {
+  "date": "2026-12-20",
+  "count": 2,
+  "fighting": 2,
+  "top": [
+   {
+    "title_en": "How Myanmar’s Generals Use Peace Talks to Divide and Rule",
+    "title_nl": "Hoe de generaals van Myanmar vredesonderhandelingen gebruiken om te verdelen en te heersen",
+    "link": "https://www.irrawaddy.com/opinion/guest-column/how-myanmars-generals-use-peace-talks-to-divide-and-rule.html",
+    "source": "The Irrawaddy"
+   },
+   {
+    "title_en": "US degrades tech infrastructure of Chinese scam syndicates in Myanmar",
+    "title_nl": "VS ondermijnt techinfrastructuur van Chinese oplichtingsyndicaten in Myanmar",
+    "link": "https://www.irrawaddy.com/news/china-briefing/regime-expo-exposes-beijing-friction-conflict-tin-flows-and-more.html",
+    "source": "The Irrawaddy"
+   }
+  ]
  }
 ]

@@ -418,5 +418,42 @@
     "source": "Al Jazeera"
    }
   ]
+ },
+ {
+  "date": "2026-12-20",
+  "count": 6,
+  "fighting": 6,
+  "top": [
+   {
+    "title_en": "UN extends MONUSCO mandate by one year",
+    "title_nl": "VN verlengt MONUSCO-mandaat met een jaar",
+    "link": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261219-le-mandat-de-la-monusco-prolong%C3%A9-d-un-an",
+    "source": "France 24 Afrique"
+   },
+   {
+    "title_en": "DRC: IMF releases $755 million to support economy and fight Ebola",
+    "title_nl": "DRC: IMF maakt $755 miljoen vrij ter ondersteuning van economie en bestrijding van ebola",
+    "link": "https://www.rfi.fr/fr/afrique/20261219-rdc-le-fmi-d%C3%A9bloque-755-millions-de-dollars-pour-soutenir-l-%C3%A9conomie-et-la-lutte-contre-ebola",
+    "source": "RFI Afrique"
+   },
+   {
+    "title_en": "Algerian goalkeeper rescues Congolese player during CAF match",
+    "title_nl": "Algerijnse keeper redt Congolese speler tijdens CAF-wedstrijd",
+    "link": "https://www.rfi.fr/fr/afrique-foot/20261219-football-en-plein-match-le-gardien-alg%C3%A9rien-farid-cha%C3%A2l-porte-secours-%C3%A0-un-joueur-congolais-victime-d-un-malaise",
+    "source": "RFI Afrique"
+   },
+   {
+    "title_en": "UN extends peacekeeping mission in DR Congo for a year",
+    "title_nl": "VN breidt vredesmissie in DR Congo met een jaar uit",
+    "link": "https://www.aljazeera.com/news/2026/12/19/un-extends-peacekeeping-mission-in-dr-congo-for-a-year?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "UN peacekeeping mandate in South Kivu renewed for one year",
+    "title_nl": "VN-veiligheidsmandaat in Zuid-Kivu voor een jaar verlengd",
+    "link": "https://www.rfi.fr/fr/afrique/20261219-rdc-le-mandat-de-la-monusco-renouvel%C3%A9-pour-un-an-dans-le-sud-kivu",
+    "source": "RFI Afrique"
+   }
+  ]
  }
 ]

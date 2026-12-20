@@ -424,5 +424,42 @@
     "source": "TASS"
    }
   ]
+ },
+ {
+  "date": "2026-12-20",
+  "count": 5,
+  "fighting": 5,
+  "top": [
+   {
+    "title_en": "Nigeria ranks second in deadliest conflicts worldwide, says ACLED",
+    "title_nl": "Nigeria tweede in dodelijkste conflicten wereldwijd, volgens ACLED",
+    "link": "https://www.rfi.fr/fr/afrique/20261220-le-nigeria-deuxi%C3%A8me-pays-aux-conflits-les-plus-meurtriers-au-monde-selon-l-ong-acled",
+    "source": "RFI Afrique"
+   },
+   {
+    "title_en": "Saudi Arabia intercepts three vessels carrying contraband for Houthis",
+    "title_nl": "Saoedi-Arabië onderschept drie schepen met smokkelwaar voor Houthi's",
+    "link": "https://tass.com/world/2238373",
+    "source": "TASS"
+   },
+   {
+    "title_en": "Brain behind coin theft sends chocolate coins to French justice from Moscow",
+    "title_nl": "Brein achter muntenroof stuurt chocolademunten naar Franse justitie vanuit Moskou",
+    "link": "https://nos.nl/l/2644694",
+    "source": "NOS Buitenland"
+   },
+   {
+    "title_en": "NATO and EU meet on Russian hostile activity",
+    "title_nl": "NAVO en EU overleggen over Russische vijandige activiteiten",
+    "link": "https://ukdefencejournal.org.uk/nato-and-eu-meet-on-russian-hostile-activity/",
+    "source": "UK Defence Journal"
+   },
+   {
+    "title_en": "Thousands of Arab nomads expelled from Niger seek refuge in Nigeria",
+    "title_nl": "Duizenden Arabische nomaden uit Niger zoeken toevlucht in Nigeria",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/thousands-of-arab-nomads-expelled-from-niger-seek-refuge-in-nigeria?traffic_source=rss",
+    "source": "Al Jazeera"
+   }
+  ]
  }
 ]

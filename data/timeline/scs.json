@@ -165,5 +165,24 @@
     "source": "Taipei Times"
    }
   ]
+ },
+ {
+  "date": "2026-12-20",
+  "count": 2,
+  "fighting": 2,
+  "top": [
+   {
+    "title_en": "US, Philippines Back Japan’s Security Overhaul as China Protests",
+    "title_nl": "VS en Filipijnen steunen Japanse veiligheidsherziening terwijl China protesteert",
+    "link": "https://thedefensepost.com/2026/12/19/us-philippines-back-japans-security-overhaul-as-china-lodges-protest/",
+    "source": "The Defense Post"
+   },
+   {
+    "title_en": "Philippines’ ex‑VP Duterte accepts removal, asks followers not to protest",
+    "title_nl": "Filipijnse ex‑VP Duterte accepteert afzetting en vraagt volgelingen niet te protesteren",
+    "link": "https://www.aljazeera.com/news/2026/12/19/philippines-ex-vp-duterte-accepts-removal-asks-followers-not-to-protest?traffic_source=rss",
+    "source": "Al Jazeera"
+   }
+  ]
  }
 ]

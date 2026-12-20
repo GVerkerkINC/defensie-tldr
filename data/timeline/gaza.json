@@ -442,5 +442,42 @@
     "source": "Dawn"
    }
   ]
+ },
+ {
+  "date": "2026-12-20",
+  "count": 16,
+  "fighting": 16,
+  "top": [
+   {
+    "title_en": "Israel’s Eisenkot Says Troops Will Stay in Gaza for Foreseeable Future",
+    "title_nl": "Israël’s Eisenkot: troepen blijven voor onbepaalde tijd in Gaza",
+    "link": "https://thedefensepost.com/2026/12/19/israels-eisenkot-says-troops-will-stay-in-gaza-for-foreseeable-future/",
+    "source": "The Defense Post"
+   },
+   {
+    "title_en": "Israel to Not Leave Gaza Anytime Soon: Eisenkot",
+    "title_nl": "Israël blijft nog geruime tijd in Gaza, aldus Eisenkot",
+    "link": "https://www.taipeitimes.com/News/front/archives/2026/12/20/2003869777",
+    "source": "Taipei Times"
+   },
+   {
+    "title_en": "Israel imposes sweeping movement restrictions across West Bank",
+    "title_nl": "Israël legt brede bewegingsbeperkingen op in de Westelijke Jordaanoever",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/aje-onl-nf_israel-impose-movement-restrictions-west-bank-191226?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Jerusalem’s Latin Patriarch visits Gaza City",
+    "title_nl": "Latijnse patriarch van Jeruzalem bezoekt Gaza-Stad",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalems-latin-patriarch-visits-gaza-city?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Gaza family mourns mother and daughter killed in Israeli strike",
+    "title_nl": "Gaza-familie rouwt om moeder en dochter die door Israëlische aanval zijn gedood",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gaza-family-mourns-mother-and-daughter-killed-in-israeli-strike?traffic_source=rss",
+    "source": "Al Jazeera"
+   }
+  ]
  }
 ]

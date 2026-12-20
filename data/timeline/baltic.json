@@ -442,5 +442,42 @@
     "source": "The War Zone"
    }
   ]
+ },
+ {
+  "date": "2026-12-20",
+  "count": 11,
+  "fighting": 11,
+  "top": [
+   {
+    "title_en": "Pushilin: Western attempts to block Kaliningrad could lead to war with nuclear power",
+    "title_nl": "Pushilin: Westerse pogingen Kaliningrad te blokkeren kunnen leiden tot oorlog met nucleaire macht",
+    "link": "https://tass.com/politics/2238409",
+    "source": "TASS"
+   },
+   {
+    "title_en": "Poland Gets 18 More Borsuk Infantry Fighting Vehicles Ahead of Schedule",
+    "title_nl": "Polen krijgt 18 extra Borsuk infanteriegevechtsvoertuigen voor de planning",
+    "link": "https://thedefensepost.com/2026/12/19/poland-gets-18-more-borsuk-infantry-fighting-vehicles-ahead-of-schedule/",
+    "source": "The Defense Post"
+   },
+   {
+    "title_en": "Atalanta Boarding in Gulf of Aden Confirms Sanctioned Tanker Has No Nationality",
+    "title_nl": "Atalanta-boarding in Golf van Aden bevestigt dat gesanctioneerde tanker geen nationaliteit heeft",
+    "link": "https://thedefensepost.com/2026/12/19/atalanta-boarding-in-gulf-of-aden-confirms-sanctioned-tanker-has-no-nationality/",
+    "source": "The Defense Post"
+   },
+   {
+    "title_en": "Belarusian smuggler balloon hits Ryanair plane at Kaunas airport",
+    "title_nl": "Ballon van Wit-Russische smokkelaar raakt Ryanair‑vliegtuig op luchthaven Kaunas",
+    "link": "https://kyivindependent.com/belarus-smuggler-balloon-hits-ryanair-plane-in-lithuania-airport/",
+    "source": "Kyiv Independent"
+   },
+   {
+    "title_en": "Smuggling balloons hit parked Ryanair plane in Lithuania",
+    "title_nl": "Smokkelballonnen raken geparkeerd Ryanair‑vliegtuig in Litouwen",
+    "link": "https://nos.nl/l/2644652",
+    "source": "NOS Buitenland"
+   }
+  ]
  }
 ]
