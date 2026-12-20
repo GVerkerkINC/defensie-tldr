@@ -403,9 +403,21 @@
  },
  {
   "date": "2026-12-20",
-  "count": 8,
-  "fighting": 8,
+  "count": 10,
+  "fighting": 10,
   "top": [
+   {
+    "title_en": "War and poverty put pregnant women’s lives at risk in Yemen",
+    "title_nl": "Oorlog en armoede brengen het leven van zwangere vrouwen in gevaar in Jemen",
+    "link": "https://www.aljazeera.com/features/2026/12/20/war-and-poverty-put-pregnant-womens-lives-at-risk-in-yemen?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Saudi-led coalition says Houthi drone hits Jeddah gas facility",
+    "title_nl": "Saudische coalitie meldt Houthi‑drone raakt gasinstallatie in Jeddah",
+    "link": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
    {
     "title_en": "Bab al-Mandab Strait: The Red Sea Chokepoint Explained",
     "title_nl": "Bab al‑Mandab: de strategische doorgang van de Rode Zee uitgelegd",
@@ -423,18 +435,6 @@
     "title_nl": "Saoedi-Arabië onderschept drie schepen met smokkelwaar voor Houthi's",
     "link": "https://tass.com/world/2238373",
     "source": "TASS"
-   },
-   {
-    "title_en": "Houthis claim strikes on Saudi power stations, urge port evacuations",
-    "title_nl": "Houthi's beweren aanvallen op Saoedische energiecentrales, roepen evacuatie van havens op",
-    "link": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations?traffic_source=rss",
-    "source": "Al Jazeera"
-   },
-   {
-    "title_en": "Saudi-led strikes hit Sanaa as Houthis target Saudi power stations",
-    "title_nl": "Saudische luchtbombardementen treffen Sanaa terwijl Houthi's Saudi-elektriciteitscentrales aanvallen",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/saudi-led-strikes-hit-sanaa-as-houthis-target-saudi-power-stations?traffic_source=rss",
-    "source": "Al Jazeera"
    }
   ]
  }

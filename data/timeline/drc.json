@@ -421,9 +421,21 @@
  },
  {
   "date": "2026-12-20",
-  "count": 6,
-  "fighting": 6,
+  "count": 8,
+  "fighting": 8,
   "top": [
+   {
+    "title_en": "Africa is not poor, but much of its wealth goes uncounted",
+    "title_nl": "Afrika is niet arm, maar veel van zijn rijkdom blijft ongeteld",
+    "link": "https://www.aljazeera.com/opinions/2026/12/20/africa-is-not-poor-but-much-of-its-wealth-goes-uncounted?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Chad launches new mediation to facilitate return of political and military exiles",
+    "title_nl": "Tsjaad start een nieuwe bemiddeling om terugkeer van politieke en militaire ballingen te bevorderen",
+    "link": "https://www.rfi.fr/fr/afrique/20261220-tchad-une-nouvelle-m%C3%A9diation-pour-favoriser-le-retour-des-exil%C3%A9s-politiques-et-politico-militaires",
+    "source": "RFI Afrique"
+   },
    {
     "title_en": "UN extends MONUSCO mandate by one year",
     "title_nl": "VN verlengt MONUSCO-mandaat met een jaar",
@@ -440,18 +452,6 @@
     "title_en": "Algerian goalkeeper rescues Congolese player during CAF match",
     "title_nl": "Algerijnse keeper redt Congolese speler tijdens CAF-wedstrijd",
     "link": "https://www.rfi.fr/fr/afrique-foot/20261219-football-en-plein-match-le-gardien-alg%C3%A9rien-farid-cha%C3%A2l-porte-secours-%C3%A0-un-joueur-congolais-victime-d-un-malaise",
-    "source": "RFI Afrique"
-   },
-   {
-    "title_en": "UN extends peacekeeping mission in DR Congo for a year",
-    "title_nl": "VN breidt vredesmissie in DR Congo met een jaar uit",
-    "link": "https://www.aljazeera.com/news/2026/12/19/un-extends-peacekeeping-mission-in-dr-congo-for-a-year?traffic_source=rss",
-    "source": "Al Jazeera"
-   },
-   {
-    "title_en": "UN peacekeeping mandate in South Kivu renewed for one year",
-    "title_nl": "VN-veiligheidsmandaat in Zuid-Kivu voor een jaar verlengd",
-    "link": "https://www.rfi.fr/fr/afrique/20261219-rdc-le-mandat-de-la-monusco-renouvel%C3%A9-pour-un-an-dans-le-sud-kivu",
     "source": "RFI Afrique"
    }
   ]

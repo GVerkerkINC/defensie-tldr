@@ -445,9 +445,21 @@
  },
  {
   "date": "2026-12-20",
-  "count": 19,
-  "fighting": 19,
+  "count": 21,
+  "fighting": 21,
   "top": [
+   {
+    "title_en": "Vance calls out hecklers at conservative event, lambastes illegal immigrants, corporate America",
+    "title_nl": "Vance beantwoordt hecklers op conservatief evenement, bekritiseert illegale immigranten en corporate Amerika",
+    "link": "https://www.dawn.com/news/2052554/vance-calls-out-hecklers-at-conservative-event-lambastes-illegal-immigrants-corporate-america",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "Iran bans GTA VI over violence and nudity",
+    "title_nl": "Iran verbiedt GTA VI vanwege geweld en naaktheid",
+    "link": "https://www.dawn.com/news/2052548/iran-bans-gta-vi-over-violence-nudity-gaming-regulator",
+    "source": "Dawn"
+   },
    {
     "title_en": "13‑year‑old Iranian girl invades pitch to hug favourite player",
     "title_nl": "13‑jarig Iraans meisje betreedt veld om favoriete speler te omhelzen",
@@ -465,18 +477,6 @@
     "title_nl": "Iranse garde meldt vier extra tankers ontploft in Hormoz in één dag",
     "link": "https://thedefensepost.com/2026/12/19/irans-guards-say-four-more-tankers-exploded-in-hormuz-in-one-day/",
     "source": "The Defense Post"
-   },
-   {
-    "title_en": "Iran warns US of greater risks if fighting resumes",
-    "title_nl": "Iran waarschuwt VS voor grotere risico's als gevechten hervatten",
-    "link": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes?traffic_source=rss",
-    "source": "Al Jazeera"
-   },
-   {
-    "title_en": "Iran says US is arming dissidents, questions arise",
-    "title_nl": "Iran beweert dat VS dissidenten bewapent, vragen rijzen",
-    "link": "https://www.aljazeera.com/news/2026/12/19/iran-claims-the-us-is-arming-dissidents-is-it-true?traffic_source=rss",
-    "source": "Al Jazeera"
    }
   ]
  }

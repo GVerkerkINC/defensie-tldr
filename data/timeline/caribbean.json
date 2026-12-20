@@ -270,9 +270,15 @@
  },
  {
   "date": "2026-12-20",
-  "count": 4,
-  "fighting": 4,
+  "count": 5,
+  "fighting": 5,
   "top": [
+   {
+    "title_en": "US attacks boat in Caribbean, four killed",
+    "title_nl": "VS valt boot aan in Caribisch gebied, vier doden",
+    "link": "https://nos.nl/l/2644743",
+    "source": "NOS Buitenland"
+   },
    {
     "title_en": "US strike on alleged drug boat in Caribbean kills four",
     "title_nl": "VS-aanval op vermeende drugsschip in het Caribisch gebied doodt vier",
