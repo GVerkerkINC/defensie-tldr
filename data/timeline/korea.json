@@ -461,5 +461,30 @@
     "source": "Dawn"
    }
   ]
+ },
+ {
+  "date": "2026-12-21",
+  "count": 3,
+  "fighting": 3,
+  "top": [
+   {
+    "title_en": "South Korea and US Do Not Discuss American Troop Withdrawal, Says Defense Official",
+    "title_nl": "Zuid-Korea en VS Bespreken Geen Amerikaanse Troeponttrekking, Volgens Defensiefunctionaris",
+    "link": "https://tass.com/world/2238589",
+    "source": "TASS"
+   },
+   {
+    "title_en": "What’s the cost of US troops in S Korea? Why Trump wants Seoul to pay more",
+    "title_nl": "Wat kost de aanwezigheid van Amerikaanse troepen in Zuid-Korea? Waarom Trump wil dat Seoul meer betaalt",
+    "link": "https://www.aljazeera.com/news/2026/12/20/whats-the-cost-of-us-troops-in-s-korea-why-trump-wants-seoul-to-pay-more?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "US’ Trump Eyeing Meeting with Kim Jong-un Next Year",
+    "title_nl": "Trump van de VS overweegt volgend jaar ontmoeting met Kim Jong-un",
+    "link": "https://www.taipeitimes.com/News/front/archives/2026/12/20/2003869776",
+    "source": "Taipei Times"
+   }
+  ]
  }
 ]

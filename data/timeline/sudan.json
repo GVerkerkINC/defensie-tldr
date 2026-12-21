@@ -395,5 +395,24 @@
     "source": "altaghyeer.info"
    }
   ]
+ },
+ {
+  "date": "2026-12-21",
+  "count": 2,
+  "fighting": 2,
+  "top": [
+   {
+    "title_en": "Growth: Economic stability at the cost of growth?",
+    "title_nl": "Groei: Economische stabiliteit ten koste van groei?",
+    "link": "https://www.dawn.com/news/2052674/growth-economic-stability-at-the-cost-of-growth",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "Drone attack in Sudan kills 13 civilians, rights group says",
+    "title_nl": "Drone‑aanval in Soedan doodt 13 burgers, mensenrechtenorganisatie meldt",
+    "link": "https://www.aljazeera.com/news/2026/12/20/drone-attack-in-sudan-kills-13-civilians-rights-group-says?traffic_source=rss",
+    "source": "Al Jazeera"
+   }
+  ]
  }
 ]

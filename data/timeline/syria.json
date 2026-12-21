@@ -295,5 +295,30 @@
     "source": "Al Jazeera"
    }
   ]
+ },
+ {
+  "date": "2026-12-21",
+  "count": 3,
+  "fighting": 3,
+  "top": [
+   {
+    "title_en": "Students narrowly escape university fire in Hama, Syria",
+    "title_nl": "Studenten ontsnappen ternauwernood aan brand op universiteit in Hama, Syrië",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/students-narrowly-escape-university-fire-in-hama-syria?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "What will the end of the UN mission in Lebanon mean?",
+    "title_nl": "Wat betekent het einde van de VN-missie in Libanon?",
+    "link": "https://www.aljazeera.com/video/inside-story/2026/12/20/what-will-the-end-of-the-un-mission-in-lebanon-mean?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Man arrested in Berlin suspected of planning Christmas market attack",
+    "title_nl": "Man gearresteerd in Berlijn verdacht van geplande aanslag op kerstmarkt",
+    "link": "https://nos.nl/l/2644784",
+    "source": "NOS Buitenland"
+   }
+  ]
  }
 ]

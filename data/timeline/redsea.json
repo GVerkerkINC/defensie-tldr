@@ -437,5 +437,42 @@
     "source": "TASS"
    }
   ]
+ },
+ {
+  "date": "2026-12-21",
+  "count": 12,
+  "fighting": 12,
+  "top": [
+   {
+    "title_en": "Saudi-led coalition releases video of Houthi missile interceptions",
+    "title_nl": "Door Saoedi-Arabië geleide coalitie publiceert video van onderschepping van Houthi-raketten",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/saudi-led-coalition-releases-video-of-houthi-missile-interceptions?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Houthis attack pier in port of Saudi city of Jazan",
+    "title_nl": "Houthis vallen pier aan in haven van Saoedi‑stad Jazan",
+    "link": "https://tass.com/world/2238565",
+    "source": "TASS"
+   },
+   {
+    "title_en": "Houthi's strike targets in Saudi Arabia and hit gas company",
+    "title_nl": "Houthi's bestoken doelen in Saudi-Arabië en raken gasbedrijf",
+    "link": "https://nos.nl/l/2644826",
+    "source": "NOS Buitenland"
+   },
+   {
+    "title_en": "Houthis claim strike on Saudi East‑West pipeline",
+    "title_nl": "Houthi's beweren aanval op Saoedische Oost‑West pijpleiding",
+    "link": "https://tass.com/world/2238541",
+    "source": "TASS"
+   },
+   {
+    "title_en": "Saudi-Led Coalition Says Houthi Drone Hit Jeddah Gas Facility",
+    "title_nl": "Saudische coalitie meldt dat Houthi‑drone Jeddah gasinstallatie heeft geraakt",
+    "link": "https://thedefensepost.com/2026/12/20/saudi-led-coalition-says-houthi-drone-hit-jeddah-gas-facility/",
+    "source": "The Defense Post"
+   }
+  ]
  }
 ]

@@ -479,5 +479,42 @@
     "source": "Al Jazeera"
    }
   ]
+ },
+ {
+  "date": "2026-12-21",
+  "count": 9,
+  "fighting": 9,
+  "top": [
+   {
+    "title_en": "Israeli forces resume air strikes, tank shelling in Gaza",
+    "title_nl": "Israëlische troepen hervatten luchtaanvallen en tankbeschietingen in Gaza",
+    "link": "https://www.dawn.com/news/2052685/israeli-forces-resume-air-strikes-tank-shelling-in-gaza",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "Jerusalem’s Latin Patriarch leads pre‑Christmas Mass in Gaza amid war",
+    "title_nl": "Latijnse aartsbisschop van Jeruzalem leidt pre‑Kerstmismis in Gaza te midden van oorlog",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalems-latin-patriarch-leads-pre-christmas-mass-in-gaza-amid-war?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "More Than 60 Palestinians Arrested in Israeli West Bank Raids",
+    "title_nl": "Meer dan 60 Palestijnen gearresteerd bij Israëlische invallen op Westelijke Jordaanoever",
+    "link": "https://www.aljazeera.com/news/2026/12/20/more-than-60-palestinians-arrested-in-israeli-raids-on-occupied-west-bank?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Israeli attacks kill 4 in Gaza as tanks advance",
+    "title_nl": "Israëlische aanvallen doden 4 in Gaza terwijl tanks vooruitgaan",
+    "link": "https://www.aljazeera.com/news/2026/12/20/israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahus-policies?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Fourth infant dies from severe cold in Gaza",
+    "title_nl": "Vierde baby sterft aan ernstige kou in Gaza",
+    "link": "https://www.aljazeera.com/news/2026/12/20/fourth-infant-dies-from-severe-cold-in-gaza?traffic_source=rss",
+    "source": "Al Jazeera"
+   }
+  ]
  }
 ]

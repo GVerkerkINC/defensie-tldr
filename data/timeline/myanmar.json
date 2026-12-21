@@ -371,5 +371,24 @@
     "source": "The Irrawaddy"
    }
   ]
+ },
+ {
+  "date": "2026-12-21",
+  "count": 2,
+  "fighting": 2,
+  "top": [
+   {
+    "title_en": "Thai police find 120 migrants on deserted island",
+    "title_nl": "Thaise politie vindt 120 migranten op onbewoond eiland",
+    "link": "https://nos.nl/l/2644841",
+    "source": "NOS Buitenland"
+   },
+   {
+    "title_en": "Rohingya 'held for ransom' on uninhabited Thai island",
+    "title_nl": "Rohingya 'gehouden voor losgeld' op onbewoond Thais eiland",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/rohingya-held-for-ransom-on-uninhabited-thai-island?traffic_source=rss",
+    "source": "Al Jazeera"
+   }
+  ]
  }
 ]

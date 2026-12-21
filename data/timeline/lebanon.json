@@ -449,5 +449,42 @@
     "source": "Al Jazeera"
    }
   ]
+ },
+ {
+  "date": "2026-12-21",
+  "count": 17,
+  "fighting": 17,
+  "top": [
+   {
+    "title_en": "Hezbollah chief Naim Qassem says 10,000 killed by Israel",
+    "title_nl": "Hezbollah-leider Naim Qassem zegt 10.000 doden door Israël",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/hezbollah-chief-naim-qassem-says-10000-killed-by-israel?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Lebanon’s PM reacts after shooting death at Hezbollah protest",
+    "title_nl": "Libanese premier reageert na schietincident bij Hezbollah‑protest",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/lebanons-pm-reacts-after-shooting-death-at-hezbollah-protest?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Lebanese PM proposes referendum on disarming Hezbollah",
+    "title_nl": "Libanees premier stelt referendum voor om Hezbollah te ontwapenen",
+    "link": "https://tass.com/world/2238563",
+    "source": "TASS"
+   },
+   {
+    "title_en": "What will the end of the UN mission in Lebanon mean?",
+    "title_nl": "Wat betekent het einde van de VN-missie in Libanon?",
+    "link": "https://www.aljazeera.com/video/inside-story/2026/12/20/what-will-the-end-of-the-un-mission-in-lebanon-mean?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Beirut shooting after Hezbollah rally leaves one dead",
+    "title_nl": "Schietpartij in Beiroet na Hezbollah-reünie eist één dode",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/beirut-shooting-leaves-one-person-dead-after-hezbollah-rally?traffic_source=rss",
+    "source": "Al Jazeera"
+   }
+  ]
  }
 ]

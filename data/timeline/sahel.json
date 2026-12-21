@@ -461,5 +461,42 @@
     "source": "Al Jazeera"
    }
   ]
+ },
+ {
+  "date": "2026-12-21",
+  "count": 6,
+  "fighting": 6,
+  "top": [
+   {
+    "title_en": "Mali: authorities ban 22 local associations",
+    "title_nl": "Mali: autoriteiten verbieden 22 lokale verenigingen",
+    "link": "https://www.rfi.fr/fr/afrique/20261221-mali-les-autorit%C3%A9s-interdissent-d-exercice-22-associations-locales",
+    "source": "RFI Afrique"
+   },
+   {
+    "title_en": "Why Mahamid Arabs are fleeing Niger for Nigeria",
+    "title_nl": "Waarom Mahamid-Arabieren vluchten uit Niger naar Nigeria",
+    "link": "https://www.aljazeera.com/news/2026/12/21/why-mahamid-arabs-are-fleeing-niger-for-nigeria?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Houthis attack pier in port of Saudi city of Jazan",
+    "title_nl": "Houthis vallen pier aan in haven van Saoedi‑stad Jazan",
+    "link": "https://tass.com/world/2238565",
+    "source": "TASS"
+   },
+   {
+    "title_en": "Malian junta bans NGOs critical of authorities",
+    "title_nl": "Maliase junta verbiedt NGO's die kritisch zijn op de autoriteiten",
+    "link": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261220-la-junte-malienne-interdit-les-ong-critiques-des-autorit%C3%A9s",
+    "source": "France 24 Afrique"
+   },
+   {
+    "title_en": "Mali: Ten Civilians from One Family Killed by Drone Strike",
+    "title_nl": "Mali: Tien burgers uit één familie gedood door droneslag",
+    "link": "https://www.rfi.fr/fr/afrique/20261220-mali-dix-civils-d-une-m%C3%AAme-famille-tu%C3%A9s-par-un-drone-l-arm%C3%A9e-et-africa-corps-mis-en-cause",
+    "source": "RFI Afrique"
+   }
+  ]
  }
 ]

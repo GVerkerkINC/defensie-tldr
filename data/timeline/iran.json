@@ -479,5 +479,42 @@
     "source": "The Defense Post"
    }
   ]
+ },
+ {
+  "date": "2026-12-21",
+  "count": 19,
+  "fighting": 19,
+  "top": [
+   {
+    "title_en": "Iran Investigates Assassination of Two Scientists Near Tehran, Suspects Israel",
+    "title_nl": "Iran Onderzoekt Moord op Twee Wetenschappers bij Teheran, Verdacht Israel",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/israel-suspected-in-iranian-scientist-assassination?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Iran Says Two Tankers Hit Mines in Hormuz Strait Amid Sanctions",
+    "title_nl": "Iran meldt dat twee tankers mijnen raakten in Straat van Hormuz te midden van sancties",
+    "link": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Azerbaijani and Iranian Presidents Call for Immediate Opening of Border Bridge",
+    "title_nl": "Azerbeidzjaanse en Iraanse presidenten roepen op tot spoedig openen van grensbrug",
+    "link": "https://tass.com/world/2238549",
+    "source": "TASS"
+   },
+   {
+    "title_en": "Iran’s New Oil Minister Hamid Bovard Approved by Parliament",
+    "title_nl": "Iran’s nieuwe olie­minister Hamid Bovard door parlement goedgekeurd",
+    "link": "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Two dead in Iran after exploding pickup truck, state media say it was a liquidation",
+    "title_nl": "Twee doden in Iran door ontploffende auto, staatsmedia spreken van liquidatie",
+    "link": "https://nos.nl/l/2644828",
+    "source": "NOS Buitenland"
+   }
+  ]
  }
 ]

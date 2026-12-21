@@ -184,5 +184,18 @@
     "source": "Al Jazeera"
    }
   ]
+ },
+ {
+  "date": "2026-12-21",
+  "count": 1,
+  "fighting": 1,
+  "top": [
+   {
+    "title_en": "US, Philippines Back Japan’s Security Overhaul as China Protests",
+    "title_nl": "VS en Filipijnen steunen Japanse veiligheidsherziening terwijl China protesteert",
+    "link": "https://thedefensepost.com/2026/12/19/us-philippines-back-japans-security-overhaul-as-china-lodges-protest/",
+    "source": "The Defense Post"
+   }
+  ]
  }
 ]

@@ -479,5 +479,42 @@
     "source": "The Defense Post"
    }
   ]
+ },
+ {
+  "date": "2026-12-21",
+  "count": 15,
+  "fighting": 15,
+  "top": [
+   {
+    "title_en": "Taipei rallies reveal split on migrant carers’ leave",
+    "title_nl": "Taipei-demonstraties tonen verdeeldheid over verlof voor migrantenzorgverleners",
+    "link": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/21/2003869834",
+    "source": "Taipei Times"
+   },
+   {
+    "title_en": "INTERVIEW: EU lawmaker calls for peace in Taiwan Strait",
+    "title_nl": "INTERVIEW: EU-wetgever roept op tot vrede in Straat van Taiwan",
+    "link": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/21/2003869840",
+    "source": "Taipei Times"
+   },
+   {
+    "title_en": "Taiwan Strait stability vital to India’s interests: Taiwan envoy",
+    "title_nl": "Stabiliteit van de Straat van Taiwan cruciaal voor Indiës belang: Taiwanese gezant",
+    "link": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/21/2003869845",
+    "source": "Taipei Times"
+   },
+   {
+    "title_en": "Taipei Mayor Chiang unveils new lineup ahead of second term",
+    "title_nl": "Burgemeester Chiang van Taipei presenteert nieuw team voor tweede termijn",
+    "link": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/21/2003869846",
+    "source": "Taipei Times"
+   },
+   {
+    "title_en": "Germany’s Saxony seeks to build ‘Taiwan hub’",
+    "title_nl": "Saxonië in Duitsland wil een 'Taiwan-hub' opzetten",
+    "link": "https://www.taipeitimes.com/News/biz/archives/2026/12/21/2003869808",
+    "source": "Taipei Times"
+   }
+  ]
  }
 ]
