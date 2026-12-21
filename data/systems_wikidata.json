@@ -47,10 +47,6 @@
     "former": false
    },
    {
-    "iso2": "nl",
-    "former": false
-   },
-   {
     "iso2": "no",
     "former": false
    },
@@ -270,10 +266,6 @@
    },
    {
     "iso2": "fi",
-    "former": false
-   },
-   {
-    "iso2": "nl",
     "former": false
    },
    {
@@ -693,10 +685,6 @@
    },
    {
     "iso2": "lt",
-    "former": false
-   },
-   {
-    "iso2": "nl",
     "former": false
    },
    {
@@ -1293,10 +1281,6 @@
     "former": false
    },
    {
-    "iso2": "nl",
-    "former": false
-   },
-   {
     "iso2": "no",
     "former": false
    },
@@ -1380,10 +1364,6 @@
    },
    {
     "iso2": "kr",
-    "former": false
-   },
-   {
-    "iso2": "nl",
     "former": false
    },
    {
@@ -2435,10 +2415,6 @@
     "former": false
    },
    {
-    "iso2": "nl",
-    "former": false
-   },
-   {
     "iso2": "us",
     "former": false
    }
@@ -2473,10 +2449,6 @@
     "former": false
    },
    {
-    "iso2": "nl",
-    "former": false
-   },
-   {
     "iso2": "no",
     "former": false
    }
@@ -2506,10 +2478,6 @@
    },
    {
     "iso2": "gr",
-    "former": false
-   },
-   {
-    "iso2": "nl",
     "former": false
    },
    {
@@ -2740,10 +2708,6 @@
    },
    {
     "iso2": "mx",
-    "former": false
-   },
-   {
-    "iso2": "nl",
     "former": false
    },
    {
@@ -3033,12 +2997,6 @@
  },
  "de-zeven-provincien": {
   "qid": "Q1179475",
-  "operators": [
-   {
-    "iso2": "nl",
-    "former": false
-   }
-  ],
   "manufacturer": [
    "Damen Schelde Naval Shipbuilding"
   ],
@@ -3404,12 +3362,6 @@
  },
  "walrus": {
   "qid": "Q1516486",
-  "operators": [
-   {
-    "iso2": "nl",
-    "former": false
-   }
-  ],
   "manufacturer": [
    "Rotterdamsche Droogdok Maatschappij"
   ],
@@ -3419,12 +3371,6 @@
  },
  "orka": {
   "qid": "Q124985421",
-  "operators": [
-   {
-    "iso2": "nl",
-    "former": false
-   }
-  ],
   "manufacturer": [
    "Naval Group"
   ],
@@ -3639,12 +3585,6 @@
  },
  "holland-class": {
   "qid": "Q1624733",
-  "operators": [
-   {
-    "iso2": "nl",
-    "former": false
-   }
-  ],
   "manufacturer": [
    "Damen Group"
   ],
@@ -3655,12 +3595,6 @@
  },
  "karel-doorman-jss": {
   "qid": "Q2349364",
-  "operators": [
-   {
-    "iso2": "nl",
-    "former": false
-   }
-  ],
   "manufacturer": [
    "Damen Group"
   ],
@@ -3860,10 +3794,6 @@
    },
    {
     "iso2": "my",
-    "former": false
-   },
-   {
-    "iso2": "nl",
     "former": false
    },
    {
