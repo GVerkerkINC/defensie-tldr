@@ -374,9 +374,21 @@
  },
  {
   "date": "2026-12-21",
-  "count": 2,
-  "fighting": 2,
+  "count": 4,
+  "fighting": 4,
   "top": [
+   {
+    "title_en": "Myanmar Regime Still Blocking Chinese Cargos Despite Trade Pledge",
+    "title_nl": "Myanmar-regime blokkeert nog steeds Chinese ladingen ondanks handelsbelofte",
+    "link": "https://www.irrawaddy.com/business/myanmar-regime-still-blocking-chinese-cargos-despite-trade-pledge.html",
+    "source": "The Irrawaddy"
+   },
+   {
+    "title_en": "Over 120 Migrants From Myanmar, Bangladesh Found on Thai Island",
+    "title_nl": "Meer dan 120 migranten uit Myanmar en Bangladesh gevonden op Thaise eiland",
+    "link": "https://www.irrawaddy.com/news/myanmars-crisis-the-world/over-120-migrants-from-myanmar-bangladesh-found-on-thai-island.html",
+    "source": "The Irrawaddy"
+   },
    {
     "title_en": "Thai police find 120 migrants on deserted island",
     "title_nl": "Thaise politie vindt 120 migranten op onbewoond eiland",

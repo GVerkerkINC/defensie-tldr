@@ -298,9 +298,15 @@
  },
  {
   "date": "2026-12-21",
-  "count": 3,
-  "fighting": 3,
+  "count": 4,
+  "fighting": 4,
   "top": [
+   {
+    "title_en": "US expects Israel to make strides on Gaza, Lebanon, Syria in 2027 — news portal",
+    "title_nl": "VS verwacht dat Israël vooruitgang boekt in Gaza, Libanon, Syrië in 2027 — nieuwssite",
+    "link": "https://tass.com/world/2238781",
+    "source": "TASS"
+   },
    {
     "title_en": "Students narrowly escape university fire in Hama, Syria",
     "title_nl": "Studenten ontsnappen ternauwernood aan brand op universiteit in Hama, Syrië",

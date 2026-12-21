@@ -464,9 +464,21 @@
  },
  {
   "date": "2026-12-21",
-  "count": 6,
-  "fighting": 6,
+  "count": 8,
+  "fighting": 8,
   "top": [
+   {
+    "title_en": "Mali: Drone strike kills 10 civilians including children in north",
+    "title_nl": "Mali: Dronenaanval doodt 10 burgers, waaronder kinderen, in het noorden",
+    "link": "https://www.france24.com/fr/vid%C3%A9o/20261221-mali-10-civils-dont-des-enfants-tu%C3%A9s-dans-le-nord-du-pays",
+    "source": "France 24 Afrique"
+   },
+   {
+    "title_en": "Detention of Moussa Kaka in Niger: \"Three and a half months in secret, a forced disappearance\"",
+    "title_nl": "Detentie van Moussa Kaka in Niger: \"Drieënhalve maand in het geheim, een gedwongen verdwijning\"",
+    "link": "https://www.rfi.fr/fr/afrique/20261221-d%C3%A9tention-de-moussa-kaka-au-niger-trois-mois-et-demi-au-secret-c-est-une-disparition-forc%C3%A9e",
+    "source": "RFI Afrique"
+   },
    {
     "title_en": "Mali: authorities ban 22 local associations",
     "title_nl": "Mali: autoriteiten verbieden 22 lokale verenigingen",
@@ -484,18 +496,6 @@
     "title_nl": "Houthis vallen pier aan in haven van Saoedi‑stad Jazan",
     "link": "https://tass.com/world/2238565",
     "source": "TASS"
-   },
-   {
-    "title_en": "Malian junta bans NGOs critical of authorities",
-    "title_nl": "Maliase junta verbiedt NGO's die kritisch zijn op de autoriteiten",
-    "link": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261220-la-junte-malienne-interdit-les-ong-critiques-des-autorit%C3%A9s",
-    "source": "France 24 Afrique"
-   },
-   {
-    "title_en": "Mali: Ten Civilians from One Family Killed by Drone Strike",
-    "title_nl": "Mali: Tien burgers uit één familie gedood door droneslag",
-    "link": "https://www.rfi.fr/fr/afrique/20261220-mali-dix-civils-d-une-m%C3%AAme-famille-tu%C3%A9s-par-un-drone-l-arm%C3%A9e-et-africa-corps-mis-en-cause",
-    "source": "RFI Afrique"
    }
   ]
  }

@@ -458,9 +458,27 @@
  },
  {
   "date": "2026-12-21",
-  "count": 5,
-  "fighting": 5,
+  "count": 8,
+  "fighting": 8,
   "top": [
+   {
+    "title_en": "WHO chief: 'Peace is the best medicine to end Ebola epidemic'",
+    "title_nl": "WHO‑topman: Vrede is het beste medicijn tegen ebola‑epidemie",
+    "link": "https://nos.nl/l/2644888",
+    "source": "NOS Buitenland"
+   },
+   {
+    "title_en": "DRC: WHO chief visits Ebola epicentre amid rebel attack",
+    "title_nl": "DRC: WHO‑chef bezoekt Ebola‑epicentrum te midden van rebellenaanval",
+    "link": "https://www.france24.com/fr/vid%C3%A9o/20261221-rdc-le-patron-de-l-oms-%C3%A0-l-%C3%A9picentre-de-l-%C3%A9pid%C3%A9mie-d-ebola-sur-les-lieux-d-une-attaque",
+    "source": "France 24 Afrique"
+   },
+   {
+    "title_en": "Confirmed Ebola cases in DR Congo exceed 13,500 — Health Ministry",
+    "title_nl": "Bevestigde ebola‑gevallen in DR Congo boven 13.500 — Gezondheidsministerie",
+    "link": "https://tass.com/society/2238611",
+    "source": "TASS"
+   },
    {
     "title_en": "DRC uranium in mines prompts Tshisekedi to demand radiation protection measures",
     "title_nl": "Uranium in mijnen in de DRC leidt tot eis van Tshisekedi voor radiobeschermingsmaatregelen",
@@ -471,24 +489,6 @@
     "title_en": "Intense fighting in Sange, north of Uvira, between army and FRN rebels",
     "title_nl": "Intense gevechten in Sange, ten noorden van Uvira, tussen leger en FRN-rebellen",
     "link": "https://www.rfi.fr/fr/afrique/20261220-rdc-intenses-combats-%C3%A0-sange-au-nord-d-uvira-entre-l-arm%C3%A9e-et-les-rebelles-du-frn",
-    "source": "RFI Afrique"
-   },
-   {
-    "title_en": "WHO chief calls for ceasefire during visit to Ebola-hit eastern DRC",
-    "title_nl": "WHO‑chef roept op tot staakt-het-vuren tijdens bezoek aan door ebola getroffen oost‑DRC",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/who-chief-calls-for-ceasefire-during-visit-to-ebola-hit-eastern-drc?traffic_source=rss",
-    "source": "Al Jazeera"
-   },
-   {
-    "title_en": "Africa is not poor, but much of its wealth goes uncounted",
-    "title_nl": "Afrika is niet arm, maar veel van zijn rijkdom blijft ongeteld",
-    "link": "https://www.aljazeera.com/opinions/2026/12/20/africa-is-not-poor-but-much-of-its-wealth-goes-uncounted?traffic_source=rss",
-    "source": "Al Jazeera"
-   },
-   {
-    "title_en": "Chad launches new mediation to facilitate return of political and military exiles",
-    "title_nl": "Tsjaad start een nieuwe bemiddeling om terugkeer van politieke en militaire ballingen te bevorderen",
-    "link": "https://www.rfi.fr/fr/afrique/20261220-tchad-une-nouvelle-m%C3%A9diation-pour-favoriser-le-retour-des-exil%C3%A9s-politiques-et-politico-militaires",
     "source": "RFI Afrique"
    }
   ]

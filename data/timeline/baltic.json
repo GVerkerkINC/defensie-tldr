@@ -482,9 +482,27 @@
  },
  {
   "date": "2026-12-21",
-  "count": 5,
-  "fighting": 5,
+  "count": 8,
+  "fighting": 8,
   "top": [
+   {
+    "title_en": "Latvia to scrap $294‑million Rheinmetall artillery shell plant, report says",
+    "title_nl": "Letland schrapt $294‑miljoen Rheinmetall artillerie‑schietloods, meldt rapport",
+    "link": "https://thedefensepost.com/2026/12/21/latvia-rheinmetall-artillery-shell-plant/",
+    "source": "The Defense Post"
+   },
+   {
+    "title_en": "Poland detains men who planned to set fire to warehouse storing tyres for Ukrainian forces",
+    "title_nl": "Polen houdt mannen aan die brand wilden stichten in magazijn met banden voor Oekraïense troepen",
+    "link": "https://www.pravda.com.ua/eng/news/2026/12/21/8068698/",
+    "source": "Ukrainska Pravda"
+   },
+   {
+    "title_en": "Rosatom CEO, IAEA chief begin talks in Kaliningrad",
+    "title_nl": "Rosatom-CEO en IAEA-chef beginnen gesprekken in Kaliningrad",
+    "link": "https://tass.com/politics/2238651",
+    "source": "TASS"
+   },
    {
     "title_en": "Historical documents taken by Nazis during WWII returned to Ukrainian archives",
     "title_nl": "Historische documenten, door nazi's tijdens WOII meegenomen, terug in Oekraïense archieven",
@@ -496,24 +514,6 @@
     "title_nl": "Letland geeft historische documenten terug die door nazi's uit Oekraïne werden meegenomen",
     "link": "https://www.pravda.com.ua/eng/news/2026/12/20/8068608/",
     "source": "Ukrainska Pravda"
-   },
-   {
-    "title_en": "Pushilin: Western attempts to block Kaliningrad could lead to war with nuclear power",
-    "title_nl": "Pushilin: Westerse pogingen Kaliningrad te blokkeren kunnen leiden tot oorlog met nucleaire macht",
-    "link": "https://tass.com/politics/2238409",
-    "source": "TASS"
-   },
-   {
-    "title_en": "Poland Gets 18 More Borsuk Infantry Fighting Vehicles Ahead of Schedule",
-    "title_nl": "Polen krijgt 18 extra Borsuk infanteriegevechtsvoertuigen voor de planning",
-    "link": "https://thedefensepost.com/2026/12/19/poland-gets-18-more-borsuk-infantry-fighting-vehicles-ahead-of-schedule/",
-    "source": "The Defense Post"
-   },
-   {
-    "title_en": "Atalanta Boarding in Gulf of Aden Confirms Sanctioned Tanker Has No Nationality",
-    "title_nl": "Atalanta-boarding in Golf van Aden bevestigt dat gesanctioneerde tanker geen nationaliteit heeft",
-    "link": "https://thedefensepost.com/2026/12/19/atalanta-boarding-in-gulf-of-aden-confirms-sanctioned-tanker-has-no-nationality/",
-    "source": "The Defense Post"
    }
   ]
  }

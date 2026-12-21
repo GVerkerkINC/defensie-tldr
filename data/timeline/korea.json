@@ -464,9 +464,27 @@
  },
  {
   "date": "2026-12-21",
-  "count": 3,
-  "fighting": 3,
+  "count": 6,
+  "fighting": 6,
   "top": [
+   {
+    "title_en": "North Korea’s Expanding Nuclear and Missile Arsenal Visualised",
+    "title_nl": "Noord‑Korea’s Groeiende Nucleaire en Raketarsenaal Gevisualiseerd",
+    "link": "https://www.aljazeera.com/news/2026/12/21/north-koreas-growing-nuclear-and-missile-arsenal-visualised?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "South Korea says US troop withdrawal never raised in defence talks",
+    "title_nl": "Zuid‑Korea zegt dat terugtrekking van VS‑troepen nooit aan bod kwam in defensiegesprekken",
+    "link": "https://thedefensepost.com/2026/12/21/south-korea-us-troop-withdrawal-defense-talks/",
+    "source": "The Defense Post"
+   },
+   {
+    "title_en": "Canada Brings South Korea’s HD Hyundai Into River-Class Destroyer Program",
+    "title_nl": "Canada neemt Zuid-Koreaanse HD Hyundai op in River-klasse destroyerprogramma",
+    "link": "https://thedefensepost.com/2026/12/21/canada-hd-hyundai-destroyer-program/",
+    "source": "The Defense Post"
+   },
    {
     "title_en": "South Korea and US Do Not Discuss American Troop Withdrawal, Says Defense Official",
     "title_nl": "Zuid-Korea en VS Bespreken Geen Amerikaanse Troeponttrekking, Volgens Defensiefunctionaris",
@@ -478,12 +496,6 @@
     "title_nl": "Wat kost de aanwezigheid van Amerikaanse troepen in Zuid-Korea? Waarom Trump wil dat Seoul meer betaalt",
     "link": "https://www.aljazeera.com/news/2026/12/20/whats-the-cost-of-us-troops-in-s-korea-why-trump-wants-seoul-to-pay-more?traffic_source=rss",
     "source": "Al Jazeera"
-   },
-   {
-    "title_en": "US’ Trump Eyeing Meeting with Kim Jong-un Next Year",
-    "title_nl": "Trump van de VS overweegt volgend jaar ontmoeting met Kim Jong-un",
-    "link": "https://www.taipeitimes.com/News/front/archives/2026/12/20/2003869776",
-    "source": "Taipei Times"
    }
   ]
  }

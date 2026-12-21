@@ -24,49 +24,49 @@
     "to": "active"
    }
   ],
-  "fighting_7d": 142
+  "fighting_7d": 171
  },
  "gaza": {
   "status": "active",
   "since": "2023-10-07",
   "history": [],
-  "fighting_7d": 22
+  "fighting_7d": 15
  },
  "lebanon": {
   "status": "active",
   "since": "2023-10-08",
   "history": [],
-  "fighting_7d": 22
+  "fighting_7d": 21
  },
  "iran": {
   "status": "active",
   "since": "2024-04-13",
   "history": [],
-  "fighting_7d": 33
+  "fighting_7d": 27
  },
  "redsea": {
   "status": "active",
   "since": "2023-11-19",
   "history": [],
-  "fighting_7d": 17
+  "fighting_7d": 13
  },
  "syria": {
   "status": "active",
   "since": "2024-12-08",
   "history": [],
-  "fighting_7d": 7
+  "fighting_7d": 4
  },
  "sudan": {
   "status": "active",
   "since": "2023-04-15",
   "history": [],
-  "fighting_7d": 4
+  "fighting_7d": 2
  },
  "sahel": {
   "status": "active",
   "since": "2012-01-17",
   "history": [],
-  "fighting_7d": 10
+  "fighting_7d": 8
  },
  "drc": {
   "status": "active",
@@ -78,25 +78,25 @@
   "status": "active",
   "since": "2006-01-01",
   "history": [],
-  "fighting_7d": 1
+  "fighting_7d": 0
  },
  "myanmar": {
   "status": "active",
   "since": "2021-02-01",
   "history": [],
-  "fighting_7d": 2
+  "fighting_7d": 4
  },
  "taiwan": {
   "status": "active",
   "since": "1949-12-07",
   "history": [],
-  "fighting_7d": 18
+  "fighting_7d": 15
  },
  "scs": {
   "status": "active",
   "since": "2012-04-10",
   "history": [],
-  "fighting_7d": 1
+  "fighting_7d": 2
  },
  "korea": {
   "status": "active",
@@ -114,7 +114,7 @@
   "status": "active",
   "since": "2025-09-02",
   "history": [],
-  "fighting_7d": 5
+  "fighting_7d": 3
  },
  "haiti": {
   "status": "active",
@@ -126,6 +126,6 @@
   "status": "active",
   "since": "2022-02-24",
   "history": [],
-  "fighting_7d": 9
+  "fighting_7d": 8
  }
 }
