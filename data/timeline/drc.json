@@ -492,5 +492,42 @@
     "source": "RFI Afrique"
    }
   ]
+ },
+ {
+  "date": "2026-12-22",
+  "count": 8,
+  "fighting": 8,
+  "top": [
+   {
+    "title_en": "Kabila‑led rebels reportedly seize key town near Uvira in DR Congo",
+    "title_nl": "Kabila‑rebellen zouden volgens berichten een belangrijke stad nabij Uvira in DR Congo innemen",
+    "link": "https://www.aljazeera.com/news/2026/12/22/kabila-led-rebels-reportedly-seize-key-dr-congo-town-near-uvira?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Congo army denies rebels seized Sange near Uvira",
+    "title_nl": "Congolese leger ontkent dat rebellen Sange bij Uvira innamen",
+    "link": "https://thedefensepost.com/2026/12/21/congo-rebels-town-uvira/",
+    "source": "The Defense Post"
+   },
+   {
+    "title_en": "Espérance Chard Elongo boosts Congo cocoa sector",
+    "title_nl": "Espérance Chard Elongo geeft impuls aan Congolese cacaosector",
+    "link": "https://www.rfi.fr/fr/podcasts/l-afrique-en-marche/20261221-esp%C3%A9rance-chard-elongo-donne-de-l-espoir-%C3%A0-une-fili%C3%A8re-cacao-au-congo",
+    "source": "RFI Afrique"
+   },
+   {
+    "title_en": "DRC: Kinshasa begins mediation for return of Chadian political and politico‑military exiles",
+    "title_nl": "DRC: Kinshasa start mediatie voor terugkeer van Tsjadese politieke en politicamilitaire ballingen",
+    "link": "https://www.rfi.fr/fr/afrique/20261221-rdc-kinshasa-d%C3%A9bute-sa-m%C3%A9diation-pour-le-retour-d-exil%C3%A9s-politiques-et-politico-militaires-tchadiens",
+    "source": "RFI Afrique"
+   },
+   {
+    "title_en": "WHO chief: 'Peace is the best medicine to end Ebola epidemic'",
+    "title_nl": "WHO‑topman: Vrede is het beste medicijn tegen ebola‑epidemie",
+    "link": "https://nos.nl/l/2644888",
+    "source": "NOS Buitenland"
+   }
+  ]
  }
 ]

@@ -402,5 +402,30 @@
     "source": "Al Jazeera"
    }
   ]
+ },
+ {
+  "date": "2026-12-22",
+  "count": 3,
+  "fighting": 3,
+  "top": [
+   {
+    "title_en": "240 migrants rescued from Thai islands, police probe human smuggling",
+    "title_nl": "240 migranten gered van Thaise eilanden, politie start onderzoek naar mensensmokkel",
+    "link": "https://nos.nl/l/2644901",
+    "source": "NOS Buitenland"
+   },
+   {
+    "title_en": "Myanmar Regime Still Blocking Chinese Cargos Despite Trade Pledge",
+    "title_nl": "Myanmar-regime blokkeert nog steeds Chinese ladingen ondanks handelsbelofte",
+    "link": "https://www.irrawaddy.com/business/myanmar-regime-still-blocking-chinese-cargos-despite-trade-pledge.html",
+    "source": "The Irrawaddy"
+   },
+   {
+    "title_en": "Over 120 Migrants From Myanmar, Bangladesh Found on Thai Island",
+    "title_nl": "Meer dan 120 migranten uit Myanmar en Bangladesh gevonden op Thaise eiland",
+    "link": "https://www.irrawaddy.com/news/myanmars-crisis-the-world/over-120-migrants-from-myanmar-bangladesh-found-on-thai-island.html",
+    "source": "The Irrawaddy"
+   }
+  ]
  }
 ]

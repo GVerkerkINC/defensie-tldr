@@ -516,5 +516,42 @@
     "source": "TASS"
    }
   ]
+ },
+ {
+  "date": "2026-12-22",
+  "count": 27,
+  "fighting": 27,
+  "top": [
+   {
+    "title_en": "Four Killed in Drone Attack on Car in Iraq; Iran Hits Air Base in Kuwait",
+    "title_nl": "Vier doden bij droneaanval op auto in Irak; Iran raakt luchtbasis in Koeweit",
+    "link": "https://nos.nl/l/2644956",
+    "source": "NOS Buitenland"
+   },
+   {
+    "title_en": "Pakistan and Oman agree to expand economic ties",
+    "title_nl": "Pakistan en Oman breiden economische banden uit",
+    "link": "https://www.dawn.com/news/2052976/pakistan-oman-seek-to-expand-economic-ties",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "Perishables and LPG stranded at Pakistan‑Iran border",
+    "title_nl": "Bederfelijke goederen en LPG vastgelopen bij grens Pakistan‑Iran",
+    "link": "https://www.dawn.com/news/2052935/perishables-lpg-stuck-at-border",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "Sirens sound as Kuwait comes under Iranian attack",
+    "title_nl": "Sirenes klinken terwijl Koeweit onder Iraanse aanval komt",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/sirens-sound-as-kuwait-comes-under-iranian-attack?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Iran war live: IRGC claims Kuwait attack; 3 Iranians killed in Iraq strike",
+    "title_nl": "Iran oorlog live: IRGC beweert aanval op Koeweit; 3 Iraniërs gedood in Irak-aanval",
+    "link": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike?traffic_source=rss",
+    "source": "Al Jazeera"
+   }
+  ]
  }
 ]

@@ -326,5 +326,24 @@
     "source": "NOS Buitenland"
    }
   ]
+ },
+ {
+  "date": "2026-12-22",
+  "count": 2,
+  "fighting": 2,
+  "top": [
+   {
+    "title_en": "Mother and daughter from Syria stay weeks at Munich airport",
+    "title_nl": "Moeder en dochter uit Syrië verblijven weken op luchthaven München",
+    "link": "https://nos.nl/l/2644920",
+    "source": "NOS Buitenland"
+   },
+   {
+    "title_en": "US expects Israel to make strides on Gaza, Lebanon, Syria in 2027 — news portal",
+    "title_nl": "VS verwacht dat Israël vooruitgang boekt in Gaza, Libanon, Syrië in 2027 — nieuwssite",
+    "link": "https://tass.com/world/2238781",
+    "source": "TASS"
+   }
+  ]
  }
 ]

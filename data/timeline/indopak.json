@@ -516,5 +516,42 @@
     "source": "Dawn"
    }
   ]
+ },
+ {
+  "date": "2026-12-22",
+  "count": 48,
+  "fighting": 48,
+  "top": [
+   {
+    "title_en": "South Asia’s Nuclear Risks in the Age of AI",
+    "title_nl": "Nucleaire Risico's in Zuid-Azië in het Tijdperk van AI",
+    "link": "https://www.dawn.com/news/2052813/south-asias-nuclear-risks-in-the-age-of-artificial-intelligence",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "Barrick Invokes Force Majeure at Reko Diq Mine",
+    "title_nl": "Barrick roept overmacht op bij Reko Diq",
+    "link": "https://www.dawn.com/news/2052970/barrick-invokes-force-majeure-at-reko-diq",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "PPP and JUI-F oppose defence production authority bill in Pakistan's National Assembly",
+    "title_nl": "PPP en JUI-F verzetten zich tegen wet over defensieproductie in Pakistaanse Nationale Vergadering",
+    "link": "https://www.dawn.com/news/2052973/ppp-jui-f-oppose-defence-production-authority-bill-in-national-assembly",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "Pakistan and Oman agree to expand economic ties",
+    "title_nl": "Pakistan en Oman breiden economische banden uit",
+    "link": "https://www.dawn.com/news/2052976/pakistan-oman-seek-to-expand-economic-ties",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "Perishables and LPG stranded at Pakistan‑Iran border",
+    "title_nl": "Bederfelijke goederen en LPG vastgelopen bij grens Pakistan‑Iran",
+    "link": "https://www.dawn.com/news/2052935/perishables-lpg-stuck-at-border",
+    "source": "Dawn"
+   }
+  ]
  }
 ]

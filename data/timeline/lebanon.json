@@ -486,5 +486,42 @@
     "source": "Al Jazeera"
    }
   ]
+ },
+ {
+  "date": "2026-12-22",
+  "count": 9,
+  "fighting": 9,
+  "top": [
+   {
+    "title_en": "Iraq condemns drone strike amid suspicion of assassination",
+    "title_nl": "Irak veroordeelt drone-aanval te midden van vermoeden van moordaanslag",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/iraq-condemns-drone-strike-amid-suspicion-of-assassination?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Macron says wants to create military mission in Lebanon to replace UN peacekeepers",
+    "title_nl": "Macron wil militaire missie in Libanon creëren ter vervanging van VN-vredeshandhavers",
+    "link": "https://tass.com/world/2239049",
+    "source": "TASS"
+   },
+   {
+    "title_en": "Explosion at Beirut port: senior army and security officers arrested, unprecedented decisions in Lebanon",
+    "title_nl": "Explosie in de haven van Beiroet: hoge leger‑ en veiligheidsofficieren gearresteerd, ongekende beslissingen in Libanon",
+    "link": "https://www.sudouest.fr/international/moyen-orient/liban/explosion-au-port-de-beyrouth-plusieurs-hauts-grades-de-l-armee-et-de-la-securite-arretes-des-decisions-sans-precedent-au-liban-31999823.php",
+    "source": "sudouest.fr"
+   },
+   {
+    "title_en": "Hezbollah Protest Rally in Lebanon Leaves One Dead",
+    "title_nl": "Hezbollah‑protestmars in Libanon eist één dode",
+    "link": "https://www.aljazeera.com/features/2026/12/21/thousands-rally-one-killed-hezbollah-protests-in-lebanon-raise-alarm?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "US expects Israel to make strides on Gaza, Lebanon, Syria in 2027 — news portal",
+    "title_nl": "VS verwacht dat Israël vooruitgang boekt in Gaza, Libanon, Syrië in 2027 — nieuwssite",
+    "link": "https://tass.com/world/2238781",
+    "source": "TASS"
+   }
+  ]
  }
 ]

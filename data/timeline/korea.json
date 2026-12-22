@@ -498,5 +498,42 @@
     "source": "Al Jazeera"
    }
   ]
+ },
+ {
+  "date": "2026-12-22",
+  "count": 8,
+  "fighting": 8,
+  "top": [
+   {
+    "title_en": "North Korea adopts new measures to strengthen nuclear arsenal",
+    "title_nl": "Noord-Korea neemt nieuwe maatregelen om nucleaire arsenaal te versterken",
+    "link": "https://www.aljazeera.com/news/2026/12/21/north-korea-adopts-new-measures-to-strengthen-nuclear-arsenal?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "South Korea Starts Producing $35M Soldier System That Shares Rifle‑Sight Targets",
+    "title_nl": "Zuid‑Korea start productie $35 M soldaatsysteem dat richtpunten van vizier deelt",
+    "link": "https://thedefensepost.com/2026/12/21/south-korea-soldier-system-rifle-sight-targets/",
+    "source": "The Defense Post"
+   },
+   {
+    "title_en": "South Korea to Let Conscripts Serve 3 Years as Tech Sergeants Running Drones, AI",
+    "title_nl": "Zuid‑Korea laat dienstplichtigen drie jaar als technieker‑sergeanten drones en AI bedienen",
+    "link": "https://thedefensepost.com/2026/12/21/south-korea-conscripts-tech-sergeants-drones/",
+    "source": "The Defense Post"
+   },
+   {
+    "title_en": "South Korea Orders $640M More Wheeled Anti-Aircraft Guns to Counter Drones",
+    "title_nl": "Zuid-Korea bestelt $640 mln aan extra wielgedragen luchtverdedigingskanonnen",
+    "link": "https://thedefensepost.com/2026/12/21/south-korea-anti-aircraft-guns/",
+    "source": "The Defense Post"
+   },
+   {
+    "title_en": "North Korea’s Expanding Nuclear and Missile Arsenal Visualised",
+    "title_nl": "Noord‑Korea’s Groeiende Nucleaire en Raketarsenaal Gevisualiseerd",
+    "link": "https://www.aljazeera.com/news/2026/12/21/north-koreas-growing-nuclear-and-missile-arsenal-visualised?traffic_source=rss",
+    "source": "Al Jazeera"
+   }
+  ]
  }
 ]

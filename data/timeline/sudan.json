@@ -414,5 +414,42 @@
     "source": "Al Jazeera"
    }
   ]
+ },
+ {
+  "date": "2026-12-22",
+  "count": 6,
+  "fighting": 6,
+  "top": [
+   {
+    "title_en": "Famine threatens South Sudan as millions face worsening hunger",
+    "title_nl": "Hongerplaag bedreigt Zuid-Soedan terwijl miljoenen honger lijden",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/famine-threatens-south-sudan-as-millions-face-worsening-hunger?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Survivors Return to Sudan Town Amid Allegations of RSF Water Poisoning",
+    "title_nl": "Overlevenden Keren Terug Naar Soedanese Stad Te Midden Van Beschuldigingen Over Watervergiftiging Door RSF",
+    "link": "https://www.aljazeera.com/features/2026/12/21/survivors-return-to-sudan-town-amid-allegations-of-rsf-water-poisoning?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Sudan gold mine collapse kills at least 30 people",
+    "title_nl": "Instorting goudmijn in Soedan doodt minstens 30 mensen",
+    "link": "https://www.aljazeera.com/news/2026/12/21/sudan-gold-mine-collapse-kills-at-least-30-people?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Sudan drone attack kills more than 40 civilians, says MSF",
+    "title_nl": "Sudanese drone-aanval doodt meer dan 40 burgers, meldt MSF",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/sudan-drone-attack-kills-more-than-40-civilians-says-msf?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "UN Says Drone Strikes on Darfur Displacement Camp Killed Dozens",
+    "title_nl": "VN meldt droneslagen op vluchtelingenkamp in Darfur hebben tientallen doden veroorzaakt",
+    "link": "https://thedefensepost.com/2026/12/21/un-drone-strikes-darfur-camp/",
+    "source": "The Defense Post"
+   }
+  ]
  }
 ]

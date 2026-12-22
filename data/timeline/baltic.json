@@ -516,5 +516,42 @@
     "source": "Ukrainska Pravda"
    }
   ]
+ },
+ {
+  "date": "2026-12-22",
+  "count": 16,
+  "fighting": 16,
+  "top": [
+   {
+    "title_en": "Poland detains four suspected of Russia-linked arson plots",
+    "title_nl": "Polen houdt vier verdachten aan voor met Rusland verbonden brandstichting",
+    "link": "https://www.aljazeera.com/news/2026/12/22/poland-detains-four-suspected-of-russia-linked-arson-plots?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Lessons on resilience from Poland",
+    "title_nl": "Lessen over veerkracht uit Polen",
+    "link": "https://www.taipeitimes.com/News/editorials/archives/2026/12/22/2003869880",
+    "source": "Taipei Times"
+   },
+   {
+    "title_en": "Poland’s top diplomat makes case for Ukrainian troops at proposed European legion",
+    "title_nl": "Polen’s topdiplomaat pleit voor Oekraïense troepen in voorgestelde Europese legioen",
+    "link": "https://tass.com/world/2239059",
+    "source": "TASS"
+   },
+   {
+    "title_en": "Ukraine war latest: veterans minister joins military amid resignation calls",
+    "title_nl": "Ukraine oorlog update: minister veteranen voegt zich bij strijdkrachten ondanks ontslagaanvragen",
+    "link": "https://kyivindependent.com/ukraine-war-latest-ukraines-veterans-affairs-minister-announces-decision-to-join-military-amid-calls-for-his-resignation/",
+    "source": "Kyiv Independent"
+   },
+   {
+    "title_en": "Poland tightens security around Europe's last TNT factory after Serbian explosion",
+    "title_nl": "Polen verscherpt beveiliging rond laatste TNT-fabriek in Europa na zware explosie in Servië",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQjFDSDFNS2MzN01DckZJVG9EcEpVNUstY1pVQ1Bzbl9LdjVNRDdENGF3Y3RpWW9LX3VSeXZzWkd4NnFlVHJseVJiTkFHVzAxMUJEZWNoNjB5YktUT3JUeHVjWk9tS2xIdTdOVm81aG45dFVwNV9xQmI4eGtzOXlwZ19pa2I2VTF4ckY2dEpqazAyYTBaa2k3ZUpseDlnR1ptV29kR3BvUQ?oc=5",
+    "source": "VRT"
+   }
+  ]
  }
 ]

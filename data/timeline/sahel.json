@@ -498,5 +498,42 @@
     "source": "TASS"
    }
   ]
+ },
+ {
+  "date": "2026-12-22",
+  "count": 7,
+  "fighting": 7,
+  "top": [
+   {
+    "title_en": "Egyptian Music Legend Mohamed Mounir Dies at 72",
+    "title_nl": "Egyptische muzieklegende Mohamed Mounir (72) overleden",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/egyptian-music-legend-mohamed-mounir-dies-at-72?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Mali: 22 local associations and NGOs banned by authorities",
+    "title_nl": "Mali: 22 lokale verenigingen en NGO's verboden door autoriteiten",
+    "link": "https://www.france24.com/fr/vid%C3%A9o/20261221-mali-22-associations-et-ong-locales-interdites-par-les-autorit%C3%A9s",
+    "source": "France 24 Afrique"
+   },
+   {
+    "title_en": "In Mali the clatter of Russian and Turkish weapons drowns out Europe's sound",
+    "title_nl": "In Mali overstemt het gekletter van Russische en Turkse wapens het geluid van Europa",
+    "link": "https://nos.nl/l/2644908",
+    "source": "NOS Buitenland"
+   },
+   {
+    "title_en": "Mali: Drone strike kills 10 civilians including children in north",
+    "title_nl": "Mali: Dronenaanval doodt 10 burgers, waaronder kinderen, in het noorden",
+    "link": "https://www.france24.com/fr/vid%C3%A9o/20261221-mali-10-civils-dont-des-enfants-tu%C3%A9s-dans-le-nord-du-pays",
+    "source": "France 24 Afrique"
+   },
+   {
+    "title_en": "Detention of Moussa Kaka in Niger: \"Three and a half months in secret, a forced disappearance\"",
+    "title_nl": "Detentie van Moussa Kaka in Niger: \"Drieënhalve maand in het geheim, een gedwongen verdwijning\"",
+    "link": "https://www.rfi.fr/fr/afrique/20261221-d%C3%A9tention-de-moussa-kaka-au-niger-trois-mois-et-demi-au-secret-c-est-une-disparition-forc%C3%A9e",
+    "source": "RFI Afrique"
+   }
+  ]
  }
 ]

@@ -516,5 +516,42 @@
     "source": "Ukrainska Pravda"
    }
   ]
+ },
+ {
+  "date": "2026-12-22",
+  "count": 128,
+  "fighting": 128,
+  "top": [
+   {
+    "title_en": "Battlegroup South Downed 152 Ukrainian Drones in One Day",
+    "title_nl": "Battlegroup South neersloeg 152 Oekraïense drones in één dag",
+    "link": "https://tass.com/defense/2239101",
+    "source": "TASS"
+   },
+   {
+    "title_en": "Kiev’s strikes against Crimean Bridge are attempts to have PR effect",
+    "title_nl": "Kievse aanvallen op de Krimbrug zijn bedoeld voor PR-effect",
+    "link": "https://tass.com/politics/2239099",
+    "source": "TASS"
+   },
+   {
+    "title_en": "European Commission insists on ceasefire in Ukraine before talks",
+    "title_nl": "Europese Commissie eist staakt-van-wapen in Oekraïne vóór onderhandelingen",
+    "link": "https://tass.com/world/2239093",
+    "source": "TASS"
+   },
+   {
+    "title_en": "Poland detains four suspected of Russia-linked arson plots",
+    "title_nl": "Polen houdt vier verdachten aan voor met Rusland verbonden brandstichting",
+    "link": "https://www.aljazeera.com/news/2026/12/22/poland-detains-four-suspected-of-russia-linked-arson-plots?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "US special envoy links security guarantees for Ukraine with European security system",
+    "title_nl": "VS-speciale gezant koppelt veiligheidsgaranties voor Oekraïne aan Europees veiligheidssysteem",
+    "link": "https://tass.com/world/2239067",
+    "source": "TASS"
+   }
+  ]
  }
 ]

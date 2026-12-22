@@ -516,5 +516,42 @@
     "source": "Al Jazeera"
    }
   ]
+ },
+ {
+  "date": "2026-12-22",
+  "count": 13,
+  "fighting": 13,
+  "top": [
+   {
+    "title_en": "Palestinian man saves puppy after Israeli demolition",
+    "title_nl": "Palestijnse man redt puppy na Israëlische sloop",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/palestinian-man-saves-puppy-after-israeli-demolition?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Israeli Shells Hit UN Aid Centre in Gaza, Killing Three",
+    "title_nl": "Israëlische granaten treffen UN‑hulpcentrum in Gaza, drie doden",
+    "link": "https://www.dawn.com/news/2052840/israeli-shells-hit-un-aid-centre-sheltering-displaced-people-in-gaza-killing-3",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "Jerusalem Daily: Israeli teens chant ‘Death to Arabs’ outside pharmacy",
+    "title_nl": "Jerusalem Daily: Israëlische tieners roepen ‘Dood aan Arabieren’ buiten apotheek",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/jerusalem-daily-israeli-teens-chant-death-to-arabs-outside-pharmacy?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "France’s foreign minister briefly visits Gaza",
+    "title_nl": "Franse minister van Buitenlandse Zaken bezoekt kort Gaza",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/frances-foreign-minister-briefly-visits-gaza?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "At least three killed after Israel shells UNRWA building in Gaza",
+    "title_nl": "Minstens drie doden na Israëlisch bombardement op UNRWA‑gebouw in Gaza",
+    "link": "https://www.aljazeera.com/news/2026/12/21/at-least-three-killed-after-israel-shells-unrwa-building-in-gaza?traffic_source=rss",
+    "source": "Al Jazeera"
+   }
+  ]
  }
 ]
