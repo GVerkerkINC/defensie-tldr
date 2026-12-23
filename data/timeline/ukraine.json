@@ -553,5 +553,42 @@
     "source": "TASS"
    }
   ]
+ },
+ {
+  "date": "2026-12-23",
+  "count": 139,
+  "fighting": 139,
+  "top": [
+   {
+    "title_en": "Eight Ukrainian drones heading to Moscow downed, mayor says",
+    "title_nl": "Acht Oekraïense drones op weg naar Moskou neergeschoten, burgemeester meldt",
+    "link": "https://tass.com/politics/2239705",
+    "source": "TASS"
+   },
+   {
+    "title_en": "NATO member denies reports of twelve Eurofighter jets for Ukraine",
+    "title_nl": "NAVO‑lid ontkent berichten over twaalf Eurofighter‑vliegtuigen voor Oekraïne",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUlMzdHkzQzlfc29ZYXQ0SHhwRUVTMjF2eFdtc014dlZObnpwSVdaVGgyVFczX2Vjb2g0cFJILVRjVEFmX2NZWGl4TExGOHhFR1A2MFV4UmVrY01pUUxDU1VhQTRzdHc0RnZVNkpMRGpOZ2RlcS1jclVCZU10aE1NUUQ3MWVPR1llWWZ3cndOaWNKYkFkR0piM3RDdDlQZDYyYXc?oc=5",
+    "source": "Vietnam.vn"
+   },
+   {
+    "title_en": "6 killed, 9 injured in Zaporizhzhia as city faces mounting Russian attacks",
+    "title_nl": "6 doden, 9 gewonden in Zaporizhzhia door toenemende Russische aanvallen",
+    "link": "https://kyivindependent.com/6-killed-9-injured-in-zaporizhzhia-as-city-faces-mounting-russian-attacks/",
+    "source": "Kyiv Independent"
+   },
+   {
+    "title_en": "Dead and wounded in Russian attacks on Kyiv",
+    "title_nl": "Dode en gewonden met Russische aanvallen op Kyiv",
+    "link": "https://nos.nl/l/2645076",
+    "source": "NOS Buitenland"
+   },
+   {
+    "title_en": "IMF enables disbursement of $1.6 billion to Ukraine",
+    "title_nl": "IMF maakt uitbetaling van $1,6 mrd aan Oekraïne mogelijk",
+    "link": "https://tass.com/economy/2239693",
+    "source": "TASS"
+   }
+  ]
  }
 ]

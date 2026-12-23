@@ -451,5 +451,36 @@
     "source": "The Defense Post"
    }
   ]
+ },
+ {
+  "date": "2026-12-23",
+  "count": 4,
+  "fighting": 4,
+  "top": [
+   {
+    "title_en": "Can the war in Sudan widen into a regional conflict?",
+    "title_nl": "Kan de oorlog in Soedan uitgroeien tot een regionaal conflict?",
+    "link": "https://www.aljazeera.com/video/inside-story/2026/12/22/can-the-war-in-sudan-widen-into-a-regional-conflict?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Lavrov reiterates Russia’s position for swift Sudan peace",
+    "title_nl": "Lavrov herhaalt Rusland‑positie voor snelle vrede in Soedan",
+    "link": "https://tass.com/politics/2239359",
+    "source": "TASS"
+   },
+   {
+    "title_en": "Famine to hit several areas of South Sudan imminently, experts warn",
+    "title_nl": "Honger dreigt binnenkort verschillende gebieden in Zuid-Soedan te treffen, waarschuwen experts",
+    "link": "https://www.aljazeera.com/news/2026/12/22/famine-to-hit-several-areas-of-south-sudan-imminently-experts-warn?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Western suddenly discovers Ukrainian threat",
+    "title_nl": "West ontdekt plotseling Oekraïense dreiging",
+    "link": "https://ria.ru/20261222/ugroza-2140222929.html",
+    "source": "ria.ru"
+   }
+  ]
  }
 ]

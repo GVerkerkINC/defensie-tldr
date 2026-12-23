@@ -216,5 +216,18 @@
     "source": "Al Jazeera"
    }
   ]
+ },
+ {
+  "date": "2026-12-23",
+  "count": 1,
+  "fighting": 1,
+  "top": [
+   {
+    "title_en": "Russia’s Pacific Fleet warships conduct anti-submarine drills in South China Sea",
+    "title_nl": "Russische Pacifische Vloot voert anti-onderzeeërsoefeningen uit in Zuid-Chinese Zee",
+    "link": "https://tass.com/defense/2239701",
+    "source": "TASS"
+   }
+  ]
  }
 ]

@@ -345,5 +345,30 @@
     "source": "TASS"
    }
   ]
+ },
+ {
+  "date": "2026-12-23",
+  "count": 3,
+  "fighting": 3,
+  "top": [
+   {
+    "title_en": "Trump, Eisenkot to discuss Iran and Syria",
+    "title_nl": "Trump en Eisenkot bespreken Iran en Syrië",
+    "link": "https://www.taipeitimes.com/News/world/archives/2026/12/23/2003869968",
+    "source": "Taipei Times"
+   },
+   {
+    "title_en": "EBRD approves Syria’s application for membership",
+    "title_nl": "EBRD keurt Syriës aanvraag voor lidmaatschap goed",
+    "link": "https://tass.com/economy/2239395",
+    "source": "TASS"
+   },
+   {
+    "title_en": "Trump, Israel's Eisenkot to meet, Iran and Gaza on agenda",
+    "title_nl": "Trump, Eisenkot ontmoeten, Iran en Gaza op agenda",
+    "link": "https://www.dawn.com/news/2053010/trump-israels-eisenkot-to-meet-for-first-time-with-iran-and-gaza-on-agenda",
+    "source": "Dawn"
+   }
+  ]
  }
 ]

@@ -553,5 +553,42 @@
     "source": "Dawn"
    }
   ]
+ },
+ {
+  "date": "2026-12-23",
+  "count": 40,
+  "fighting": 40,
+  "top": [
+   {
+    "title_en": "Failures all around",
+    "title_nl": "Falen overal",
+    "link": "https://www.dawn.com/news/2053192/failures-all-around",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "Pakistan risks losing $2.8bn in EU exports without GSP+: FPCCI",
+    "title_nl": "Pakistan riskeert $2,8 mrd verlies aan EU‑exporten zonder GSP+: FPCCI",
+    "link": "https://www.dawn.com/news/2053161/pakistan-risks-losing-28bn-in-eu-exports-without-gsp-fpcci",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "A year not to remember",
+    "title_nl": "Een jaar om niet te herinneren",
+    "link": "https://www.dawn.com/news/2053193/a-year-not-to-remember",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "Reko Diq questions",
+    "title_nl": "Vragen rond Reko Diq",
+    "link": "https://www.dawn.com/news/2053181/reko-diq-questions",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "Governance reform offers biggest GDP gains: IMF",
+    "title_nl": "Governance-reform biedt grootste BBP-winst: IMF",
+    "link": "https://www.dawn.com/news/2053162/governance-reform-offers-biggest-gdp-gains-imf",
+    "source": "Dawn"
+   }
+  ]
  }
 ]

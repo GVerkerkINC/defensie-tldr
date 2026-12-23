@@ -553,5 +553,42 @@
     "source": "Al Jazeera"
    }
   ]
+ },
+ {
+  "date": "2026-12-23",
+  "count": 24,
+  "fighting": 24,
+  "top": [
+   {
+    "title_en": "UN raises Palestinian aid appeal as Israeli barriers hike costs",
+    "title_nl": "VN verhoogt Palestijnse hulpoproep terwijl Israëlische barrières kosten doen stijgen",
+    "link": "https://www.aljazeera.com/news/2026/12/22/un-raises-palestinian-aid-appeal-as-israeli-barriers-hike-costs?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Jerusalem Daily: French FM visits Gaza crossing",
+    "title_nl": "Jerusalem Daily: Franse minister van Buitenlandse Zaken bezoekt Gaza‑overgang",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/jerusalem-daily-french-fm-visits-gaza-crossing?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Evacuated Gazans in Qatar: about dreams and resilience",
+    "title_nl": "Geëvacueerde Gazanen in Qatar: over dromen en doorzettingsvermogen",
+    "link": "https://nos.nl/l/2645052",
+    "source": "NOS Buitenland"
+   },
+   {
+    "title_en": "Israel attacks suspects while retrieving a drone that entered Gaza",
+    "title_nl": "Israël valt \"verdachten\" aan terwijl ze een drone terughalen die Gaza was binnengevlogen.",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaXdHUGlkbnlEcDJfMDM4ZzVmaHhrNzU1YkJPWDRNaHlMZE1jZVVKU3AtekhfVjBIMXM2RWtVME5aU0psb2ZQeHFVRmxMeW50WDE3NmZsdnNTRkQtcG1fRnBhTUlBeldVZDZCQkdZN2dlWHcteDZoZlZ0bnQ1ZXFxYTR2ai1RYUt2M2x5Rk5ZaWdLU1d5bk8tLXFabHZuUXBqZ1V6YWpPTFI?oc=5",
+    "source": "Aurora Israel"
+   },
+   {
+    "title_en": "Netanyahu attacks Eizenkot over alleged Gaza retreat",
+    "title_nl": "Netanyahu valt Eizenkot aan over vermeende terugtrekking in Gaza",
+    "link": "https://www.srugim.co.il/101019691-%D7%A0%D7%AA%D7%A0%D7%99%D7%94%D7%95-%D7%91%D7%9E%D7%AA%D7%A7%D7%A4%D7%94-%D7%97%D7%A8%D7%99%D7%A4%D7%94-%D7%90%D7%99%D7%96%D7%A0%D7%A7%D7%95%D7%98-%D7%9E%D7%AA%D7%A7%D7%A4%D7%9C-%D7%91%D7%A2%D7%96%D7%94",
+    "source": "srugim.co.il"
+   }
+  ]
  }
 ]

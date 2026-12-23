@@ -553,5 +553,42 @@
     "source": "VRT"
    }
   ]
+ },
+ {
+  "date": "2026-12-23",
+  "count": 9,
+  "fighting": 9,
+  "top": [
+   {
+    "title_en": "Germany arrests two Latvian nationals suspected of planning arson at defence company",
+    "title_nl": "Duitsland arresteert twee Letse verdachten van geplande brandstichting bij defensiebedrijf",
+    "link": "https://kyivindependent.com/germany-arrests-2-latvian-nationals-on-suspicion-of-planning-arson-attack-on-defense-company/",
+    "source": "Kyiv Independent"
+   },
+   {
+    "title_en": "Estonian banker explains why his fintech entered war‑torn Ukraine",
+    "title_nl": "Estische bankier legt uit waarom zijn fintech naar oorlogsgescheurde Oekraïne ging",
+    "link": "https://kyivindependent.com/nuts-not-to-invest-estonian-banker-on-why-his-fintech-entered-ukraine-during-war/",
+    "source": "Kyiv Independent"
+   },
+   {
+    "title_en": "German defence company targeted in arson plot makes drone parts for Ukraine",
+    "title_nl": "Duitse defensiebedrijf dat drone-onderdelen voor Oekraïne maakt, doelwit van brandstichting",
+    "link": "https://www.pravda.com.ua/eng/news/2026/12/22/8068952/",
+    "source": "Ukrainska Pravda"
+   },
+   {
+    "title_en": "NATO reconnaissance aircraft ups frequency of Kaliningrad flyarounds in December",
+    "title_nl": "NATO‑verkenningsvliegtuigen verhogen aantal omzwervingen rond Kaliningrad in december",
+    "link": "https://tass.com/world/2239293",
+    "source": "TASS"
+   },
+   {
+    "title_en": "Slovakia Selects Turkish SUNGUR for $75M Air Defense Purchase",
+    "title_nl": "Slowakije kiest Turkse SUNGUR voor luchtverdedigingsaankoop van 75 miljoen dollar",
+    "link": "https://thedefensepost.com/2026/12/22/slovakia-turkish-sungur-polish-piorun/",
+    "source": "The Defense Post"
+   }
+  ]
  }
 ]

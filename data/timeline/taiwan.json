@@ -553,5 +553,42 @@
     "source": "Taipei Times"
    }
   ]
+ },
+ {
+  "date": "2026-12-23",
+  "count": 12,
+  "fighting": 12,
+  "top": [
+   {
+    "title_en": "Taipei urges Vilnius to do away with double taxation",
+    "title_nl": "Taipei dringt aan op afschaffing van dubbele belasting",
+    "link": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/23/2003869954",
+    "source": "Taipei Times"
+   },
+   {
+    "title_en": "Value of Taiwan’s top 25 brands rises 12.4 percent",
+    "title_nl": "Waarde van Taiwan's top 25 merken stijgt 12,4 procent",
+    "link": "https://www.taipeitimes.com/News/biz/archives/2026/12/23/2003869928",
+    "source": "Taipei Times"
+   },
+   {
+    "title_en": "Hon Hai, Kawasaki to establish AI robotics venture in Taiwan",
+    "title_nl": "Hon Hai en Kawasaki starten AI‑robotica‑onderneming in Taiwan",
+    "link": "https://www.taipeitimes.com/News/biz/archives/2026/12/23/2003869931",
+    "source": "Taipei Times"
+   },
+   {
+    "title_en": "Does Trump know Taiwan exists?",
+    "title_nl": "Weet Trump dat Taiwan bestaat?",
+    "link": "https://www.taipeitimes.com/News/editorials/archives/2026/12/23/2003869937",
+    "source": "Taipei Times"
+   },
+   {
+    "title_en": "How Taiwan builds ties across the developing world",
+    "title_nl": "Hoe Taiwan banden smeedt met de ontwikkelingswereld",
+    "link": "https://www.taipeitimes.com/News/feat/archives/2026/12/23/2003869941",
+    "source": "Taipei Times"
+   }
+  ]
  }
 ]

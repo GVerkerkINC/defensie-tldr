@@ -535,5 +535,30 @@
     "source": "RFI Afrique"
    }
   ]
+ },
+ {
+  "date": "2026-12-23",
+  "count": 3,
+  "fighting": 3,
+  "top": [
+   {
+    "title_en": "Niger: two NGOs denounce expulsion order targeting Mahamid Arab nomads",
+    "title_nl": "Niger: twee NGO's veroordelen uitzettingsbevel tegen Arabische nomaden Mahamid",
+    "link": "https://www.rfi.fr/fr/afrique/20261223-niger-deux-ong-d%C3%A9noncent-l-ordre-d-expulsion-visant-les-nomades-arabes-mahamid",
+    "source": "RFI Afrique"
+   },
+   {
+    "title_en": "Islamabad High Court orders FBR to monitor only production lines",
+    "title_nl": "Islamabad High Court beveelt FBR alleen productielijnen te monitoren",
+    "link": "https://www.dawn.com/news/2053165/islamabad-high-court-asks-fbr-to-monitor-production-lines-only",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "Nigeria: des postes-frontières avec le Niger fermés pour stopper des nomades arabes Mahamid",
+    "title_nl": "Nigeria sluit grensposten met Niger om Arabische nomaden Mahamid te stoppen",
+    "link": "https://www.rfi.fr/fr/afrique/20261222-nigeria-des-postes-fronti%C3%A8res-avec-le-niger-ferm%C3%A9s-pour-stopper-des-nomades-arabes-mahamid",
+    "source": "RFI Afrique"
+   }
+  ]
  }
 ]

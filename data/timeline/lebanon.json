@@ -523,5 +523,42 @@
     "source": "TASS"
    }
   ]
+ },
+ {
+  "date": "2026-12-23",
+  "count": 16,
+  "fighting": 16,
+  "top": [
+   {
+    "title_en": "Iran blames US for drone strike in southern Iraq, vows retaliation",
+    "title_nl": "Iran beschuldigt VS van droneaanval in zuidelijk Irak, dreigt met vergelding",
+    "link": "https://www.dawn.com/news/2053160/iran-blames-us-vows-revenge-over-killings-in-iraq",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "Lebanon’s ex-PM among more than 50 accused of murder over Beirut blast",
+    "title_nl": "Voormalig Libanees premier onder meer dan 50 verdachten van moord na explosie in Beiroet",
+    "link": "https://www.aljazeera.com/news/2026/12/23/lebanons-ex-pm-among-more-than-50-accused-of-murder-over-beirut-blast?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Are Hezbollah protests an existential fight?",
+    "title_nl": "Zijn Hezbollah-protesten een existentiële strijd?",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/are-hezbollah-protests-an-existential-fight?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "France’s Macron proposes new multinational force in Lebanon",
+    "title_nl": "France’s Macron proposes new multinational force in Lebanon",
+    "link": "https://www.aljazeera.com/news/2026/12/22/frances-macron-proposes-new-multinational-force-in-lebanon?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Israel's conflicting accounts of a thwarted attack on Iran",
+    "title_nl": "Guerra de versiones en Israel sobre un ataque contra Irán que finalmente no sucedió",
+    "link": "https://www.elmundo.es/internacional/2026/12/22/6b2ab616e85ece55538b458d.html",
+    "source": "elmundo.es"
+   }
+  ]
  }
 ]

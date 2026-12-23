@@ -553,5 +553,42 @@
     "source": "Al Jazeera"
    }
   ]
+ },
+ {
+  "date": "2026-12-23",
+  "count": 44,
+  "fighting": 44,
+  "top": [
+   {
+    "title_en": "Iran blames US for drone strike in southern Iraq, vows retaliation",
+    "title_nl": "Iran beschuldigt VS van droneaanval in zuidelijk Irak, dreigt met vergelding",
+    "link": "https://www.dawn.com/news/2053160/iran-blames-us-vows-revenge-over-killings-in-iraq",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "Trump meets Israel’s Eisenkot, says he has ‘no immediate plan’ on Iran",
+    "title_nl": "Trump ontmoet Israël’s Eisenkot, zegt geen direct plan voor Iran",
+    "link": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Israeli Prime Minister Eisenkot visits Trump, \"Israel's best friend\"",
+    "title_nl": "Israëlische premier Eisenkot op bezoek bij Trump, 'de beste vriend van Israël'",
+    "link": "https://nos.nl/l/2645075",
+    "source": "NOS Buitenland"
+   },
+   {
+    "title_en": "Iran war live: IRGC says four Iranians killed in Iraq attack, vows response",
+    "title_nl": "Iran oorlog live: IRGC meldt vier Iraniërs gedood in Irak-aanval, belooft reactie",
+    "link": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Trump, Eisenkot to discuss Iran and Syria",
+    "title_nl": "Trump en Eisenkot bespreken Iran en Syrië",
+    "link": "https://www.taipeitimes.com/News/world/archives/2026/12/23/2003869968",
+    "source": "Taipei Times"
+   }
+  ]
  }
 ]
