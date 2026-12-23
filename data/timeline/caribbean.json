@@ -363,9 +363,21 @@
  },
  {
   "date": "2026-12-23",
-  "count": 1,
-  "fighting": 1,
+  "count": 3,
+  "fighting": 3,
   "top": [
+   {
+    "title_en": "Venezuela Signs Hydrocarbon Agreements with Shell and Eneva",
+    "title_nl": "Venezuela tekent hydrocarbonen‑overeenkomsten met Shell en Eneva",
+    "link": "https://tass.com/economy/2239797",
+    "source": "TASS"
+   },
+   {
+    "title_en": "US military strike kills two on alleged drug boat in Caribbean",
+    "title_nl": "VS-militairen doden twee op vermeend drugboot in Caribisch gebied",
+    "link": "https://www.aljazeera.com/news/2026/12/23/us-military-kills-two-people-in-strike-on-alleged-drug-boat-in-caribbean?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
    {
     "title_en": "Mexico, Venezuela open their rosters for big leaguers",
     "title_nl": "Mexico en Venezuela openen hun lijsten voor grote spelers",

@@ -530,6 +530,24 @@
   "fighting": 16,
   "top": [
    {
+    "title_en": "First commercial flight departs from Rene Mouawad airport in Lebanon",
+    "title_nl": "Eerste commerciële vlucht vertrekt vanaf Rene Mouawad luchthaven in Libanon",
+    "link": "https://www.aljazeera.com/news/2026/12/23/first-commercial-flight-departs-from-rene-mouawad-airport-in-lebanon?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Christmas tree in Beirut’s Martyrs’ Square set ablaze",
+    "title_nl": "Kerstboom op Martelarenplein in Beiroet in brand gestoken",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/christmas-tree-in-beiruts-martyrs-square-set-ablaze?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Hezbollah supporters block many roads in Lebanon’s Beirut",
+    "title_nl": "Hezbollah‑ondersteuners blokkeren vele wegen in Beiroet, Libanon",
+    "link": "https://www.aljazeera.com/news/2026/12/23/hezbollah-supporters-block-many-roads-in-lebanons-beirut?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
     "title_en": "Iran blames US for drone strike in southern Iraq, vows retaliation",
     "title_nl": "Iran beschuldigt VS van droneaanval in zuidelijk Irak, dreigt met vergelding",
     "link": "https://www.dawn.com/news/2053160/iran-blames-us-vows-revenge-over-killings-in-iraq",
@@ -540,24 +558,6 @@
     "title_nl": "Voormalig Libanees premier onder meer dan 50 verdachten van moord na explosie in Beiroet",
     "link": "https://www.aljazeera.com/news/2026/12/23/lebanons-ex-pm-among-more-than-50-accused-of-murder-over-beirut-blast?traffic_source=rss",
     "source": "Al Jazeera"
-   },
-   {
-    "title_en": "Are Hezbollah protests an existential fight?",
-    "title_nl": "Zijn Hezbollah-protesten een existentiële strijd?",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/are-hezbollah-protests-an-existential-fight?traffic_source=rss",
-    "source": "Al Jazeera"
-   },
-   {
-    "title_en": "France’s Macron proposes new multinational force in Lebanon",
-    "title_nl": "France’s Macron proposes new multinational force in Lebanon",
-    "link": "https://www.aljazeera.com/news/2026/12/22/frances-macron-proposes-new-multinational-force-in-lebanon?traffic_source=rss",
-    "source": "Al Jazeera"
-   },
-   {
-    "title_en": "Israel's conflicting accounts of a thwarted attack on Iran",
-    "title_nl": "Guerra de versiones en Israel sobre un ataque contra Irán que finalmente no sucedió",
-    "link": "https://www.elmundo.es/internacional/2026/12/22/6b2ab616e85ece55538b458d.html",
-    "source": "elmundo.es"
    }
   ]
  }

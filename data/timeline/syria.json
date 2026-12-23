@@ -348,9 +348,21 @@
  },
  {
   "date": "2026-12-23",
-  "count": 3,
-  "fighting": 3,
+  "count": 5,
+  "fighting": 5,
   "top": [
+   {
+    "title_en": "Syria wants Assad regime to face justice, but returns from Russia unlikely",
+    "title_nl": "Syrië wil Assad-regime ter verantwoording roepen, maar terugkeer uit Rusland onwaarschijnlijk",
+    "link": "https://www.aljazeera.com/news/2026/12/23/syria-wants-assad-regime-to-face-justice-but-returns-from-russia-unlikely?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Trump backs Israel against Hamas, expects Israeli pullback from Syria after first meeting with Eisenkot",
+    "title_nl": "Trump steunt Israël tegen Hamas en verwacht terugtrekking uit Syrië na eerste ontmoeting met Eisenkot",
+    "link": "https://www.dawn.com/news/2053219/trump-backs-israel-against-hamas-expects-israeli-pullback-from-syria-after-first-meeting-with-eisenkot",
+    "source": "Dawn"
+   },
    {
     "title_en": "Trump, Eisenkot to discuss Iran and Syria",
     "title_nl": "Trump en Eisenkot bespreken Iran en Syrië",

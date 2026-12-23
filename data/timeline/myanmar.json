@@ -430,9 +430,21 @@
  },
  {
   "date": "2026-12-23",
-  "count": 7,
-  "fighting": 7,
+  "count": 9,
+  "fighting": 9,
   "top": [
+   {
+    "title_en": "Regime-Aligned DKBA Chief Denies Role in Myanmar’s Scam Crisis",
+    "title_nl": "Regime‑gelieerde DKBA‑chef ontkent rol in scamcrisis in Myanmar",
+    "link": "https://www.irrawaddy.com/in-person/interview/regime-aligned-dkba-chief-denies-role-in-myanmars-scam-crisis.html",
+    "source": "The Irrawaddy"
+   },
+   {
+    "title_en": "Extradited Chinese Scam Kingpin Arrives in U.S.",
+    "title_nl": "Uitgegeleverde Chinese oplichter arriveert in de VS",
+    "link": "https://www.irrawaddy.com/news/myanmars-crisis-the-world/extradited-chinese-scam-kingpin-arrives-in-u-s.html",
+    "source": "The Irrawaddy"
+   },
    {
     "title_en": "Myanmar, Nicaragua granted EAEU observer status",
     "title_nl": "Myanmar en Nicaragua krijgen EAEU-observateursstatus",
@@ -449,18 +461,6 @@
     "title_en": "Min Aung Hlaing’s China Trade Fair",
     "title_nl": "Min Aung Hlaing’s China‑handelsbeurs",
     "link": "https://www.irrawaddy.com/video/min-aung-hlaings-china-trade-fair.html",
-    "source": "The Irrawaddy"
-   },
-   {
-    "title_en": "Myanmar Regime Bombs Kill 24 as Coup Leader Preaches Christmas Peace",
-    "title_nl": "Myanmar‑regime bombardeert, 24 doden, coup‑leider predikt kerstvrede",
-    "link": "https://www.irrawaddy.com/news/burma/myanmar-regime-bombs-kill-24-as-coup-leader-preaches-christmas-peace.html",
-    "source": "The Irrawaddy"
-   },
-   {
-    "title_en": "Myanmar Sentences 18 Thais to Prison Over Scams",
-    "title_nl": "Myanmar veroordeelt 18 Thai's tot gevangenisstraf voor oplichting",
-    "link": "https://www.irrawaddy.com/news/myanmars-crisis-the-world/myanmar-sentences-18-thais-to-27-years-in-prison-over-scams.html",
     "source": "The Irrawaddy"
    }
   ]

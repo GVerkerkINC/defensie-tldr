@@ -502,9 +502,21 @@
  },
  {
   "date": "2026-12-23",
-  "count": 13,
-  "fighting": 13,
+  "count": 11,
+  "fighting": 11,
   "top": [
+   {
+    "title_en": "War and blockade force families to live outdoors in Yemen’s Taiz",
+    "title_nl": "Oorlog en blokkade dwingen families om buiten te leven in Taiz, Jemen",
+    "link": "https://www.dawn.com/news/2053254/mom-im-hungry-war-displaces-families-in-yemens-taiz-as-blockade-worsens-suffering",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "UN says displaced Yemenis near 430,000 as fighting continues",
+    "title_nl": "VN meldt bijna 430.000 ontheemde Yemenen door gevechten",
+    "link": "https://tass.com/world/2239753",
+    "source": "TASS"
+   },
    {
     "title_en": "Saudi‑led coalition airstrikes kill at least 17 in Yemen’s Sanaa",
     "title_nl": "Door Saoedische coalitie geleide luchtaanvallen doden minstens 17 in Sanaa, Jemen",
@@ -521,18 +533,6 @@
     "title_en": "Houthis strike Aramco facilities, gas plant, port in Saudi Arabia",
     "title_nl": "Houthis slaan Aramco-faciliteiten, gasfabriek en haven in Saoedi-Arabië aan",
     "link": "https://tass.com/world/2239399",
-    "source": "TASS"
-   },
-   {
-    "title_en": "Brothers keep family ties across Yemen’s battle lines",
-    "title_nl": "Broers behouden familiebanden over de frontlinies in Jemen",
-    "link": "https://www.aljazeera.com/features/2026/12/22/enemies-on-yemens-battlefield-loving-brothers-on-the-phone?traffic_source=rss",
-    "source": "Al Jazeera"
-   },
-   {
-    "title_en": "Lavrov emphasizes need for immediate end to hostilities in Yemen",
-    "title_nl": "Lavrov benadrukt noodzaak van onmiddellijke einde aan gevechten in Jemen",
-    "link": "https://tass.com/politics/2239337",
     "source": "TASS"
    }
   ]

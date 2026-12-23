@@ -556,38 +556,38 @@
  },
  {
   "date": "2026-12-23",
-  "count": 44,
-  "fighting": 44,
+  "count": 48,
+  "fighting": 48,
   "top": [
    {
-    "title_en": "Iran blames US for drone strike in southern Iraq, vows retaliation",
-    "title_nl": "Iran beschuldigt VS van droneaanval in zuidelijk Irak, dreigt met vergelding",
-    "link": "https://www.dawn.com/news/2053160/iran-blames-us-vows-revenge-over-killings-in-iraq",
-    "source": "Dawn"
-   },
-   {
-    "title_en": "Trump meets Israel’s Eisenkot, says he has ‘no immediate plan’ on Iran",
-    "title_nl": "Trump ontmoet Israël’s Eisenkot, zegt geen direct plan voor Iran",
-    "link": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran?traffic_source=rss",
-    "source": "Al Jazeera"
-   },
-   {
-    "title_en": "Israeli Prime Minister Eisenkot visits Trump, \"Israel's best friend\"",
-    "title_nl": "Israëlische premier Eisenkot op bezoek bij Trump, 'de beste vriend van Israël'",
-    "link": "https://nos.nl/l/2645075",
+    "title_en": "US intelligence agencies found Nvidia chips in Iranian drones",
+    "title_nl": "Amerikaanse inlichtingendiensten vonden Nvidia-chips in Iraanse drones",
+    "link": "https://nos.nl/l/2645112",
     "source": "NOS Buitenland"
    },
    {
-    "title_en": "Iran war live: IRGC says four Iranians killed in Iraq attack, vows response",
-    "title_nl": "Iran oorlog live: IRGC meldt vier Iraniërs gedood in Irak-aanval, belooft reactie",
-    "link": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss",
+    "title_en": "US Disables Merchant Ship Trying to Run Iran Blockade in Gulf of Oman",
+    "title_nl": "VS schakelt bemanning van bemanningsschip uit dat probeerde de Iran-blokade in de Golf van Oman te omzeilen",
+    "link": "https://thedefensepost.com/2026/12/23/us-ship-iran-blockade/",
+    "source": "The Defense Post"
+   },
+   {
+    "title_en": "Are the US and Israel shifting strategy in the war on Iran?",
+    "title_nl": "Veranderen de VS en Israël van strategie in de oorlog tegen Iran?",
+    "link": "https://www.aljazeera.com/news/2026/12/23/are-the-us-and-israel-shifting-strategy-in-war-on-iran?traffic_source=rss",
     "source": "Al Jazeera"
    },
    {
-    "title_en": "Trump, Eisenkot to discuss Iran and Syria",
-    "title_nl": "Trump en Eisenkot bespreken Iran en Syrië",
-    "link": "https://www.taipeitimes.com/News/world/archives/2026/12/23/2003869968",
-    "source": "Taipei Times"
+    "title_en": "US backs Israel on Hamas: Key takeaways from Trump-Eisenkot meeting",
+    "title_nl": "VS steunt Israël over Hamas: Belangrijkste punten uit de ontmoeting tussen Trump en Eisenkot",
+    "link": "https://www.aljazeera.com/news/2026/12/23/us-backs-israel-on-hamas-key-takeaways-from-trump-eisenkot-meeting?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Iran seizes 13th US-made MQM-170 drone using electronic warfare — IRGC",
+    "title_nl": "Iran grijpt 13e Amerikaanse MQM‑170‑drones af met elektronische oorlogsvoering — IRGC",
+    "link": "https://tass.com/world/2239841",
+    "source": "TASS"
    }
   ]
  }

@@ -538,9 +538,15 @@
  },
  {
   "date": "2026-12-23",
-  "count": 3,
-  "fighting": 3,
+  "count": 4,
+  "fighting": 4,
   "top": [
+   {
+    "title_en": "Sahel Alliance Holds Third Summit Amid Regional Insecurity",
+    "title_nl": "Sahel‑alliantie houdt derde topbijeenkomst te midden van regionale onveiligheid",
+    "link": "https://www.rfi.fr/fr/afrique/20261223-l-alliance-des-%C3%A9tats-du-sahel-tient-son-troisi%C3%A8me-sommet-sur-fond-d-ins%C3%A9curit%C3%A9-r%C3%A9gionale",
+    "source": "RFI Afrique"
+   },
    {
     "title_en": "Niger: two NGOs denounce expulsion order targeting Mahamid Arab nomads",
     "title_nl": "Niger: twee NGO's veroordelen uitzettingsbevel tegen Arabische nomaden Mahamid",

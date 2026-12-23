@@ -532,14 +532,20 @@
  },
  {
   "date": "2026-12-23",
-  "count": 1,
-  "fighting": 1,
+  "count": 2,
+  "fighting": 2,
   "top": [
    {
-    "title_en": "Kabila‑led rebels reportedly seize key town near Uvira in DR Congo",
-    "title_nl": "Kabila‑rebellen zouden volgens berichten een belangrijke stad nabij Uvira in DR Congo innemen",
-    "link": "https://www.aljazeera.com/news/2026/12/22/kabila-led-rebels-reportedly-seize-key-dr-congo-town-near-uvira?traffic_source=rss",
-    "source": "Al Jazeera"
+    "title_en": "Complaint in Belgium targets DRC President Félix Tshisekedi and brother",
+    "title_nl": "Klacht in België richt zich op president van de DRC Félix Tshisekedi en broer",
+    "link": "https://www.rfi.fr/fr/afrique/20261223-enl%C3%A8vements-d%C3%A9tentions-arbitraires-tortures-une-plainte-d%C3%A9pos%C3%A9e-en-belgique-cible-f%C3%A9lix-tshisekedi-et-son-fr%C3%A8re",
+    "source": "RFI Afrique"
+   },
+   {
+    "title_en": "DRC: thousands displaced flee fighting in Sange, South Kivu",
+    "title_nl": "DRC: duizenden ontheemden vluchten voor gevechten in Sange, Zuid-Kivu",
+    "link": "https://www.rfi.fr/fr/afrique/20261223-rdc-des-milliers-de-d%C3%A9plac%C3%A9s-fuient-les-combats-%C3%A0-sange-dans-le-sud-kivu",
+    "source": "RFI Afrique"
    }
   ]
  }
