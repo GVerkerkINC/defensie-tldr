@@ -385,37 +385,37 @@
  },
  {
   "date": "2026-12-24",
-  "count": 6,
-  "fighting": 6,
+  "count": 9,
+  "fighting": 9,
   "top": [
    {
-    "title_en": "Foreign ministers of Russia, Syria support more active economic cooperation",
-    "title_nl": "Vreemde ministers van Rusland en Syrië steunen actievere economische samenwerking",
-    "link": "https://tass.com/politics/2240247",
+    "title_en": "Israel ready to make concessions to resume talks with Syria — news portal",
+    "title_nl": "Israël bereid concessies te doen om gesprekken met Syrië te hervatten — nieuwssite",
+    "link": "https://tass.com/world/2240559",
     "source": "TASS"
    },
    {
-    "title_en": "Nepal receives bodies of UN peacekeepers killed by Israel in Syria",
-    "title_nl": "Nepal ontvangt lichamen van VN-vredeshandhavers gedood door Israël in Syrië",
-    "link": "https://www.aljazeera.com/news/2026/12/23/nepal-receives-bodies-of-un-peacekeepers-killed-by-israel-in-syria?traffic_source=rss",
+    "title_en": "Barrister Jinnah, for the defence: The case against faceless courts",
+    "title_nl": "Advocaat Jinnah, voor de verdediging: De zaak tegen anonieme rechtbanken",
+    "link": "https://www.dawn.com/news/2053269/barrister-jinnah-for-the-defence-the-case-against-faceless-courts",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "Pakistan dismisses Afghan Taliban's claim of airstrikes in North Waziristan",
+    "title_nl": "Pakistan wijst claim van Afghaanse Taliban over luchtaanvallen in Noord-Waziristan af",
+    "link": "https://www.dawn.com/news/2053453/pakistan-shrugs-off-afghan-talibans-hilarious-claims-of-airstrikes-in-north-waziristan",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "Church vandalised ahead of Christmas in Syria",
+    "title_nl": "Kerk vandalisme vóór kerst in Syrië",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/church-vandalised-ahead-of-christmas-in-syria?traffic_source=rss",
     "source": "Al Jazeera"
    },
    {
-    "title_en": "After Eisenkot talks, Trump puts Israeli withdrawal from Syria on the table",
-    "title_nl": "Na Eisenkot-gesprekken zet Trump Israëlische terugtrekking uit Syrië op de agenda",
-    "link": "https://www.aljazeera.com/news/2026/12/23/after-eisenkot-talks-trump-puts-israeli-withdrawal-from-syria-on-the-table?traffic_source=rss",
-    "source": "Al Jazeera"
-   },
-   {
-    "title_en": "Syria wants Assad regime to face justice, but returns from Russia unlikely",
-    "title_nl": "Syrië wil Assad-regime ter verantwoording roepen, maar terugkeer uit Rusland onwaarschijnlijk",
-    "link": "https://www.aljazeera.com/news/2026/12/23/syria-wants-assad-regime-to-face-justice-but-returns-from-russia-unlikely?traffic_source=rss",
-    "source": "Al Jazeera"
-   },
-   {
-    "title_en": "Trump backs Israel against Hamas, expects Israeli pullback from Syria after first meeting with Eisenkot",
-    "title_nl": "Trump steunt Israël tegen Hamas en verwacht terugtrekking uit Syrië na eerste ontmoeting met Eisenkot",
-    "link": "https://www.dawn.com/news/2053219/trump-backs-israel-against-hamas-expects-israeli-pullback-from-syria-after-first-meeting-with-eisenkot",
+    "title_en": "Pakistan Refutes Afghan Taliban Claims of Airstrikes in North Waziristan",
+    "title_nl": "Pakistan ontkent Taliban‑claims van luchtaanvallen in Noord‑Waziristan",
+    "link": "https://www.dawn.com/news/2053453/pakistan-shrugs-off-afghan-talibans-hilarious-claims-of-strikes-in-north-waziristan",
     "source": "Dawn"
    }
   ]

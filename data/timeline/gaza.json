@@ -593,38 +593,38 @@
  },
  {
   "date": "2026-12-24",
-  "count": 20,
-  "fighting": 20,
+  "count": 21,
+  "fighting": 21,
   "top": [
+   {
+    "title_en": "Israeli strike kills two in Gaza as children’s hospital generator fails",
+    "title_nl": "Israëlische aanval doodt twee in Gaza terwijl generator kinderziekenhuis uitvalt",
+    "link": "https://www.aljazeera.com/news/2026/12/24/israeli-strike-kills-two-in-gaza-as-childrens-hospital-generator-fails?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "International Stabilisation Force to deploy in Gaza by February",
+    "title_nl": "Internationale stabilisatiekracht zal tegen februari in Gaza worden ingezet",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/international-stabilisation-force-to-deploy-in-gaza-by-february?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Israel pledges to step up Gaza peace plan implementation in coming days — media",
+    "title_nl": "Israël belooft versnelling van Gaza-vredesplan in komende dagen — media",
+    "link": "https://tass.com/world/2240437",
+    "source": "TASS"
+   },
+   {
+    "title_en": "Reading Sessions Offer Gaza Children Joy and Expression",
+    "title_nl": "Leessessies geven Gazachildren vreugde en uitlaatklep",
+    "link": "https://www.aljazeera.com/news/2026/12/24/he-wants-to-tell-stories-again-how-reading-sessions-help-gaza-children?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
    {
     "title_en": "International force to deploy to Gaza by February: Board of Peace official",
     "title_nl": "Internationale troepen naar Gaza te sturen tegen februari: functionaris van Board of Peace",
     "link": "https://www.aljazeera.com/news/2026/12/23/international-force-to-deploy-to-gaza-by-february-board-of-peace-official?traffic_source=rss",
     "source": "Al Jazeera"
-   },
-   {
-    "title_en": "2027: The Year of Unfinished Wars?",
-    "title_nl": "2027: Het Jaar van Onvoltooide Oorlogen?",
-    "link": "https://www.dawn.com/news/2053293/2027-the-year-of-unfinished-wars",
-    "source": "Dawn"
-   },
-   {
-    "title_en": "Lavrov, Arab ministers see no progress in implementing Gaza ceasefire agreements",
-    "title_nl": "Lavrov en Arabische ministers zien geen vooruitgang in uitvoering staakt-het-vuren Gaza",
-    "link": "https://tass.com/politics/2240255",
-    "source": "TASS"
-   },
-   {
-    "title_en": "Settler raids and demolitions mount as Israel pushes ‘Greater Jerusalem’",
-    "title_nl": "Settler-aanvallen en sloopwerkzaamheden nemen toe terwijl Israël 'Groot-Jeruzalem' doorzet",
-    "link": "https://www.aljazeera.com/news/2026/12/23/settler-raids-and-demolitions-mount-as-israel-pushes-greater-jerusalem?traffic_source=rss",
-    "source": "Al Jazeera"
-   },
-   {
-    "title_en": "A Reader’s Guide to the International Stabilization Force in Gaza",
-    "title_nl": "Lezer’s gids voor de Internationale Stabilisatiekracht in Gaza",
-    "link": "https://thedefensepost.com/2026/12/23/gaza-stabilization-force-guide/",
-    "source": "The Defense Post"
    }
   ]
  }

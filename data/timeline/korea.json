@@ -575,9 +575,27 @@
  },
  {
   "date": "2026-12-24",
-  "count": 7,
-  "fighting": 7,
+  "count": 10,
+  "fighting": 10,
   "top": [
+   {
+    "title_en": "North Korea almost stops arms supplies to Russia in 2026 – Bloomberg",
+    "title_nl": "Noord‑Korea stopt bijna wapenleveringen aan Rusland in 2026 – Bloomberg",
+    "link": "https://www.pravda.com.ua/eng/news/2026/12/24/8069251/",
+    "source": "Ukrainska Pravda"
+   },
+   {
+    "title_en": "South Korean students protest against chief justice’s impeachment",
+    "title_nl": "Zuid-Koreaanse studenten protesteren tegen afzetting van opperrechter",
+    "link": "https://www.aljazeera.com/news/2026/12/24/south-korean-students-protest-against-chief-justices-impeachment?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "US, China agree to extend trade truce for six months despite chip tensions",
+    "title_nl": "VS en China verlengen handelsstilstand met zes maanden ondanks chipspanning",
+    "link": "https://www.dawn.com/news/2053447/us-china-agree-to-extend-trade-truce-for-six-months-despite-chip-tensions",
+    "source": "Dawn"
+   },
    {
     "title_en": "China’s warming ties with North Korea",
     "title_nl": "China warmt relaties met Noord-Korea op",
@@ -589,24 +607,6 @@
     "title_nl": "VS en China verlengen handelsakkoord met zes maanden",
     "link": "https://nos.nl/l/2645189",
     "source": "NOS Buitenland"
-   },
-   {
-    "title_en": "South Korean students protest ousting of Supreme Court chief justice",
-    "title_nl": "Zuid-Koreaanse studenten protesteren tegen verwijdering van voorzitter van het Hooggerechtshof",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/south-korean-students-protest-ousting-of-supreme-court-chief-justice?traffic_source=rss",
-    "source": "Al Jazeera"
-   },
-   {
-    "title_en": "South Korea Hires Korean Air for $104M Upgrade of Navy P-3C Data Links, Radios",
-    "title_nl": "Zuid-Korea huurt Korean Air voor $104M upgrade van P-3C-datalinks en radios",
-    "link": "https://thedefensepost.com/2026/12/23/south-korea-p-3c-upgrade/",
-    "source": "The Defense Post"
-   },
-   {
-    "title_en": "South Korea Begins $191M Radar Production to Watch Air Defense Zone",
-    "title_nl": "Zuid‑Korea start $191 mln radarproductie om luchtverdedigingszone te bewaken",
-    "link": "https://thedefensepost.com/2026/12/23/south-korea-radar-production/",
-    "source": "The Defense Post"
    }
   ]
  }

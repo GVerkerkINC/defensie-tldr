@@ -593,38 +593,38 @@
  },
  {
   "date": "2026-12-24",
-  "count": 32,
-  "fighting": 32,
+  "count": 28,
+  "fighting": 28,
   "top": [
+   {
+    "title_en": "Beijing denies brokering chip transfers to Iran",
+    "title_nl": "Peking ontkent bemiddeling bij chipoverdracht naar Iran",
+    "link": "https://tass.com/world/2240453",
+    "source": "TASS"
+   },
+   {
+    "title_en": "Qatar accuses Iran of hostile act after LNG carrier hit",
+    "title_nl": "Qatar beschuldigt Iran van vijandige daad na aanval op LNG-schip",
+    "link": "https://thedefensepost.com/2026/12/24/qatar-iran-lng-carrier/",
+    "source": "The Defense Post"
+   },
+   {
+    "title_en": "Air India expands Mumbai international operations to offset Pakistan airspace closure",
+    "title_nl": "Air India breidt internationale operaties vanuit Mumbai uit om Pakistanse luchtruimsluiting te compenseren",
+    "link": "https://www.dawn.com/news/2053463/air-india-expands-mumbai-international-operations-to-offset-pakistan-airspace-closure",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "Iran destroys US unmanned boat in Strait of Hormuz — IRGC",
+    "title_nl": "Iran vernietigt Amerikaans onbemand bootje in Straat van Hormuz — IRGC",
+    "link": "https://tass.com/world/2240393",
+    "source": "TASS"
+   },
    {
     "title_en": "Kabul’s intransigence and the future of Pakistan-Afghan relations",
     "title_nl": "Kabul's onbuigzaamheid en de toekomst van Pakistaanse-Afghaanse betrekkingen",
     "link": "https://www.dawn.com/news/2053250/kabuls-intransigence-and-the-future-of-pakistan-afghan-relations",
     "source": "Dawn"
-   },
-   {
-    "title_en": "For whom the strait tolls",
-    "title_nl": "Voor wie de zeestraat tol heft",
-    "link": "https://www.dawn.com/news/2053384/for-whom-the-strait-tolls",
-    "source": "Dawn"
-   },
-   {
-    "title_en": "Iran war live: Houthi drones target Riyadh; 4 tankers ablaze in Hormuz",
-    "title_nl": "Iran oorlog live: Houthi-drones richten zich op Riyad; 4 tankers in brand in de Straat van Hormuz",
-    "link": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz?traffic_source=rss",
-    "source": "Al Jazeera"
-   },
-   {
-    "title_en": "Will Iran and US escalate? 'The current situation is unsustainable'",
-    "title_nl": "Gaan Iran en VS escaleren? 'De huidige situatie is onhoudbaar'",
-    "link": "https://nos.nl/l/2645188",
-    "source": "NOS Buitenland"
-   },
-   {
-    "title_en": "Trump says he is in no rush to decide on resuming operations against Iran — Axios",
-    "title_nl": "Trump zegt geen haast te hebben met hervatten van operaties tegen Iran — Axios",
-    "link": "https://tass.com/world/2240315",
-    "source": "TASS"
    }
   ]
  }

@@ -593,9 +593,15 @@
  },
  {
   "date": "2026-12-24",
-  "count": 11,
-  "fighting": 11,
+  "count": 8,
+  "fighting": 8,
   "top": [
+   {
+    "title_en": "China conducts its second special law enforcement operation east of Taiwan",
+    "title_nl": "China voert tweede speciale wetshandhavingsoperatie uit ten oosten van Taiwan",
+    "link": "https://tass.com/world/2240397",
+    "source": "TASS"
+   },
    {
     "title_en": "New Taipei police apologize after motorcyclist killed in crash",
     "title_nl": "Politie New Taipei biedt excuses na dodelijk motorongeluk",
@@ -618,12 +624,6 @@
     "title_en": "What Made in Taiwan represents",
     "title_nl": "Wat Made in Taiwan vertegenwoordigt",
     "link": "https://www.taipeitimes.com/News/editorials/archives/2026/12/24/2003869997",
-    "source": "Taipei Times"
-   },
-   {
-    "title_en": "Disinformation Taiwan never sees",
-    "title_nl": "Desinformatie die Taiwan nooit ziet",
-    "link": "https://www.taipeitimes.com/News/editorials/archives/2026/12/24/2003869998",
     "source": "Taipei Times"
    }
   ]

@@ -467,26 +467,38 @@
  },
  {
   "date": "2026-12-24",
-  "count": 3,
-  "fighting": 3,
+  "count": 7,
+  "fighting": 7,
   "top": [
+   {
+    "title_en": "Myanmar Regime Stops Short of Offering Statehood to Wa Ethnic Army",
+    "title_nl": "Myanmar-regime blijft kort bij het aanbieden van staatsstatus aan Wa-etnische leger",
+    "link": "https://www.irrawaddy.com/news/ethnic-issues/myanmar-regime-stops-short-of-offering-statehood-to-wa-ethnic-army.html",
+    "source": "The Irrawaddy"
+   },
+   {
+    "title_en": "Why Myanmar Won’t Comply With World Court’s Genocide Orders",
+    "title_nl": "Waarom Myanmar de genocidbevelen van het Wereldhof niet zal opvolgen",
+    "link": "https://www.irrawaddy.com/opinion/analysis/why-myanmar-wont-comply-with-world-courts-genocide-orders.html",
+    "source": "The Irrawaddy"
+   },
+   {
+    "title_en": "‘It wasn’t easy’: The Rohingya who went to ICJ to win rare genocide ruling",
+    "title_nl": "‘Het was niet makkelijk’: Rohingya’s naar het IJzeren Hof voor zeldzame genocide-uitspraak",
+    "link": "https://www.aljazeera.com/news/2026/12/24/it-wasnt-easy-the-rohingya-who-went-to-icj-to-win-rare-genocide-ruling?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Myanmar Regime Announces 36‑Hour Christmas Ceasefire",
+    "title_nl": "Myanmar‑regime kondigt 36‑uur kerst‑wapenstilstand aan",
+    "link": "https://www.irrawaddy.com/news/burma/myanmar-regime-leader-declares-36-hour-christmas-ceasefire.html",
+    "source": "The Irrawaddy"
+   },
    {
     "title_en": "Myanmar to pause offensives over Christmas as air strikes continue",
     "title_nl": "Myanmar stopt offensieven tijdens Kerst ondanks luchtaanvallen",
     "link": "https://www.aljazeera.com/news/2026/12/23/myanmar-to-pause-offensives-over-christmas-as-air-strikes-continue?traffic_source=rss",
     "source": "Al Jazeera"
-   },
-   {
-    "title_en": "Regime-Aligned DKBA Chief Denies Role in Myanmar’s Scam Crisis",
-    "title_nl": "Regime‑gelieerde DKBA‑chef ontkent rol in scamcrisis in Myanmar",
-    "link": "https://www.irrawaddy.com/in-person/interview/regime-aligned-dkba-chief-denies-role-in-myanmars-scam-crisis.html",
-    "source": "The Irrawaddy"
-   },
-   {
-    "title_en": "Extradited Chinese Scam Kingpin Arrives in U.S.",
-    "title_nl": "Uitgegeleverde Chinese oplichter arriveert in de VS",
-    "link": "https://www.irrawaddy.com/news/myanmars-crisis-the-world/extradited-chinese-scam-kingpin-arrives-in-u-s.html",
-    "source": "The Irrawaddy"
    }
   ]
  }
