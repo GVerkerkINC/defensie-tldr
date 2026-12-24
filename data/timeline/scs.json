@@ -229,5 +229,24 @@
     "source": "TASS"
    }
   ]
+ },
+ {
+  "date": "2026-12-24",
+  "count": 2,
+  "fighting": 2,
+  "top": [
+   {
+    "title_en": "Sotto confirmed as new VP of the Philippines",
+    "title_nl": "Sotto bevestigd als nieuwe vicepresident van de Filipijnen",
+    "link": "https://www.taipeitimes.com/News/world/archives/2026/12/24/2003870036",
+    "source": "Taipei Times"
+   },
+   {
+    "title_en": "Russia’s Pacific Fleet warships conduct anti-submarine drills in South China Sea",
+    "title_nl": "Russische Pacifische Vloot voert anti-onderzeeërsoefeningen uit in Zuid-Chinese Zee",
+    "link": "https://tass.com/defense/2239701",
+    "source": "TASS"
+   }
+  ]
  }
 ]

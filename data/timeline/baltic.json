@@ -590,5 +590,42 @@
     "source": "Business AM"
    }
   ]
+ },
+ {
+  "date": "2026-12-24",
+  "count": 14,
+  "fighting": 14,
+  "top": [
+   {
+    "title_en": "Lithuania joins CAVS programme with plans for local Patria 6×6 production",
+    "title_nl": "Litouwen sluit zich aan bij CAVS-programma met plannen voor lokale Patria 6×6-productie",
+    "link": "https://www.army-technology.com/news/lithuania-cavs-programmepatria/",
+    "source": "Army Technology"
+   },
+   {
+    "title_en": "NATO jets identify Russian fighters over the Baltic",
+    "title_nl": "NATO‑vliegtuigen spotten Russische jagers boven de Baltische Zee",
+    "link": "https://ukdefencejournal.org.uk/nato-jets-identify-russian-fighters-over-the-baltic/",
+    "source": "UK Defence Journal"
+   },
+   {
+    "title_en": "Poland Orders 46 Homegrown Air Defense Radars in $2 Billion Deal",
+    "title_nl": "Polen bestelt 46 binnenlandse luchtafweer radars voor $2 miljard",
+    "link": "https://thedefensepost.com/2026/12/23/poland-air-defense-radars/",
+    "source": "The Defense Post"
+   },
+   {
+    "title_en": "Poland to deploy drone detection system along border with Russia, Belarus and Ukraine",
+    "title_nl": "Polen zet dronesensorisch systeem in langs grens met Rusland, Wit-Rusland en Oekraïne",
+    "link": "https://www.pravda.com.ua/eng/news/2026/12/23/8069159/",
+    "source": "Ukrainska Pravda"
+   },
+   {
+    "title_en": "Lithuania requires Russians and Belarusians to condemn war against Ukraine in writing",
+    "title_nl": "Litouwen vereist dat Russen en Belarussen de oorlog tegen Oekraïne schriftelijk veroordelen",
+    "link": "https://www.pravda.com.ua/eng/news/2026/12/23/8069157/",
+    "source": "Ukrainska Pravda"
+   }
+  ]
  }
 ]

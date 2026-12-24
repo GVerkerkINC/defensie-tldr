@@ -548,5 +548,42 @@
     "source": "RFI Afrique"
    }
   ]
+ },
+ {
+  "date": "2026-12-24",
+  "count": 7,
+  "fighting": 7,
+  "top": [
+   {
+    "title_en": "DRC: Government and Human Rights Commission Respond to Kidnapping and Torture Allegations",
+    "title_nl": "DRC: Regering en Mensenrechtencommissie reageren op ontvoerings- en folteringsbeschuldigingen",
+    "link": "https://www.rfi.fr/fr/afrique/20261223-rdc-le-gouvernement-et-la-cndh-r%C3%A9agissent-aux-accusations-d-enl%C3%A8vements-d%C3%A9tentions-arbitraires-et-tortures",
+    "source": "RFI Afrique"
+   },
+   {
+    "title_en": "How to Better Valorise Cassava in the DRC?",
+    "title_nl": "Hoe cassave beter te benutten in de DRC?",
+    "link": "https://www.rfi.fr/fr/podcasts/chronique-des-mati%C3%A8res-premi%C3%A8res/20261223-comment-mieux-valoriser-le-manioc-en-rdc",
+    "source": "RFI Afrique"
+   },
+   {
+    "title_en": "DR Congo: Hundreds Exposed to Radioactivity from Mines",
+    "title_nl": "DR Congo: Honderden Blootgesteld aan Radioactiviteit van Mijnen",
+    "link": "https://www.france24.com/fr/vid%C3%A9o/20261223-rd-congo-des-centaines-de-personnes-expos%C3%A9es-%C3%A0-la-radioactivit%C3%A9-des-mines",
+    "source": "France 24 Afrique"
+   },
+   {
+    "title_en": "Kenya officially Ebola-free after 42 days with no new case: Health Ministry",
+    "title_nl": "Kenia officieel Ebola-vrij na 42 dagen zonder nieuwe gevallen: Gezondheidsministerie",
+    "link": "https://www.aljazeera.com/news/2026/12/23/kenya-officially-ebola-free-after-42-days-with-no-new-case-health-ministry?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "RFI investigation: Radioactivity near cobalt mines in the DRC",
+    "title_nl": "RFI-onderzoek: Radioactiviteit nabij kobaltmijnen in de DRC",
+    "link": "https://www.france24.com/fr/vid%C3%A9o/20261223-enqu%C3%AAte-de-rfi-de-la-radioactivit%C3%A9-pr%C3%A8s-des-mines-de-cobalt-en-rdc",
+    "source": "France 24 Afrique"
+   }
+  ]
  }
 ]

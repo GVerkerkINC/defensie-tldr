@@ -590,5 +590,42 @@
     "source": "Al Jazeera"
    }
   ]
+ },
+ {
+  "date": "2026-12-24",
+  "count": 39,
+  "fighting": 39,
+  "top": [
+   {
+    "title_en": "Kabul’s intransigence and the future of Pakistan-Afghan relations",
+    "title_nl": "Kabul's onbuigzaamheid en de toekomst van Pakistaanse-Afghaanse betrekkingen",
+    "link": "https://www.dawn.com/news/2053250/kabuls-intransigence-and-the-future-of-pakistan-afghan-relations",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "Pakistan Medical Association doubts border health services' MERS‑CoV readiness",
+    "title_nl": "Pakistan Medical Association betwijfelt paraatheid van grensgezondheidsdiensten voor MERS‑CoV",
+    "link": "https://www.dawn.com/news/2053351/pakistan-medical-association-questions-countrys-preparedness-to-detect-mers-cov-at-entry-points",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "Islamabad High Court drops terror charges in PAF officer murder case",
+    "title_nl": "Islamabad High Court laat terrorbeschuldigingen vallen in moordzaak tegen PAF-officier",
+    "link": "https://www.dawn.com/news/2053307/islamabad-high-court-drops-terror-charges-in-paf-officer-murder-case",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "Russian and Polish climbers start winter ascents of Broad Peak",
+    "title_nl": "Russische en Poolse klimmers beginnen winterklimtochten op Broad Peak",
+    "link": "https://www.dawn.com/news/2053324/russian-polish-climbers-begin-winter-ascents-of-broad-peak",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "The promise of IT jobs",
+    "title_nl": "De belofte van IT‑banen",
+    "link": "https://www.dawn.com/news/2053385/the-promise-of-it-jobs",
+    "source": "Dawn"
+   }
+  ]
  }
 ]

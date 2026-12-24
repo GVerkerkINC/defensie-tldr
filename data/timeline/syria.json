@@ -382,5 +382,42 @@
     "source": "Dawn"
    }
   ]
+ },
+ {
+  "date": "2026-12-24",
+  "count": 6,
+  "fighting": 6,
+  "top": [
+   {
+    "title_en": "Foreign ministers of Russia, Syria support more active economic cooperation",
+    "title_nl": "Vreemde ministers van Rusland en Syrië steunen actievere economische samenwerking",
+    "link": "https://tass.com/politics/2240247",
+    "source": "TASS"
+   },
+   {
+    "title_en": "Nepal receives bodies of UN peacekeepers killed by Israel in Syria",
+    "title_nl": "Nepal ontvangt lichamen van VN-vredeshandhavers gedood door Israël in Syrië",
+    "link": "https://www.aljazeera.com/news/2026/12/23/nepal-receives-bodies-of-un-peacekeepers-killed-by-israel-in-syria?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "After Eisenkot talks, Trump puts Israeli withdrawal from Syria on the table",
+    "title_nl": "Na Eisenkot-gesprekken zet Trump Israëlische terugtrekking uit Syrië op de agenda",
+    "link": "https://www.aljazeera.com/news/2026/12/23/after-eisenkot-talks-trump-puts-israeli-withdrawal-from-syria-on-the-table?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Syria wants Assad regime to face justice, but returns from Russia unlikely",
+    "title_nl": "Syrië wil Assad-regime ter verantwoording roepen, maar terugkeer uit Rusland onwaarschijnlijk",
+    "link": "https://www.aljazeera.com/news/2026/12/23/syria-wants-assad-regime-to-face-justice-but-returns-from-russia-unlikely?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Trump backs Israel against Hamas, expects Israeli pullback from Syria after first meeting with Eisenkot",
+    "title_nl": "Trump steunt Israël tegen Hamas en verwacht terugtrekking uit Syrië na eerste ontmoeting met Eisenkot",
+    "link": "https://www.dawn.com/news/2053219/trump-backs-israel-against-hamas-expects-israeli-pullback-from-syria-after-first-meeting-with-eisenkot",
+    "source": "Dawn"
+   }
+  ]
  }
 ]

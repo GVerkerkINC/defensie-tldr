@@ -560,5 +560,42 @@
     "source": "Al Jazeera"
    }
   ]
+ },
+ {
+  "date": "2026-12-24",
+  "count": 11,
+  "fighting": 11,
+  "top": [
+   {
+    "title_en": "Beirut port blast: Are victims’ families closer to justice?",
+    "title_nl": "Beirutfabriekexplosie: Zijn de families van slachtoffers dichter bij gerechtigheid?",
+    "link": "https://www.aljazeera.com/news/2026/12/23/beirut-port-blast-are-victims-families-closer-to-justice?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "2027: The Year of Unfinished Wars?",
+    "title_nl": "2027: Het Jaar van Onvoltooide Oorlogen?",
+    "link": "https://www.dawn.com/news/2053293/2027-the-year-of-unfinished-wars",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "People in Lebanon adapt to protests and road closures",
+    "title_nl": "Mensen in Libanon passen zich aan aan protesten en wegsluitingen",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/people-in-lebanon-adapt-to-protests-and-road-closures?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Egypt open to working with Russia on Iranian settlement — top diplomat",
+    "title_nl": "Egypte staat open voor samenwerking met Rusland over Iraanse regeling — topdiplomaat",
+    "link": "https://tass.com/world/2240131",
+    "source": "TASS"
+   },
+   {
+    "title_en": "Israeli PM says making Turkey an enemy is not in Israel’s interest",
+    "title_nl": "Israëlische premier zegt dat Turkije tot vijand maken niet in het belang van Israël is",
+    "link": "https://ru.euronews.com/2026/12/23/israel-turkey-usa-meeting-trump",
+    "source": "ru.euronews.com"
+   }
+  ]
  }
 ]

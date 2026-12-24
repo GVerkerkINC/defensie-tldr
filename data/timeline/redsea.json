@@ -536,5 +536,42 @@
     "source": "TASS"
    }
   ]
+ },
+ {
+  "date": "2026-12-24",
+  "count": 9,
+  "fighting": 9,
+  "top": [
+   {
+    "title_en": "Saudi forces down missile, drones as Houthis claim hits on energy sites",
+    "title_nl": "Saoedische troepen neerschieten raket en drones terwijl Houthi's aanslagen op energiepunten claimen",
+    "link": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Iran war live: Houthi drones target Riyadh; 4 tankers ablaze in Hormuz",
+    "title_nl": "Iran oorlog live: Houthi-drones richten zich op Riyad; 4 tankers in brand in de Straat van Hormuz",
+    "link": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Borrowing to eat: How Yemeni families are surviving on credit",
+    "title_nl": "Lenen om te eten: Hoe Jemenitische gezinnen overleven op krediet",
+    "link": "https://www.aljazeera.com/news/2026/12/23/borrowing-to-eat-how-yemeni-families-are-surviving-on-credit?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Number of displaced people in Yemen could top 800,000 by May 2027 — UN",
+    "title_nl": "Aantal ontheemde mensen in Jemen kan tegen mei 2027 800.000 overschrijden — VN",
+    "link": "https://tass.com/world/2240245",
+    "source": "TASS"
+   },
+   {
+    "title_en": "UN Warns Yemen Displacement Could Top 800,000 by May as Fighting Spreads",
+    "title_nl": "VN waarschuwt voor meer dan 800.000 ontheemden in Jemen door voortschrijdend geweld",
+    "link": "https://thedefensepost.com/2026/12/23/yemen-displacement-fighting/",
+    "source": "The Defense Post"
+   }
+  ]
  }
 ]

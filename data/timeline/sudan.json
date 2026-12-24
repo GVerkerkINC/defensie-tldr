@@ -482,5 +482,30 @@
     "source": "ria.ru"
    }
   ]
+ },
+ {
+  "date": "2026-12-24",
+  "count": 3,
+  "fighting": 3,
+  "top": [
+   {
+    "title_en": "Russian doctors perform over 100 complex surgeries during December Sudan mission",
+    "title_nl": "Russische artsen voeren meer dan 100 complexe operaties uit tijdens missie in Soedan in december",
+    "link": "https://tass.com/society/2240203",
+    "source": "TASS"
+   },
+   {
+    "title_en": "UN Says Fighting in Sudan’s Blue Nile Has Displaced 378,000 This Year",
+    "title_nl": "VN zegt dat gevechten in Soedan’s Blauwe Nijl 378.000 mensen hebben verdreven dit jaar",
+    "link": "https://thedefensepost.com/2026/12/23/sudan-blue-nile-displaced/",
+    "source": "The Defense Post"
+   },
+   {
+    "title_en": "Egypt open to working with Russia on Iranian settlement — top diplomat",
+    "title_nl": "Egypte staat open voor samenwerking met Rusland over Iraanse regeling — topdiplomaat",
+    "link": "https://tass.com/world/2240131",
+    "source": "TASS"
+   }
+  ]
  }
 ]

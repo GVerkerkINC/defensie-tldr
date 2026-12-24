@@ -385,5 +385,36 @@
     "source": "Taipei Times"
    }
   ]
+ },
+ {
+  "date": "2026-12-24",
+  "count": 4,
+  "fighting": 4,
+  "top": [
+   {
+    "title_en": "Crewless ship starts ninety‑day US Army cargo mission",
+    "title_nl": "Bemanningsloos schip start negentigdaagse Amerikaanse legermissie",
+    "link": "https://ukdefencejournal.org.uk/crewless-ship-starts-ninety-day-us-army-cargo-mission/",
+    "source": "UK Defence Journal"
+   },
+   {
+    "title_en": "Venezuela Signs Hydrocarbon Agreements with Shell and Eneva",
+    "title_nl": "Venezuela tekent hydrocarbonen‑overeenkomsten met Shell en Eneva",
+    "link": "https://tass.com/economy/2239797",
+    "source": "TASS"
+   },
+   {
+    "title_en": "US military strike kills two on alleged drug boat in Caribbean",
+    "title_nl": "VS-militairen doden twee op vermeend drugboot in Caribisch gebied",
+    "link": "https://www.aljazeera.com/news/2026/12/23/us-military-kills-two-people-in-strike-on-alleged-drug-boat-in-caribbean?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Mexico, Venezuela open their rosters for big leaguers",
+    "title_nl": "Mexico en Venezuela openen hun lijsten voor grote spelers",
+    "link": "https://www.taipeitimes.com/News/sport/archives/2026/12/23/2003869950",
+    "source": "Taipei Times"
+   }
+  ]
  }
 ]

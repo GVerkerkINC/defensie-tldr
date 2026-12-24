@@ -572,5 +572,42 @@
     "source": "Naval News"
    }
   ]
+ },
+ {
+  "date": "2026-12-24",
+  "count": 7,
+  "fighting": 7,
+  "top": [
+   {
+    "title_en": "China’s warming ties with North Korea",
+    "title_nl": "China warmt relaties met Noord-Korea op",
+    "link": "https://www.taipeitimes.com/News/editorials/archives/2026/12/24/2003870000",
+    "source": "Taipei Times"
+   },
+   {
+    "title_en": "US and China extend trade agreement by six months",
+    "title_nl": "VS en China verlengen handelsakkoord met zes maanden",
+    "link": "https://nos.nl/l/2645189",
+    "source": "NOS Buitenland"
+   },
+   {
+    "title_en": "South Korean students protest ousting of Supreme Court chief justice",
+    "title_nl": "Zuid-Koreaanse studenten protesteren tegen verwijdering van voorzitter van het Hooggerechtshof",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/south-korean-students-protest-ousting-of-supreme-court-chief-justice?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "South Korea Hires Korean Air for $104M Upgrade of Navy P-3C Data Links, Radios",
+    "title_nl": "Zuid-Korea huurt Korean Air voor $104M upgrade van P-3C-datalinks en radios",
+    "link": "https://thedefensepost.com/2026/12/23/south-korea-p-3c-upgrade/",
+    "source": "The Defense Post"
+   },
+   {
+    "title_en": "South Korea Begins $191M Radar Production to Watch Air Defense Zone",
+    "title_nl": "Zuid‑Korea start $191 mln radarproductie om luchtverdedigingszone te bewaken",
+    "link": "https://thedefensepost.com/2026/12/23/south-korea-radar-production/",
+    "source": "The Defense Post"
+   }
+  ]
  }
 ]

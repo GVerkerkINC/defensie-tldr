@@ -464,5 +464,30 @@
     "source": "The Irrawaddy"
    }
   ]
+ },
+ {
+  "date": "2026-12-24",
+  "count": 3,
+  "fighting": 3,
+  "top": [
+   {
+    "title_en": "Myanmar to pause offensives over Christmas as air strikes continue",
+    "title_nl": "Myanmar stopt offensieven tijdens Kerst ondanks luchtaanvallen",
+    "link": "https://www.aljazeera.com/news/2026/12/23/myanmar-to-pause-offensives-over-christmas-as-air-strikes-continue?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Regime-Aligned DKBA Chief Denies Role in Myanmar’s Scam Crisis",
+    "title_nl": "Regime‑gelieerde DKBA‑chef ontkent rol in scamcrisis in Myanmar",
+    "link": "https://www.irrawaddy.com/in-person/interview/regime-aligned-dkba-chief-denies-role-in-myanmars-scam-crisis.html",
+    "source": "The Irrawaddy"
+   },
+   {
+    "title_en": "Extradited Chinese Scam Kingpin Arrives in U.S.",
+    "title_nl": "Uitgegeleverde Chinese oplichter arriveert in de VS",
+    "link": "https://www.irrawaddy.com/news/myanmars-crisis-the-world/extradited-chinese-scam-kingpin-arrives-in-u-s.html",
+    "source": "The Irrawaddy"
+   }
+  ]
  }
 ]
