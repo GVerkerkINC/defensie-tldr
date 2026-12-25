@@ -510,9 +510,21 @@
  },
  {
   "date": "2026-12-25",
-  "count": 1,
-  "fighting": 1,
+  "count": 3,
+  "fighting": 3,
   "top": [
+   {
+    "title_en": "Sudan says army clashing with RSF fighters who crossed border from Ethiopia",
+    "title_nl": "Soedan meldt gevechten tussen leger en RSF-strijders die vanuit Ethiopië zijn binnengekomen",
+    "link": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Khartoum’s Christians look to church for hope after years of Sudan war",
+    "title_nl": "Christenen in Khartoem zoeken hoop in kerk na jaren van Soedanese oorlog",
+    "link": "https://www.aljazeera.com/news/2026/12/25/khartoums-christians-look-to-church-for-hope-after-years-of-sudan-war?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
    {
     "title_en": "Ethiopia’s Abiy warns Sudan’s paramilitary RSF to stay away from border",
     "title_nl": "Ethiopië’s Abiy waarschuwt Soedanese paramilitaire RSF om de grens te mijden",

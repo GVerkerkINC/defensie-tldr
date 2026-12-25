@@ -630,9 +630,21 @@
  },
  {
   "date": "2026-12-25",
-  "count": 12,
-  "fighting": 12,
+  "count": 16,
+  "fighting": 16,
   "top": [
+   {
+    "title_en": "Lithuanian MPs call Trump envoy's ultimatum over deal with Russia blackmail",
+    "title_nl": "Litouwse parlementsleden noemen ultimatum van Trump-gezant over deal met Rusland chantage",
+    "link": "https://www.pravda.com.ua/eng/news/2026/12/25/8069411/",
+    "source": "Ukrainska Pravda"
+   },
+   {
+    "title_en": "Ukraine's ambassador: Poland to supply MiG-29 fighter jets to Ukraine early next year",
+    "title_nl": "Ambassadeur van Oekraïne: Polen levert MiG-29‑jagers aan Oekraïne begin volgend jaar",
+    "link": "https://www.pravda.com.ua/eng/news/2026/12/25/8069377/",
+    "source": "Ukrainska Pravda"
+   },
    {
     "title_en": "Kaliningrad's response would upset Europe, says governor",
     "title_nl": "Kaliningrad's reactie zou Europa niet bevallen, zegt gouverneur",
@@ -640,28 +652,16 @@
     "source": "TASS"
    },
    {
-    "title_en": "UK declines to comment on Estonia's landmine plans",
-    "title_nl": "VK weigert commentaar op Estlandse mijnenplannen",
-    "link": "https://ukdefencejournal.org.uk/uk-declines-to-comment-on-estonian-landmine-plans/",
-    "source": "UK Defence Journal"
+    "title_en": "Russian officials warn NATO of consequences if Kaliningrad is isolated",
+    "title_nl": "Russische functionarissen hebben de NAVO een strenge waarschuwing gegeven voor het geval Kaliningrad geïsoleerd raakt",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQkFHaW9wZ3Qwa0VGS0tMckJEUVVHeEFqWFhyTGJmdmdjVVI4UHNDS254RUFoTTEtdUZuSGxKLXh3UnBQdDJpRmFyMS1EQnp1WjVGcVdiVC1BcTFib1hwMzZtQ3FMWEZPZDM1bkJQSU1qLVJTR2Z0bnV4Nk5oZWNFdTB6Um51QWtYY3ZfRG5CUVM5UQ?oc=5",
+    "source": "Vietnam.vn"
    },
    {
-    "title_en": "Russia to respond if Lithuania interferes with transit to Kaliningrad Region — diplomat",
-    "title_nl": "Rusland reageert als Litouwen het transit naar Kaliningrad belemmert — diplomaat",
-    "link": "https://tass.com/politics/2240701",
-    "source": "TASS"
-   },
-   {
-    "title_en": "Russia Could Block Baltic Sea Access for Some NATO States, Lawmaker Says",
-    "title_nl": "Rusland zou toegang tot de Oostzee voor sommige NAVO‑landen kunnen blokkeren, zegt parlementariër",
-    "link": "https://tass.com/politics/2240683",
-    "source": "TASS"
-   },
-   {
-    "title_en": "Russian Foreign Ministry says EU politicians push Europe into abyss",
-    "title_nl": "Russisch ministerie van Buitenlandse Zaken zegt dat EU-politici Europa in afgrond duwen",
-    "link": "https://tass.com/politics/2240579",
-    "source": "TASS"
+    "title_en": "Poll Shows Poles Split on Permanent US Base in Poland",
+    "title_nl": "Peiling toont verdeeldheid onder Polen over permanente VS-basis in Polen",
+    "link": "https://www.pravda.com.ua/eng/news/2026/12/24/8069357/",
+    "source": "Ukrainska Pravda"
    }
   ]
  }

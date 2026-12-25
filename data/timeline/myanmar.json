@@ -504,9 +504,15 @@
  },
  {
   "date": "2026-12-25",
-  "count": 4,
-  "fighting": 4,
+  "count": 5,
+  "fighting": 5,
   "top": [
+   {
+    "title_en": "2026: A Year of Reckoning and Resilience for Myanmar",
+    "title_nl": "2026: Een jaar van afrekening en veerkracht voor Myanmar",
+    "link": "https://www.irrawaddy.com/specials/2026-a-year-of-reckoning-and-resilience-for-myanmar.html",
+    "source": "The Irrawaddy"
+   },
    {
     "title_en": "Myanmar Regime Stops Short of Offering Statehood to Wa Ethnic Army",
     "title_nl": "Myanmar-regime blijft kort bij het aanbieden van staatsstatus aan Wa-etnische leger",

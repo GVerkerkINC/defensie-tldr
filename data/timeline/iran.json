@@ -630,9 +630,27 @@
  },
  {
   "date": "2026-12-25",
-  "count": 16,
-  "fighting": 16,
+  "count": 19,
+  "fighting": 19,
   "top": [
+   {
+    "title_en": "Trump halts attacks on Iran and demands a deal",
+    "title_nl": "Trump schort aanvallen op Iran op en eist een akkoord",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdi1UOFZqcmZVcjcxdVhNNWthbEdhS1daSnJNdmI1S2EzUGh6WVhNVGZNVDlOd2owVUY4SEVmYWNicm9EZ3RKZGJ2a3pBTlZGRUptZG1vSjRlbFZoMTZsMkFTOUJadVk4ZUxKSk1TUTB6VUdkNVJSd2dPUlltTUpEcElIVW83bFU?oc=5",
+    "source": "Aurora Israel"
+   },
+   {
+    "title_en": "Did Iran use smuggled Nvidia chips on its drones to target US bases?",
+    "title_nl": "Gebruikte Iran gesmokkelde Nvidia-chips op zijn drones om VS-bases aan te vallen?",
+    "link": "https://www.aljazeera.com/news/2026/12/25/did-iran-use-smuggled-nvidia-chips-on-its-drones-to-target-us-bases?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Israeli defence minister wants Netanyahu prosecuted for Iran attack order before leaving office",
+    "title_nl": "Israëlische minister van Defensie wil Netanyahu vervolgen voor Iran-aanvalorder vóór vertrek",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORjVMWlBpVlBwMEI3Z01PMGNldlJwYi1DWmhxRGVpclduckF6WUpTSXNVdDc4by1HN3lTV25aYlY4WFZzR3FsRVdSYlVfSFJmbGhaTWVNUlZvWWttWW5aYUJzaTBleFlMT3FtX3d5ajNZLTVlX0x3Mk9qcU14ZWFtS0haYnQ3LUdfTFdvbk5ZcURPWEE5VGQ4NG1QT1prSl9VVG5pcG5zOXNkbm1qUnM2Y2N0dUtZNWZXSFRXWVczeXJuemc?oc=5",
+    "source": "Vietnam.vn"
+   },
    {
     "title_en": "Tehran backs Russia's mediation push in Persian Gulf",
     "title_nl": "Tehran steunt Rusland's bemiddelingsinitiatief in Perzische Golf",
@@ -644,24 +662,6 @@
     "title_nl": "Iran oorlog live: VS zegt Iran ‘liegt’ over tankers die mijnen raken in Hormuz",
     "link": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz?traffic_source=rss",
     "source": "Al Jazeera"
-   },
-   {
-    "title_en": "In call with Macron, Iranian president rejects cyberattack accusations",
-    "title_nl": "In telefoongesprek met Macron wijst Iraanse president cyberaanvalbeschuldigingen af",
-    "link": "https://www.aljazeera.com/news/2026/12/24/in-call-with-macron-iranian-president-rejects-cyberattack-accusations?traffic_source=rss",
-    "source": "Al Jazeera"
-   },
-   {
-    "title_en": "Iran Won't Limit Scope of Its Response to New Aggression, Ambassador Says",
-    "title_nl": "Iran Beperkt Reactie op Nieuwe Aggressie Niet, Ambassadeur Verklaart",
-    "link": "https://tass.com/world/2240917",
-    "source": "TASS"
-   },
-   {
-    "title_en": "Tehran to break through naval blockade in coming days or weeks — ambassador to Tunisia",
-    "title_nl": "Teheran wil in komende dagen of weken door maritieme blokkade breken, ambassadeur aan Tunesië",
-    "link": "https://tass.com/world/2240899",
-    "source": "TASS"
    }
   ]
  }

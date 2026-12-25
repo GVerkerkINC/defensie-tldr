@@ -419,9 +419,15 @@
  },
  {
   "date": "2026-12-25",
-  "count": 3,
-  "fighting": 3,
+  "count": 4,
+  "fighting": 4,
   "top": [
+   {
+    "title_en": "A Christmas of grief for Venezuela families six months after earthquake",
+    "title_nl": "Een verdrietige kerst voor Venezolaanse families zes maanden na aardbeving",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/a-christmas-of-grief-for-venezuela-families-six-months-after-earthquake?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
    {
     "title_en": "Rodriguez says Venezuela’s economy will double in five years",
     "title_nl": "Rodriguez zegt dat Venezuelas economie in vijf jaar zal verdubbelen",

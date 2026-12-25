@@ -588,9 +588,27 @@
  },
  {
   "date": "2026-12-25",
-  "count": 6,
-  "fighting": 6,
+  "count": 9,
+  "fighting": 9,
   "top": [
+   {
+    "title_en": "Santa Claus Visits Goma to Bring Joy Amid War",
+    "title_nl": "Kerstman bezoekt Goma om vreugde te brengen temidden van oorlog",
+    "link": "https://www.france24.com/fr/vid%C3%A9o/20261225-le-p%C3%A8re-no%C3%ABl-%C3%A0-goma-pour-faire-oublier-la-guerre-aux-enfants-et-aux-adultes",
+    "source": "France 24 Afrique"
+   },
+   {
+    "title_en": "DR Congo floods: at least 115 dead and 12 missing after torrential rains in Kinshasa",
+    "title_nl": "Overstromingen in DR Congo: minstens 115 doden en 12 vermisten na stortregen in Kinshasa",
+    "link": "https://www.france24.com/fr/afrique/20261225-rd-congo-au-moins-115-morts-12-disparus-apr%C3%A8s-pluies-diluviennes-kinshasa-rechauffement-climatique",
+    "source": "France 24 Afrique"
+   },
+   {
+    "title_en": "DRC president orders probe into alleged secret detentions and torture",
+    "title_nl": "RDC‑president start onderzoek naar vermeende geheime detenties en foltering",
+    "link": "https://www.rfi.fr/fr/afrique/20261225-rdc-le-pr%C3%A9sident-ordonne-une-enqu%C3%AAte-sur-des-accusations-de-d%C3%A9tentions-arbitraires-et-de-tortures",
+    "source": "RFI Afrique"
+   },
    {
     "title_en": "Cars swept away by flash floods in DR Congo amid deadly torrential rains",
     "title_nl": "Auto's weggespoeld door plotselinge overstromingen in DR Congo tijdens dodelijke stortregen",
@@ -601,24 +619,6 @@
     "title_en": "Floods kill at least 115 in DR Congo’s capital, affecting 5,600 households",
     "title_nl": "Overstromingen doden minstens 115 in de hoofdstad van DR Congo, 5.600 huishoudens getroffen",
     "link": "https://www.aljazeera.com/news/2026/12/25/floods-kill-at-least-115-in-dr-congos-capital-affecting-5600-households?traffic_source=rss",
-    "source": "Al Jazeera"
-   },
-   {
-    "title_en": "DRC floods in Kinshasa kill over a hundred people",
-    "title_nl": "Overstromingen in Kinshasa, DRC, doden meer dan honderd mensen",
-    "link": "https://www.rfi.fr/fr/afrique/20261224-rdc-%C3%A0-kinshasa-des-inondations-meurtri%C3%A8res-font-plus-d-une-centaine-de-morts",
-    "source": "RFI Afrique"
-   },
-   {
-    "title_en": "115 people killed in floods in Congo",
-    "title_nl": "115 mensen omgekomen bij overstromingen in Congo",
-    "link": "https://nos.nl/l/2645278",
-    "source": "NOS Buitenland"
-   },
-   {
-    "title_en": "‘Ebola hard to contain due to DRC fighting’, says Africa CDC",
-    "title_nl": "‘Ebola moeilijk te beheersen door gevechten in DRC’, zegt Africa CDC",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/ebola-hard-to-contain-due-to-drc-fighting-says-africa-cdc?traffic_source=rss",
     "source": "Al Jazeera"
    }
   ]

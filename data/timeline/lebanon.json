@@ -600,20 +600,38 @@
  },
  {
   "date": "2026-12-25",
-  "count": 2,
-  "fighting": 2,
+  "count": 9,
+  "fighting": 9,
   "top": [
    {
-    "title_en": "Drone strikes hit vehicles in former Kataib Hezbollah stronghold in Iraq",
-    "title_nl": "Droneaanvallen treffen voertuigen in voormalig Kataib Hezbollah bolwerk in Irak",
-    "link": "https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq?traffic_source=rss",
-    "source": "Al Jazeera"
+    "title_en": "Air attack on Baghdad, Iraq kills at least six Kataib Hizbullah members, source says",
+    "title_nl": "Luchtaanval op Bagdad, Irak, doodt minstens zes leden van Kataib Hizbullah, volgens bron",
+    "link": "http://spanish.peopledaily.com.cn/n3/2026/1225/c31618-20532856.html",
+    "source": "spanish.peopledaily.com.cn"
    },
    {
-    "title_en": "Hezbollah pauses protests for Christmas as Lebanon’s PM condemns rioters",
-    "title_nl": "Hezbollah pauzeert protesten voor Kerst, Libanese premier veroordeelt gewelddadigen",
-    "link": "https://www.aljazeera.com/news/2026/12/24/hezbollah-pauses-protests-for-christmas-as-lebanons-pm-condemns-rioters?traffic_source=rss",
-    "source": "Al Jazeera"
+    "title_en": "Iraq: At least five dead from drone attack on Kataib Hezbollah vehicles",
+    "title_nl": "Irak: Ten minste vijf doden door drone‑aanval op voertuigen van Kataib Hezbollah",
+    "link": "https://www.inewsgr.com/500/irak-toulachiston-pente-nekroi-apo-epithesi-drone-enantion-aftokiniton-se-propyrgio-tis-chezbolach.htm",
+    "source": "inewsgr.com"
+   },
+   {
+    "title_en": "KSIr urges Americans to stop supporting Israel in Christmas message",
+    "title_nl": "KSIr roept Amerikanen op om steun aan Israël te stoppen in kerstboodschap",
+    "link": "https://vz.ru/news/2026/12/25/1493829.html",
+    "source": "vz.ru"
+   },
+   {
+    "title_en": "Former Mossad chief reveals behind‑the‑scenes of secret operations",
+    "title_nl": "Voormalig hoofd van de Mossad onthult de coulissen van geheime operaties",
+    "link": "https://www.stiripesurse.ro/razboiul-israelului-cu-hamas-si-hezbollah-fostul-sef-al-mossadului-dezvaluie-culisele-operatiunilor-secrete_3947185",
+    "source": "stiripesurse.ro"
+   },
+   {
+    "title_en": "Live: Iran and Middle East war",
+    "title_nl": "Live: Iran en oorlog in het Midden‑Oosten",
+    "link": "https://www.elperiodico.cat/internacional/20261225/guerra-iran-estats-units-israel-ormuz-ultima-hora-directe-130265713",
+    "source": "elperiodico.cat"
    }
   ]
  }

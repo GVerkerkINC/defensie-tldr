@@ -576,9 +576,15 @@
  },
  {
   "date": "2026-12-25",
-  "count": 3,
-  "fighting": 3,
+  "count": 4,
+  "fighting": 4,
   "top": [
+   {
+    "title_en": "One person killed, 10 injured in Saudi Arabian strike on Yemen port",
+    "title_nl": "Eén persoon gedood, 10 gewond bij Saoedische aanval op haven in Jemen",
+    "link": "https://tass.com/world/2241153",
+    "source": "TASS"
+   },
    {
     "title_en": "Yemen’s children take on the burden of feeding families as war rages",
     "title_nl": "Yemense kinderen dragen de last van het voeden van families terwijl de oorlog woedt",

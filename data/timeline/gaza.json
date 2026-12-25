@@ -630,9 +630,27 @@
  },
  {
   "date": "2026-12-25",
-  "count": 13,
-  "fighting": 13,
+  "count": 16,
+  "fighting": 16,
   "top": [
+   {
+    "title_en": "‘We pray to stop war’: Gaza’s Christians mark Christmas amid uncertainty",
+    "title_nl": "‘We bidden om oorlog te stoppen’: Christenen in Gaza vieren Kerst te midden van onzekerheid",
+    "link": "https://www.aljazeera.com/news/2026/12/25/we-pray-to-stop-war-gazas-christians-mark-christmas-amid-uncertainty?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Israeli army probe finds it killed its own soldier in Gaza",
+    "title_nl": "Israëlisch legeronderzoek toont eigen soldaat gedood in Gaza",
+    "link": "https://www.aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Palestinians celebrate Christmas on occupied West Bank despite settler violence",
+    "title_nl": "Op de bezette Westoever vieren Palestijnen kerst, ondanks geweld kolonisten",
+    "link": "https://nos.nl/l/2645297",
+    "source": "NOS Buitenland"
+   },
    {
     "title_en": "Eisenkot seeks broad US Democratic support for Israel",
     "title_nl": "Eisenkot zoekt brede steun van Amerikaanse Democraten voor Israël",
@@ -644,24 +662,6 @@
     "title_nl": "Christenen in Gaza vieren vierde Kerstmis te midden van genocide",
     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/gazas-christians-mark-fourth-christmas-amid-genocide?traffic_source=rss",
     "source": "Al Jazeera"
-   },
-   {
-    "title_en": "Al Jazeera reporter shares Christmas Eve in Bethlehem",
-    "title_nl": "Al Jazeera‑reporter deelt kerstavond in Bethlehem",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/aje-onl-nf_inside-bethlehem-on-christmas-eve-with-nida-ibrahim-241226?traffic_source=rss",
-    "source": "Al Jazeera"
-   },
-   {
-    "title_en": "Three Palestinians killed in Israel’s Gaza attacks",
-    "title_nl": "Drie Palestijnen omgekomen bij Israëlische aanvallen op Gaza",
-    "link": "https://www.aa.com.tr/tr/dunya/israilin-gazzeye-yonelik-saldirilarinda-3-filistinli-hayatini-kaybetti/4170213",
-    "source": "aa.com.tr"
-   },
-   {
-    "title_en": "Children at risk of death in Gaza’s Rantisi Hospital after Israel blocked fuel supply",
-    "title_nl": "Kinderen in gevaar in Gaza’s Rantisi‑ziekenhuis na blokkade brandstof door Israël",
-    "link": "https://www.aa.com.tr/tr/dunya/israilin-yakit-girisini-engelledigi-gazzedeki-rantisi-hastanesinde-12-cocuk-olum-riskiyle-karsi-karsiya/4170226",
-    "source": "aa.com.tr"
    }
   ]
  }

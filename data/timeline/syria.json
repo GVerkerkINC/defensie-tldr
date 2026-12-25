@@ -422,9 +422,21 @@
  },
  {
   "date": "2026-12-25",
-  "count": 8,
-  "fighting": 8,
+  "count": 10,
+  "fighting": 10,
   "top": [
+   {
+    "title_en": "The language of Jesus, on the lips of Syria’s children",
+    "title_nl": "De taal van Jezus op de lippen van Syrische kinderen",
+    "link": "https://www.aljazeera.com/features/longform/2026/12/25/the-language-of-jesus-on-the-lips-of-syrias-children?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Syrians Celebrate Christmas Amid Instability",
+    "title_nl": "Syriërs vieren Kerstmis te midden van instabiliteit",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/syrians-celebrate-christmas-amid-instability?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
    {
     "title_en": "Syrian senior officer sentenced to death for torture at notorious prison",
     "title_nl": "Syrische topmilitair ter dood veroordeeld voor martelingen in beruchte gevangenis",
@@ -442,18 +454,6 @@
     "title_nl": "Twee doden, meerdere gewonden bij taxibom in Damascus",
     "link": "https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus?traffic_source=rss",
     "source": "Al Jazeera"
-   },
-   {
-    "title_en": "Israel ready to make concessions to resume talks with Syria — news portal",
-    "title_nl": "Israël bereid concessies te doen om gesprekken met Syrië te hervatten — nieuwssite",
-    "link": "https://tass.com/world/2240559",
-    "source": "TASS"
-   },
-   {
-    "title_en": "Barrister Jinnah, for the defence: The case against faceless courts",
-    "title_nl": "Advocaat Jinnah, voor de verdediging: De zaak tegen anonieme rechtbanken",
-    "link": "https://www.dawn.com/news/2053269/barrister-jinnah-for-the-defence-the-case-against-faceless-courts",
-    "source": "Dawn"
    }
   ]
  }
