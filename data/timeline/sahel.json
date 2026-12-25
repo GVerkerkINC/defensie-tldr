@@ -603,5 +603,42 @@
     "source": "RFI Afrique"
    }
   ]
+ },
+ {
+  "date": "2026-12-25",
+  "count": 9,
+  "fighting": 9,
+  "top": [
+   {
+    "title_en": "Mauritania: government spokesperson denies existence of foreign military bases in the country",
+    "title_nl": "Mauritanië: regeringswoordvoerder ontkent bestaan van buitenlandse militaire bases",
+    "link": "https://www.rfi.fr/fr/afrique/20261225-mauritanie-le-porte-parole-du-gouvernement-d%C3%A9ment-l-existence-de-bases-militaires-%C3%A9trang%C3%A8res-dans-le-pays",
+    "source": "RFI Afrique"
+   },
+   {
+    "title_en": "Burkina Faso: dozens of civilians killed in southeast villages",
+    "title_nl": "Burkina Faso: tientallen burgers gedood in dorpen in het zuidoosten",
+    "link": "https://www.rfi.fr/fr/afrique/20261224-burkina-faso-des-dizaines-de-civils-tu%C3%A9s-dans-des-villages-du-sud-est-du-pays",
+    "source": "RFI Afrique"
+   },
+   {
+    "title_en": "Nigeria closes its border with Niger over Mahamid refugee influx",
+    "title_nl": "Nigeria sluit grens met Niger vanwege Mahamid vluchtelingenstroom",
+    "link": "https://www.france24.com/fr/vid%C3%A9o/20261224-le-nig%C3%A9ria-ferme-sa-fronti%C3%A8re-avec-le-niger-face-%C3%A0-l-afflux-des-r%C3%A9fugi%C3%A9s-mahamid",
+    "source": "France 24 Afrique"
+   },
+   {
+    "title_en": "Rawalpindi Court Partly Accepts Suit Over Use of ‘Bahria’ Name",
+    "title_nl": "Rechtbank Rawalpindi accepteert gedeeltelijk rechtszaak over gebruik van naam ‘Bahria’",
+    "link": "https://www.dawn.com/news/2053499/rawalpindi-court-partly-accepts-suit-against-use-of-the-name-bahria-for-malik-riazs-housing-society",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "AES summit: European outreach criticised",
+    "title_nl": "AES‑top: Europese toenadering bekritiseerd",
+    "link": "https://www.france24.com/fr/vid%C3%A9o/20261224-sommet-de-l-aes-la-tentative-de-rapprochement-de-pays-europ%C3%A9ens-critiqu%C3%A9e",
+    "source": "France 24 Afrique"
+   }
+  ]
  }
 ]

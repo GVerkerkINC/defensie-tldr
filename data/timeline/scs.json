@@ -248,5 +248,24 @@
     "source": "Taipei Times"
    }
   ]
+ },
+ {
+  "date": "2026-12-25",
+  "count": 2,
+  "fighting": 2,
+  "top": [
+   {
+    "title_en": "China conducts its second special law enforcement operation east of Taiwan",
+    "title_nl": "China voert tweede speciale wetshandhavingsoperatie uit ten oosten van Taiwan",
+    "link": "https://tass.com/world/2240397",
+    "source": "TASS"
+   },
+   {
+    "title_en": "Sotto confirmed as new VP of the Philippines",
+    "title_nl": "Sotto bevestigd als nieuwe vicepresident van de Filipijnen",
+    "link": "https://www.taipeitimes.com/News/world/archives/2026/12/24/2003870036",
+    "source": "Taipei Times"
+   }
+  ]
  }
 ]

@@ -627,5 +627,42 @@
     "source": "Dawn"
    }
   ]
+ },
+ {
+  "date": "2026-12-25",
+  "count": 44,
+  "fighting": 44,
+  "top": [
+   {
+    "title_en": "The bailout equilibrium",
+    "title_nl": "De bailout‑evenwicht",
+    "link": "https://www.dawn.com/news/2053643/the-bailout-equilibrium",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "Suicide strike kills at least 20 at funeral in Khyber, Pakistan",
+    "title_nl": "Zelfmoordaanval doodt minstens 20 bij begrafenis in Khyber, Pakistan",
+    "link": "https://www.dawn.com/news/2053637/terrorism-again",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "Jinnah still steers Pakistan’s foreign policy",
+    "title_nl": "Jinnah blijft Pakistans buitenlands beleid sturen",
+    "link": "https://www.dawn.com/news/2053665/jinnah-still-steers-pakistans-foreign-policy",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "The Quaid’s Unfinished Brief",
+    "title_nl": "Het onafgemaakte dossier van de Quaid",
+    "link": "https://www.dawn.com/news/2053668/the-quaids-unfinished-brief",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "Gilgit-Baltistan launches health insurance for civil servants",
+    "title_nl": "Gilgit-Baltistan lanceert zorgverzekering voor ambtenaren",
+    "link": "https://www.dawn.com/news/2053645/gilgit-baltistan-govt-launches-health-insurance-programme-for-civil-servants",
+    "source": "Dawn"
+   }
+  ]
  }
 ]

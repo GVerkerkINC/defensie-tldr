@@ -416,5 +416,30 @@
     "source": "Al Jazeera"
    }
   ]
+ },
+ {
+  "date": "2026-12-25",
+  "count": 3,
+  "fighting": 3,
+  "top": [
+   {
+    "title_en": "Rodriguez says Venezuela’s economy will double in five years",
+    "title_nl": "Rodriguez zegt dat Venezuelas economie in vijf jaar zal verdubbelen",
+    "link": "https://tass.com/world/2240961",
+    "source": "TASS"
+   },
+   {
+    "title_en": "Research firm estimates death toll from Venezuela earthquakes at nearly 35,000",
+    "title_nl": "Onderzoeksbureau schat dodental na aardbevingen Venezuela op bijna 35.000",
+    "link": "https://nos.nl/l/2645282",
+    "source": "NOS Buitenland"
+   },
+   {
+    "title_en": "Gifts amid rubble: modest Christmas in Venezuela after devastating earthquake",
+    "title_nl": "Cadeautjes tussen het puin: sobere kerst in Venezuela na verwoestende aardbeving",
+    "link": "https://nos.nl/l/2645218",
+    "source": "NOS Buitenland"
+   }
+  ]
  }
 ]

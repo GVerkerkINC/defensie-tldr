@@ -627,5 +627,42 @@
     "source": "Dawn"
    }
   ]
+ },
+ {
+  "date": "2026-12-25",
+  "count": 16,
+  "fighting": 16,
+  "top": [
+   {
+    "title_en": "Tehran backs Russia's mediation push in Persian Gulf",
+    "title_nl": "Tehran steunt Rusland's bemiddelingsinitiatief in Perzische Golf",
+    "link": "https://tass.com/world/2240971",
+    "source": "TASS"
+   },
+   {
+    "title_en": "Iran war live: US says Iran ‘lying’ about tankers hitting mines in Hormuz",
+    "title_nl": "Iran oorlog live: VS zegt Iran ‘liegt’ over tankers die mijnen raken in Hormuz",
+    "link": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "In call with Macron, Iranian president rejects cyberattack accusations",
+    "title_nl": "In telefoongesprek met Macron wijst Iraanse president cyberaanvalbeschuldigingen af",
+    "link": "https://www.aljazeera.com/news/2026/12/24/in-call-with-macron-iranian-president-rejects-cyberattack-accusations?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Iran Won't Limit Scope of Its Response to New Aggression, Ambassador Says",
+    "title_nl": "Iran Beperkt Reactie op Nieuwe Aggressie Niet, Ambassadeur Verklaart",
+    "link": "https://tass.com/world/2240917",
+    "source": "TASS"
+   },
+   {
+    "title_en": "Tehran to break through naval blockade in coming days or weeks — ambassador to Tunisia",
+    "title_nl": "Teheran wil in komende dagen of weken door maritieme blokkade breken, ambassadeur aan Tunesië",
+    "link": "https://tass.com/world/2240899",
+    "source": "TASS"
+   }
+  ]
  }
 ]

@@ -609,5 +609,42 @@
     "source": "NOS Buitenland"
    }
   ]
+ },
+ {
+  "date": "2026-12-25",
+  "count": 5,
+  "fighting": 5,
+  "top": [
+   {
+    "title_en": "North Korea warns that Japan’s acquisition of nuclear weapons is fraught with catastrophe",
+    "title_nl": "Noord-Korea waarschuwt dat Japanse verwerving van kernwapens tot een catastrofe leidt",
+    "link": "https://tass.com/world/2240595",
+    "source": "TASS"
+   },
+   {
+    "title_en": "North Korea almost stops arms supplies to Russia in 2026 – Bloomberg",
+    "title_nl": "Noord‑Korea stopt bijna wapenleveringen aan Rusland in 2026 – Bloomberg",
+    "link": "https://www.pravda.com.ua/eng/news/2026/12/24/8069251/",
+    "source": "Ukrainska Pravda"
+   },
+   {
+    "title_en": "South Korean students protest against chief justice’s impeachment",
+    "title_nl": "Zuid-Koreaanse studenten protesteren tegen afzetting van opperrechter",
+    "link": "https://www.aljazeera.com/news/2026/12/24/south-korean-students-protest-against-chief-justices-impeachment?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "US, China agree to extend trade truce for six months despite chip tensions",
+    "title_nl": "VS en China verlengen handelsstilstand met zes maanden ondanks chipspanning",
+    "link": "https://www.dawn.com/news/2053447/us-china-agree-to-extend-trade-truce-for-six-months-despite-chip-tensions",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "China’s warming ties with North Korea",
+    "title_nl": "China warmt relaties met Noord-Korea op",
+    "link": "https://www.taipeitimes.com/News/editorials/archives/2026/12/24/2003870000",
+    "source": "Taipei Times"
+   }
+  ]
  }
 ]

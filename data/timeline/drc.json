@@ -585,5 +585,42 @@
     "source": "France 24 Afrique"
    }
   ]
+ },
+ {
+  "date": "2026-12-25",
+  "count": 6,
+  "fighting": 6,
+  "top": [
+   {
+    "title_en": "Cars swept away by flash floods in DR Congo amid deadly torrential rains",
+    "title_nl": "Auto's weggespoeld door plotselinge overstromingen in DR Congo tijdens dodelijke stortregen",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/cars-swept-away-by-flash-floods-in-dr-congo-amid-deadly-torrential-rains?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Floods kill at least 115 in DR Congo’s capital, affecting 5,600 households",
+    "title_nl": "Overstromingen doden minstens 115 in de hoofdstad van DR Congo, 5.600 huishoudens getroffen",
+    "link": "https://www.aljazeera.com/news/2026/12/25/floods-kill-at-least-115-in-dr-congos-capital-affecting-5600-households?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "DRC floods in Kinshasa kill over a hundred people",
+    "title_nl": "Overstromingen in Kinshasa, DRC, doden meer dan honderd mensen",
+    "link": "https://www.rfi.fr/fr/afrique/20261224-rdc-%C3%A0-kinshasa-des-inondations-meurtri%C3%A8res-font-plus-d-une-centaine-de-morts",
+    "source": "RFI Afrique"
+   },
+   {
+    "title_en": "115 people killed in floods in Congo",
+    "title_nl": "115 mensen omgekomen bij overstromingen in Congo",
+    "link": "https://nos.nl/l/2645278",
+    "source": "NOS Buitenland"
+   },
+   {
+    "title_en": "‘Ebola hard to contain due to DRC fighting’, says Africa CDC",
+    "title_nl": "‘Ebola moeilijk te beheersen door gevechten in DRC’, zegt Africa CDC",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/ebola-hard-to-contain-due-to-drc-fighting-says-africa-cdc?traffic_source=rss",
+    "source": "Al Jazeera"
+   }
+  ]
  }
 ]

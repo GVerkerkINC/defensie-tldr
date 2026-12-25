@@ -419,5 +419,42 @@
     "source": "Dawn"
    }
   ]
+ },
+ {
+  "date": "2026-12-25",
+  "count": 8,
+  "fighting": 8,
+  "top": [
+   {
+    "title_en": "Syrian senior officer sentenced to death for torture at notorious prison",
+    "title_nl": "Syrische topmilitair ter dood veroordeeld voor martelingen in beruchte gevangenis",
+    "link": "https://nos.nl/l/2645291",
+    "source": "NOS Buitenland"
+   },
+   {
+    "title_en": "Three killed, several injured in Damascus taxi explosion",
+    "title_nl": "Drie doden, meerdere gewonden bij taxibom in Damascus",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/three-killed-several-injured-in-damascus-taxi-explosion?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Two killed, several injured in car explosion in Damascus",
+    "title_nl": "Twee doden, meerdere gewonden bij taxibom in Damascus",
+    "link": "https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Israel ready to make concessions to resume talks with Syria — news portal",
+    "title_nl": "Israël bereid concessies te doen om gesprekken met Syrië te hervatten — nieuwssite",
+    "link": "https://tass.com/world/2240559",
+    "source": "TASS"
+   },
+   {
+    "title_en": "Barrister Jinnah, for the defence: The case against faceless courts",
+    "title_nl": "Advocaat Jinnah, voor de verdediging: De zaak tegen anonieme rechtbanken",
+    "link": "https://www.dawn.com/news/2053269/barrister-jinnah-for-the-defence-the-case-against-faceless-courts",
+    "source": "Dawn"
+   }
+  ]
  }
 ]

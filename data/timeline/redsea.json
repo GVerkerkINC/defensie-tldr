@@ -573,5 +573,30 @@
     "source": "The Defense Post"
    }
   ]
+ },
+ {
+  "date": "2026-12-25",
+  "count": 3,
+  "fighting": 3,
+  "top": [
+   {
+    "title_en": "Yemen’s children take on the burden of feeding families as war rages",
+    "title_nl": "Yemense kinderen dragen de last van het voeden van families terwijl de oorlog woedt",
+    "link": "https://www.aljazeera.com/news/2026/12/24/yemens-children-take-on-the-burden-of-feeding-families-as-war-rages?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Houthis claim attack on gas plant in Saudi Arabia",
+    "title_nl": "Houthi's beweren aanval op gasfabriek in Saoedi-Arabië",
+    "link": "https://tass.com/world/2240441",
+    "source": "TASS"
+   },
+   {
+    "title_en": "Saudi forces down missile, drones as Houthis claim hits on energy sites",
+    "title_nl": "Saoedische troepen neerschieten raket en drones terwijl Houthi's aanslagen op energiepunten claimen",
+    "link": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites?traffic_source=rss",
+    "source": "Al Jazeera"
+   }
+  ]
  }
 ]

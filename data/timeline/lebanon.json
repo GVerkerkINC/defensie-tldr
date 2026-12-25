@@ -597,5 +597,24 @@
     "source": "Dawn"
    }
   ]
+ },
+ {
+  "date": "2026-12-25",
+  "count": 2,
+  "fighting": 2,
+  "top": [
+   {
+    "title_en": "Drone strikes hit vehicles in former Kataib Hezbollah stronghold in Iraq",
+    "title_nl": "Droneaanvallen treffen voertuigen in voormalig Kataib Hezbollah bolwerk in Irak",
+    "link": "https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Hezbollah pauses protests for Christmas as Lebanon’s PM condemns rioters",
+    "title_nl": "Hezbollah pauzeert protesten voor Kerst, Libanese premier veroordeelt gewelddadigen",
+    "link": "https://www.aljazeera.com/news/2026/12/24/hezbollah-pauses-protests-for-christmas-as-lebanons-pm-condemns-rioters?traffic_source=rss",
+    "source": "Al Jazeera"
+   }
+  ]
  }
 ]
