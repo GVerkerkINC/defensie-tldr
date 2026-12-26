@@ -649,9 +649,15 @@
  },
  {
   "date": "2026-12-26",
-  "count": 1,
-  "fighting": 1,
+  "count": 2,
+  "fighting": 2,
   "top": [
+   {
+    "title_en": "North Korea’s leader attends opening of ski resort with daughter in tow",
+    "title_nl": "Leider van Noord‑Korea opent skiresort met dochter aan zijn zijde",
+    "link": "https://www.aljazeera.com/news/2026/12/26/north-koreas-leader-attends-opening-of-ski-resort-with-daughter-in-tow?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
    {
     "title_en": "Suspected AI hack compromises data of 860,000 travellers to South Korea",
     "title_nl": "Vermoedelijke AI-hack compromitteert gegevens van 860.000 reizigers naar Zuid-Korea",

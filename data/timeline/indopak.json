@@ -667,9 +667,27 @@
  },
  {
   "date": "2026-12-26",
-  "count": 36,
-  "fighting": 36,
+  "count": 39,
+  "fighting": 39,
   "top": [
+   {
+    "title_en": "Thousands protest in Bangladesh as Hasina plans return from exile",
+    "title_nl": "Duizenden protesteren in Bangladesh terwijl Hasina terugkeer plant vanuit ballingschap",
+    "link": "https://www.dawn.com/news/2053919/thousands-protest-in-bangladesh-as-ousted-ex-pm-hasina-plans-return-from-exile",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "Largest-draft vessel berths at Karachi Port's South Asia Pakistan Terminal",
+    "title_nl": "Grootste diepgangschip legt aan in de South Asia Pakistan Terminal van Karachi",
+    "link": "https://www.dawn.com/news/2053913/largest-draft-vessel-in-karachi-ports-history-berths-at-south-asia-pakistan-terminal",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "Illegal coal mine blast kills eight in India",
+    "title_nl": "Illegale steenkoolmijnexplosie doodt acht in India",
+    "link": "https://www.dawn.com/news/2053905/illegal-coal-mine-blast-kills-eight-in-india-reports",
+    "source": "Dawn"
+   },
    {
     "title_en": "India Picks Bharat Forge‑Led Group to Build Stealth Fighter Prototypes",
     "title_nl": "India kiest consortium onder leiding van Bharat Forge voor stealth‑jager prototypes",
@@ -681,24 +699,6 @@
     "title_nl": "India’s lange‑afstand onderwaterdrone vindt doelen tijdens proeven in de Arabische Zee",
     "link": "https://thedefensepost.com/2026/12/25/indias-long-endurance-underwater-drone-finds-targets-in-arabian-sea-dive-trials/",
     "source": "The Defense Post"
-   },
-   {
-    "title_en": "Promises and lies",
-    "title_nl": "Beloften en leugens",
-    "link": "https://www.dawn.com/news/2053840/promises-and-lies",
-    "source": "Dawn"
-   },
-   {
-    "title_en": "Towards inclusive growth",
-    "title_nl": "Naar inclusieve groei",
-    "link": "https://www.dawn.com/news/2053842/towards-inclusive-growth",
-    "source": "Dawn"
-   },
-   {
-    "title_en": "Slow recovery",
-    "title_nl": "Langzame herstel",
-    "link": "https://www.dawn.com/news/2053834/slow-recovery",
-    "source": "Dawn"
    }
   ]
  }

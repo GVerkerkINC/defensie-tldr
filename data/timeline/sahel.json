@@ -643,9 +643,21 @@
  },
  {
   "date": "2026-12-26",
-  "count": 5,
-  "fighting": 5,
+  "count": 7,
+  "fighting": 7,
   "top": [
+   {
+    "title_en": "Hundreds killed in five‑hour fight after Boko Haram attacks Chad army",
+    "title_nl": "Honderden doden na vijf uur gevecht na Boko Haram‑aanval op Tsjaadse leger",
+    "link": "https://nos.nl/l/2645393",
+    "source": "NOS Buitenland"
+   },
+   {
+    "title_en": "West African cuisine gains popularity in the United States",
+    "title_nl": "West-Afrikaanse keuken wint populariteit in de Verenigde Staten",
+    "link": "https://www.rfi.fr/fr/culture/20261226-restaurants-africains-eats-unis-essor-cuisine-ouest-africaine",
+    "source": "RFI Afrique"
+   },
    {
     "title_en": "Chad Says 56 Soldiers Killed in Boko Haram Attack Near Niger Border",
     "title_nl": "Tsjaad meldt 56 doden bij Boko Haram-aanval bij Niger-grens",
@@ -662,18 +674,6 @@
     "title_en": "Algeria chief of staff visits Niger to boost military cooperation",
     "title_nl": "Algerije chef van staf bezoekt Niger om militaire samenwerking te versterken",
     "link": "https://www.rfi.fr/fr/afrique/20261226-alg%C3%A9rie-le-chef-d-%C3%A9tat-major-en-visite-au-niger-pour-renforcer-la-coop%C3%A9ration-militaire-avec-niamey",
-    "source": "RFI Afrique"
-   },
-   {
-    "title_en": "Burkina Faso: influential pastor kidnapped by unidentified armed men in Ouagadougou",
-    "title_nl": "Burkina Faso: invloedrijke predikant ontvoerd door onbekende gewapende mannen in Ouagadougou",
-    "link": "https://www.rfi.fr/fr/afrique/20261226-burkina-faso-un-influent-pasteur-enlev%C3%A9-par-des-hommes-arm%C3%A9s-non-identifi%C3%A9s-%C3%A0-ouagadougou",
-    "source": "RFI Afrique"
-   },
-   {
-    "title_en": "Mauritania: government spokesperson denies existence of foreign military bases in the country",
-    "title_nl": "Mauritanië: regeringswoordvoerder ontkent bestaan van buitenlandse militaire bases",
-    "link": "https://www.rfi.fr/fr/afrique/20261225-mauritanie-le-porte-parole-du-gouvernement-d%C3%A9ment-l-existence-de-bases-militaires-%C3%A9trang%C3%A8res-dans-le-pays",
     "source": "RFI Afrique"
    }
   ]

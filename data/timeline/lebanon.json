@@ -637,9 +637,21 @@
  },
  {
   "date": "2026-12-26",
-  "count": 11,
-  "fighting": 11,
+  "count": 14,
+  "fighting": 14,
   "top": [
+   {
+    "title_en": "Hezbollah supporters clash with security forces in Beirut after Christmas",
+    "title_nl": "Hezbollah‑aanhangers botsen met veiligheidsdiensten in Beiroet na Kerstmis",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-clash-with-security-forces-in-beirut-after-christmas?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Government versus Hezbollah: Can Lebanon’s Political System Change?",
+    "title_nl": "Regering versus Hezbollah: Kan het Libanese politieke systeem veranderen?",
+    "link": "https://www.aljazeera.com/news/2026/12/26/government-versus-hezbollah-can-lebanons-political-system-change?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
    {
     "title_en": "Kataib Hezbollah Claims Drone Attack on US Base in Kuwait",
     "title_nl": "Kataib Hezbollah beweert drone-aanval op Amerikaanse basis in Koeweit",
@@ -657,18 +669,6 @@
     "title_nl": "Israëlische vliegtuigen vallen Hezbollah-sterkeplaatsen in Zuid-Libanon aan — persbureau",
     "link": "https://tass.com/world/2241265",
     "source": "TASS"
-   },
-   {
-    "title_en": "Why the end of UNIFIL matters for Lebanon and Israel",
-    "title_nl": "Waarom het einde van UNIFIL belangrijk is voor Libanon en Israël",
-    "link": "https://thedefensepost.com/2026/12/25/why-the-end-of-unifil-the-un-force-in-lebanon-matters/",
-    "source": "The Defense Post"
-   },
-   {
-    "title_en": "Air attack on Baghdad, Iraq kills at least six Kataib Hizbullah members, source says",
-    "title_nl": "Luchtaanval op Bagdad, Irak, doodt minstens zes leden van Kataib Hizbullah, volgens bron",
-    "link": "http://spanish.peopledaily.com.cn/n3/2026/1225/c31618-20532856.html",
-    "source": "spanish.peopledaily.com.cn"
    }
   ]
  }

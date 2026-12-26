@@ -667,8 +667,8 @@
  },
  {
   "date": "2026-12-26",
-  "count": 13,
-  "fighting": 13,
+  "count": 14,
+  "fighting": 14,
   "top": [
    {
     "title_en": "Inside the Baltic Defense Line, NATO’s Fortified Eastern Border",
@@ -683,6 +683,12 @@
     "source": "The Defense Post"
    },
    {
+    "title_en": "\"A signal to all of NATO\": Polish Defence Ministry responds to Russian missile in Finland",
+    "title_nl": "\"Een signaal aan de hele NAVO\": Poolse Defensie reageert op Russische raket in Finland",
+    "link": "https://www.pravda.com.ua/eng/news/2026/12/26/8069470/",
+    "source": "Ukrainska Pravda"
+   },
+   {
     "title_en": "Ukraine to receive two additional MiG-29 fighter jets from Poland in early 2027, possibly only one operational",
     "title_nl": "Oekraïne ontvangt begin 2027 twee extra MiG-29-gevechtsvliegtuigen uit Polen, waarvan er mogelijk slechts één vliegklaar is",
     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPc29fSHNGa0J2Y1RqSjZmek1PaGRWeGtkNmRDcG1ndkkxNWtLTnFIRWNLbXZDYmZITWxkazZIZXB0VVdrWmhqc3Nqelg5dnlvU1czTUc3bEJ5TEFsWnZiV2VVTnVic2lJNU1weGRTSXd3MHpNUW5aaEVydUV2WXpEcjhLdUg5ZlkxaHIzR2ZfOXl1TzRULXJmRjF5ZmFmMW5rUjlOZW1hdWZDTDZlZHBWb09WLUVaNngzLW55alJ1ck9MUzV3bWNJcjhTSVRickR2ZkQ2OWpmSmtJT0NLcXc?oc=5",
@@ -693,12 +699,6 @@
     "title_nl": "Druk op Kaliningrad vormt existentiële bedreiging voor Rusland – gezant",
     "link": "https://tass.com/politics/2241377",
     "source": "TASS"
-   },
-   {
-    "title_en": "NATO chief pledges stronger eastern flank defences after Finnish missile interception",
-    "title_nl": "NATO-secretaris-generaal belooft sterkere oostelijke flankverdediging na Fins raketintercept",
-    "link": "https://www.pravda.com.ua/eng/news/2026/12/25/8069437/",
-    "source": "Ukrainska Pravda"
    }
   ]
  }

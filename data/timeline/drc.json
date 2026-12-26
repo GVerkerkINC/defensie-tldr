@@ -625,9 +625,15 @@
  },
  {
   "date": "2026-12-26",
-  "count": 12,
-  "fighting": 12,
+  "count": 13,
+  "fighting": 13,
   "top": [
+   {
+    "title_en": "Ebola outbreak kills over 7,000 in DRC",
+    "title_nl": "Ebola-uitbraak doodt meer dan 7.000 in de DRC",
+    "link": "https://www.france24.com/fr/afrique/20261226-%C3%A9pid%C3%A9mie-ebola-plus-7-000-morts-14-000-cas-confirm%C3%A9s-r%C3%A9publique-d%C3%A9mocratique-du-congo",
+    "source": "France 24 Afrique"
+   },
    {
     "title_en": "Families in DR Congo grieve over Christmas after deadly floods",
     "title_nl": "Families in DR Congo rouwen tijdens Kerstmis na dodelijke overstromingen",
@@ -651,12 +657,6 @@
     "title_nl": "Dodelijke overstromingen in Kinshasa benadrukken klimaatverandering",
     "link": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-afrique-midi/20261225-inondations-meurtri%C3%A8res-%C3%A0-kinshasa-la-rdc-est-aussi-un-pays-victime-du-changement-climatique",
     "source": "RFI Afrique"
-   },
-   {
-    "title_en": "DR Congo: Santa brings smiles to Goma children despite war",
-    "title_nl": "DR Congo: Kerstman brengt glimlachen aan kinderen in Goma ondanks oorlog",
-    "link": "https://www.france24.com/fr/vid%C3%A9o/20261225-rd-congo-un-p%C3%A8re-no%C3%ABl-redonne-le-sourire-aux-enfants-de-goma-malgr%C3%A9-la-guerre",
-    "source": "France 24 Afrique"
    }
   ]
  }

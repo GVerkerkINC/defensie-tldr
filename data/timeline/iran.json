@@ -667,9 +667,15 @@
  },
  {
   "date": "2026-12-26",
-  "count": 20,
-  "fighting": 20,
+  "count": 21,
+  "fighting": 21,
   "top": [
+   {
+    "title_en": "War and Inflation Define Uncertain Future Prospects for Iranians",
+    "title_nl": "Oorlog en inflatie bepalen onzekere toekomstperspectieven voor Iraniërs",
+    "link": "https://www.aljazeera.com/news-analysis/2026/12/26/war-and-inflation-define-uncertain-future-prospects-for-iranians?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
    {
     "title_en": "Israel’s Defense Minister Seeks Criminal Probe of Netanyahu’s Iran Strike Order",
     "title_nl": "Israëlse minister vraagt strafrechtelijk onderzoek naar Netanyahu’s Iran-aanval",
@@ -693,12 +699,6 @@
     "title_nl": "Israëlische minister van Defensie roept op tot strafrechtelijk onderzoek naar premier Netanyahu over plannen om Iran aan te vallen",
     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPczQ2QkJ5X3pQQjEwbG9ZcVh0WUhKeVFmaWs1blVla1BhYmNONHlNQXJURTk2UjBOY0hKbVhXWC1VQnFQTEV5WFpqZ2Nhbm0wekFXWUhNTlphazN2VDc3dWh6V0lEd285M05zM19OTDNkZEd0OVBPSGJWMHQxOGx0MEpkVXozZnp6ZmV2bmUxTXdMYi11TUxxZllzOTJ6SUlYRHB1allqcHBDX0RhQkZpbmlZdVVuRTJFZHo3dTJGOUtGX0U?oc=5",
     "source": "Vietnam.vn"
-   },
-   {
-    "title_en": "No serious US‑Iran ceasefire talks currently under way – top Iranian diplomat",
-    "title_nl": "Geen serieuze VS‑Iran wapenstilstandsgesprekken gaande – topdiplomaat Iran",
-    "link": "https://tass.com/world/2241437",
-    "source": "TASS"
    }
   ]
  }
