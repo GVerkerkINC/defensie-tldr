@@ -664,5 +664,42 @@
     "source": "Taipei Times"
    }
   ]
+ },
+ {
+  "date": "2026-12-26",
+  "count": 9,
+  "fighting": 9,
+  "top": [
+   {
+    "title_en": "Taiwan bars China drones from its supply chain",
+    "title_nl": "Taiwan verbiedt Chinese drones in zijn toeleveringsketen",
+    "link": "https://www.taipeitimes.com/News/front/archives/2026/12/26/2003870111",
+    "source": "Taipei Times"
+   },
+   {
+    "title_en": "Taipei Metro to run non-stop on New Year’s Eve",
+    "title_nl": "Taipei Metro rijdt ononderbroken op oudejaarsavond",
+    "link": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/26/2003870124",
+    "source": "Taipei Times"
+   },
+   {
+    "title_en": "Taiwan News Quick Takes",
+    "title_nl": "Taiwan Nieuws Snelle Blik",
+    "link": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/26/2003870128",
+    "source": "Taipei Times"
+   },
+   {
+    "title_en": "Taiwan and the missing S in ESG",
+    "title_nl": "Taiwan en de ontbrekende S in ESG",
+    "link": "https://www.taipeitimes.com/News/editorials/archives/2026/12/26/2003870103",
+    "source": "Taipei Times"
+   },
+   {
+    "title_en": "US House panel touts Taiwan’s strategic role",
+    "title_nl": "US Huiscommissie prijst Taiwan's strategische rol",
+    "link": "https://www.taipeitimes.com/News/front/archives/2026/12/25/2003870060",
+    "source": "Taipei Times"
+   }
+  ]
  }
 ]

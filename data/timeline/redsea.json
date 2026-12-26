@@ -604,5 +604,24 @@
     "source": "Al Jazeera"
    }
   ]
+ },
+ {
+  "date": "2026-12-26",
+  "count": 2,
+  "fighting": 2,
+  "top": [
+   {
+    "title_en": "Air attack kills two at Yemen fuel port",
+    "title_nl": "Luchtaanval doodt twee bij brandstofhaven in Jemen",
+    "link": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "One person killed, 10 injured in Saudi Arabian strike on Yemen port",
+    "title_nl": "Eén persoon gedood, 10 gewond bij Saoedische aanval op haven in Jemen",
+    "link": "https://tass.com/world/2241153",
+    "source": "TASS"
+   }
+  ]
  }
 ]

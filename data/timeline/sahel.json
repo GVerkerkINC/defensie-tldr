@@ -640,5 +640,42 @@
     "source": "France 24 Afrique"
    }
   ]
+ },
+ {
+  "date": "2026-12-26",
+  "count": 5,
+  "fighting": 5,
+  "top": [
+   {
+    "title_en": "Chad Says 56 Soldiers Killed in Boko Haram Attack Near Niger Border",
+    "title_nl": "Tsjaad meldt 56 doden bij Boko Haram-aanval bij Niger-grens",
+    "link": "https://thedefensepost.com/2026/12/25/chad-says-56-soldiers-killed-in-boko-haram-attack-near-niger-border/",
+    "source": "The Defense Post"
+   },
+   {
+    "title_en": "LHC says disqualification binding in plea bargain cases",
+    "title_nl": "LHC bindend in vrijstellingszaken bij plea‑bargain",
+    "link": "https://www.dawn.com/news/2053872/lhc-says-disqualification-binding-in-plea-bargain-cases",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "Algeria chief of staff visits Niger to boost military cooperation",
+    "title_nl": "Algerije chef van staf bezoekt Niger om militaire samenwerking te versterken",
+    "link": "https://www.rfi.fr/fr/afrique/20261226-alg%C3%A9rie-le-chef-d-%C3%A9tat-major-en-visite-au-niger-pour-renforcer-la-coop%C3%A9ration-militaire-avec-niamey",
+    "source": "RFI Afrique"
+   },
+   {
+    "title_en": "Burkina Faso: influential pastor kidnapped by unidentified armed men in Ouagadougou",
+    "title_nl": "Burkina Faso: invloedrijke predikant ontvoerd door onbekende gewapende mannen in Ouagadougou",
+    "link": "https://www.rfi.fr/fr/afrique/20261226-burkina-faso-un-influent-pasteur-enlev%C3%A9-par-des-hommes-arm%C3%A9s-non-identifi%C3%A9s-%C3%A0-ouagadougou",
+    "source": "RFI Afrique"
+   },
+   {
+    "title_en": "Mauritania: government spokesperson denies existence of foreign military bases in the country",
+    "title_nl": "Mauritanië: regeringswoordvoerder ontkent bestaan van buitenlandse militaire bases",
+    "link": "https://www.rfi.fr/fr/afrique/20261225-mauritanie-le-porte-parole-du-gouvernement-d%C3%A9ment-l-existence-de-bases-militaires-%C3%A9trang%C3%A8res-dans-le-pays",
+    "source": "RFI Afrique"
+   }
+  ]
  }
 ]

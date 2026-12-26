@@ -664,5 +664,42 @@
     "source": "Al Jazeera"
    }
   ]
+ },
+ {
+  "date": "2026-12-26",
+  "count": 12,
+  "fighting": 12,
+  "top": [
+   {
+    "title_en": "Pope calls for end to global conflicts in Christmas message",
+    "title_nl": "Paus roept op tot einde van wereldconflicten in kerstboodschap",
+    "link": "https://www.dawn.com/news/2053851/pope-calls-for-end-to-global-conflicts-in-christmas-message",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "Israeli strikes leave widespread destruction across Gaza",
+    "title_nl": "Israëlische aanvallen veroorzaken wijdverspreide verwoesting in Gaza",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/israeli-strikes-leave-widespread-destruction-across-gaza?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Israeli hostage likely killed in 2023 IDF strike on Gaza, military says",
+    "title_nl": "Israelse gijzelaar waarschijnlijk gedood in IDF-aanval op Gaza 2023, militair meldt",
+    "link": "https://tass.com/world/2241293",
+    "source": "TASS"
+   },
+   {
+    "title_en": "Pope Leo laments suffering in Gaza, Sudan, Ukraine in Christmas blessing",
+    "title_nl": "Paus Leo betreurt lijden in Gaza, Soedan, Oekraïne in kerstzegen",
+    "link": "https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Israel's new government will not change policy toward Iran, says foreign minister",
+    "title_nl": "Israël's nieuwe regering verandert beleid ten opzichte van Iran niet, zegt minister van Buitenlandse Zaken",
+    "link": "https://tass.com/world/2241227",
+    "source": "TASS"
+   }
+  ]
  }
 ]

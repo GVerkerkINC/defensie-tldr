@@ -622,5 +622,42 @@
     "source": "Al Jazeera"
    }
   ]
+ },
+ {
+  "date": "2026-12-26",
+  "count": 12,
+  "fighting": 12,
+  "top": [
+   {
+    "title_en": "Families in DR Congo grieve over Christmas after deadly floods",
+    "title_nl": "Families in DR Congo rouwen tijdens Kerstmis na dodelijke overstromingen",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/families-in-dr-congo-grieve-over-christmas-after-deadly-floods?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "‘Everything is destroyed here’: Kinshasa residents shocked after deadly floods",
+    "title_nl": "‘Alles is hier verwoest’: bewoners Kinshasa geschokt na dodelijke overstromingen",
+    "link": "https://www.rfi.fr/fr/afrique/20261226-tout-est-d%C3%A9truit-ici-en-rdc-les-habitants-de-kinshasa-sous-le-choc-apr%C3%A8s-les-inondations-meurtri%C3%A8res",
+    "source": "RFI Afrique"
+   },
+   {
+    "title_en": "Christmas gifts bring cheer to children with Ebola in DR Congo",
+    "title_nl": "Kerstcadeaus brengen vreugde aan kinderen met ebola in DR Congo",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/christmas-gifts-bring-cheer-to-children-with-ebola-in-dr-congo?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Deadly floods in Kinshasa highlight climate change impact",
+    "title_nl": "Dodelijke overstromingen in Kinshasa benadrukken klimaatverandering",
+    "link": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-afrique-midi/20261225-inondations-meurtri%C3%A8res-%C3%A0-kinshasa-la-rdc-est-aussi-un-pays-victime-du-changement-climatique",
+    "source": "RFI Afrique"
+   },
+   {
+    "title_en": "DR Congo: Santa brings smiles to Goma children despite war",
+    "title_nl": "DR Congo: Kerstman brengt glimlachen aan kinderen in Goma ondanks oorlog",
+    "link": "https://www.france24.com/fr/vid%C3%A9o/20261225-rd-congo-un-p%C3%A8re-no%C3%ABl-redonne-le-sourire-aux-enfants-de-goma-malgr%C3%A9-la-guerre",
+    "source": "France 24 Afrique"
+   }
+  ]
  }
 ]

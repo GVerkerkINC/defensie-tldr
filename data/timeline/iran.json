@@ -664,5 +664,42 @@
     "source": "Al Jazeera"
    }
   ]
+ },
+ {
+  "date": "2026-12-26",
+  "count": 20,
+  "fighting": 20,
+  "top": [
+   {
+    "title_en": "Israel’s Defense Minister Seeks Criminal Probe of Netanyahu’s Iran Strike Order",
+    "title_nl": "Israëlse minister vraagt strafrechtelijk onderzoek naar Netanyahu’s Iran-aanval",
+    "link": "https://thedefensepost.com/2026/12/25/israels-defense-minister-seeks-criminal-probe-of-netanyahus-iran-strike-order/",
+    "source": "The Defense Post"
+   },
+   {
+    "title_en": "Kataib Hezbollah Claims Drone Attack on US Base in Kuwait",
+    "title_nl": "Kataib Hezbollah beweert drone-aanval op Amerikaanse basis in Koeweit",
+    "link": "https://thedefensepost.com/2026/12/25/kataib-hezbollah-claims-drone-attack-on-us-base-in-kuwait/",
+    "source": "The Defense Post"
+   },
+   {
+    "title_en": "Russia‑Iran relations remain at high level – top Iranian diplomat",
+    "title_nl": "Rusland‑Iran betrekkingen blijven op hoog niveau – topdiplomaat Iran",
+    "link": "https://tass.com/world/2241457",
+    "source": "TASS"
+   },
+   {
+    "title_en": "Israeli defence minister calls for criminal probe of Prime Minister Netanyahu over Iran attack plans",
+    "title_nl": "Israëlische minister van Defensie roept op tot strafrechtelijk onderzoek naar premier Netanyahu over plannen om Iran aan te vallen",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPczQ2QkJ5X3pQQjEwbG9ZcVh0WUhKeVFmaWs1blVla1BhYmNONHlNQXJURTk2UjBOY0hKbVhXWC1VQnFQTEV5WFpqZ2Nhbm0wekFXWUhNTlphazN2VDc3dWh6V0lEd285M05zM19OTDNkZEd0OVBPSGJWMHQxOGx0MEpkVXozZnp6ZmV2bmUxTXdMYi11TUxxZllzOTJ6SUlYRHB1allqcHBDX0RhQkZpbmlZdVVuRTJFZHo3dTJGOUtGX0U?oc=5",
+    "source": "Vietnam.vn"
+   },
+   {
+    "title_en": "No serious US‑Iran ceasefire talks currently under way – top Iranian diplomat",
+    "title_nl": "Geen serieuze VS‑Iran wapenstilstandsgesprekken gaande – topdiplomaat Iran",
+    "link": "https://tass.com/world/2241437",
+    "source": "TASS"
+   }
+  ]
  }
 ]

@@ -532,5 +532,42 @@
     "source": "Al Jazeera"
    }
   ]
+ },
+ {
+  "date": "2026-12-26",
+  "count": 9,
+  "fighting": 9,
+  "top": [
+   {
+    "title_en": "Pope calls for end to global conflicts in Christmas message",
+    "title_nl": "Paus roept op tot einde van wereldconflicten in kerstboodschap",
+    "link": "https://www.dawn.com/news/2053851/pope-calls-for-end-to-global-conflicts-in-christmas-message",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "New front in Sudan war: RSF attacks from neighboring Ethiopia",
+    "title_nl": "Nieuw front in oorlog Sudan: RSF valt aan vanuit buurland Ethiopië",
+    "link": "https://nos.nl/l/2645349",
+    "source": "NOS Buitenland"
+   },
+   {
+    "title_en": "Three dead in clashes on the Sudan‑Ethiopia border",
+    "title_nl": "Drie doden bij gevechten aan de grens tussen Soedan en Ethiopië",
+    "link": "https://www.france24.com/fr/vid%C3%A9o/20261225-trois-morts-dans-des-affrontements-%C3%A0-la-fronti%C3%A8re-entre-le-soudan-et-addis-abeba",
+    "source": "France 24 Afrique"
+   },
+   {
+    "title_en": "Sudan calls on African Union, Arab League to intervene due to Ethiopian attacks",
+    "title_nl": "Soedan vraagt Afrikaanse Unie en Arabische Liga om in te grijpen na Ethiopische aanvallen",
+    "link": "https://tass.com/world/2241271",
+    "source": "TASS"
+   },
+   {
+    "title_en": "Pope Leo laments suffering in Gaza, Sudan, Ukraine in Christmas blessing",
+    "title_nl": "Paus Leo betreurt lijden in Gaza, Soedan, Oekraïne in kerstzegen",
+    "link": "https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing?traffic_source=rss",
+    "source": "Al Jazeera"
+   }
+  ]
  }
 ]

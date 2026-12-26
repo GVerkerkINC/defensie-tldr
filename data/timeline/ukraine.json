@@ -664,5 +664,42 @@
     "source": "TASS"
    }
   ]
+ },
+ {
+  "date": "2026-12-26",
+  "count": 99,
+  "fighting": 99,
+  "top": [
+   {
+    "title_en": "Ukraine’s public debt reaches $247 billion by late December",
+    "title_nl": "Ukrainiës openbare schuld bereikt $247 miljard eind december",
+    "link": "https://tass.com/world/2241459",
+    "source": "TASS"
+   },
+   {
+    "title_en": "Ukraine Says Russian Ballistic Missiles Hit Kyiv Hour After Christmas Truce",
+    "title_nl": "Oekraïne meldt Russische ballistische raketten treffen Kyiv na kerstwapenstilstand",
+    "link": "https://thedefensepost.com/2026/12/25/ukraine-says-russian-ballistic-missiles-hit-kyiv-hour-after-christmas-truce/",
+    "source": "The Defense Post"
+   },
+   {
+    "title_en": "Sweden Sabotage Suspect Targeted Archer Howitzer Maker: Report",
+    "title_nl": "Zweden: verdachte sabotage richt zich op Archer-houwitserfabrikant",
+    "link": "https://thedefensepost.com/2026/12/25/sweden-sabotage-suspect-targeted-archer-howitzer-maker-report/",
+    "source": "The Defense Post"
+   },
+   {
+    "title_en": "Russia attacks Kyiv with rockets after Christmas ceasefire ends",
+    "title_nl": "Rusland valt Kyiv aan met raketten kort na kerststilstand",
+    "link": "https://nos.nl/l/2645367",
+    "source": "NOS Buitenland"
+   },
+   {
+    "title_en": "Kyiv attacked by missiles as Christmas ceasefire ends",
+    "title_nl": "Kyiv aangevallen door raketten na einde kerststilstand",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kyiv-attacked-by-missiles-as-christmas-ceasefire-ends?traffic_source=rss",
+    "source": "Al Jazeera"
+   }
+  ]
  }
 ]

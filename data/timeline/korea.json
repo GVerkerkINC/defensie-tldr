@@ -646,5 +646,18 @@
     "source": "Taipei Times"
    }
   ]
+ },
+ {
+  "date": "2026-12-26",
+  "count": 1,
+  "fighting": 1,
+  "top": [
+   {
+    "title_en": "Suspected AI hack compromises data of 860,000 travellers to South Korea",
+    "title_nl": "Vermoedelijke AI-hack compromitteert gegevens van 860.000 reizigers naar Zuid-Korea",
+    "link": "https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea?traffic_source=rss",
+    "source": "Al Jazeera"
+   }
+  ]
  }
 ]

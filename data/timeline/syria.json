@@ -456,5 +456,30 @@
     "source": "Al Jazeera"
    }
   ]
+ },
+ {
+  "date": "2026-12-26",
+  "count": 3,
+  "fighting": 3,
+  "top": [
+   {
+    "title_en": "The language of Jesus, on the lips of Syria’s children",
+    "title_nl": "De taal van Jezus op de lippen van Syrische kinderen",
+    "link": "https://www.aljazeera.com/features/longform/2026/12/25/the-language-of-jesus-on-the-lips-of-syrias-children?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Syrians Celebrate Christmas Amid Instability",
+    "title_nl": "Syriërs vieren Kerstmis te midden van instabiliteit",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/syrians-celebrate-christmas-amid-instability?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Syrian senior officer sentenced to death for torture at notorious prison",
+    "title_nl": "Syrische topmilitair ter dood veroordeeld voor martelingen in beruchte gevangenis",
+    "link": "https://nos.nl/l/2645291",
+    "source": "NOS Buitenland"
+   }
+  ]
  }
 ]

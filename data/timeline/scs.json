@@ -267,5 +267,18 @@
     "source": "Taipei Times"
    }
   ]
+ },
+ {
+  "date": "2026-12-26",
+  "count": 1,
+  "fighting": 1,
+  "top": [
+   {
+    "title_en": "Fire engulfs commercial stores in the Philippines as fireworks explode",
+    "title_nl": "Brand verwoest winkels in de Filipijnen door vuurwerkexplosie",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-clip-philippines-sogod-market-fire?traffic_source=rss",
+    "source": "Al Jazeera"
+   }
+  ]
  }
 ]

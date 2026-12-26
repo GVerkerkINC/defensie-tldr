@@ -634,5 +634,42 @@
     "source": "elperiodico.cat"
    }
   ]
+ },
+ {
+  "date": "2026-12-26",
+  "count": 11,
+  "fighting": 11,
+  "top": [
+   {
+    "title_en": "Kataib Hezbollah Claims Drone Attack on US Base in Kuwait",
+    "title_nl": "Kataib Hezbollah beweert drone-aanval op Amerikaanse basis in Koeweit",
+    "link": "https://thedefensepost.com/2026/12/25/kataib-hezbollah-claims-drone-attack-on-us-base-in-kuwait/",
+    "source": "The Defense Post"
+   },
+   {
+    "title_en": "Iraq-based militia says it attacked US base in Kuwait",
+    "title_nl": "Irakse militie beweert VS-basis in Koeweit aangevallen te hebben",
+    "link": "https://tass.com/world/2241423",
+    "source": "TASS"
+   },
+   {
+    "title_en": "Israeli aircraft attack Hezbollah strongholds in southern Lebanon — news agency",
+    "title_nl": "Israëlische vliegtuigen vallen Hezbollah-sterkeplaatsen in Zuid-Libanon aan — persbureau",
+    "link": "https://tass.com/world/2241265",
+    "source": "TASS"
+   },
+   {
+    "title_en": "Why the end of UNIFIL matters for Lebanon and Israel",
+    "title_nl": "Waarom het einde van UNIFIL belangrijk is voor Libanon en Israël",
+    "link": "https://thedefensepost.com/2026/12/25/why-the-end-of-unifil-the-un-force-in-lebanon-matters/",
+    "source": "The Defense Post"
+   },
+   {
+    "title_en": "Air attack on Baghdad, Iraq kills at least six Kataib Hizbullah members, source says",
+    "title_nl": "Luchtaanval op Bagdad, Irak, doodt minstens zes leden van Kataib Hizbullah, volgens bron",
+    "link": "http://spanish.peopledaily.com.cn/n3/2026/1225/c31618-20532856.html",
+    "source": "spanish.peopledaily.com.cn"
+   }
+  ]
  }
 ]
