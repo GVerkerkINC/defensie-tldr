@@ -280,5 +280,24 @@
     "source": "Al Jazeera"
    }
   ]
+ },
+ {
+  "date": "2026-12-27",
+  "count": 2,
+  "fighting": 2,
+  "top": [
+   {
+    "title_en": "Houthi attack on Riyadh leaves two killed, 24 others injured",
+    "title_nl": "Houthi-aanval op Riyad veroorzaakt twee doden en 24 gewonden",
+    "link": "https://tass.com/world/2241521",
+    "source": "TASS"
+   },
+   {
+    "title_en": "Fire engulfs commercial stores in the Philippines as fireworks explode",
+    "title_nl": "Brand verwoest winkels in de Filipijnen door vuurwerkexplosie",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-clip-philippines-sogod-market-fire?traffic_source=rss",
+    "source": "Al Jazeera"
+   }
+  ]
  }
 ]

@@ -701,5 +701,42 @@
     "source": "Vietnam.vn"
    }
   ]
+ },
+ {
+  "date": "2026-12-27",
+  "count": 15,
+  "fighting": 15,
+  "top": [
+   {
+    "title_en": "Tehran hosts Quad on Afghanistan with China, Russia, Pakistan",
+    "title_nl": "Tehran organiseert Quad over Afghanistan met China, Rusland, Pakistan",
+    "link": "https://www.dawn.com/news/2054079/tehran-quad-amp-afghanistan",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "Israel says it killed Hezbollah chief of staff, protests flare in Beirut",
+    "title_nl": "Israël zegt Hezbollah-chef van staf te hebben gedood, protesten in Beiroet",
+    "link": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Iran says oil tanker ablaze after sea mine collision in Hormuz",
+    "title_nl": "Iran meldt brandende olietanker na mijnbotsing in Hormuz",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Iraq authorities vow to respond 'with iron fist' after pro-Iran group's threats",
+    "title_nl": "Irakse autoriteiten beloven 'met ijzeren vuist' te reageren na bedreigingen van pro-Iraanse groep",
+    "link": "https://www.dawn.com/news/2053946/iraq-authorities-vow-to-respond-with-iron-fist-after-pro-iran-groups-threats",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "Iraq authorities vow to respond ‘with iron fist’ after pro‑Iran group threats",
+    "title_nl": "Irakse autoriteiten beloven ‘met ijzeren vuist’ te reageren na bedreigingen van pro‑Iran groep",
+    "link": "https://www.dawn.com/news/2053946/iraq-authorities-vow-to-respond-with-iron-fist-after-pro-iran-group-threats",
+    "source": "Dawn"
+   }
+  ]
  }
 ]

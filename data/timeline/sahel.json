@@ -677,5 +677,42 @@
     "source": "RFI Afrique"
    }
   ]
+ },
+ {
+  "date": "2026-12-27",
+  "count": 6,
+  "fighting": 6,
+  "top": [
+   {
+    "title_en": "Hundreds killed in five‑hour fight after Boko Haram attacks Chad army",
+    "title_nl": "Honderden doden na vijf uur gevecht na Boko Haram‑aanval op Tsjaadse leger",
+    "link": "https://nos.nl/l/2645393",
+    "source": "NOS Buitenland"
+   },
+   {
+    "title_en": "West African cuisine gains popularity in the United States",
+    "title_nl": "West-Afrikaanse keuken wint populariteit in de Verenigde Staten",
+    "link": "https://www.rfi.fr/fr/culture/20261226-restaurants-africains-eats-unis-essor-cuisine-ouest-africaine",
+    "source": "RFI Afrique"
+   },
+   {
+    "title_en": "Chad Says 56 Soldiers Killed in Boko Haram Attack Near Niger Border",
+    "title_nl": "Tsjaad meldt 56 doden bij Boko Haram-aanval bij Niger-grens",
+    "link": "https://thedefensepost.com/2026/12/25/chad-says-56-soldiers-killed-in-boko-haram-attack-near-niger-border/",
+    "source": "The Defense Post"
+   },
+   {
+    "title_en": "LHC says disqualification binding in plea bargain cases",
+    "title_nl": "LHC bindend in vrijstellingszaken bij plea‑bargain",
+    "link": "https://www.dawn.com/news/2053872/lhc-says-disqualification-binding-in-plea-bargain-cases",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "Algeria chief of staff visits Niger to boost military cooperation",
+    "title_nl": "Algerije chef van staf bezoekt Niger om militaire samenwerking te versterken",
+    "link": "https://www.rfi.fr/fr/afrique/20261226-alg%C3%A9rie-le-chef-d-%C3%A9tat-major-en-visite-au-niger-pour-renforcer-la-coop%C3%A9ration-militaire-avec-niamey",
+    "source": "RFI Afrique"
+   }
+  ]
  }
 ]

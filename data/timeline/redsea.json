@@ -623,5 +623,42 @@
     "source": "TASS"
    }
   ]
+ },
+ {
+  "date": "2026-12-27",
+  "count": 6,
+  "fighting": 6,
+  "top": [
+   {
+    "title_en": "Houthi strike kills seven at Yemen school shelter",
+    "title_nl": "Houthi-aanval doodt zeven in schoolopvang in Jemen",
+    "link": "https://www.dawn.com/news/2054061/houthi-strike-kills-seven-at-yemen-school-shelter",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "Israeli attacks in Sana'a: Israel targets Houthi leaders",
+    "title_nl": "Israëlische aanvallen in Sana'a: Israël richt zich op Houthi-leiders",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNS1pkVkVSQjdFZnBFUFg2YmlyeTFHWGpwVTRpRU9CWUF5MHN4WFFuWElldHBET05nME1aYV9zTjJPVlZURnBrYWRkWXMtSGp4ZUhPT2JIa2hkdFhzb1J0cWQ2Y2lHNWprZXQxU2ZrOHdNSTFKakNybVAxcHh0dTZzMlFFOVNvSS1YNmNWSy1n?oc=5",
+    "source": "Aurora Israel"
+   },
+   {
+    "title_en": "2 women killed, 24 injured in Riyadh by debris from intercepted Houthi missile",
+    "title_nl": "2 vrouwen gedood, 24 gewond in Riyadh door puin van onderschepte Houthi-missie",
+    "link": "https://www.dawn.com/news/2053952/2-women-killed-24-injured-in-riyadh-by-debris-from-intercepted-houthi-missile",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
+    "title_nl": "Missielood puin doodt twee vrouwen in Riyadh terwijl gevechten in Jemen intensiveren",
+    "link": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Houthi attack on Riyadh leaves two killed, 24 others injured",
+    "title_nl": "Houthi-aanval op Riyad veroorzaakt twee doden en 24 gewonden",
+    "link": "https://tass.com/world/2241521",
+    "source": "TASS"
+   }
+  ]
  }
 ]

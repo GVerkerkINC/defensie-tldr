@@ -701,5 +701,42 @@
     "source": "Aurora Israel"
    }
   ]
+ },
+ {
+  "date": "2026-12-27",
+  "count": 17,
+  "fighting": 17,
+  "top": [
+   {
+    "title_en": "Ceasefire Still Fails as Bloodshed Continues in Gaza, 11 Dead Including a Girl",
+    "title_nl": "Wapenstilstand faalt, bloedvergieten gaat door in Gaza, 11 doden inclusief meisje",
+    "link": "https://www.ratopati.com/story/614400/bloodshed-in-gaza-continues-despite-ceasefire-11-more-people-including-a-girl-die",
+    "source": "ratopati.com"
+   },
+   {
+    "title_en": "Israel Says It Has Killed a Hamas Leader",
+    "title_nl": "Israël meldt dat het een Hamas-leider heeft gedood",
+    "link": "https://www.rtn.ch/rtn/Actualite/Monde/20261227-Gaza-Israel-annonce-avoir-tue-un-dirigeant-du-Hamas.html",
+    "source": "rtn.ch"
+   },
+   {
+    "title_en": "Israeli Attack in Gaza Kills 11 Including a Child",
+    "title_nl": "Israëlische aanval in Gaza doodt 11, inclusief kind",
+    "link": "https://www.annapurnapost.com/story/514093/",
+    "source": "annapurnapost.com"
+   },
+   {
+    "title_en": "Israeli strikes kill child and eight others in Gaza",
+    "title_nl": "Israëlische aanvallen doden kind en acht anderen in Gaza",
+    "link": "https://www.dawn.com/news/2054063/israeli-strikes-kill-child-eight-others-in-gaza",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "Hezbollah Chief of Staff Killed in Attack",
+    "title_nl": "Hoofd Staf van Hezbollah gedood bij aanval",
+    "link": "https://www.stcn.com/article/detail/4397203.html",
+    "source": "stcn.com"
+   }
+  ]
  }
 ]

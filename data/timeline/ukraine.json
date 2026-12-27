@@ -701,5 +701,42 @@
     "source": "Ukrainska Pravda"
    }
   ]
+ },
+ {
+  "date": "2026-12-27",
+  "count": 77,
+  "fighting": 77,
+  "top": [
+   {
+    "title_en": "Ukraine Moves All Planned Strikes onto DELTA Targeting Hub",
+    "title_nl": "Oekraïne verplaatst alle geplande aanvallen naar DELTA-doelhub",
+    "link": "https://ukdefencejournal.org.uk/ukraine-moves-all-planned-strikes-onto-delta-targeting-hub/",
+    "source": "UK Defence Journal"
+   },
+   {
+    "title_en": "Poland Says Russian Drone Flew 20 Kilometers Into Its Airspace Before Crashing",
+    "title_nl": "Polen zegt dat Russische drone 20 kilometer het luchtruim binnenvloog voor crash",
+    "link": "https://thedefensepost.com/2026/12/26/poland-says-russian-drone-flew-20-kilometers-into-its-airspace-before-crashing/",
+    "source": "The Defense Post"
+   },
+   {
+    "title_en": "Russia bombards Kyiv after Christmas truce expires",
+    "title_nl": "Rusland bombardeert Kiev na afloop van kerstwapenstilstand",
+    "link": "https://www.dawn.com/news/2054064/russia-bombards-kyiv-after-christmas-truce-expires",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "London eyeing extension of second loan to Kiev backed by Russian assets — PM",
+    "title_nl": "Londen overweegt uitbreiding van tweede lening aan Kiev met Russische activa — PM",
+    "link": "https://tass.com/world/2241575",
+    "source": "TASS"
+   },
+   {
+    "title_en": "Ukrainian FP-7 missile reportedly strikes Russian electronics plant in Bryansk Oblast",
+    "title_nl": "Ukrainese FP-7-raket zou Russische elektronicafabriek in Oblast Brjansk hebben geraakt",
+    "link": "https://kyivindependent.com/ukrainian-fp-7-missile-reportedly-strikes-russian-electronics-manufacturing-plant-in-bryansk-oblast/",
+    "source": "Kyiv Independent"
+   }
+  ]
  }
 ]

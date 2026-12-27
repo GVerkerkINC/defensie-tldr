@@ -665,5 +665,42 @@
     "source": "Al Jazeera"
    }
   ]
+ },
+ {
+  "date": "2026-12-27",
+  "count": 6,
+  "fighting": 6,
+  "top": [
+   {
+    "title_en": "South Korea and US conducted about 150 major drills in 2026",
+    "title_nl": "Zuid‑Korea en VS voerden circa 150 grote oefeningen uit in 2026",
+    "link": "https://thedefensepost.com/2026/12/26/south-korea-us-held-about-150-major-combined-drills-in-2026-report/",
+    "source": "The Defense Post"
+   },
+   {
+    "title_en": "RFCORE to supply 3D AESA radar for South Korean",
+    "title_nl": "RFCORE levert 3D AESA-radar voor Zuid-Korea",
+    "link": "https://www.army-technology.com/news/rfcore-3d-aesa-radar-south-korea/",
+    "source": "Army Technology"
+   },
+   {
+    "title_en": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
+    "title_nl": "Oekraïne beschuldigt Rusland van het afvuren van Noord-Koreaanse raketten op het elektriciteitscentrale in Kiev",
+    "link": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Kim Jong Un opens new ski resort near Chinese border",
+    "title_nl": "Kim Jong Un opent nieuw skiresort bij Chinese grens",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kim-jong-un-opens-new-ski-resort-aimed-at-boosting-north-korea-tourism?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Hanwha Systems Wins $48.5M Contract to Jam North Korean Drones at Border",
+    "title_nl": "Hanwha Systems wint contract ter waarde van $48,5 miljoen om Noord-Koreaanse drones te storen bij de grens",
+    "link": "https://thedefensepost.com/2026/12/26/hanwha-systems-wins-48-5m-contract-to-jam-north-korean-drones-at-border/",
+    "source": "The Defense Post"
+   }
+  ]
  }
 ]

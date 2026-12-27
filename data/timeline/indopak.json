@@ -701,5 +701,42 @@
     "source": "The Defense Post"
    }
   ]
+ },
+ {
+  "date": "2026-12-27",
+  "count": 42,
+  "fighting": 42,
+  "top": [
+   {
+    "title_en": "Broken Record: First India‑Pakistan War, Gilgit Freedom, Forced Conversions",
+    "title_nl": "Gebroken Record: Eerste India‑Pakistanoorlog, Gilgit Vrijheid, Gedwongen Bekeringen",
+    "link": "https://www.dawn.com/news/2053902/broken-record-the-first-india-pakistan-war-gilgit-wins-freedom-and-forced-conversions",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "Smokers’ Corner: Lessons of Underdog Economics in Pakistan’s Cola Market",
+    "title_nl": "Rokershoek: Lessen van Underdog‑economie in de Pakistaanse Cola‑markt",
+    "link": "https://www.dawn.com/news/2053658/smokers-corner-the-lessons-of-underdog-economics",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "Pakistan Railways reports profit growth over three years",
+    "title_nl": "Pakistan Railways meldt winstgroei over drie jaar",
+    "link": "https://www.dawn.com/news/2054019/pakistan-railways-claims-positive-trajectory-in-its-financial-performance",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "PM praises Benazir Bhutto’s contributions to democracy",
+    "title_nl": "Premier prijst bijdragen Benazir Bhutto aan democratie",
+    "link": "https://www.dawn.com/news/2054045/pm-lauds-benazir-bhuttos-services-to-democracy",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "Tehran hosts Quad on Afghanistan with China, Russia, Pakistan",
+    "title_nl": "Tehran organiseert Quad over Afghanistan met China, Rusland, Pakistan",
+    "link": "https://www.dawn.com/news/2054079/tehran-quad-amp-afghanistan",
+    "source": "Dawn"
+   }
+  ]
  }
 ]

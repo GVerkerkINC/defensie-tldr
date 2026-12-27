@@ -701,5 +701,42 @@
     "source": "TASS"
    }
   ]
+ },
+ {
+  "date": "2026-12-27",
+  "count": 10,
+  "fighting": 10,
+  "top": [
+   {
+    "title_en": "Poland Says Russian Drone Flew 20 Kilometers Into Its Airspace Before Crashing",
+    "title_nl": "Polen zegt dat Russische drone 20 kilometer het luchtruim binnenvloog voor crash",
+    "link": "https://thedefensepost.com/2026/12/26/poland-says-russian-drone-flew-20-kilometers-into-its-airspace-before-crashing/",
+    "source": "The Defense Post"
+   },
+   {
+    "title_en": "Poland’s Rzeszow Airport resumes operations after temporary closure",
+    "title_nl": "Polen’s luchthaven Rzeszów hervat na werking na tijdelijke sluiting",
+    "link": "https://tass.com/economy/2241573",
+    "source": "TASS"
+   },
+   {
+    "title_en": "Poland and Finland report new Russian military airspace violations",
+    "title_nl": "Polen en Finland melden nieuwe Russische luchtinbreuken",
+    "link": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Russian drone violates Polish airspace before crashing, officials say",
+    "title_nl": "Russische drone schendt Poolse luchtruim voordat hij neerstort, zeggen functionarissen",
+    "link": "https://kyivindependent.com/russian-drone-violates-polish-airspace-officials-say/",
+    "source": "Kyiv Independent"
+   },
+   {
+    "title_en": "Polish fighter jets intercept Russian aircraft over Baltic Sea",
+    "title_nl": "Politseijets onderscheppen Russische vliegtuigen boven de Oostzee",
+    "link": "https://kyivindependent.com/polish-fighter-jets-intercept-russian-aircraft-over-baltic-sea/",
+    "source": "Kyiv Independent"
+   }
+  ]
  }
 ]

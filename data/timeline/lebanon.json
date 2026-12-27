@@ -671,5 +671,42 @@
     "source": "TASS"
    }
   ]
+ },
+ {
+  "date": "2026-12-27",
+  "count": 24,
+  "fighting": 24,
+  "top": [
+   {
+    "title_en": "Israeli strike on Hezbollah commander threatens fragile truce",
+    "title_nl": "Israëlische aanval op Hezbollah-commander bedreigt fragiele wapenstilstand",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israeli-strike-targeting-hezbollah-commander-threatens-fragile-truce-2?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Israel says Hezbollah chief of staff targeted in strike near Beirut",
+    "title_nl": "Israël meldt dat Hezbollah-stafchef werd aangevallen nabij Beiroet",
+    "link": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Beirut airport to suspend flights as Hezbollah stages longest sit-in yet",
+    "title_nl": "Beiroetse luchthaven stopt vluchten door Hezbollah‑zetel",
+    "link": "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Lebanese Armed Forces demand Hezbollah reopen highway to Beirut Airport",
+    "title_nl": "Libanese strijdkrachten eisen dat Hezbollah snelweg naar luchthaven Beiroet heropent",
+    "link": "https://tass.com/world/2241571",
+    "source": "TASS"
+   },
+   {
+    "title_en": "Israel says it killed Hezbollah chief of staff, protests flare in Beirut",
+    "title_nl": "Israël zegt Hezbollah-chef van staf te hebben gedood, protesten in Beiroet",
+    "link": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss",
+    "source": "Al Jazeera"
+   }
+  ]
  }
 ]

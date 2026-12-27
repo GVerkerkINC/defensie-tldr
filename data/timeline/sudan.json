@@ -569,5 +569,42 @@
     "source": "NOS Buitenland"
    }
   ]
+ },
+ {
+  "date": "2026-12-27",
+  "count": 7,
+  "fighting": 7,
+  "top": [
+   {
+    "title_en": "Could Sudan’s eastern front trigger a wider regional conflict?",
+    "title_nl": "Kan het oostfront van Soedan een bredere regionale oorlog ontketenen?",
+    "link": "https://www.aljazeera.com/news/2026/12/27/could-sudans-eastern-front-trigger-a-wider-regional-conflict?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "South Sudanese refugee honoured as ‘Poet of the Year’ in Kenya",
+    "title_nl": "Soedanese vluchteling uitgeroepen tot ‘Poet of the Year’ in Kenia",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/south-sudanese-refugee-honoured-as-poet-of-the-year-in-kenya?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Sudan Calls RSF Border Attack a ‘Declaration of War’ by Ethiopia",
+    "title_nl": "Soedan noemt RSF-grensaanval een ‘oorlogsverklaring’ van Ethiopië",
+    "link": "https://thedefensepost.com/2026/12/26/sudan-calls-rsf-border-attack-a-declaration-of-war-by-ethiopia/",
+    "source": "The Defense Post"
+   },
+   {
+    "title_en": "Pope warns of war in Ukraine and AI threats in Christmas address",
+    "title_nl": "Paus waarschuwt voor oorlog in Oekraïne en AI-bedreigingen in kersttoespraak",
+    "link": "https://www.pravda.com.ua/eng/news/2026/12/26/8069506/",
+    "source": "Ukrainska Pravda"
+   },
+   {
+    "title_en": "‘Declaration of war’: What’s happening along the Sudan-Ethiopia border?",
+    "title_nl": "‘Oorlogsverklaring’: Wat gebeurt er langs de grens Sudan-Ethiopië?",
+    "link": "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border?traffic_source=rss",
+    "source": "Al Jazeera"
+   }
+  ]
  }
 ]

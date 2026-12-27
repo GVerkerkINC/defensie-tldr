@@ -659,5 +659,42 @@
     "source": "RFI Afrique"
    }
   ]
+ },
+ {
+  "date": "2026-12-27",
+  "count": 7,
+  "fighting": 7,
+  "top": [
+   {
+    "title_en": "DRC: investigators blocked from probing alleged arbitrary detentions and torture",
+    "title_nl": "DRC: onderzoekers geblokkeerd bij onderzoek naar vermeende willekeurige detenties en foltering",
+    "link": "https://www.rfi.fr/fr/afrique/20261227-rdc-les-enqu%C3%AAteurs-sur-les-accusations-de-d%C3%A9tentions-arbitraires-et-de-tortures-refoul%C3%A9s",
+    "source": "RFI Afrique"
+   },
+   {
+    "title_en": "DRC: In Kinshasa, residents organize solidarity after deadly floods",
+    "title_nl": "DRC: In Kinshasa organiseert solidariteit onder bewoners na dodelijke overstromingen",
+    "link": "https://www.rfi.fr/fr/afrique/20261226-rdc-%C3%A0-kinshasa-la-solidarit%C3%A9-s-organise-entre-habitants-apr%C3%A8s-les-inondations-meurtri%C3%A8res",
+    "source": "RFI Afrique"
+   },
+   {
+    "title_en": "DRC Ebola outbreak exceeds 7,000 deaths, most lethal in country",
+    "title_nl": "DRC-epidemie Ebola overschrijdt 7.000 doden, dodelijkst in land",
+    "link": "https://www.rfi.fr/fr/afrique/20261226-rdc-l-%C3%A9pid%C3%A9mie-d-ebola-fait-plus-de-7000-morts-la-plus-meutri%C3%A8re-du-pays",
+    "source": "RFI Afrique"
+   },
+   {
+    "title_en": "Ebola death toll surpasses 7,000 in DR Congo",
+    "title_nl": "Ebola-doden toll overschrijdt 7.000 in DR Congo",
+    "link": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Ebola outbreak kills over 7,000 in DRC",
+    "title_nl": "Ebola-uitbraak doodt meer dan 7.000 in de DRC",
+    "link": "https://www.france24.com/fr/afrique/20261226-%C3%A9pid%C3%A9mie-ebola-plus-7-000-morts-14-000-cas-confirm%C3%A9s-r%C3%A9publique-d%C3%A9mocratique-du-congo",
+    "source": "France 24 Afrique"
+   }
+  ]
  }
 ]
