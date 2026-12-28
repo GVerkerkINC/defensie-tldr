@@ -660,5 +660,42 @@
     "source": "TASS"
    }
   ]
+ },
+ {
+  "date": "2026-12-28",
+  "count": 8,
+  "fighting": 8,
+  "top": [
+   {
+    "title_en": "Yemen’s Red Sea Fuel Imports Fell 70 Percent Amid Houthi Shipping War, Study Says",
+    "title_nl": "Yemen's brandstofimporten via Rode Zee daalden 70% door Houthi-scheepvaartoorlog, studie meldt",
+    "link": "https://thedefensepost.com/2026/12/27/yemens-red-sea-fuel-imports-fell-70-percent-amid-houthi-shipping-war-study-says/",
+    "source": "The Defense Post"
+   },
+   {
+    "title_en": "Houthi missile debris kills 2 in Riyadh",
+    "title_nl": "Houthi-missielrestanten doden 2 in Riyadh",
+    "link": "https://www.taipeitimes.com/News/world/archives/2026/12/28/2003870217",
+    "source": "Taipei Times"
+   },
+   {
+    "title_en": "Houthis launch 14 ballistic missiles and drones towards Taiz",
+    "title_nl": "Houthi's lanceren 14 ballistische raketten en drones richting Taiz",
+    "link": "https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Houthis deliver strikes on facilities in Riyadh, Jeddah and Jizan",
+    "title_nl": "Houthi's voeren aanvallen uit op faciliteiten in Riyad, Jeddah en Jizan",
+    "link": "https://tass.com/world/2241739",
+    "source": "TASS"
+   },
+   {
+    "title_en": "Houthis attack power substation in Saudi Arabia’s Jeddah — coalition",
+    "title_nl": "Houthis vallen stroomonderstation in Jeddah, Saoedi-Arabië — coalitie",
+    "link": "https://tass.com/world/2241711",
+    "source": "TASS"
+   }
+  ]
  }
 ]

@@ -696,5 +696,42 @@
     "source": "France 24 Afrique"
    }
   ]
+ },
+ {
+  "date": "2026-12-28",
+  "count": 15,
+  "fighting": 15,
+  "top": [
+   {
+    "title_en": "DRC: Families of missing denounce authorities' inaction after deadly floods",
+    "title_nl": "DRC: Families van vermisten veroordelen inactiefheid van autoriteiten na dodelijke overstromingen",
+    "link": "https://www.rfi.fr/fr/afrique/20261227-rdc-apr%C3%A8s-les-inondations-meurtri%C3%A8res-les-familles-des-disparus-kinois-d%C3%A9noncent-l-inaction-des-autorit%C3%A9s",
+    "source": "RFI Afrique"
+   },
+   {
+    "title_en": "Eastern DRC: Fighting in Uvira disrupts market supplies and raises prices",
+    "title_nl": "Oostelijk DRK: Gevechten in Uvira verstoren marktleveringen en doen prijzen stijgen",
+    "link": "https://www.rfi.fr/fr/afrique/20261227-est-de-la-rdc-%C3%A0-uvira-les-combats-perturbent-l-approvisionnement-des-march%C3%A9s-et-font-flamber-les-prix",
+    "source": "RFI Afrique"
+   },
+   {
+    "title_en": "Cameroon: 21 dead after deadly crush at Tiakola concert in Yaoundé",
+    "title_nl": "Cameroun: 21 doden na dodelijke menigte bij Tiakola-concert in Yaoundé",
+    "link": "https://www.rfi.fr/fr/afrique/20261227-cameroun-apr%C3%A8s-la-bousculade-meurtri%C3%A8re-au-concert-de-tiakola-les-spectateurs-font-part-de-leur-col%C3%A8re",
+    "source": "RFI Afrique"
+   },
+   {
+    "title_en": "Ebola cases soar to 14,000 in DR Congo",
+    "title_nl": "Ebola‑gevallen stijgen tot 14.000 in DR Congo",
+    "link": "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Ukraine opened a new front against Russia, special forces active",
+    "title_nl": "Oekraïne opende een nieuw front tegen Rusland, speciale eenheden actief",
+    "link": "https://www.dialog.ua/war/ukraina-nachala-boleznennuyu-dlya-rossii-ataku-na-novom-fronte-nyt.html",
+    "source": "dialog.ua"
+   }
+  ]
  }
 ]

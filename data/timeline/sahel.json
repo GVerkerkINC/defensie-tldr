@@ -714,5 +714,42 @@
     "source": "RFI Afrique"
    }
   ]
+ },
+ {
+  "date": "2026-12-28",
+  "count": 5,
+  "fighting": 5,
+  "top": [
+   {
+    "title_en": "After France, Who Will Shape the Sahel?",
+    "title_nl": "Na Frankrijk: wie zal de Sahel vormgeven?",
+    "link": "https://www.aljazeera.com/news/2026/12/28/after-france-who-will-shape-the-sahel?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Eastern DRC: Fighting in Uvira disrupts market supplies and raises prices",
+    "title_nl": "Oostelijk DRK: Gevechten in Uvira verstoren marktleveringen en doen prijzen stijgen",
+    "link": "https://www.rfi.fr/fr/afrique/20261227-est-de-la-rdc-%C3%A0-uvira-les-combats-perturbent-l-approvisionnement-des-march%C3%A9s-et-font-flamber-les-prix",
+    "source": "RFI Afrique"
+   },
+   {
+    "title_en": "Sailors killed and oil spills mount as Iran war engulfs Hormuz",
+    "title_nl": "Matrozen gedood en olielekken nemen toe terwijl Iran-oorlog Hormuz overspoelt",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sailors-killed-and-oil-spills-mount-as-iran-war-engulfs-hormuz?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Transparent LPG bidding process to begin next month, petroleum minister says",
+    "title_nl": "Transparant LPG-aanbestedingsproces start volgende maand, minister zegt",
+    "link": "https://www.dawn.com/news/2054141/transparent-lpg-bidding-process-to-begin-next-month-petroleum-minister-says",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "Mahamid nomads expelled from Niger testify: 'Nothing was spared'",
+    "title_nl": "Uit Niger gedwongen Mahamid-nomaden getuigen: 'Niets is gespaard'",
+    "link": "https://www.rfi.fr/fr/afrique/20261227-expuls%C3%A9s-du-niger-leur-pays-natal-des-nomades-arabes-mahamid-t%C3%A9moignent-rien-n-a-%C3%A9t%C3%A9-%C3%A9pargn%C3%A9",
+    "source": "RFI Afrique"
+   }
+  ]
  }
 ]

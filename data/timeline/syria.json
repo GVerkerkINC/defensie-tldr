@@ -518,5 +518,36 @@
     "source": "Aurora Israel"
    }
   ]
+ },
+ {
+  "date": "2026-12-28",
+  "count": 4,
+  "fighting": 4,
+  "top": [
+   {
+    "title_en": "Ukraine's military helped overthrow Syria's Assad, NYT reports",
+    "title_nl": "Volgens NYT hielp het Oekraïense leger Assad in Syrië omverwerpen",
+    "link": "https://kyivindependent.com/ukraines-military-helped-overthrow-syrias-assad-nyt-reports/",
+    "source": "Kyiv Independent"
+   },
+   {
+    "title_en": "Syrian water pump station out of service after Israeli shelling, says Syria",
+    "title_nl": "Syrisch waterpompstation buiten werking na Israëlische beschietingen, meldt Syrië",
+    "link": "https://nos.nl/l/2645502",
+    "source": "NOS Buitenland"
+   },
+   {
+    "title_en": "Israeli forces bombard several areas of southern Syria",
+    "title_nl": "Israëlische troepen bombarderen verschillende gebieden in zuidelijk Syrië",
+    "link": "https://www.aljazeera.com/news/2026/12/27/israeli-forces-bombard-several-areas-of-southern-syria?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Israel releases footage of deadly strike in southern Syria",
+    "title_nl": "Israël publiceert beelden van dodelijke aanval in zuidelijk Syrië",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-releases-footage-of-deadly-airstrike-in-southern-syria?traffic_source=rss",
+    "source": "Al Jazeera"
+   }
+  ]
  }
 ]

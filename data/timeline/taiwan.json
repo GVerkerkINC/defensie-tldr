@@ -738,5 +738,42 @@
     "source": "Taipei Times"
    }
   ]
+ },
+ {
+  "date": "2026-12-28",
+  "count": 11,
+  "fighting": 11,
+  "top": [
+   {
+    "title_en": "US Calls China’s Maritime Patrol East of Taiwan ‘Coercive and Destabilizing’",
+    "title_nl": "VS noemt Chinese maritieme patrouille ten oosten van Taiwan ‘coercief en destabiliserend’",
+    "link": "https://thedefensepost.com/2026/12/27/us-calls-chinas-maritime-patrol-east-of-taiwan-coercive-and-destabilizing/",
+    "source": "The Defense Post"
+   },
+   {
+    "title_en": "Taiwan Removes 47 Positioning Stations That Could Aid China’s BeiDou",
+    "title_nl": "Taiwan verwijdert 47 positioneringsstations die China’s BeiDou kunnen helpen",
+    "link": "https://thedefensepost.com/2026/12/27/taiwan-removes-47-positioning-stations-that-could-aid-chinas-beidou/",
+    "source": "The Defense Post"
+   },
+   {
+    "title_en": "US imports from Taiwan top China’s decades later",
+    "title_nl": "US-importen uit Taiwan overtreffen China’s decennia later",
+    "link": "https://www.taipeitimes.com/News/front/archives/2026/12/28/2003870196",
+    "source": "Taipei Times"
+   },
+   {
+    "title_en": "Taipei and Kaohsiung blood supplies fall to 5.1 days",
+    "title_nl": "Bloedvoorraden in Taipei en Kaohsiung dalen tot 5,1 dagen",
+    "link": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/28/2003870212",
+    "source": "Taipei Times"
+   },
+   {
+    "title_en": "Richard D. Fisher, Jr. On Taiwan: Ocean Waves Meet Heavy Seas",
+    "title_nl": "Richard D. Fisher, Jr. over Taiwan: Oceaangolven ontmoeten ruwe zeeën",
+    "link": "https://www.taipeitimes.com/News/editorials/archives/2026/12/28/2003870188",
+    "source": "Taipei Times"
+   }
+  ]
  }
 ]

@@ -738,5 +738,42 @@
     "source": "Dawn"
    }
   ]
+ },
+ {
+  "date": "2026-12-28",
+  "count": 14,
+  "fighting": 14,
+  "top": [
+   {
+    "title_en": "US Air Force Was Unprepared for Iran War, Secret RAND Study Found: Report",
+    "title_nl": "US Air Force was onvoorbereid op Iran-oorlog, geheime RAND‑studie blijkt: rapport",
+    "link": "https://thedefensepost.com/2026/12/27/us-air-force-was-unprepared-for-iran-war-secret-rand-study-found-report/",
+    "source": "The Defense Post"
+   },
+   {
+    "title_en": "Daytime power issue solved, what about the nights?",
+    "title_nl": "Dagelijkse stroomproblemen opgelost, wat met de nachten?",
+    "link": "https://www.dawn.com/news/2054272/daytime-power-issue-solved-what-about-the-nights",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "Iran says clear protocol needed for bombed nuclear sites inspection",
+    "title_nl": "Iran zegt duidelijk protocol nodig voor inspectie van gebombardeerde nucleaire sites",
+    "link": "https://www.dawn.com/news/2054289/iran-says-clear-protocol-must-for-bombed-nuclear-sites-inspection",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "US squeeze on Iran puts Pakistan in a bind",
+    "title_nl": "VS-druk op Iran brengt Pakistan in een lastig parket",
+    "link": "https://www.dawn.com/news/2054086/us-squeeze-on-iran-puts-pakistan-in-a-bind",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "Iran war live: Tehran to boost defence spending, claims to down US drone",
+    "title_nl": "Iran live: Teheran wil defensie-uitgaven verhogen, beweert Amerikaanse drone neer te halen",
+    "link": "https://www.aljazeera.com/news/liveblog/2026/12/28/iran-war-live-tehran-to-boost-defence-spending-claims-to-down-us-drone?traffic_source=rss",
+    "source": "Al Jazeera"
+   }
+  ]
  }
 ]

@@ -708,5 +708,42 @@
     "source": "Al Jazeera"
    }
   ]
+ },
+ {
+  "date": "2026-12-28",
+  "count": 36,
+  "fighting": 36,
+  "top": [
+   {
+    "title_en": "Chemical materials catch fire at Beirut warehouse, triggering explosions",
+    "title_nl": "Chemische materialen vangen brand in magazijn in Beiroet, veroorzaken explosies",
+    "link": "https://tass.com/emergencies/2241793",
+    "source": "TASS"
+   },
+   {
+    "title_en": "Three explosions reported in Beirut’s southern suburbs",
+    "title_nl": "Drie explosies gemeld in zuidelijke voorsteden van Beiroet",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/three-explosions-in-beiruts-southern-suburbs?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Three blasts destroy buildings in Lebanon’s Beirut suburbs",
+    "title_nl": "Drie explosies verwoesten gebouwen in de voorsteden van Beiroet, Libanon",
+    "link": "https://www.aljazeera.com/news/2026/12/28/three-blasts-destroy-buildings-in-lebanons-beirut-suburbs?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Iran war live: Tehran to boost defence spending, claims to down US drone",
+    "title_nl": "Iran live: Teheran wil defensie-uitgaven verhogen, beweert Amerikaanse drone neer te halen",
+    "link": "https://www.aljazeera.com/news/liveblog/2026/12/28/iran-war-live-tehran-to-boost-defence-spending-claims-to-down-us-drone?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Israeli strike kills senior Hezbollah commander",
+    "title_nl": "Israëlische aanval doodt hoge Hezbollah‑commandant",
+    "link": "https://www.taipeitimes.com/News/world/archives/2026/12/28/2003870218",
+    "source": "Taipei Times"
+   }
+  ]
  }
 ]

@@ -738,5 +738,42 @@
     "source": "Kyiv Independent"
    }
   ]
+ },
+ {
+  "date": "2026-12-28",
+  "count": 10,
+  "fighting": 10,
+  "top": [
+   {
+    "title_en": "Poland Orders Border Residents to Shelter as Russian Drone Hits 10 Kilometers Away",
+    "title_nl": "Polen beveelt grensbewoners schuilen na Russische drone die 10 km verderop neerstortte",
+    "link": "https://thedefensepost.com/2026/12/27/poland-orders-border-residents-to-shelter-as-russian-drone-hits-10-kilometers-away/",
+    "source": "The Defense Post"
+   },
+   {
+    "title_en": "Slovak government’s special flight lands in Moscow",
+    "title_nl": "Speciale vlucht van de Slowaakse regering landt in Moskou",
+    "link": "https://tass.com/world/2241713",
+    "source": "TASS"
+   },
+   {
+    "title_en": "Estonian FM Tsahkna: ‘Putin is boiling Europe like a frog’",
+    "title_nl": "Estlandse FM Tsahkna: ‘Poetin kookt Europa als een kikker’",
+    "link": "https://www.aljazeera.com/video/the-bottom-line/2026/12/27/estonian-fm-tsahkna-putin-is-boiling-europe-like-a?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Poland Finds Signs Russian Drone Exploded Near Ukrainian Border, Rules Out Cruise Missile",
+    "title_nl": "Polen vindt aanwijzingen dat Russische drone explodeerde nabij Oekraïense grens, sluit cruise‑raket uit",
+    "link": "https://thedefensepost.com/2026/12/27/poland-finds-signs-crashed-russian-drone-exploded-rules-out-cruise-missile/",
+    "source": "The Defense Post"
+   },
+   {
+    "title_en": "Poland to extend drone detection network along entire eastern border",
+    "title_nl": "Polen breidt drone‑detectienetwerk uit langs volledige oostelijke grens",
+    "link": "https://thedefensepost.com/2026/12/27/poland-to-extend-drone-detection-network-along-entire-eastern-border/",
+    "source": "The Defense Post"
+   }
+  ]
  }
 ]
