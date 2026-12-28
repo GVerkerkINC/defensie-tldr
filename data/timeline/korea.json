@@ -705,9 +705,15 @@
  },
  {
   "date": "2026-12-28",
-  "count": 3,
-  "fighting": 3,
+  "count": 4,
+  "fighting": 4,
   "top": [
+   {
+    "title_en": "South Korea Launches Four More Patrol Boats With Upgraded Anti-Jamming Gear",
+    "title_nl": "Zuid-Korea lanceert vier extra patrouilleboten met verbeterde anti-jamming uitrusting",
+    "link": "https://thedefensepost.com/2026/12/28/south-korea-patrol-boats-launch/",
+    "source": "The Defense Post"
+   },
    {
     "title_en": "South Korea Orders K2 Tanks for Its Marine Corps in $279M Deal",
     "title_nl": "Zuid‑Korea bestelt K2‑tanks voor mariniers in deal van $279 mln",

@@ -488,26 +488,38 @@
  },
  {
   "date": "2026-12-28",
-  "count": 3,
-  "fighting": 3,
+  "count": 7,
+  "fighting": 7,
   "top": [
+   {
+    "title_en": "US tightened economic pressure on Cuba ahead of attack",
+    "title_nl": "VS legt economische druk op Cuba voor aanval",
+    "link": "https://nos.nl/l/2645603",
+    "source": "NOS Buitenland"
+   },
+   {
+    "title_en": "US strike on Cuba to achieve nothing — Medvedev",
+    "title_nl": "VS‑aanval op Cuba levert niets op — Medvedev",
+    "link": "https://tass.com/politics/2242177",
+    "source": "TASS"
+   },
+   {
+    "title_en": "US strikes Cuba: maps and charts explain the Caribbean island",
+    "title_nl": "VS-aanvallen op Cuba: kaarten en grafieken leggen het Caribische eiland uit",
+    "link": "https://www.aljazeera.com/news/2026/12/28/us-strikes-cuba-the-caribbean-island-explained-in-maps-and-charts?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "US Uses F-35 Fighter Jets to Strike Cuba, Says Pentagon Chief",
+    "title_nl": "VS gebruikt F-35 straaljagers voor aanval op Cuba, zegt Pentagon‑chef",
+    "link": "https://tass.com/world/2241913",
+    "source": "TASS"
+   },
    {
     "title_en": "Caribbean Bloc Offers to Mediate Between US and Cuba to Avert Military Clash",
     "title_nl": "Caribische blok biedt zich aan als bemiddelaar tussen VS en Cuba om militaire confrontatie te voorkomen",
     "link": "https://thedefensepost.com/2026/12/27/caribbean-bloc-offers-to-mediate-between-us-and-cuba-to-avert-military-clash/",
     "source": "The Defense Post"
-   },
-   {
-    "title_en": "CARICOM offers to mediate between Cuba and the US amid rising tensions",
-    "title_nl": "CARICOM biedt bemiddeling tussen Cuba en de VS te midden van stijgende spanningen",
-    "link": "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions?traffic_source=rss",
-    "source": "Al Jazeera"
-   },
-   {
-    "title_en": "Cuba fears US military action as US aircraft sweep over Florida",
-    "title_nl": "Cuba vreest Amerikaanse militaire actie terwijl Amerikaanse vliegtuigen over Florida vliegen",
-    "link": "https://nos.nl/l/2645507",
-    "source": "NOS Buitenland"
    }
   ]
  }

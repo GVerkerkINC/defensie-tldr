@@ -521,9 +521,15 @@
  },
  {
   "date": "2026-12-28",
-  "count": 4,
-  "fighting": 4,
+  "count": 5,
+  "fighting": 5,
   "top": [
+   {
+    "title_en": "Ukraine Takes War Global with Covert Missions from Sudan to Syria",
+    "title_nl": "Oekraïne maakt oorlog wereldwijd met geheime missies van Soedan tot Syrië",
+    "link": "https://thedefensepost.com/2026/12/28/ukraine-covert-missions-sudan-syria/",
+    "source": "The Defense Post"
+   },
    {
     "title_en": "Ukraine's military helped overthrow Syria's Assad, NYT reports",
     "title_nl": "Volgens NYT hielp het Oekraïense leger Assad in Syrië omverwerpen",

@@ -741,9 +741,21 @@
  },
  {
   "date": "2026-12-28",
-  "count": 25,
-  "fighting": 25,
+  "count": 29,
+  "fighting": 29,
   "top": [
+   {
+    "title_en": "Israeli attacks on Gaza kill one as hospital generators fail",
+    "title_nl": "Israëlische aanvallen op Gaza doden één persoon terwijl ziekenhuisgeneratoren uitvallen",
+    "link": "https://www.aljazeera.com/news/2026/12/28/israeli-attacks-on-gaza-kill-one-person-as-hospital-generators-fail?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Morocco’s Military Medical Chief Makes First Official Visit to Israel, IDF Says",
+    "title_nl": "Hoofd militaire medische dienst van Marokko maakt eerste officiële bezoek aan Israël, meldt IDF",
+    "link": "https://thedefensepost.com/2026/12/28/morocco-israel-military-medicine/",
+    "source": "The Defense Post"
+   },
    {
     "title_en": "Jewish Gaza Palestinians: Tragic Attack Summary",
     "title_nl": "Joodse Gaza Palestijnen: Tragisch Aanvalsoverzicht",
@@ -761,18 +773,6 @@
     "title_nl": "Gaza: Vier Doden, waaronder een 11-jarig Kind, in Israëlische Schietpartijen",
     "link": "https://www.sudouest.fr:443/international/moyen-orient/gaza/gaza-quatre-morts-dont-une-enfant-de-11-ans-dans-des-tirs-israeliens-32042441.php",
     "source": "sudouest.fr"
-   },
-   {
-    "title_en": "Gaza’s displaced children share their wishes for 2027",
-    "title_nl": "Ontheemde kinderen uit Gaza delen hun wensen voor 2027",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/gazas-displaced-children-share-their-wishes-for-2027?traffic_source=rss",
-    "source": "Al Jazeera"
-   },
-   {
-    "title_en": "Israel attacks warehouse and Hezbollah facility in east Lebanon – IDF",
-    "title_nl": "Israël valt magazijn en Hezbollah-faciliteit in oost-Libanon aan – IDF",
-    "link": "https://tass.com/world/2241705",
-    "source": "TASS"
    }
   ]
  }

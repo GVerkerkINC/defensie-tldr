@@ -302,8 +302,15 @@
  },
  {
   "date": "2026-12-28",
-  "count": 0,
-  "fighting": 0,
-  "top": []
+  "count": 1,
+  "fighting": 1,
+  "top": [
+   {
+    "title_en": "Philippine Navy Tests Minelaying Off Subic Bay",
+    "title_nl": "Filipijnse marine test minenleggen bij Subic Bay",
+    "link": "https://www.navalnews.com/naval-news/2026/12/philippine-navy-minelaying-subic-bay/",
+    "source": "Naval News"
+   }
+  ]
  }
 ]

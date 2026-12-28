@@ -663,9 +663,15 @@
  },
  {
   "date": "2026-12-28",
-  "count": 8,
-  "fighting": 8,
+  "count": 9,
+  "fighting": 9,
   "top": [
+   {
+    "title_en": "Yemen’s war escalates, consumers cut spending and businesses suffer",
+    "title_nl": "Yemen’s oorlog escaleert, consumenten snijden uitgaven en bedrijven lijden",
+    "link": "https://www.aljazeera.com/features/2026/12/28/as-yemens-war-escalates-consumers-cut-spending-and-businesses-suffer?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
    {
     "title_en": "Yemen’s Red Sea Fuel Imports Fell 70 Percent Amid Houthi Shipping War, Study Says",
     "title_nl": "Yemen's brandstofimporten via Rode Zee daalden 70% door Houthi-scheepvaartoorlog, studie meldt",
@@ -688,12 +694,6 @@
     "title_en": "Houthis deliver strikes on facilities in Riyadh, Jeddah and Jizan",
     "title_nl": "Houthi's voeren aanvallen uit op faciliteiten in Riyad, Jeddah en Jizan",
     "link": "https://tass.com/world/2241739",
-    "source": "TASS"
-   },
-   {
-    "title_en": "Houthis attack power substation in Saudi Arabia’s Jeddah — coalition",
-    "title_nl": "Houthis vallen stroomonderstation in Jeddah, Saoedi-Arabië — coalitie",
-    "link": "https://tass.com/world/2241711",
     "source": "TASS"
    }
   ]

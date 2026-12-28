@@ -579,8 +579,15 @@
  },
  {
   "date": "2026-12-28",
-  "count": 0,
-  "fighting": 0,
-  "top": []
+  "count": 1,
+  "fighting": 1,
+  "top": [
+   {
+    "title_en": "Myanmar Regime Tightens Remittance Grip on Migrants With 28‑Month Rule",
+    "title_nl": "Myanmar‑regime verstevigt controle over migrantenremittances met 28‑maandenregel",
+    "link": "https://www.irrawaddy.com/news/burma/myanmar-regime-tightens-remittance-grip-on-migrants-with-28-month-rule.html",
+    "source": "The Irrawaddy"
+   }
+  ]
  }
 ]

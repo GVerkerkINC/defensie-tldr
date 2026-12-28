@@ -741,37 +741,37 @@
  },
  {
   "date": "2026-12-28",
-  "count": 10,
-  "fighting": 10,
+  "count": 14,
+  "fighting": 14,
   "top": [
+   {
+    "title_en": "Putin Orders Government to Ensure Transport Access to Kaliningrad",
+    "title_nl": "Poetin beveelt regering transporttoegang tot Kaliningrad te waarborgen",
+    "link": "https://tass.com/politics/2242253",
+    "source": "TASS"
+   },
+   {
+    "title_en": "Latvia proposes banning children from dual citizenship with Russia and Belarus",
+    "title_nl": "Letland stelt verbod voor op dubbele nationaliteit voor kinderen met Rusland en Wit-Rusland",
+    "link": "https://meduza.io/en/news/2026/12/28/latvia-proposes-banning-children-from-holding-dual-citizenship-with-russia-and-belarus",
+    "source": "Meduza"
+   },
+   {
+    "title_en": "Poland, Romania as Germany’s shield, Russia’s possible response to NATO: SVR remarks",
+    "title_nl": "Polen, Roemenië als schild van Duitsland, mogelijke Russische reactie op NAVO: SVR‑opmerkingen",
+    "link": "https://tass.com/politics/2242113",
+    "source": "TASS"
+   },
+   {
+    "title_en": "Germany using Poland, Romania as shield to protect itself — SVR",
+    "title_nl": "Duitsland gebruikt Polen en Roemenië als schild om zichzelf te beschermen — SVR",
+    "link": "https://tass.com/politics/2241989",
+    "source": "TASS"
+   },
    {
     "title_en": "Poland Orders Border Residents to Shelter as Russian Drone Hits 10 Kilometers Away",
     "title_nl": "Polen beveelt grensbewoners schuilen na Russische drone die 10 km verderop neerstortte",
     "link": "https://thedefensepost.com/2026/12/27/poland-orders-border-residents-to-shelter-as-russian-drone-hits-10-kilometers-away/",
-    "source": "The Defense Post"
-   },
-   {
-    "title_en": "Slovak government’s special flight lands in Moscow",
-    "title_nl": "Speciale vlucht van de Slowaakse regering landt in Moskou",
-    "link": "https://tass.com/world/2241713",
-    "source": "TASS"
-   },
-   {
-    "title_en": "Estonian FM Tsahkna: ‘Putin is boiling Europe like a frog’",
-    "title_nl": "Estlandse FM Tsahkna: ‘Poetin kookt Europa als een kikker’",
-    "link": "https://www.aljazeera.com/video/the-bottom-line/2026/12/27/estonian-fm-tsahkna-putin-is-boiling-europe-like-a?traffic_source=rss",
-    "source": "Al Jazeera"
-   },
-   {
-    "title_en": "Poland Finds Signs Russian Drone Exploded Near Ukrainian Border, Rules Out Cruise Missile",
-    "title_nl": "Polen vindt aanwijzingen dat Russische drone explodeerde nabij Oekraïense grens, sluit cruise‑raket uit",
-    "link": "https://thedefensepost.com/2026/12/27/poland-finds-signs-crashed-russian-drone-exploded-rules-out-cruise-missile/",
-    "source": "The Defense Post"
-   },
-   {
-    "title_en": "Poland to extend drone detection network along entire eastern border",
-    "title_nl": "Polen breidt drone‑detectienetwerk uit langs volledige oostelijke grens",
-    "link": "https://thedefensepost.com/2026/12/27/poland-to-extend-drone-detection-network-along-entire-eastern-border/",
     "source": "The Defense Post"
    }
   ]

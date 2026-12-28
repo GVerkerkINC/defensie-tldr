@@ -741,9 +741,21 @@
  },
  {
   "date": "2026-12-28",
-  "count": 11,
-  "fighting": 11,
+  "count": 14,
+  "fighting": 14,
   "top": [
+   {
+    "title_en": "Taiwan expects drone output over $600M in 2026, plans 50,000 purchases",
+    "title_nl": "Taiwan verwacht drone‑omzet boven $600 mln in 2026, plant 50.000 aankopen",
+    "link": "https://thedefensepost.com/2026/12/28/taiwan-drone-output-purchases/",
+    "source": "The Defense Post"
+   },
+   {
+    "title_en": "Taiwan Rejects ‘Erroneous Remarks’ After Trump Calls It Part of China",
+    "title_nl": "Taiwan wijst ‘onjuiste opmerkingen’ af na Trump‑verklaring dat het deel van China is",
+    "link": "https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
    {
     "title_en": "US Calls China’s Maritime Patrol East of Taiwan ‘Coercive and Destabilizing’",
     "title_nl": "VS noemt Chinese maritieme patrouille ten oosten van Taiwan ‘coercief en destabiliserend’",
@@ -760,18 +772,6 @@
     "title_en": "US imports from Taiwan top China’s decades later",
     "title_nl": "US-importen uit Taiwan overtreffen China’s decennia later",
     "link": "https://www.taipeitimes.com/News/front/archives/2026/12/28/2003870196",
-    "source": "Taipei Times"
-   },
-   {
-    "title_en": "Taipei and Kaohsiung blood supplies fall to 5.1 days",
-    "title_nl": "Bloedvoorraden in Taipei en Kaohsiung dalen tot 5,1 dagen",
-    "link": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/28/2003870212",
-    "source": "Taipei Times"
-   },
-   {
-    "title_en": "Richard D. Fisher, Jr. On Taiwan: Ocean Waves Meet Heavy Seas",
-    "title_nl": "Richard D. Fisher, Jr. over Taiwan: Oceaangolven ontmoeten ruwe zeeën",
-    "link": "https://www.taipeitimes.com/News/editorials/archives/2026/12/28/2003870188",
     "source": "Taipei Times"
    }
   ]

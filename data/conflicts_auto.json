@@ -1,1 +1,59 @@
-[]
+[
+ {
+  "key": "auto-us-cuba-conflict",
+  "lat": 23.1136,
+  "lon": -82.3666,
+  "level": "conflict",
+  "name": {
+   "en": "US–Cuba Conflict",
+   "nl": "VS-Cuba-conflict"
+  },
+  "region": {
+   "en": "Caribbean",
+   "nl": "Caribisch gebied"
+  },
+  "background": {
+   "en": "The United States launched military precision strikes against targets in Cuba, citing threats from drone facilities and strategic concerns. Cuba condemned the unprovoked attacks and placed its armed forces in full combat readiness.",
+   "nl": "De Verenigde Staten hebben militaire precisieaanvallen uitgevoerd op doelen in Cuba, onder vermelding van bedreigingen door dronelocaties en strategische zorgen. Cuba heeft de onuitgelokte aanvallen veroordeeld en de strijdkrachten in volledige gevechtsgereedheid geplaatst."
+  },
+  "kw": [
+   "cuba",
+   "havana",
+   "united states",
+   "trump",
+   "diaz-canel"
+  ],
+  "countries": [
+   "cu",
+   "us"
+  ],
+  "start": "2024-12-28",
+  "sides": [
+   [
+    {
+     "name": {
+      "en": "United States",
+      "nl": "Verenigde Staten"
+     },
+     "flag": "us"
+    }
+   ],
+   [
+    {
+     "name": {
+      "en": "Cuba",
+      "nl": "Cuba"
+     },
+     "flag": "cu"
+    }
+   ]
+  ],
+  "gdelt": "(cuba OR havana OR \"united states\" OR trump OR diaz-canel) (attack OR fighting OR killed)",
+  "auto": true,
+  "review": true,
+  "first_seen": "2026-12-28",
+  "seen_days": [
+   "2026-12-28"
+  ]
+ }
+]
