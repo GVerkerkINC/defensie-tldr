@@ -525,9 +525,21 @@
  },
  {
   "date": "2026-12-29",
-  "count": 7,
-  "fighting": 7,
+  "count": 6,
+  "fighting": 6,
   "top": [
+   {
+    "title_en": "Intelligence from Venezuela helped US lay groundwork for attack on Cuba, daily says",
+    "title_nl": "Inlichtingen uit Venezuela hielpen VS voorbereiden aanval op Cuba, meldt dagblad",
+    "link": "https://tass.com/world/2242659",
+    "source": "TASS"
+   },
+   {
+    "title_en": "Year of geopolitical shifts: 'No way back'",
+    "title_nl": "Jaar van geopolitieke verschuivingen: 'Geen weg meer terug'",
+    "link": "https://nos.nl/l/2645698",
+    "source": "NOS Buitenland"
+   },
    {
     "title_en": "After Trump’s return to White House, US delivered strikes on 8 countries — NYT",
     "title_nl": "Na terugkeer van Trump naar het Witte Huis voerde VS aanvallen uit op 8 landen — NYT",
@@ -545,18 +557,6 @@
     "title_nl": "VS legt economische druk op Cuba voor aanval",
     "link": "https://nos.nl/l/2645603",
     "source": "NOS Buitenland"
-   },
-   {
-    "title_en": "US strike on Cuba to achieve nothing — Medvedev",
-    "title_nl": "VS‑aanval op Cuba levert niets op — Medvedev",
-    "link": "https://tass.com/politics/2242177",
-    "source": "TASS"
-   },
-   {
-    "title_en": "US strikes Cuba: maps and charts explain the Caribbean island",
-    "title_nl": "VS-aanvallen op Cuba: kaarten en grafieken leggen het Caribische eiland uit",
-    "link": "https://www.aljazeera.com/news/2026/12/28/us-strikes-cuba-the-caribbean-island-explained-in-maps-and-charts?traffic_source=rss",
-    "source": "Al Jazeera"
    }
   ]
  }

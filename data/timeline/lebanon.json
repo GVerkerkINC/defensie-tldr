@@ -748,9 +748,15 @@
  },
  {
   "date": "2026-12-29",
-  "count": 19,
-  "fighting": 19,
+  "count": 6,
+  "fighting": 6,
   "top": [
+   {
+    "title_en": "Lebanon's second airport opens, boosting economic hopes",
+    "title_nl": "Tweede luchthaven Libanon opent, economische hopen groeien",
+    "link": "https://www.aljazeera.com/features/2026/12/29/lebanons-second-airport-brings-optimism-over-potential-economic-boost?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
    {
     "title_en": "Lebanese army says fire triggered blasts in south Beirut",
     "title_nl": "Libanese leger: brand veroorzaakte explosies in zuid-Beiroet",
@@ -774,12 +780,6 @@
     "title_nl": "Machtswisseling in Israël biedt Hezbollah geen verlichting",
     "link": "https://www.ng.ru/world/2026-12-28/1_9655_beirut.html",
     "source": "ng.ru"
-   },
-   {
-    "title_en": "Israel strikes Hezbollah sites in Lebanon’s Bekaa after killing group’s military chief",
-    "title_nl": "Israël slaat Hezbollah‑locaties in Libanon’s Bekaa na moord op militaire leider",
-    "link": "https://thedefensepost.com/2026/12/28/israel-strikes-lebanon-bekaa/",
-    "source": "The Defense Post"
    }
   ]
  }

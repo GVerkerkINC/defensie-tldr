@@ -592,9 +592,27 @@
  },
  {
   "date": "2026-12-29",
-  "count": 1,
-  "fighting": 1,
+  "count": 4,
+  "fighting": 4,
   "top": [
+   {
+    "title_en": "Myanmar Regime’s Peace Conference in Loikaw Halted by Drone Attack",
+    "title_nl": "Vredesconferentie van Myanmarese regering in Loikaw gestopt door drone‑aanval",
+    "link": "https://www.irrawaddy.com/news/burma/myanmar-regimes-peace-conference-in-loikaw-halted-by-attack.html",
+    "source": "The Irrawaddy"
+   },
+   {
+    "title_en": "Myanmar Regime Launches Peace Talks as Airstrikes Hit Civilians",
+    "title_nl": "Myanmarese regering start vredesgesprekken terwijl luchtaanvallen burgers treffen",
+    "link": "https://www.irrawaddy.com/news/burma/myanmar-regime-launches-peace-talks-as-airstrikes-pound-civilians.html",
+    "source": "The Irrawaddy"
+   },
+   {
+    "title_en": "Myanmar Regime Leader to Visit Hong Kong",
+    "title_nl": "Leider van Myanmarese regering bezoekt Hongkong",
+    "link": "https://www.irrawaddy.com/news/myanmars-crisis-the-world/myanmar-regime-leader-to-visit-hong-kong.html",
+    "source": "The Irrawaddy"
+   },
    {
     "title_en": "Myanmar Regime Tightens Remittance Grip on Migrants With 28‑Month Rule",
     "title_nl": "Myanmar‑regime verstevigt controle over migrantenremittances met 28‑maandenregel",

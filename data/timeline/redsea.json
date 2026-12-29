@@ -700,9 +700,27 @@
  },
  {
   "date": "2026-12-29",
-  "count": 13,
-  "fighting": 13,
+  "count": 10,
+  "fighting": 10,
   "top": [
+   {
+    "title_en": "Yemen Says Top Commander Killed Leading Taiz Siege Offensive",
+    "title_nl": "Jemen Meldt Dood van Topcommandant tijdens Aanval op Taiz-Beleg",
+    "link": "https://thedefensepost.com/2026/12/29/yemen-commander-killed-taiz/",
+    "source": "The Defense Post"
+   },
+   {
+    "title_en": "UN puts number of displaced Yemenis since August at almost 450,000",
+    "title_nl": "VN meldt bijna 450.000 ontheemde Jemenieten sinds augustus",
+    "link": "https://tass.com/world/2242747",
+    "source": "TASS"
+   },
+   {
+    "title_en": "Children in Yemen’s Sanaa live in fear of going to school",
+    "title_nl": "Kinderen in Sanaa, Jemen, vrezen voor schoolgang",
+    "link": "https://www.aljazeera.com/features/2026/12/29/children-in-yemens-sanaa-live-in-fear-of-going-to-school?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
    {
     "title_en": "Yemen army retakes strategic hills near Lahij from militants",
     "title_nl": "Jemense strijdkrachten heroveren strategische heuvels bij Lahij van militanten",
@@ -714,24 +732,6 @@
     "title_nl": "Yemenitische legercommandant die tegen Houthi’s vochten, gedood in Taiz",
     "link": "https://www.aljazeera.com/news/2026/12/28/yemeni-army-commander-leading-troops-against-houthis-killed-in-taiz?traffic_source=rss",
     "source": "Al Jazeera"
-   },
-   {
-    "title_en": "After Trump’s return to White House, US delivered strikes on 8 countries — NYT",
-    "title_nl": "Na terugkeer van Trump naar het Witte Huis voerde VS aanvallen uit op 8 landen — NYT",
-    "link": "https://tass.com/world/2242495",
-    "source": "TASS"
-   },
-   {
-    "title_en": "Imperialist US and UK strike Yemen – Netinternet News",
-    "title_nl": "Imperialistische VS en VK slaan Yemen – Netinternet Nieuws",
-    "link": "https://netinternethaber.com/emperyalist-abd-ile-ingiltere-yemeni-vurdu/",
-    "source": "netinternethaber.com"
-   },
-   {
-    "title_en": "Six months of escalation in Yemen – 15 questions on key developments",
-    "title_nl": "Zes maanden escalatie in Jemen – 15 vragen over belangrijke ontwikkelingen",
-    "link": "https://www.aljazeera.net/news/2026/12/28/%D9%86%D8%B5%D9%81-%D8%B9%D8%A7%D9%85-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%AA%D8%B5%D8%B9%D9%8A%D8%AF-%D9%81%D9%8A-%D8%A7%D9%84%D9%8A%D9%85%D9%86-17-%D8%B3%D8%A4%D8%A7%D9%84%D8%A7-%D8%AD%D9%88%D9%84",
-    "source": "aljazeera.net"
    }
   ]
  }
