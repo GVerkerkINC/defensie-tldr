@@ -775,5 +775,42 @@
     "source": "sudouest.fr"
    }
   ]
+ },
+ {
+  "date": "2026-12-29",
+  "count": 14,
+  "fighting": 14,
+  "top": [
+   {
+    "title_en": "Over 75,000 killed in Israel's strikes in Gaza",
+    "title_nl": "Meer dan 75.000 doden door Israëlische aanvallen in Gaza",
+    "link": "https://www.karjalainen.fi/uutissuomalainen/10077193",
+    "source": "karjalainen.fi"
+   },
+   {
+    "title_en": "Gaza health ministry raises death count to 75,000",
+    "title_nl": "Gaza gezondheidsministerie verhoogt dodental tot 75.000",
+    "link": "https://www.bt.dk/udland/gazas-sundhedsministerium-opjusterer-antal-draebte-til-75000",
+    "source": "bt.dk"
+   },
+   {
+    "title_en": "Morocco’s Israel ties face public opposition over Gaza war",
+    "title_nl": "Marokkaanse betrekkingen met Israël krijgen publieke tegenstand door Gaza-oorlog",
+    "link": "https://www.aljazeera.com/news/2026/12/29/moroccos-israel-ties-face-public-opposition-over-gaza-war?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Gaza death toll reaches 75,000, health ministry says",
+    "title_nl": "Dodental in Gaza bereikt 75.000, aldus gezondheidsministerie",
+    "link": "https://www.la-croix.com/international/gaza-le-bilan-des-morts-atteint-75-000-selon-le-ministere-de-la-sante-20261228",
+    "source": "la-croix.com"
+   },
+   {
+    "title_en": "75,000 Palestinians killed in Israel’s genocidal war on Gaza",
+    "title_nl": "75.000 Palestijnen gedood in de genocidale oorlog van Israël op Gaza",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/75000-palestinians-killed-in-israels-genocidal-war-on-gaza?traffic_source=rss",
+    "source": "Al Jazeera"
+   }
+  ]
  }
 ]

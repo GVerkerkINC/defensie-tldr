@@ -270,5 +270,18 @@
   "count": 0,
   "fighting": 0,
   "top": []
+ },
+ {
+  "date": "2026-12-29",
+  "count": 1,
+  "fighting": 1,
+  "top": [
+   {
+    "title_en": "After Trump’s return to White House, US delivered strikes on 8 countries — NYT",
+    "title_nl": "Na terugkeer van Trump naar het Witte Huis voerde VS aanvallen uit op 8 landen — NYT",
+    "link": "https://tass.com/world/2242495",
+    "source": "TASS"
+   }
+  ]
  }
 ]

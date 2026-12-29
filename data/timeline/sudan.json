@@ -643,5 +643,42 @@
     "source": "Dawn"
    }
   ]
+ },
+ {
+  "date": "2026-12-29",
+  "count": 14,
+  "fighting": 14,
+  "top": [
+   {
+    "title_en": "Sudan says Ethiopia is an aggressor, thousands displaced in Gedaref state",
+    "title_nl": "Soedan noemt Ethiopië agressor, duizenden ontheemd in staat Gedaref",
+    "link": "https://www.rfi.fr/fr/afrique/20261229-soudan-khartoum-qualifie-l-%C3%A9thiopie-d-%C3%A9tat-agresseur-des-milliers-de-d%C3%A9plac%C3%A9s-dans-l-%C3%A9tat-de-gedaref",
+    "source": "RFI Afrique"
+   },
+   {
+    "title_en": "Why Al-Fashaga Matters to Sudan and Ethiopia",
+    "title_nl": "Waarom Al‑Fashaga belangrijk is voor Soedan en Ethiopië",
+    "link": "https://thedefensepost.com/2026/12/28/why-al-fashaga-matters-to-sudan-and-ethiopia/",
+    "source": "The Defense Post"
+   },
+   {
+    "title_en": "Thousands flee Sudan border fighting as Ethiopia tensions rise",
+    "title_nl": "Duizenden vluchten uit grensgevechten in Sudan terwijl spanningen met Ethiopië toenemen",
+    "link": "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Sudan blames RSF raids on Ethiopia; withdraws envoy",
+    "title_nl": "Soedan wijt RSF‑invallen aan Ethiopië; trekt gezant terug",
+    "link": "https://www.taipeitimes.com/News/world/archives/2026/12/29/2003870278",
+    "source": "Taipei Times"
+   },
+   {
+    "title_en": "Why is Sudan accusing Ethiopia of supporting the RSF?",
+    "title_nl": "Waarom beschuldigt Soedan Ethiopië van steun aan de RSF?",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/why-is-sudan-accusing-ethiopia-of-supporting-the-rsf?traffic_source=rss",
+    "source": "Al Jazeera"
+   }
+  ]
  }
 ]

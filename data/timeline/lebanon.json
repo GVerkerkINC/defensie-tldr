@@ -745,5 +745,42 @@
     "source": "TASS"
    }
   ]
+ },
+ {
+  "date": "2026-12-29",
+  "count": 19,
+  "fighting": 19,
+  "top": [
+   {
+    "title_en": "Lebanese army says fire triggered blasts in south Beirut",
+    "title_nl": "Libanese leger: brand veroorzaakte explosies in zuid-Beiroet",
+    "link": "https://www.dawn.com/news/2054514/fire-triggered-south-beirut-blasts-lebanese-army-says",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "Lebanon Should Not Be a Stage for Regional Players to Settle Scores — President",
+    "title_nl": "Libanon mag geen podium zijn voor regionale spelers om scores uit te vechten — president",
+    "link": "https://tass.com/world/2242539",
+    "source": "TASS"
+   },
+   {
+    "title_en": "Hezbollah: Assassination not helpful for stability",
+    "title_nl": "Hezbollah: Moord niet nuttig voor stabiliteit",
+    "link": "https://www.taipeitimes.com/News/world/archives/2026/12/29/2003870280",
+    "source": "Taipei Times"
+   },
+   {
+    "title_en": "Change of Power in Israel Gives No Relief to Hezbollah",
+    "title_nl": "Machtswisseling in Israël biedt Hezbollah geen verlichting",
+    "link": "https://www.ng.ru/world/2026-12-28/1_9655_beirut.html",
+    "source": "ng.ru"
+   },
+   {
+    "title_en": "Israel strikes Hezbollah sites in Lebanon’s Bekaa after killing group’s military chief",
+    "title_nl": "Israël slaat Hezbollah‑locaties in Libanon’s Bekaa na moord op militaire leider",
+    "link": "https://thedefensepost.com/2026/12/28/israel-strikes-lebanon-bekaa/",
+    "source": "The Defense Post"
+   }
+  ]
  }
 ]

@@ -733,5 +733,36 @@
     "source": "The Defense Post"
    }
   ]
+ },
+ {
+  "date": "2026-12-29",
+  "count": 4,
+  "fighting": 4,
+  "top": [
+   {
+    "title_en": "Asia’s stock markets climb, shrugging off US strikes on Cuba",
+    "title_nl": "Azië’s aandelenmarkten stijgen, negeren Amerikaanse aanvallen op Cuba",
+    "link": "https://www.aljazeera.com/economy/2026/12/29/asias-stock-markets-climb-shrugging-off-us-strikes-on-cuba?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "South Korea Launches Four More Patrol Boats With Upgraded Anti-Jamming Gear",
+    "title_nl": "Zuid-Korea lanceert vier extra patrouilleboten met verbeterde anti-jamming uitrusting",
+    "link": "https://thedefensepost.com/2026/12/28/south-korea-patrol-boats-launch/",
+    "source": "The Defense Post"
+   },
+   {
+    "title_en": "South Korea Orders K2 Tanks for Its Marine Corps in $279M Deal",
+    "title_nl": "Zuid‑Korea bestelt K2‑tanks voor mariniers in deal van $279 mln",
+    "link": "https://thedefensepost.com/2026/12/27/south-korea-orders-k2-tanks-for-its-marine-corps-in-279m-deal/",
+    "source": "The Defense Post"
+   },
+   {
+    "title_en": "South Korea Orders More Hyungung Anti‑Tank Missiles in $81.5M Deal",
+    "title_nl": "Zuid‑Korea bestelt extra Hyungung‑antitankraketten in deal van $81,5 mln",
+    "link": "https://thedefensepost.com/2026/12/27/south-korea-orders-more-hyungung-anti-tank-missiles-in-81-5m-deal/",
+    "source": "The Defense Post"
+   }
+  ]
  }
 ]

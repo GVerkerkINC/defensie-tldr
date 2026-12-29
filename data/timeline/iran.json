@@ -775,5 +775,42 @@
     "source": "Vietnam.vn"
    }
   ]
+ },
+ {
+  "date": "2026-12-29",
+  "count": 20,
+  "fighting": 20,
+  "top": [
+   {
+    "title_en": "Iran dismisses US overture as psychological warfare",
+    "title_nl": "Iran noemt Amerikaanse uitnodiging psychologische oorlogvoering",
+    "link": "https://www.taipeitimes.com/News/world/archives/2026/12/29/2003870281",
+    "source": "Taipei Times"
+   },
+   {
+    "title_en": "British couple in Iran hunger strike plead for international help",
+    "title_nl": "Brits echtpaar in Iran hongerstreik vraagt internationale hulp",
+    "link": "https://www.aljazeera.com/news/2026/12/28/british-couple-imprisoned-in-iran-plead-for-international-help?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Pentagon offers $300K prize for interceptors to destroy jet‑powered drones",
+    "title_nl": "Pentagon biedt $300.000 prijs voor interceptors die jet‑aangedreven drones vernietigen",
+    "link": "https://www.defensenews.com/industry/techwatch/2026/12/28/pentagon-offers-300k-prize-for-interceptors-to-destroy-jet-powered-drones/",
+    "source": "Defense News"
+   },
+   {
+    "title_en": "US ‘gamble’ in Cuba to rally Cuban society around its leadership — Medvedev",
+    "title_nl": "VS ‘gok’ in Cuba om de Cubaanse samenleving rond haar leiderschap te verenigen — Medvedev",
+    "link": "https://tass.com/politics/2242501",
+    "source": "TASS"
+   },
+   {
+    "title_en": "After Trump’s return to White House, US delivered strikes on 8 countries — NYT",
+    "title_nl": "Na terugkeer van Trump naar het Witte Huis voerde VS aanvallen uit op 8 landen — NYT",
+    "link": "https://tass.com/world/2242495",
+    "source": "TASS"
+   }
+  ]
  }
 ]

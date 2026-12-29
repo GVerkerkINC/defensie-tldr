@@ -555,5 +555,30 @@
     "source": "Al Jazeera"
    }
   ]
+ },
+ {
+  "date": "2026-12-29",
+  "count": 3,
+  "fighting": 3,
+  "top": [
+   {
+    "title_en": "After Trump’s return to White House, US delivered strikes on 8 countries — NYT",
+    "title_nl": "Na terugkeer van Trump naar het Witte Huis voerde VS aanvallen uit op 8 landen — NYT",
+    "link": "https://tass.com/world/2242495",
+    "source": "TASS"
+   },
+   {
+    "title_en": "Ukraine Takes War Global with Covert Missions from Sudan to Syria",
+    "title_nl": "Oekraïne maakt oorlog wereldwijd met geheime missies van Soedan tot Syrië",
+    "link": "https://thedefensepost.com/2026/12/28/ukraine-covert-missions-sudan-syria/",
+    "source": "The Defense Post"
+   },
+   {
+    "title_en": "Ukraine's military helped overthrow Syria's Assad, NYT reports",
+    "title_nl": "Volgens NYT hielp het Oekraïense leger Assad in Syrië omverwerpen",
+    "link": "https://kyivindependent.com/ukraines-military-helped-overthrow-syrias-assad-nyt-reports/",
+    "source": "Kyiv Independent"
+   }
+  ]
  }
 ]

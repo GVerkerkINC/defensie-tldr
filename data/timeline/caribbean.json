@@ -522,5 +522,42 @@
     "source": "The Defense Post"
    }
   ]
+ },
+ {
+  "date": "2026-12-29",
+  "count": 7,
+  "fighting": 7,
+  "top": [
+   {
+    "title_en": "After Trump’s return to White House, US delivered strikes on 8 countries — NYT",
+    "title_nl": "Na terugkeer van Trump naar het Witte Huis voerde VS aanvallen uit op 8 landen — NYT",
+    "link": "https://tass.com/world/2242495",
+    "source": "TASS"
+   },
+   {
+    "title_en": "Lufthansa Group suspends flights in Havana’s airspace",
+    "title_nl": "Lufthansa Group schort vluchten in Havanna’s luchtruim op",
+    "link": "https://tass.com/economy/2242325",
+    "source": "TASS"
+   },
+   {
+    "title_en": "US tightened economic pressure on Cuba ahead of attack",
+    "title_nl": "VS legt economische druk op Cuba voor aanval",
+    "link": "https://nos.nl/l/2645603",
+    "source": "NOS Buitenland"
+   },
+   {
+    "title_en": "US strike on Cuba to achieve nothing — Medvedev",
+    "title_nl": "VS‑aanval op Cuba levert niets op — Medvedev",
+    "link": "https://tass.com/politics/2242177",
+    "source": "TASS"
+   },
+   {
+    "title_en": "US strikes Cuba: maps and charts explain the Caribbean island",
+    "title_nl": "VS-aanvallen op Cuba: kaarten en grafieken leggen het Caribische eiland uit",
+    "link": "https://www.aljazeera.com/news/2026/12/28/us-strikes-cuba-the-caribbean-island-explained-in-maps-and-charts?traffic_source=rss",
+    "source": "Al Jazeera"
+   }
+  ]
  }
 ]

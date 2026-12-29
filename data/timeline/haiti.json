@@ -214,5 +214,18 @@
   "count": 0,
   "fighting": 0,
   "top": []
+ },
+ {
+  "date": "2026-12-29",
+  "count": 1,
+  "fighting": 1,
+  "top": [
+   {
+    "title_en": "Ivory Coast army deploys first troops to Haiti mission",
+    "title_nl": "Ivoorkustse strijdkrachten sturen eerste troepen naar Haïtiaanse missie",
+    "link": "https://www.rfi.fr/fr/afrique/20261229-ha%C3%AFti-l-arm%C3%A9e-ivoirienne-d%C3%A9ploie-ses-premiers-effectifs-au-sein-de-la-mission-multinationale-de-r%C3%A9pression-des-gangs",
+    "source": "RFI Afrique"
+   }
+  ]
  }
 ]

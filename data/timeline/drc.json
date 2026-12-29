@@ -733,5 +733,42 @@
     "source": "RFI Afrique"
    }
   ]
+ },
+ {
+  "date": "2026-12-29",
+  "count": 6,
+  "fighting": 6,
+  "top": [
+   {
+    "title_en": "DRC prime minister visits flood victims in Kinshasa",
+    "title_nl": "Premier van de DRC bezoekt overstromingsslachtoffers in Kinshasa",
+    "link": "https://www.rfi.fr/fr/afrique/20261229-rdc-%C3%A0-kinshasa-la-premi%C3%A8re-ministre-au-chevet-des-victimes-des-inondations",
+    "source": "RFI Afrique"
+   },
+   {
+    "title_en": "Burundi president discusses security in eastern DRC and FRN rebels",
+    "title_nl": "Burundese president bespreekt veiligheid in oost‑DRC en FRN‑rebellen",
+    "link": "https://www.rfi.fr/fr/afrique/20261229-burundi-le-pr%C3%A9sident-%C3%A9variste-ndayishimiye-revient-sur-sa-rencontre-avec-une-d%C3%A9l%C3%A9gation-du-frn",
+    "source": "RFI Afrique"
+   },
+   {
+    "title_en": "Cameroon continues search for those responsible after deadly crush at Tiakola concert",
+    "title_nl": "Cameroon zet zoektocht naar verantwoordelijken na dodelijke menigte bij Tiakola-concert voort",
+    "link": "https://www.rfi.fr/fr/afrique/20261228-cameroun-la-recherche-des-responsables-se-poursuit-apr%C3%A8s-la-bousculade-mortelle-au-concert-de-tiakola",
+    "source": "RFI Afrique"
+   },
+   {
+    "title_en": "Bombings Continue Around Sange in Eastern DRC Amid FRN Advance",
+    "title_nl": "Bombardementen blijven rond Sange in oostelijk DRK tijdens FRN-vooruitgang",
+    "link": "https://www.rfi.fr/fr/afrique/20261228-est-de-la-rdc-les-bombardements-se-poursuivent-autour-de-la-cit%C3%A9-de-sange-les-efforts-humanitaires-se-multiplient",
+    "source": "RFI Afrique"
+   },
+   {
+    "title_en": "Why indigenous peoples of the Congo basin must be respected",
+    "title_nl": "Waarom inheemse volkeren van het Congobekken gerespecteerd moeten worden",
+    "link": "https://www.rfi.fr/fr/podcasts/questions-d-environnement/20261228-pourquoi-il-faut-respecter-les-peuples-autochtones-du-bassin-du-congo",
+    "source": "RFI Afrique"
+   }
+  ]
  }
 ]

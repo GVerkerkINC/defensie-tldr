@@ -751,5 +751,42 @@
     "source": "NOS Buitenland"
    }
   ]
+ },
+ {
+  "date": "2026-12-29",
+  "count": 8,
+  "fighting": 8,
+  "top": [
+   {
+    "title_en": "Deadly Attack on Chadian Army: Algeria Mediates Between Niger and Chad",
+    "title_nl": "Dodelijke aanval op het Chadische leger: Algerije bemiddelt tussen Niger en Tsjaad",
+    "link": "https://www.rfi.fr/fr/afrique/20261228-attaque-meurtri%C3%A8re-contre-l-arm%C3%A9e-tchadienne-l-algerie-se-pose-en-m%C3%A9diatrice-entre-le-niger-et-le-tchad",
+    "source": "RFI Afrique"
+   },
+   {
+    "title_en": "Al Jazeera visits a cafe overlooking the battle for Hormuz",
+    "title_nl": "Al Jazeera bezoekt een café met uitzicht op de strijd om Hormuz",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/al-jazeera-visits-a-cafe-overlooking-the-battle-for-hormuz?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Mali Teacher Prosecuted for Positive Comments on French Right to Protest",
+    "title_nl": "Mali: leraar vervolgd voor positieve opmerkingen over Frans recht op protest",
+    "link": "https://www.rfi.fr/fr/afrique/20261228-mali-un-enseignant-poursuivi-en-justice-pour-avoir-comment%C3%A9-positivement-le-droit-de-manifester-en-france",
+    "source": "RFI Afrique"
+   },
+   {
+    "title_en": "Russian “Santa” Visits Africa Corps Mercenaries in Brazzaville",
+    "title_nl": "Russische “Kerstman” bezoekt Afrika‑korps huurlingen in Brazzaville",
+    "link": "https://www.pravda.com.ua/eng/news/2026/12/28/8069725/",
+    "source": "Ukrainska Pravda"
+   },
+   {
+    "title_en": "Algeria ends Niger-Chad exchanges after Chadian soldiers killed in Boko Haram clashes",
+    "title_nl": "Algerije beëindigt uitwisselingen Niger-Chad na dodelijke botsing met Boko Haram",
+    "link": "https://www.rfi.fr/fr/afrique/20261228-alg%C3%A9rie-fin-des-%C3%A9changes-entre-le-niger-et-le-tchad-apr%C3%A8s-la-mort-de-soldats-tchadiens-dans-des-affrontements-avec-boko-haram",
+    "source": "RFI Afrique"
+   }
+  ]
  }
 ]
