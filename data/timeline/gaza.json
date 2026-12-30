@@ -812,5 +812,42 @@
     "source": "baijiahao.baidu.com"
    }
   ]
+ },
+ {
+  "date": "2026-12-30",
+  "count": 16,
+  "fighting": 16,
+  "top": [
+   {
+    "title_en": "Gaza death toll reaches 75,000: ministry",
+    "title_nl": "Doodtoll in Gaza bereikt 75.000: ministerie",
+    "link": "https://www.taipeitimes.com/News/world/archives/2026/12/30/2003870338",
+    "source": "Taipei Times"
+   },
+   {
+    "title_en": "Secret Route: First Diplomatic Visit by Isankut to a Regional State",
+    "title_nl": "Geheime route: eerste diplomatieke bezoek van Isankut aan een regionale staat",
+    "link": "https://www.maariv.co.il/news/politics/article-1403394",
+    "source": "maariv.co.il"
+   },
+   {
+    "title_en": "10‑Year‑Old Palestinian Girl Killed by Israeli Gunfire in Gaza",
+    "title_nl": "10‑Jaar‑oude Palestijnse Meisje Dood Door Israëlisch Vuur in Gaza",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/10-year-old-palestinian-girl-killed-by-israeli-gunfire-in-gaza?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Gaza photographer: Wedding photos become reminders of life cut short",
+    "title_nl": "Fotograaf uit Gaza: Bruiloftsfoto's herinneren aan kort geleefd leven",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/gaza-photographer-wedding-photos-become-reminders-of-life-cut-short?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Israel Races to Eliminate Remaining Hamas Leaders Before Moroccan Troops Enter Gaza",
+    "title_nl": "Israël haast zich om resterende Hamas‑leiders uit te schakelen vóór Marokkaanse troepen Gaza binnenkomen",
+    "link": "https://www.akhbarona.com/world/438465.html",
+    "source": "akhbarona.com"
+   }
+  ]
  }
 ]

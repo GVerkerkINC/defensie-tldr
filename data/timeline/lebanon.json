@@ -782,5 +782,42 @@
     "source": "ng.ru"
    }
   ]
+ },
+ {
+  "date": "2026-12-30",
+  "count": 18,
+  "fighting": 18,
+  "top": [
+   {
+    "title_en": "Hezbollah supporters block Beirut roads over push to disarm group",
+    "title_nl": "Hezbollah‑ondersteuners blokkeren wegen in Beiroet over ontwapeningspoging",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/hezbollah-supporters-block-beirut-roads-over-push-to-disarm-group?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Iraqi Shia militia Kataib Hezbollah threatens attacks on Baghdad",
+    "title_nl": "Iraakse sjiitische militie Kataib Hezbollah dreigt met aanvallen op Bagdad",
+    "link": "https://www.novinky.cz/clanek/zahranicni-blizky-a-stredni-vychod-iracka-siitska-milice-kataib-hizballah-hrozi-utoky-na-bagdad-40615879",
+    "source": "novinky.cz"
+   },
+   {
+    "title_en": "Residents fear imminent French withdrawal in Israeli‑occupied South Lebanon",
+    "title_nl": "Inwoners vrezen onmiddellijke Franse terugtrekking in door Israël bezet Zuid‑Libanon",
+    "link": "https://www.midilibre.fr/2026/12/29/nous-ne-voulons-pas-quils-quittent-le-pays-dans-le-sud-liban-occupe-par-israel-le-retrait-imminent-de-la-finul-inquiete-les-habitants-13724331.php",
+    "source": "midilibre.fr"
+   },
+   {
+    "title_en": "Strait of Hormuz tensions spread from Iraq to Yemen and Lebanon",
+    "title_nl": "Spanningen in Straat van Hormuz verspreiden zich van Irak naar Jemen en Libanon",
+    "link": "https://www.902.gr/eidisi/kosmos/436067/flegontai-ta-stena-toy-ormoyz-eno-i-sygkroysi-diaheetai-apo-irak-mehri-tin",
+    "source": "902.gr"
+   },
+   {
+    "title_en": "Beirut tries to save holidays as daily life is halted by blockades",
+    "title_nl": "Beiroet probeert feestdagen te redden terwijl dagelijks leven door blokkades is platgelegd",
+    "link": "https://nos.nl/l/2645799",
+    "source": "NOS Buitenland"
+   }
+  ]
  }
 ]

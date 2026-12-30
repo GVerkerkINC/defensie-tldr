@@ -54,7 +54,67 @@
   "first_seen": "2026-12-28",
   "seen_days": [
    "2026-12-28",
-   "2026-12-29"
+   "2026-12-29",
+   "2026-12-30"
+  ]
+ },
+ {
+  "key": "auto-mozambique-insurgency",
+  "lat": -14.9793,
+  "lon": 39.9896,
+  "level": "conflict",
+  "name": {
+   "en": "Mozambique insurgency",
+   "nl": "Mozambique-insurgentie"
+  },
+  "region": {
+   "en": "Southern Africa",
+   "nl": "Zuidelijk Afrika"
+  },
+  "background": {
+   "en": "The conflict is driven by the expansion of Islamist insurgent groups, linked to Al-Shabaab, in the northern province of Cabo Delgado. These groups target civilians and religious sites, leading to significant displacement and violence.",
+   "nl": "Het conflict wordt gedreven door de uitbreiding van islamitische opstandelingengroepen, gelieerd aan Al-Shabaab, in de noordelijke provincie Cabo Delgado. Deze groepen targeten burgers en religieuze locaties, wat leidt tot grote verplaatsingen en geweld."
+  },
+  "kw": [
+   "mozambique",
+   "cabo delgado",
+   "al-shabaab",
+   "insurgents",
+   "christians",
+   "beheaded",
+   "manlia",
+   "market"
+  ],
+  "countries": [
+   "mz"
+  ],
+  "start": "2026-12-30",
+  "sides": [
+   [
+    {
+     "name": {
+      "en": "Mozambique Armed Forces",
+      "nl": "Mozambikaanse Gewapende Krachten"
+     },
+     "flag": "mz"
+    }
+   ],
+   [
+    {
+     "name": {
+      "en": "Al-Shabaab / Islamic insurgents",
+      "nl": "Al-Shabaab / Islamitische opstandelingen"
+     },
+     "kind": "group"
+    }
+   ]
+  ],
+  "gdelt": "(mozambique OR \"cabo delgado\" OR al-shabaab OR insurgents OR christians) (attack OR fighting OR killed)",
+  "auto": true,
+  "review": true,
+  "first_seen": "2026-12-30",
+  "seen_days": [
+   "2026-12-30"
   ]
  }
 ]

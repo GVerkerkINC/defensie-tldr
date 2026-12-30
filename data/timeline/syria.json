@@ -580,5 +580,24 @@
     "source": "The Defense Post"
    }
   ]
+ },
+ {
+  "date": "2026-12-30",
+  "count": 2,
+  "fighting": 2,
+  "top": [
+   {
+    "title_en": "Mozambique Bishops Say 34 Abducted Worshippers Found Beheaded in Niassa",
+    "title_nl": "Bisschoppen van Mozambique zeggen dat 34 ontvoerde gelovigen onthoofd gevonden zijn in Niassa",
+    "link": "https://thedefensepost.com/2026/12/29/mozambique-worshippers-beheaded-niassa/",
+    "source": "The Defense Post"
+   },
+   {
+    "title_en": "Syria Says It Is Far From Joining Abraham Accords, Seeks Deal With Israel",
+    "title_nl": "Syrië Verklaart Verafgelegen van Abraham‑Akkoorden, Zoekt Overeenkomst met Israël",
+    "link": "https://thedefensepost.com/2026/12/29/syria-abraham-accords-israel/",
+    "source": "The Defense Post"
+   }
+  ]
  }
 ]

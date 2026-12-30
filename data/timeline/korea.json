@@ -764,5 +764,42 @@
     "source": "Al Jazeera"
    }
   ]
+ },
+ {
+  "date": "2026-12-30",
+  "count": 11,
+  "fighting": 11,
+  "top": [
+   {
+    "title_en": "North Korea stole record $7bn in crypto in 2026, Seoul spy agency says",
+    "title_nl": "Noord‑Korea stal record $7 mrd aan crypto in 2026, zegt Zuid‑Koreaanse inlichtingendienst",
+    "link": "https://www.aljazeera.com/news/2026/12/30/north-korea-stole-record-7bn-in-crypto-in-2026-seoul-spy-agency-says?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "K-Pop Star Rain Faces Backlash Over Myanmar Show",
+    "title_nl": "K-Popster Rain krijgt tegenreactie over optreden in Myanmar",
+    "link": "https://www.irrawaddy.com/news/burma/k-pop-star-rain-faces-backlash-over-myanmar-show.html",
+    "source": "The Irrawaddy"
+   },
+   {
+    "title_en": "Putin sends New Year’s greetings to North Korean leader Kim Jong Un",
+    "title_nl": "Poetin stuurt nieuwjaarsgroeten aan Noord-Koreaanse leider Kim Jong Un",
+    "link": "https://tass.com/politics/2243149",
+    "source": "TASS"
+   },
+   {
+    "title_en": "Iran warns Seoul over expanding naval operations near Strait of Hormuz",
+    "title_nl": "Iran waarschuwt Seoel voor uitbreiding van maritieme operaties nabij Straat van Hormuz",
+    "link": "https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "South Korea Approves Expanded Naval Mission Near Strait of Hormuz",
+    "title_nl": "Zuid-Korea keurt uitgebreide maritieme missie nabij Straat van Hormuz goed",
+    "link": "https://thedefensepost.com/2026/12/29/south-korea-naval-mission-hormuz/",
+    "source": "The Defense Post"
+   }
+  ]
  }
 ]

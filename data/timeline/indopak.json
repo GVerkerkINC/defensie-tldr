@@ -812,5 +812,42 @@
     "source": "Dawn"
    }
   ]
+ },
+ {
+  "date": "2026-12-30",
+  "count": 46,
+  "fighting": 46,
+  "top": [
+   {
+    "title_en": "Graduating from the IMF",
+    "title_nl": "Afstuderen van het IMF",
+    "link": "https://www.dawn.com/news/2054712/graduating-from-the-imf",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "Death toll from Bangladesh unrest over Hasina rises to 17",
+    "title_nl": "Doodsoorlog van Bangladesh-onrust rond Hasina stijgt tot 17",
+    "link": "https://www.dawn.com/news/2054694/death-toll-from-bangladesh-unrest-over-hasina-rises-to-17",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "Pakistani Planning Minister Meets Bangladesh Prime Minister and Opposition Leader",
+    "title_nl": "Pakistaanse minister voor Planning ontmoet Bengaalse premier en oppositieleider",
+    "link": "https://www.dawn.com/news/2054700/minister-meets-bangladesh-premier-opposition-leader",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "Pakistan hailed as ‘mediator of choice’ in major disputes",
+    "title_nl": "Pakistan geprezen als ‘voorkeursbemiddelaar’ in grote conflicten",
+    "link": "https://www.dawn.com/news/2054716/islamabad-serves-as-mediator-of-choice-in-major-disputes-envoy",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "AJK PM assesses losses after bridge collapse",
+    "title_nl": "AJK-premier beoordeelt verliezen na instorting van brug",
+    "link": "https://www.dawn.com/news/2054721/ajk-pm-assesses-losses-after-bridge-collapse",
+    "source": "Dawn"
+   }
+  ]
  }
 ]

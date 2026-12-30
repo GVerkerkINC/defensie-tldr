@@ -812,5 +812,42 @@
     "source": "Al Jazeera"
    }
   ]
+ },
+ {
+  "date": "2026-12-30",
+  "count": 22,
+  "fighting": 22,
+  "top": [
+   {
+    "title_en": "Economic optimism from central bank governor",
+    "title_nl": "Economische optimisme van centraal bankhoofd",
+    "link": "https://www.dawn.com/news/2054708/economic-optimism",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "US President Trump believes that Iran supplied Cuba with military equipment",
+    "title_nl": "President Trump gelooft dat Iran Cuba heeft bevoorraad met militaire uitrusting",
+    "link": "https://tass.com/world/2243165",
+    "source": "TASS"
+   },
+   {
+    "title_en": "Pakistan hailed as ‘mediator of choice’ in major disputes",
+    "title_nl": "Pakistan geprezen als ‘voorkeursbemiddelaar’ in grote conflicten",
+    "link": "https://www.dawn.com/news/2054716/islamabad-serves-as-mediator-of-choice-in-major-disputes-envoy",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "Iran war live: Trump says Tehran ‘desperate’ for deal; Yemen fighting rages",
+    "title_nl": "Iran-oorlog live: Trump zegt Teheran ‘wanhopig’ voor deal; gevechten in Jemen woeden",
+    "link": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Iran warns Seoul over expanding naval operations near Strait of Hormuz",
+    "title_nl": "Iran waarschuwt Seoel voor uitbreiding van maritieme operaties nabij Straat van Hormuz",
+    "link": "https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz?traffic_source=rss",
+    "source": "Al Jazeera"
+   }
+  ]
  }
 ]

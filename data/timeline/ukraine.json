@@ -812,5 +812,42 @@
     "source": "TASS"
    }
   ]
+ },
+ {
+  "date": "2026-12-30",
+  "count": 104,
+  "fighting": 104,
+  "top": [
+   {
+    "title_en": "Ukrainian missile reportedly strikes southern Russian air base",
+    "title_nl": "Ukrainese raket zou zuidelijk Russisch luchtmachtbasis hebben geraakt",
+    "link": "https://kyivindependent.com/ukrainian-missiles-reportedly-strike-southern-russian-air-base/",
+    "source": "Kyiv Independent"
+   },
+   {
+    "title_en": "Ukrainian army suffers over 450,000 casualties this year — TASS calculations",
+    "title_nl": "Ukrainese strijdkrachten lijden dit jaar meer dan 450.000 slachtoffers — TASS‑berekeningen",
+    "link": "https://tass.com/defense/2243151",
+    "source": "TASS"
+   },
+   {
+    "title_en": "Zelensky warns Russia of large New Year’s Eve missile attack",
+    "title_nl": "Zelensky waarschuwt Rusland voor grote raketaanval met nieuwjaar",
+    "link": "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Russia attacks Kyiv with ballistic missiles, strikes building",
+    "title_nl": "Rusland valt Kyiv aan met ballistische raketten, raakt gebouw",
+    "link": "https://kyivindependent.com/russia-attacks-kyiv-with-ballistic-missiles-strikes-building/",
+    "source": "Kyiv Independent"
+   },
+   {
+    "title_en": "Kiev, Chisinau’s possible provocations against Transnistria to receive tough response",
+    "title_nl": "Kiev, Chisinau’s mogelijke provocaties tegen Transnistrië krijgen stevige reactie",
+    "link": "https://tass.com/politics/2243147",
+    "source": "TASS"
+   }
+  ]
  }
 ]

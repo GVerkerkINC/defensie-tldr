@@ -680,5 +680,42 @@
     "source": "RFI Afrique"
    }
   ]
+ },
+ {
+  "date": "2026-12-30",
+  "count": 15,
+  "fighting": 15,
+  "top": [
+   {
+    "title_en": "Libya's interim foreign minister visits Khartoum for first time since 2023",
+    "title_nl": "Interim-voorganger van Libische buitenlandse zaken bezoekt Khartoem voor eerste keer sinds 2023",
+    "link": "https://www.rfi.fr/fr/afrique/20261230-soudan-le-chef-de-la-diplomatie-libyenne-en-visite-%C3%A0-khartoum-une-premi%C3%A8re-depuis-2023",
+    "source": "RFI Afrique"
+   },
+   {
+    "title_en": "Arab League unanimously condemns Ethiopian aggression in Sudan",
+    "title_nl": "Arabische Liga veroordeelt unaniem Ethiopische agressie in Soedan",
+    "link": "https://www.rfi.fr/fr/afrique/20261229-soudan-la-ligue-arabe-condamne-%C3%A0-l-unanimit%C3%A9-l-agression-%C3%A9thiopienne",
+    "source": "RFI Afrique"
+   },
+   {
+    "title_en": "MSF suspends two South Sudan clinics after staff threats",
+    "title_nl": "MSF staakt twee klinieken in Zuid-Soedan na bedreigingen aan personeel",
+    "link": "https://www.aljazeera.com/news/2026/12/29/msf-suspends-south-sudan-clinics-after-staff-attacks?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "At least 69 die in Sudan’s RSF-run prison in a week, doctors group says",
+    "title_nl": "Minstens 69 sterven in door RSF geleide gevangenis in Soedan, aldus artsengroep",
+    "link": "https://www.aljazeera.com/news/2026/12/29/at-least-69-die-in-sudans-rsf-run-prison-in-a-week-doctors-group-says?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Sudan’s army should choose dialogue over confrontation with Ethiopia",
+    "title_nl": "Sudanese leger moet kiezen voor dialoog in plaats van confrontatie met Ethiopië",
+    "link": "https://www.aljazeera.com/opinions/2026/12/29/sudans-army-should-choose-dialogue-over-confrontation-with-ethiopia?traffic_source=rss",
+    "source": "Al Jazeera"
+   }
+  ]
  }
 ]

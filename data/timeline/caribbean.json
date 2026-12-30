@@ -559,5 +559,42 @@
     "source": "NOS Buitenland"
    }
   ]
+ },
+ {
+  "date": "2026-12-30",
+  "count": 7,
+  "fighting": 7,
+  "top": [
+   {
+    "title_en": "US arrests businessman with alleged ties to Venezuela’s Nicolas Maduro",
+    "title_nl": "VS arresteert zakenman met vermeende banden met Venezuela’s Nicolas Maduro",
+    "link": "https://www.aljazeera.com/news/2026/12/30/us-arrests-businessman-with-alleged-ties-to-venezuelas-nicolas-maduro?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Pakistan calls for 'utmost restraint' as UNSC meets on US strikes on Cuba",
+    "title_nl": "Pakistan roept op tot 'uiterste terughoudendheid' tijdens VN-radenvergadering over Cuba",
+    "link": "https://www.dawn.com/news/2054537/pakistan-calls-for-utmost-restraint-as-unsc-meets-on-us-strikes-on-cuba",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "Bitcoin billionaire plans private city covering 12% of Nevis",
+    "title_nl": "Bitcoin‑miljardair plant privé‑stad op 12 % van Nevis",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/why-a-white-man-is-fighting-to-keep-a-caribbean-island-black?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Brazil calls at UN for end to aggression against Cuba, lifting of blockade",
+    "title_nl": "Brazilië vraagt bij de VN om een einde aan agressie tegen Cuba en opheffing van blokkade",
+    "link": "https://tass.com/world/2243121",
+    "source": "TASS"
+   },
+   {
+    "title_en": "US aircraft remain near Cuba after attack",
+    "title_nl": "VS-vliegtuigen blijven nabij Cuba na aanval",
+    "link": "https://www.dawn.com/news/2054537/us-aircraft-remain-near-cuba-after-attack",
+    "source": "Dawn"
+   }
+  ]
  }
 ]

@@ -812,5 +812,42 @@
     "source": "The Defense Post"
    }
   ]
+ },
+ {
+  "date": "2026-12-30",
+  "count": 14,
+  "fighting": 14,
+  "top": [
+   {
+    "title_en": "Ukraine receives locomotives from Czechia, Estonia and Sweden",
+    "title_nl": "Oekraïne ontvangt locomotieven van Tsjechië, Estland en Zweden",
+    "link": "https://kyivindependent.com/ukraines-european-allies-donate-locomotives-as-russia-targets-railway-infrastructure/",
+    "source": "Kyiv Independent"
+   },
+   {
+    "title_en": "Latvia’s Border Guard Service allocated 40 mln euros for UAVs, counter-UAV systems",
+    "title_nl": "Letland’s Grenswacht krijgt 40 mln euro voor UAV’s en anti‑UAV‑systemen",
+    "link": "https://tass.com/world/2242977",
+    "source": "TASS"
+   },
+   {
+    "title_en": "Poland’s Tusk Warns Russia Trying to Divide NATO Over Drone, Missile Incursions",
+    "title_nl": "Poolse Tusk waarschuwt dat Rusland NATO probeert te splitten over drone- en raketinvasies",
+    "link": "https://thedefensepost.com/2026/12/29/poland-russia-divide-nato/",
+    "source": "The Defense Post"
+   },
+   {
+    "title_en": "Polish PM Tusk Warns Russia Trying to Divide NATO After Putin-Stubb Call",
+    "title_nl": "Poolse premier Tusk waarschuwt dat Rusland NAVO probeert te verdelen",
+    "link": "https://www.pravda.com.ua/eng/news/2026/12/29/8069915/",
+    "source": "Ukrainska Pravda"
+   },
+   {
+    "title_en": "Discounts on Russian oil reach highest level since 2022",
+    "title_nl": "Kortingen op Russische olie op hoogste niveau sinds 2022",
+    "link": "https://www.pravda.com.ua/eng/news/2026/12/29/8069908/",
+    "source": "Ukrainska Pravda"
+   }
+  ]
  }
 ]

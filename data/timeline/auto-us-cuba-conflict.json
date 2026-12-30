@@ -35,5 +35,42 @@
     "source": "Al Jazeera"
    }
   ]
+ },
+ {
+  "date": "2026-12-30",
+  "count": 146,
+  "fighting": 146,
+  "top": [
+   {
+    "title_en": "US President Trump believes that Iran supplied Cuba with military equipment",
+    "title_nl": "President Trump gelooft dat Iran Cuba heeft bevoorraad met militaire uitrusting",
+    "link": "https://tass.com/world/2243165",
+    "source": "TASS"
+   },
+   {
+    "title_en": "Trump says Rubio holding daily talks with Cuba after US strikes",
+    "title_nl": "Trump zegt dat Rubio dagelijks met Cuba praat na Amerikaanse aanvallen",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_rubio-holding-talks-with-cuba-after-us-strikes-291226?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Iran war live: Trump says Tehran ‘desperate’ for deal; Yemen fighting rages",
+    "title_nl": "Iran-oorlog live: Trump zegt Teheran ‘wanhopig’ voor deal; gevechten in Jemen woeden",
+    "link": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Lai defends Taiwan after Trump text",
+    "title_nl": "Lai verdedigt Taiwan na Trump-tekst",
+    "link": "https://www.taipeitimes.com/News/front/archives/2026/12/30/2003870311",
+    "source": "Taipei Times"
+   },
+   {
+    "title_en": "US threat hangs over Cuba after Havana attack",
+    "title_nl": "VS-dreiging hangt over Cuba na aanval in Havana",
+    "link": "https://www.taipeitimes.com/News/front/archives/2026/12/30/2003870312",
+    "source": "Taipei Times"
+   }
+  ]
  }
 ]

@@ -620,5 +620,42 @@
     "source": "The Irrawaddy"
    }
   ]
+ },
+ {
+  "date": "2026-12-30",
+  "count": 5,
+  "fighting": 5,
+  "top": [
+   {
+    "title_en": "K-Pop Star Rain Faces Backlash Over Myanmar Show",
+    "title_nl": "K-Popster Rain krijgt tegenreactie over optreden in Myanmar",
+    "link": "https://www.irrawaddy.com/news/burma/k-pop-star-rain-faces-backlash-over-myanmar-show.html",
+    "source": "The Irrawaddy"
+   },
+   {
+    "title_en": "Myanmar 2026: A Year of Counterfeit Legitimacy",
+    "title_nl": "Myanmar 2026: Een jaar van namaaklegitimiteit",
+    "link": "https://www.irrawaddy.com/opinion/commentary/myanmar-2026-a-year-of-counterfeit-legitimacy.html",
+    "source": "The Irrawaddy"
+   },
+   {
+    "title_en": "Myanmar Regime’s Peace Conference in Loikaw Halted by Drone Attack",
+    "title_nl": "Vredesconferentie van Myanmarese regering in Loikaw gestopt door drone‑aanval",
+    "link": "https://www.irrawaddy.com/news/burma/myanmar-regimes-peace-conference-in-loikaw-halted-by-attack.html",
+    "source": "The Irrawaddy"
+   },
+   {
+    "title_en": "Myanmar Regime Launches Peace Talks as Airstrikes Hit Civilians",
+    "title_nl": "Myanmarese regering start vredesgesprekken terwijl luchtaanvallen burgers treffen",
+    "link": "https://www.irrawaddy.com/news/burma/myanmar-regime-launches-peace-talks-as-airstrikes-pound-civilians.html",
+    "source": "The Irrawaddy"
+   },
+   {
+    "title_en": "Myanmar Regime Leader to Visit Hong Kong",
+    "title_nl": "Leider van Myanmarese regering bezoekt Hongkong",
+    "link": "https://www.irrawaddy.com/news/myanmars-crisis-the-world/myanmar-regime-leader-to-visit-hong-kong.html",
+    "source": "The Irrawaddy"
+   }
+  ]
  }
 ]

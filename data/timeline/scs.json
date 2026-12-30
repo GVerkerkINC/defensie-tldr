@@ -318,5 +318,24 @@
   "count": 0,
   "fighting": 0,
   "top": []
+ },
+ {
+  "date": "2026-12-30",
+  "count": 2,
+  "fighting": 2,
+  "top": [
+   {
+    "title_en": "Six Taiwanese arrested in Philippines over AI deepfake scam",
+    "title_nl": "Zes Taiwanese gearresteerd in de Filipijnen voor AI-deepfake‑oplichting",
+    "link": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/30/2003870332",
+    "source": "Taipei Times"
+   },
+   {
+    "title_en": "The South China Sea cauldron threatens to boil over",
+    "title_nl": "De Zuid-Chinese Zee dreigt over te koken",
+    "link": "https://www.defensenews.com/opinion/2026/12/29/the-south-china-sea-cauldron-threatens-to-boil-over/",
+    "source": "Defense News"
+   }
+  ]
  }
 ]

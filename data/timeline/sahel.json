@@ -788,5 +788,42 @@
     "source": "Ukrainska Pravda"
    }
   ]
+ },
+ {
+  "date": "2026-12-30",
+  "count": 6,
+  "fighting": 6,
+  "top": [
+   {
+    "title_en": "Mahamid Arabs fleeing Niger raise tensions along Nigeria border",
+    "title_nl": "Mahamid-Arabieren die Niger ontvluchten verhogen spanningen langs Nigeria-grens",
+    "link": "https://www.aljazeera.com/news/2026/12/30/mahamid-arabs-fleeing-niger-raise-tensions-along-nigeria-border?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Pakistan, Jordan agree to deepen oil, gas, minerals cooperation",
+    "title_nl": "Pakistan en Jordanië spreken af samenwerking op het gebied van olie, gas en mineralen te verdiepen",
+    "link": "https://www.dawn.com/news/2054715/pakistan-jordan-agree-to-deepen-oil-gas-minerals-cooperation",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "Nigeria: 41 dead in overloaded truck crash in Niger State",
+    "title_nl": "Nigeria: 41 doden bij overbeladen vrachtwagenongeluk in de staat Niger",
+    "link": "https://www.rfi.fr/fr/afrique/20261229-nigeria-41-morts-dans-l-accident-d-un-camion-surcharg%C3%A9-dans-l-%C3%A9tat-de-niger",
+    "source": "RFI Afrique"
+   },
+   {
+    "title_en": "Moscow restaurant executive died from rare reaction to anesthesia after facelift",
+    "title_nl": "Moskau restaurantmanager sterft aan zeldzame anesthesiereactie na facelift",
+    "link": "https://meduza.io/en/cards/a-moscow-restaurant-executive-died-from-a-rare-reaction-to-anesthesia-after-a-facelift-there-s-a-drug-that-can-treat-it-but-not-every-russian-clinic-keeps-it-in-stock",
+    "source": "Meduza"
+   },
+   {
+    "title_en": "Algeria repositions itself in the Sahel",
+    "title_nl": "Algerije herpositioneert zich in de Sahel",
+    "link": "https://www.france24.com/fr/vid%C3%A9o/20261229-l-alg%C3%A9rie-se-repositionne-dans-le-sahel",
+    "source": "France 24 Afrique"
+   }
+  ]
  }
 ]

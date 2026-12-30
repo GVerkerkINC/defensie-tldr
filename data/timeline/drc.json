@@ -770,5 +770,42 @@
     "source": "RFI Afrique"
    }
   ]
+ },
+ {
+  "date": "2026-12-30",
+  "count": 5,
+  "fighting": 5,
+  "top": [
+   {
+    "title_en": "Congo-Brazzaville: two opposition figures, Mokoko and Okombi Salissa, released",
+    "title_nl": "Congo-Brazzaville: twee oppositiefiguren, Mokoko en Okombi Salissa, vrijgelaten",
+    "link": "https://www.france24.com/fr/afrique/20261230-congo-brazzaville-deux-figures-opposition-jean-marie-michel-mokoko-okombi-andre-okombi-salissa-liberees-sassou-guesso-prison",
+    "source": "France 24 Afrique"
+   },
+   {
+    "title_en": "Congo-Brazzaville opposition leaders Mokoko and Okombi Salissa released from prison",
+    "title_nl": "Congo-Brazzaville oppositieleden Mokoko en Okombi Salissa vrijgelaten uit gevangenis",
+    "link": "https://www.rfi.fr/fr/afrique/20261229-congo-brazzaville-les-opposants-jean-marie-michel-mokoko-et-andr%C3%A9-okombi-salissa-lib%C3%A9r%C3%A9s-de-prison",
+    "source": "RFI Afrique"
+   },
+   {
+    "title_en": "Cameroon in shock and families in mourning after Tiakola concert crush",
+    "title_nl": "Kameroen in shock en families in rouw na stormloop bij Tiakola-concert",
+    "link": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261229-bousculade-au-concert-de-tiakola-le-cameroun-sous-le-choc-les-familles-en-deuil",
+    "source": "France 24 Afrique"
+   },
+   {
+    "title_en": "DRC prime minister visits flood victims in Kinshasa",
+    "title_nl": "Premier van de DRC bezoekt overstromingsslachtoffers in Kinshasa",
+    "link": "https://www.rfi.fr/fr/afrique/20261229-rdc-%C3%A0-kinshasa-la-premi%C3%A8re-ministre-au-chevet-des-victimes-des-inondations",
+    "source": "RFI Afrique"
+   },
+   {
+    "title_en": "Burundi president discusses security in eastern DRC and FRN rebels",
+    "title_nl": "Burundese president bespreekt veiligheid in oost‑DRC en FRN‑rebellen",
+    "link": "https://www.rfi.fr/fr/afrique/20261229-burundi-le-pr%C3%A9sident-%C3%A9variste-ndayishimiye-revient-sur-sa-rencontre-avec-une-d%C3%A9l%C3%A9gation-du-frn",
+    "source": "RFI Afrique"
+   }
+  ]
  }
 ]

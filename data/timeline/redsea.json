@@ -734,5 +734,42 @@
     "source": "Al Jazeera"
    }
   ]
+ },
+ {
+  "date": "2026-12-30",
+  "count": 15,
+  "fighting": 15,
+  "top": [
+   {
+    "title_en": "Yemen’s Houthis claim attacks on Saudi energy sites, warn Red Sea ports",
+    "title_nl": "Jemen’s Houthi’s beweren aanvallen op Saoedische energie‑locaties, waarschuwen Rode Zee‑havens",
+    "link": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "French warship downs drone off coast",
+    "title_nl": "Franse oorlogsschip schakelt drone uit",
+    "link": "https://ukdefencejournal.org.uk/french-warship-downs-drone-off-coast/",
+    "source": "UK Defence Journal"
+   },
+   {
+    "title_en": "Yemen Claims Hundreds of Houthi Fighters Killed or Wounded",
+    "title_nl": "Jemen beweert honderden Houthi’s gedood of gewond",
+    "link": "https://news.bg/konflikti/jemen-tvardi-za-stotitsi-likvidirani-ili-raneni-huti.html",
+    "source": "news.bg"
+   },
+   {
+    "title_en": "Yemen Army Says At Least 160 Houthi Fighters Killed in Taiz Battles",
+    "title_nl": "Jemenitisch leger meldt minstens 160 Houthi’s gedood in gevechten in Taiz",
+    "link": "https://www.shorouknews.com/news/view.aspx?cdate=29122026&id=8eaa002d-23bc-4b05-bf03-330ac05a2e04",
+    "source": "shorouknews.com"
+   },
+   {
+    "title_en": "Yemeni Army Announces 1,200 Attacks on Houthi Targets",
+    "title_nl": "Jemenitisch leger kondigt 1.200 aanvallen op Houthi‑doelen aan",
+    "link": "https://www.vetogate.com/5801584",
+    "source": "vetogate.com"
+   }
+  ]
  }
 ]
