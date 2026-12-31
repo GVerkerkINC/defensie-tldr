@@ -849,5 +849,42 @@
     "source": "Dawn"
    }
   ]
+ },
+ {
+  "date": "2026-12-31",
+  "count": 30,
+  "fighting": 30,
+  "top": [
+   {
+    "title_en": "Afghan students file contempt plea against PMDC, UHS",
+    "title_nl": "Afghaanse studenten dienen minachtingstermijn in tegen PMDC en UHS",
+    "link": "https://www.dawn.com/news/2054860/non-compliance-of-lhcs-previous-order-afghan-students-file-contempt-plea-against-pmdc-uhs",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "Pakistan‑US partnership renewed but faces upcoming tests",
+    "title_nl": "Pakistan‑VS‑partnerschap hernieuwd maar staat voor komende tests",
+    "link": "https://www.dawn.com/news/2054922/islamabad-washington-renewed-partnership-faces-tests-ahead",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "Giving without billionaires",
+    "title_nl": "Geven zonder miljardairs",
+    "link": "https://www.dawn.com/news/2054907/giving-without-billionaires",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "Zaffar Abbas retires as Dawn Editor; Bahzad Alam takes over",
+    "title_nl": "Zaffar Abbas stopt als hoofdredacteur van Dawn; Bahzad Alam volgt hem op",
+    "link": "https://www.dawn.com/news/2054941/zaffar-abbas-retires-as-dawn-editor-today-bahzad-alam-takes-over",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "Record number of terrorists killed in security ops in 2026: ISPR",
+    "title_nl": "Recordaantal terroristen gedood in veiligheidsoperaties in 2026: ISPR",
+    "link": "https://www.dawn.com/news/2054926/record-number-of-terrorists-killed-in-security-ops-in-2026-ispr",
+    "source": "Dawn"
+   }
+  ]
  }
 ]

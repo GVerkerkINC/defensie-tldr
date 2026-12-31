@@ -849,5 +849,42 @@
     "source": "Taipei Times"
    }
   ]
+ },
+ {
+  "date": "2026-12-31",
+  "count": 20,
+  "fighting": 20,
+  "top": [
+   {
+    "title_en": "US official reassures no change in Taiwan policy",
+    "title_nl": "VS-functionaris stelt gerust: geen wijziging in Taiwan-beleid",
+    "link": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/31/2003870387",
+    "source": "Taipei Times"
+   },
+   {
+    "title_en": "Taiwan Mobile, Itochu sign MOU for partnership",
+    "title_nl": "Taiwan Mobile en Itochu ondertekenen MOU voor samenwerking",
+    "link": "https://www.taipeitimes.com/News/biz/archives/2026/12/31/2003870359",
+    "source": "Taipei Times"
+   },
+   {
+    "title_en": "Overseas investment may not be weakening Taiwan’s economy: Economist",
+    "title_nl": "Buitenlandse investeringen verzwakken Taiwanse economie mogelijk niet: Econoom",
+    "link": "https://www.taipeitimes.com/News/biz/archives/2026/12/31/2003870361",
+    "source": "Taipei Times"
+   },
+   {
+    "title_en": "Notes from Central Taiwan: The ‘hollowing out’ of tech production as an anti-US claim",
+    "title_nl": "Notities uit Centraal Taiwan: ‘Uitholling’ van technologische productie als anti‑VS-claim",
+    "link": "https://www.taipeitimes.com/News/feat/archives/2026/12/31/2003870371",
+    "source": "Taipei Times"
+   },
+   {
+    "title_en": "Taiwan's 2026 AI buzzwords reveal shift from slop to agency",
+    "title_nl": "Taiwans AI-trends 2026: van slop naar agency",
+    "link": "https://www.taipeitimes.com/News/feat/archives/2026/12/31/2003870373",
+    "source": "Taipei Times"
+   }
+  ]
  }
 ]

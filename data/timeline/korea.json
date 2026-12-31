@@ -801,5 +801,42 @@
     "source": "The Defense Post"
    }
   ]
+ },
+ {
+  "date": "2026-12-31",
+  "count": 15,
+  "fighting": 15,
+  "top": [
+   {
+    "title_en": "Kim Jong Un pledges support for Russia in New Year’s message to Putin — media",
+    "title_nl": "Kim Jong Un belooft steun aan Rusland in nieuwjaarsboodschap aan Poetin — media",
+    "link": "https://tass.com/world/2243771",
+    "source": "TASS"
+   },
+   {
+    "title_en": "South Korean regulator blocks Naver’s $11b purchase of crypto exchange",
+    "title_nl": "Zuid-Koreaanse toezichthouder blokkeert Naver’s $11 mrd aankoop van crypto‑beurs",
+    "link": "https://www.aljazeera.com/news/2026/12/30/south-korean-regulator-blocks-navers-11b-purchase-of-crypto-exchange?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Why Iran has warned South Korea over naval operations near Hormuz",
+    "title_nl": "Iran waarschuwt Zuid-Korea voor maritieme operaties nabij de Straat van Hormuz",
+    "link": "https://www.aljazeera.com/news/2026/12/30/why-iran-has-warned-south-korea-over-naval-operations-near-hormuz?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Kim Says New North Korean ICBM Units to Go on Combat Duty in January",
+    "title_nl": "Kim zegt nieuwe Noord‑Koreaanse ICBM‑eenheden vanaf januari in gevechtsdienst",
+    "link": "https://thedefensepost.com/2026/12/30/north-korea-icbm-units-combat/",
+    "source": "The Defense Post"
+   },
+   {
+    "title_en": "Hanwha Systems Wins $112M Order for South Korean K1E2 Tank Sights",
+    "title_nl": "Hanwha Systems wint $112 miljoen order voor K1E2‑tankvisiersystemen in Zuid‑Korea",
+    "link": "https://thedefensepost.com/2026/12/30/hanwha-systems-k1e2-tank-sights/",
+    "source": "The Defense Post"
+   }
+  ]
  }
 ]

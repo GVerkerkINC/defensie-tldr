@@ -825,5 +825,42 @@
     "source": "France 24 Afrique"
    }
   ]
+ },
+ {
+  "date": "2026-12-31",
+  "count": 7,
+  "fighting": 7,
+  "top": [
+   {
+    "title_en": "Govt moves Supreme Court over motorway police ticket scam",
+    "title_nl": "Regering brengt Supreme Court in gang over snelwegpolitie‑ticketzwendel",
+    "link": "https://www.dawn.com/news/2054920/govt-moves-supreme-court-over-motorway-police-ticket-scam",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "Mahmids expelled flee Niger as borders close and deadline nears",
+    "title_nl": "Mahmids gevlucht uit Niger terwijl grenzen sluiten en deadline nadert",
+    "link": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261230-les-mahamid-expuls%C3%A9s-fuient-le-niger-alors-que-les-fronti%C3%A8res-se-ferment-et-que-l-%C3%A9ch%C3%A9ance-approche",
+    "source": "France 24 Afrique"
+   },
+   {
+    "title_en": "Disinformation campaign targets France after Boko Haram attack in Chad",
+    "title_nl": "Desinformatiecampagne richt zich op Frankrijk na Boko Haram-aanval in Tsjaad",
+    "link": "https://www.france24.com/fr/afrique/20261230-comment-campagne-d%C3%A9sinformation-vis%C3%A9-france-apr%C3%A8s-attaque-boko-haram-tchad",
+    "source": "France 24 Afrique"
+   },
+   {
+    "title_en": "Chad‑Niger: neighbourly ties strained by suspicion amid security crisis",
+    "title_nl": "Tsjaad‑Niger: burenrelatie onder druk door verdenkingen te midden van veiligheidscrisis",
+    "link": "https://www.france24.com/fr/afrique/20261230-tchad-niger-relation-voisinage-marqu%C3%A9e-soup%C3%A7on-fond-crise-s%C3%A9curitaire",
+    "source": "France 24 Afrique"
+   },
+   {
+    "title_en": "Burkina Faso: 22 arrests for human trafficking at gold mining sites in Guinea",
+    "title_nl": "Burkina Faso: 22 arrestaties voor mensenhandel op goudmijnsites in Guinee",
+    "link": "https://www.rfi.fr/fr/afrique/20261230-burkina-faso-22-interpellations-pour-traite-de-personnes-sur-les-sites-d-orpaillage-en-guin%C3%A9e",
+    "source": "RFI Afrique"
+   }
+  ]
  }
 ]

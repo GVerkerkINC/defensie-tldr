@@ -596,5 +596,36 @@
     "source": "Dawn"
    }
   ]
+ },
+ {
+  "date": "2026-12-31",
+  "count": 4,
+  "fighting": 4,
+  "top": [
+   {
+    "title_en": "Trump says the US made billions in Venezuela. Is Cuba next?",
+    "title_nl": "Trump zegt dat de VS miljarden verdiende in Venezuela. Is Cuba de volgende?",
+    "link": "https://www.aljazeera.com/news/2026/12/30/trump-says-the-us-made-billions-in-venezuela-is-cuba-next?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "‘Houthis of the Caribbean’: Could Cuba threaten shipping as the US claims?",
+    "title_nl": "‘Houthis van het Caribisch gebied’: Kan Cuba de scheepvaart bedreigen, aldus de VS?",
+    "link": "https://www.aljazeera.com/news/2026/12/30/houthis-of-the-caribbean-could-cuba-threaten-shipping-as-the-us-claims?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Iran calls on parliaments to condemn US aggression on Cuba",
+    "title_nl": "Iran roept parlementen op om Amerikaanse agressie op Cuba te veroordelen",
+    "link": "https://tass.com/world/2243291",
+    "source": "TASS"
+   },
+   {
+    "title_en": "US arrests businessman with alleged ties to Venezuela’s Nicolas Maduro",
+    "title_nl": "VS arresteert zakenman met vermeende banden met Venezuela’s Nicolas Maduro",
+    "link": "https://www.aljazeera.com/news/2026/12/30/us-arrests-businessman-with-alleged-ties-to-venezuelas-nicolas-maduro?traffic_source=rss",
+    "source": "Al Jazeera"
+   }
+  ]
  }
 ]

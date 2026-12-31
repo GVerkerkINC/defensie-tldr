@@ -807,5 +807,42 @@
     "source": "RFI Afrique"
    }
   ]
+ },
+ {
+  "date": "2026-12-31",
+  "count": 7,
+  "fighting": 7,
+  "top": [
+   {
+    "title_en": "DRC resumes compensation for victims of Ugandan abuses, audit finds anomalies",
+    "title_nl": "DRC hervat compensatie voor slachtoffers van Oegandese wreedheden, audit onthult onregelmatigheden",
+    "link": "https://www.rfi.fr/fr/afrique/20261231-rdc-reprise-des-indemnisations-des-victimes-d-exactions-de-l-ouganda-un-audit-r%C3%A9v%C3%A8le-des-anomalies",
+    "source": "RFI Afrique"
+   },
+   {
+    "title_en": "DRC government responds to RFI probe on uranium exposure near cobalt mines",
+    "title_nl": "DRC-regering reageert op RFI-onderzoek naar uraniumblootstelling bij kobaltmijnen",
+    "link": "https://www.rfi.fr/fr/afrique/20261230-rdc-le-gouvernement-r%C3%A9pond-%C3%A0-l-enqu%C3%AAte-de-rfi-sur-l-exposition-%C3%A0-l-uranium-pr%C3%A8s-des-mines-de-cobalt",
+    "source": "RFI Afrique"
+   },
+   {
+    "title_en": "Omar Daf replaces Claude Le Roy as Congo national team coach",
+    "title_nl": "Omar Daf vervangt Claude Le Roy als coach van Congo-selectie",
+    "link": "https://www.rfi.fr/fr/afrique-foot/20261230-can-2027-omar-daf-remplace-claude-le-roy-%C3%A0-la-t%C3%AAte-de-la-s%C3%A9lection-de-la-r%C3%A9publique-du-congo",
+    "source": "RFI Afrique"
+   },
+   {
+    "title_en": "Congo: Release of opposition figures Mokoko and Salissa welcomed by families and civil society",
+    "title_nl": "Congo: Vrijlating van oppositiefiguren Mokoko en Salissa verwelkomd door families en maatschappij",
+    "link": "https://www.rfi.fr/fr/afrique/20261230-r%C3%A9publique-du-congo-la-lib%C3%A9ration-des-opposants-mokoko-et-salissa-salu%C3%A9e-par-leurs-proches-et-la-soci%C3%A9t%C3%A9-civile",
+    "source": "RFI Afrique"
+   },
+   {
+    "title_en": "Burundi Says Kabila’s Rebels Ready for Talks as They Edge Closer to Congo’s Uvira",
+    "title_nl": "Burundi meldt dat Kabila’s rebellen klaar voor gesprekken en dichter bij Uvira in Congo komen",
+    "link": "https://thedefensepost.com/2026/12/30/burundi-kabila-rebels-talks/",
+    "source": "The Defense Post"
+   }
+  ]
  }
 ]

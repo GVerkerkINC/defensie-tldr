@@ -72,5 +72,42 @@
     "source": "Taipei Times"
    }
   ]
+ },
+ {
+  "date": "2026-12-31",
+  "count": 76,
+  "fighting": 76,
+  "top": [
+   {
+    "title_en": "Trump formally informs Congress of Cuba strikes day after operation — newspaper",
+    "title_nl": "Trump informeert formeel het Congres over Cuba-aanvallen een dag na operatie — krant",
+    "link": "https://tass.com/world/2243805",
+    "source": "TASS"
+   },
+   {
+    "title_en": "Pakistan‑US partnership renewed but faces upcoming tests",
+    "title_nl": "Pakistan‑VS‑partnerschap hernieuwd maar staat voor komende tests",
+    "link": "https://www.dawn.com/news/2054922/islamabad-washington-renewed-partnership-faces-tests-ahead",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "US strikes on Cuba deemed unlawful by international law scholars",
+    "title_nl": "VS-aanvallen op Cuba door internationaal rechtsspecialisten onwettig verklaard",
+    "link": "https://www.dawn.com/news/2054910/international-law-experts-call-cuba-attack-unlawful",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "CNN: Cuban drones cannot reach the US, CIA analysis shows",
+    "title_nl": "CNN: Cubaanse drones kunnen VS niet bereiken, CIA-analyse toont",
+    "link": "https://nos.nl/l/2645934",
+    "source": "NOS Buitenland"
+   },
+   {
+    "title_en": "US deported about 770 Pakistani nationals under Trump administration",
+    "title_nl": "VS heeft ongeveer 770 Pakistaanse staatsburgers gedeporteerd onder Trump",
+    "link": "https://www.dawn.com/news/2046311/us-deported-about-770-pakistani-nationals-under-trump-administration-sources",
+    "source": "Dawn"
+   }
+  ]
  }
 ]

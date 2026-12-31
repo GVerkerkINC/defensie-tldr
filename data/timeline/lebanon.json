@@ -819,5 +819,42 @@
     "source": "NOS Buitenland"
    }
   ]
+ },
+ {
+  "date": "2026-12-31",
+  "count": 16,
+  "fighting": 16,
+  "top": [
+   {
+    "title_en": "Guterres praises UNIFIL mission in Lebanon as peacekeepers’ mandate ends",
+    "title_nl": "Guterres prijst UNIFIL-missie in Libanon terwijl mandaat van vredeshandhavers eindigt",
+    "link": "https://www.aljazeera.com/news/2026/12/31/guterres-praises-unifil-mission-in-lebanon-as-peacekeepers-mandate-ends?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Israeli drone strikes Syrian passenger bus in north Lebanon",
+    "title_nl": "Israëlische drone raakt Syrische passagiersbus in noord Libanon",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/aje-onl-nf_israeli-drone-strikes-syrian-bus-in-north-lebanon-301226?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Israeli strike in Tripoli marks first attack in northern Lebanon since June",
+    "title_nl": "Israëlische aanval in Tripoli is eerste aanval in Noord-Lebanon sinds juni",
+    "link": "https://www.aljazeera.com/news/2026/12/30/israeli-strike-in-tripoli-marks-first-attack-in-northern-lebanon-since-june?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "In Lebanon’s capital, one crisis bleeds into the next",
+    "title_nl": "In de Libanese hoofdstad vloeit de ene crisis in de andere over",
+    "link": "https://www.aljazeera.com/news/2026/12/30/in-lebanons-capital-one-crisis-bleeds-into-the-next?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Lebanon detains bus driver transporting weapons for Hezbollah",
+    "title_nl": "Libanon arresteert buschauffeur die wapens voor Hezbollah vervoert",
+    "link": "https://tass.com/world/2243711",
+    "source": "TASS"
+   }
+  ]
  }
 ]

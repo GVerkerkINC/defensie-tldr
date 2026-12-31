@@ -849,5 +849,42 @@
     "source": "Al Jazeera"
    }
   ]
+ },
+ {
+  "date": "2026-12-31",
+  "count": 21,
+  "fighting": 21,
+  "top": [
+   {
+    "title_en": "Tucker Carlson says US plans to resume military operation against Iran",
+    "title_nl": "Tucker Carlson zegt dat VS militaire operatie tegen Iran hervatten wil",
+    "link": "https://tass.com/world/2243795",
+    "source": "TASS"
+   },
+   {
+    "title_en": "Russia’s efforts help contain Persian Gulf escalation — MFA",
+    "title_nl": "Russische inspanningen helpen escalatie in Perzische Golf inperken — MFA",
+    "link": "https://tass.com/politics/2243793",
+    "source": "TASS"
+   },
+   {
+    "title_en": "Iran war live: More tankers catch fire after hitting Strait of Hormuz mines",
+    "title_nl": "Iran oorlog live: Meer tankers vangen brand na mijnen in Straat van Hormuz",
+    "link": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Trump to hold cabinet meeting on December 30 to discuss Iran — CBS News",
+    "title_nl": "Trump houdt op 30 december kabinetvergadering over Iran — CBS News",
+    "link": "https://tass.com/world/2243741",
+    "source": "TASS"
+   },
+   {
+    "title_en": "American aircraft strikes cargo ship fleeing Iran blockade",
+    "title_nl": "Amerikaans vliegtuig raakt vrachtschip dat Iran-blokade ontvlucht",
+    "link": "https://ukdefencejournal.org.uk/american-aircraft-strikes-cargo-ship-fleeing-iran-blockade/",
+    "source": "UK Defence Journal"
+   }
+  ]
  }
 ]

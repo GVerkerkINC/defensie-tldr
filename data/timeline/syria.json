@@ -599,5 +599,24 @@
     "source": "The Defense Post"
    }
   ]
+ },
+ {
+  "date": "2026-12-31",
+  "count": 2,
+  "fighting": 2,
+  "top": [
+   {
+    "title_en": "Israeli drone strikes Syrian passenger bus in north Lebanon",
+    "title_nl": "Israëlische drone raakt Syrische passagiersbus in noord Libanon",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/aje-onl-nf_israeli-drone-strikes-syrian-bus-in-north-lebanon-301226?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Hezbollah’s Military Recovery Draws on Remnants of Assad’s Regime: Report",
+    "title_nl": "Hezbollah’s militaire herstel leunt op resten van Assads regime: Rapport",
+    "link": "https://thedefensepost.com/2026/12/30/hezbollahs-military-recovery-assad/",
+    "source": "The Defense Post"
+   }
+  ]
  }
 ]

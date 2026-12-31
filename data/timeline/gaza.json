@@ -849,5 +849,42 @@
     "source": "akhbarona.com"
    }
   ]
+ },
+ {
+  "date": "2026-12-31",
+  "count": 20,
+  "fighting": 20,
+  "top": [
+   {
+    "title_en": "Israel to decide this week on hundreds of new West Bank settlement homes",
+    "title_nl": "Israël beslist deze week over honderden nieuwe nederzettingen in de Westelijke Jordaanoever",
+    "link": "https://www.dawn.com/news/2054912/israel-plans-to-step-up-settlement-expansion-in-west-bank",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "Israel kills Hamas terrorist linked to Oct 7 attack",
+    "title_nl": "Israël doodt Hamas-terrorist betrokken bij 7 oktober-aanval",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTUluZEdTQU93ZXZLRnR2c29Mb29XcUpDNDlROEhUd2IyTWgxRmpod2VCTFhqVDNZLVNUNFhlYzVSVmlDNzRwNTVMekludFlwSWxmU0ZtNWc3UkNLX2YyQzRfNHZxdDNSNUN5NEVLeEhiakVUS3lIN3NjQ2ZHeVllNVRvSmJBMkxoQ3RsSjczZnhoM013NUQ0b2c5ZHpSQklGZWptbm4wNnRZV0M4YUtsa2Z2MEtoSW9FWVl0dUdyYw?oc=5",
+    "source": "Aurora Israel"
+   },
+   {
+    "title_en": "‘A sad, sick joke’: Schumer picks pro‑Israel Fetterman for top Senate panel",
+    "title_nl": "‘Een trieste, zieke grap’: Schumer kiest pro‑Israëlische Fetterman voor top‑senatencommissie",
+    "link": "https://www.aljazeera.com/news/2026/12/30/a-sad-sick-joke-schumer-picks-pro-israel-fetterman-for-top-senate-panel?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Israel joins UNICEF board despite Gaza child deaths",
+    "title_nl": "Israël treedt UNICEF‑raad toe ondanks kindersterfte in Gaza",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_music-dnrbltn-261230-takieddiner-jerusalem_daily-301226?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Fatah leader: Aid to Gaza is far below minimum needs",
+    "title_nl": "Fatah‑leider: Hulp aan Gaza ver onder de minimale behoeften",
+    "link": "https://www.shorouknews.com/news/view.aspx?cdate=30122026&id=510145db-a710-4a33-8bdd-37ec816d9805",
+    "source": "shorouknews.com"
+   }
+  ]
  }
 ]

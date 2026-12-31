@@ -849,5 +849,42 @@
     "source": "Ukrainska Pravda"
    }
   ]
+ },
+ {
+  "date": "2026-12-31",
+  "count": 17,
+  "fighting": 17,
+  "top": [
+   {
+    "title_en": "NATO response to Russia's planned 4,000 troops in Kaliningrad",
+    "title_nl": "NAVO-reactie op geplande 4.000 Russische troepen in Kaliningrad",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObDZSeEpfMm9RX3RCSTJJS2d1ZjRjbEdDWlBIN1JhZmhDSHh0N01XcWVpaDBJVzc0SGlCbmxTNlI2N0xyRTg2aFA5bWtOS2daVGtmZGJPeXJpTXAxSWlPUjBsaTNFLS1UZ0preFMtS2Q1ejhJcnE0c3AxU3dVNXdRQ0h2QUp3SVRUODBTUEtrb2dzd1hKQ01Hc1FkcXg?oc=5",
+    "source": "Vietnam.vn"
+   },
+   {
+    "title_en": "Russia warns of NATO blockade of Kaliningrad, claims unverified",
+    "title_nl": "Rusland waarschuwt voor NAVO-blokade van Kaliningrad, ongeregistreerde beweringen",
+    "link": "https://meduza.io/en/feature/2026/12/30/moscow-is-trying-to-scare-russians-with-talk-of-a-nato-blockade-of-kaliningrad-meduza-visited-the-exclave-and-met-just-one-person-who-believes-a-major-war-is-coming-a-radical-pro-kremlin-activist",
+    "source": "Meduza"
+   },
+   {
+    "title_en": "NATO jets intercept Russian spy planes over Baltic Sea",
+    "title_nl": "NATO‑vliegtuigen onderscheppen Russische spionagevliegtuigen boven de Oostzee",
+    "link": "https://ukdefencejournal.org.uk/nato-jets-intercept-russian-spy-planes-over-baltic-sea/",
+    "source": "UK Defence Journal"
+   },
+   {
+    "title_en": "Estonia prepares border defenses as Russia restores WWII-era airfields nearby",
+    "title_nl": "Estland bereidt grensverdediging voor terwijl Rusland WOII-luchtvelden herstelt in de buurt",
+    "link": "https://meduza.io/en/news/2026/12/30/estonia-prepares-its-border-defenses-saying-russia-is-restoring-world-war-ii-era-airfields-less-than-200-kilometers-away",
+    "source": "Meduza"
+   },
+   {
+    "title_en": "Belgium hands over Baltic air defence role to Italy",
+    "title_nl": "België draagt Baltische luchtverdedigingsrol over aan Italië",
+    "link": "https://ukdefencejournal.org.uk/belgium-hands-over-baltic-air-defence-role-to-italy/",
+    "source": "UK Defence Journal"
+   }
+  ]
  }
 ]

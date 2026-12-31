@@ -849,5 +849,42 @@
     "source": "TASS"
    }
   ]
+ },
+ {
+  "date": "2026-12-31",
+  "count": 144,
+  "fighting": 144,
+  "top": [
+   {
+    "title_en": "German chancellor pledges support to end Ukraine conflict in New Year’s address",
+    "title_nl": "Duitse bondskanselier belooft steun om Oekraïne‑conflict te beëindigen in nieuwjaarstoespraak",
+    "link": "https://tass.com/world/2243783",
+    "source": "TASS"
+   },
+   {
+    "title_en": "The ones who stay in Omelas: on the fragility of our civilisation and the power of love",
+    "title_nl": "De overblijvers in Omelas: over de kwetsbaarheid van onze beschaving en de kracht van liefde",
+    "link": "https://www.pravda.com.ua/eng/articles/2026/12/31/8069996/",
+    "source": "Ukrainska Pravda"
+   },
+   {
+    "title_en": "Russia-Ukraine brief ceasefire takes effect after prisoner swap",
+    "title_nl": "Russisch-Oekraïense korte wapenstilstand na gevangenenruil",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/russia-ukraine-brief-ceasefire-takes-effect-after-prisoner-swap?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "US strike on Cuba gives Russia justification for war in Ukraine, former US ambassador says",
+    "title_nl": "VS-aanval op Cuba geeft Rusland rechtvaardiging voor oorlog in Oekraïne, voormalig VS-ambassadeur zegt",
+    "link": "https://www.defensenews.com/global/2026/12/30/us-strike-on-cuba-gives-russia-justification-for-war-in-ukraine-former-us-ambassador-says/",
+    "source": "Defense News"
+   },
+   {
+    "title_en": "Russia knocks out water and power in Kyiv",
+    "title_nl": "Rusland schakelt water en stroom in Kiev uit",
+    "link": "https://www.taipeitimes.com/News/front/archives/2026/12/31/2003870378",
+    "source": "Taipei Times"
+   }
+  ]
  }
 ]

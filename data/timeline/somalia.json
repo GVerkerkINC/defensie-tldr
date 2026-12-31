@@ -289,5 +289,24 @@
   "count": 0,
   "fighting": 0,
   "top": []
+ },
+ {
+  "date": "2026-12-31",
+  "count": 2,
+  "fighting": 2,
+  "top": [
+   {
+    "title_en": "Somalia’s $3.13 bn remittances at risk from proposed ban",
+    "title_nl": "Somalië’s $3,13 mrd aan overmakingen bedreigd door voorgestelde verbod",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/trump-us-remittance-ban-somalia?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Fan violence halts football game in Mogadishu",
+    "title_nl": "Fansgeweld stopt voetbalwedstrijd in Mogadishu",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/fan-violence-halts-football-game-in-mogadishu?traffic_source=rss",
+    "source": "Al Jazeera"
+   }
+  ]
  }
 ]
