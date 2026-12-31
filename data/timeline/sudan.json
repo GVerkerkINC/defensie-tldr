@@ -720,37 +720,37 @@
  },
  {
   "date": "2026-12-31",
-  "count": 9,
-  "fighting": 9,
+  "count": 12,
+  "fighting": 12,
   "top": [
    {
-    "title_en": "Eastern Sudan: drone attack on Gedaref kills Al Jazeera cameraman",
-    "title_nl": "Oostelijk Soedan: drones aanval op Gedaref, Al Jazeera-cameraman gedood",
-    "link": "https://www.rfi.fr/fr/afrique/20261231-est-du-soudan-attaque-de-drones-sur-gedaref-un-cam%C3%A9raman-d-al-jazeera-tu%C3%A9",
+    "title_en": "Ethiopia accuses Sudan of attacking border village",
+    "title_nl": "Ethiopië beschuldigt Sudan van aanval op grensdorp",
+    "link": "https://nos.nl/l/2645982",
+    "source": "NOS Buitenland"
+   },
+   {
+    "title_en": "Al Jazeera journalist killed in Sudan; 25 colleagues have died since 1996",
+    "title_nl": "Al Jazeera-journalist gedood in Sudan; 25 collega's overleden sinds 1996",
+    "link": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-journalist-killed-in-sudan-remembering-25-fallen-colleagues?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Al Jazeera mourns cameraman Eltayib Hassan killed in Sudan strike",
+    "title_nl": "Al Jazeera rouwt om cameraman Eltayib Hassan, gedood in aanval in Soedan",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/al-jazeera-mourns-cameraman-eltayib-hassan-killed-in-sudan-strike?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Four months detention of Moussa Kaka in Niger: “Let early 2027 be his release”",
+    "title_nl": "Vier maanden detentie van Moussa Kaka in Niger: “Laat begin 2027 zijn vrijlating zijn”",
+    "link": "https://www.rfi.fr/fr/afrique/20261231-quatre-mois-de-d%C3%A9tention-de-moussa-kaka-au-niger-que-le-d%C3%A9but-de-2027-soit-le-moment-de-sa-lib%C3%A9ration",
     "source": "RFI Afrique"
    },
    {
-    "title_en": "Al Jazeera cameraman killed in drone strike on hotel in eastern Sudan",
-    "title_nl": "Al Jazeera-cameraman gedood bij drone-aanval op hotel in oostelijk Soedan",
-    "link": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan?traffic_source=rss",
-    "source": "Al Jazeera"
-   },
-   {
-    "title_en": "Why does Gadarif matter in Sudan’s war?",
-    "title_nl": "Waarom is Gadarif belangrijk in de oorlog in Soedan?",
-    "link": "https://www.aljazeera.com/news/2026/12/31/why-does-gadarif-matter-in-sudans-war?traffic_source=rss",
-    "source": "Al Jazeera"
-   },
-   {
-    "title_en": "Sudan presents UN with evidence of drone attacks from Ethiopia",
-    "title_nl": "Soedan presenteert VN bewijs van drone-aanvallen vanuit Ethiopië",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-sudan-accuses-ethiopia-rsf-attacks?traffic_source=rss",
-    "source": "Al Jazeera"
-   },
-   {
-    "title_en": "Sudan’s FM: Ethiopia has allowed its territory to be used by rebel groups",
-    "title_nl": "Sudanese minister van Buitenlandse Zaken: Ethiopië heeft haar grondgebied aan rebellen toegestaan",
-    "link": "https://www.aljazeera.com/news/2026/12/30/sudans-fm-ethiopia-has-allowed-its-territory-to-be-used-by-rebel-groups?traffic_source=rss",
+    "title_en": "On the streets of Sudan, hopes of unity fade as war barrels into 2027",
+    "title_nl": "Op de straten van Soedan vervagen hoop op eenheid terwijl de oorlog tot 2027 voortduurt",
+    "link": "https://www.aljazeera.com/news/2026/12/31/on-the-streets-of-sudan-hopes-of-unity-fade-as-war-barrels-into-2027?traffic_source=rss",
     "source": "Al Jazeera"
    }
   ]

@@ -778,6 +778,12 @@
   "fighting": 10,
   "top": [
    {
+    "title_en": "Saudi-led coalition intercepts Houthi missile fired at Riyadh",
+    "title_nl": "Door Saoedi-Arabië geleide coalitie onderschept Houthi-raket gericht op Riyadh",
+    "link": "https://thedefensepost.com/2026/12/31/saudi-houthi-missile-riyadh/",
+    "source": "The Defense Post"
+   },
+   {
     "title_en": "Starting from nothing: How displaced Yemenis are rebuilding their lives",
     "title_nl": "Van nul af aan: Hoe ontheemde Jemenieten hun leven herbouwen",
     "link": "https://www.aljazeera.com/news/2026/12/31/starting-from-nothing-how-displaced-yemenis-are-rebuilding-their-lives?traffic_source=rss",
@@ -800,12 +806,6 @@
     "title_nl": "Volgens de Houthi's minstens 12 doden bij Saoedisch geleide aanval in Jemen",
     "link": "https://tass.com/world/2243569",
     "source": "TASS"
-   },
-   {
-    "title_en": "‘Houthis of the Caribbean’: Could Cuba threaten shipping as the US claims?",
-    "title_nl": "‘Houthis van het Caribisch gebied’: Kan Cuba de scheepvaart bedreigen, aldus de VS?",
-    "link": "https://www.aljazeera.com/news/2026/12/30/houthis-of-the-caribbean-could-cuba-threaten-shipping-as-the-us-claims?traffic_source=rss",
-    "source": "Al Jazeera"
    }
   ]
  }

@@ -340,8 +340,8 @@
  },
  {
   "date": "2026-12-31",
-  "count": 3,
-  "fighting": 3,
+  "count": 2,
+  "fighting": 2,
   "top": [
    {
     "title_en": "China conducts naval, air patrols near Scarborough",
@@ -354,12 +354,6 @@
     "title_nl": "China meldt militaire en kustwachtpatrouille rond betwist Scarboroughshoal",
     "link": "https://thedefensepost.com/2026/12/30/china-scarborough-shoal-patrols/",
     "source": "The Defense Post"
-   },
-   {
-    "title_en": "Six Taiwanese arrested in Philippines over AI deepfake scam",
-    "title_nl": "Zes Taiwanese gearresteerd in de Filipijnen voor AI-deepfake‑oplichting",
-    "link": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/30/2003870332",
-    "source": "Taipei Times"
    }
   ]
  }

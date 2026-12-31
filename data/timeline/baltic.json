@@ -852,9 +852,27 @@
  },
  {
   "date": "2026-12-31",
-  "count": 17,
-  "fighting": 17,
+  "count": 20,
+  "fighting": 20,
   "top": [
+   {
+    "title_en": "NATO general says Russia may deploy up to 4,000 more troops in Kaliningrad Oblast",
+    "title_nl": "NATO-generaal zegt dat Rusland tot 4.000 extra troepen kan inzetten in Kaliningrad Oblast",
+    "link": "https://www.pravda.com.ua/eng/news/2026/12/31/8070233/",
+    "source": "Ukrainska Pravda"
+   },
+   {
+    "title_en": "Lithuania Receives First Polish Piorun Air Defense Systems Under $127M Deal",
+    "title_nl": "Litouwen ontvangt eerste Poolse Piorun-luchtverdedigingssystemen onder deal van $127M",
+    "link": "https://thedefensepost.com/2026/12/31/lithuania-piorun-air-defense-systems/",
+    "source": "The Defense Post"
+   },
+   {
+    "title_en": "Russia is restoring Second World War-era airfields near Estonian border – Estonian defence minister",
+    "title_nl": "Rusland herstelt Tweede Wereldoorlog‑vliegvelden nabij Estse grens – Estse defensieminister",
+    "link": "https://www.pravda.com.ua/eng/news/2026/12/31/8070207/",
+    "source": "Ukrainska Pravda"
+   },
    {
     "title_en": "NATO response to Russia's planned 4,000 troops in Kaliningrad",
     "title_nl": "NAVO-reactie op geplande 4.000 Russische troepen in Kaliningrad",
@@ -866,24 +884,6 @@
     "title_nl": "Rusland waarschuwt voor NAVO-blokade van Kaliningrad, ongeregistreerde beweringen",
     "link": "https://meduza.io/en/feature/2026/12/30/moscow-is-trying-to-scare-russians-with-talk-of-a-nato-blockade-of-kaliningrad-meduza-visited-the-exclave-and-met-just-one-person-who-believes-a-major-war-is-coming-a-radical-pro-kremlin-activist",
     "source": "Meduza"
-   },
-   {
-    "title_en": "NATO jets intercept Russian spy planes over Baltic Sea",
-    "title_nl": "NATO‑vliegtuigen onderscheppen Russische spionagevliegtuigen boven de Oostzee",
-    "link": "https://ukdefencejournal.org.uk/nato-jets-intercept-russian-spy-planes-over-baltic-sea/",
-    "source": "UK Defence Journal"
-   },
-   {
-    "title_en": "Estonia prepares border defenses as Russia restores WWII-era airfields nearby",
-    "title_nl": "Estland bereidt grensverdediging voor terwijl Rusland WOII-luchtvelden herstelt in de buurt",
-    "link": "https://meduza.io/en/news/2026/12/30/estonia-prepares-its-border-defenses-saying-russia-is-restoring-world-war-ii-era-airfields-less-than-200-kilometers-away",
-    "source": "Meduza"
-   },
-   {
-    "title_en": "Belgium hands over Baltic air defence role to Italy",
-    "title_nl": "België draagt Baltische luchtverdedigingsrol over aan Italië",
-    "link": "https://ukdefencejournal.org.uk/belgium-hands-over-baltic-air-defence-role-to-italy/",
-    "source": "UK Defence Journal"
    }
   ]
  }

@@ -1,9 +1,21 @@
 [
  {
   "date": "2026-12-31",
-  "count": 5,
-  "fighting": 5,
+  "count": 6,
+  "fighting": 6,
   "top": [
+   {
+    "title_en": "Rostec reversed trend on global arms market — CEO",
+    "title_nl": "Rostec keert trend op wereldwijde wapenmarkt om — CEO",
+    "link": "https://tass.com/economy/2243851",
+    "source": "TASS"
+   },
+   {
+    "title_en": "Russia contributed to easing energy crisis consequences — Foreign Ministry",
+    "title_nl": "Rusland droeg bij aan verzachting van gevolgen energiecrisis — Buitenlandse Ministerie",
+    "link": "https://tass.com/economy/2243811",
+    "source": "TASS"
+   },
    {
     "title_en": "Mozambique: International condemnation after new northern attacks",
     "title_nl": "Mozambique: Internationale veroordeling na nieuwe aanvallen in het noorden",
@@ -21,18 +33,6 @@
     "title_nl": "VS‑marine vernietiger voltooit reis rond Afrika",
     "link": "https://ukdefencejournal.org.uk/u-s-navy-destroyer-completes-voyage-around-africa/",
     "source": "UK Defence Journal"
-   },
-   {
-    "title_en": "Interceptor Drones Among Top Orders on Ukraine’s Brave1 Market",
-    "title_nl": "Interceptor‑drones behoren tot topbestellingen op Oekraïens Brave1‑platform",
-    "link": "https://thedefensepost.com/2026/12/30/ukraine-brave1-interceptor-drone-orders/",
-    "source": "The Defense Post"
-   },
-   {
-    "title_en": "Russian stock market declines in early trading",
-    "title_nl": "Russische aandelenmarkt daalt bij opening",
-    "link": "https://tass.com/economy/2243209",
-    "source": "TASS"
    }
   ]
  }

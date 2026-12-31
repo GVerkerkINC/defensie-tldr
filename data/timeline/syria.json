@@ -602,9 +602,15 @@
  },
  {
   "date": "2026-12-31",
-  "count": 2,
-  "fighting": 2,
+  "count": 3,
+  "fighting": 3,
   "top": [
+   {
+    "title_en": "Israel strikes bus in Lebanon's Tripoli, claims it carried Hezbollah arms",
+    "title_nl": "Israël raakt bus in Libanese Tripoli, beweert dat deze Hezbollah-wapens vervoerde",
+    "link": "https://thedefensepost.com/2026/12/31/israel-strikes-bus-tripoli/",
+    "source": "The Defense Post"
+   },
    {
     "title_en": "Israeli drone strikes Syrian passenger bus in north Lebanon",
     "title_nl": "Israëlische drone raakt Syrische passagiersbus in noord Libanon",

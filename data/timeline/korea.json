@@ -804,14 +804,20 @@
  },
  {
   "date": "2026-12-31",
-  "count": 15,
-  "fighting": 15,
+  "count": 12,
+  "fighting": 12,
   "top": [
    {
     "title_en": "Kim Jong Un pledges support for Russia in New Year’s message to Putin — media",
     "title_nl": "Kim Jong Un belooft steun aan Rusland in nieuwjaarsboodschap aan Poetin — media",
     "link": "https://tass.com/world/2243771",
     "source": "TASS"
+   },
+   {
+    "title_en": "Kim Jong Un promises Russia further military support in war against Ukraine",
+    "title_nl": "Kim Jong Un belooft Rusland extra militaire steun in oorlog tegen Oekraïne",
+    "link": "https://www.pravda.com.ua/eng/news/2026/12/30/8070161/",
+    "source": "Ukrainska Pravda"
    },
    {
     "title_en": "South Korean regulator blocks Naver’s $11b purchase of crypto exchange",
@@ -829,12 +835,6 @@
     "title_en": "Kim Says New North Korean ICBM Units to Go on Combat Duty in January",
     "title_nl": "Kim zegt nieuwe Noord‑Koreaanse ICBM‑eenheden vanaf januari in gevechtsdienst",
     "link": "https://thedefensepost.com/2026/12/30/north-korea-icbm-units-combat/",
-    "source": "The Defense Post"
-   },
-   {
-    "title_en": "Hanwha Systems Wins $112M Order for South Korean K1E2 Tank Sights",
-    "title_nl": "Hanwha Systems wint $112 miljoen order voor K1E2‑tankvisiersystemen in Zuid‑Korea",
-    "link": "https://thedefensepost.com/2026/12/30/hanwha-systems-k1e2-tank-sights/",
     "source": "The Defense Post"
    }
   ]

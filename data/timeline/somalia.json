@@ -292,9 +292,15 @@
  },
  {
   "date": "2026-12-31",
-  "count": 2,
-  "fighting": 2,
+  "count": 3,
+  "fighting": 3,
   "top": [
+   {
+    "title_en": "Trump signs order banning money transfers to Somalia from or through US",
+    "title_nl": "Trump ondertekent verbod op geldtransfers naar Somalië via de VS",
+    "link": "https://www.aljazeera.com/news/2026/12/31/trump-signs-order-banning-money-transfers-to-somalia-from-or-through-us?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
    {
     "title_en": "Somalia’s $3.13 bn remittances at risk from proposed ban",
     "title_nl": "Somalië’s $3,13 mrd aan overmakingen bedreigd door voorgestelde verbod",

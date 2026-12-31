@@ -599,9 +599,21 @@
  },
  {
   "date": "2026-12-31",
-  "count": 4,
-  "fighting": 4,
+  "count": 5,
+  "fighting": 5,
   "top": [
+   {
+    "title_en": "Cuba is no Venezuela",
+    "title_nl": "Cuba is geen Venezuela",
+    "link": "https://www.aljazeera.com/opinions/2026/12/31/cuba-is-no-venezuela?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "TASS: Cuban drones cannot reach US territory, CNN reports",
+    "title_nl": "TASS: Cubaanse drones kunnen geen Amerikaans grondgebied bereiken, meldt CNN",
+    "link": "https://tass.com/world/2243807",
+    "source": "TASS"
+   },
    {
     "title_en": "Trump says the US made billions in Venezuela. Is Cuba next?",
     "title_nl": "Trump zegt dat de VS miljarden verdiende in Venezuela. Is Cuba de volgende?",
@@ -619,12 +631,6 @@
     "title_nl": "Iran roept parlementen op om Amerikaanse agressie op Cuba te veroordelen",
     "link": "https://tass.com/world/2243291",
     "source": "TASS"
-   },
-   {
-    "title_en": "US arrests businessman with alleged ties to Venezuela’s Nicolas Maduro",
-    "title_nl": "VS arresteert zakenman met vermeende banden met Venezuela’s Nicolas Maduro",
-    "link": "https://www.aljazeera.com/news/2026/12/30/us-arrests-businessman-with-alleged-ties-to-venezuelas-nicolas-maduro?traffic_source=rss",
-    "source": "Al Jazeera"
    }
   ]
  }
