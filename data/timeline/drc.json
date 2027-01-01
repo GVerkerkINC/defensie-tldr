@@ -844,5 +844,42 @@
     "source": "The Defense Post"
    }
   ]
+ },
+ {
+  "date": "2027-01-01",
+  "count": 8,
+  "fighting": 8,
+  "top": [
+   {
+    "title_en": "Trump excludes South Africa and Rwanda from US preferential trade agreement",
+    "title_nl": "Trump sluit Zuid-Afrika en Rwanda uit van Amerikaanse voorkeursdeal",
+    "link": "https://www.rfi.fr/fr/%C3%A9conomie/20270101-trump-exclut-l-afrique-du-sud-et-le-rwanda-d-un-accord-commercial-pr%C3%A9f%C3%A9rentiel-avec-les-%C3%A9tats-unis",
+    "source": "RFI Afrique"
+   },
+   {
+    "title_en": "DR Congo: New flood toll, government prepares second assistance phase",
+    "title_nl": "DR Congo: Nieuwe overstromingsslachtoffers, regering bereidt tweede hulpfase voor",
+    "link": "https://www.rfi.fr/fr/afrique/20261231-rdc-nouveau-bilan-des-inondations-le-gouvernement-pr%C3%A9pare-une-deuxi%C3%A8me-phase-d-assistance",
+    "source": "RFI Afrique"
+   },
+   {
+    "title_en": "DR Congo, rebel alliance announce ‘humanitarian pause’ in fighting",
+    "title_nl": "DR Congo, rebellenbond kondigt ‘humanitaire pauze’ aan in gevechten",
+    "link": "https://www.aljazeera.com/news/2026/12/31/dr-congo-rebel-alliance-announce-humanitarian-pause-in-fighting?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "2026 Retrospective: Correspondents Share Their Most Memorable Event",
+    "title_nl": "Terugblik 2026: Correspondenten Delen Hun Meest Gedenkwaardige Evenement",
+    "link": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261231-r%C3%A9trospective-de-2026-nos-correspondants-nous-racontent-leur-%C3%A9v%C3%A8nement-marquant-de-l-ann%C3%A9e",
+    "source": "France 24 Afrique"
+   },
+   {
+    "title_en": "Eastern DRC: FRN and Kinshasa announce a one‑month humanitarian pause",
+    "title_nl": "Oostelijk DRK: FRN en Kinshasa kondigen een maandelijkse humanitaire pauze aan",
+    "link": "https://www.rfi.fr/fr/afrique/20261231-est-de-la-rdc-le-frn-et-kinshasa-annoncent-l-entr%C3%A9e-en-vigueur-d-une-pause-humanitaire-d-un-mois",
+    "source": "RFI Afrique"
+   }
+  ]
  }
 ]

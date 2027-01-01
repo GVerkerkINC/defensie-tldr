@@ -252,5 +252,24 @@
   "count": 0,
   "fighting": 0,
   "top": []
+ },
+ {
+  "date": "2027-01-01",
+  "count": 2,
+  "fighting": 2,
+  "top": [
+   {
+    "title_en": "Haiti: First 300 Ivorian troops arrive to fight gangs",
+    "title_nl": "Haïti: Eerste 300 Ivooriaanse troepen arriveren om bendes te bestrijden",
+    "link": "https://www.rfi.fr/fr/am%C3%A9riques/20261231-ha%C3%AFti-les-300-premiers-militaires-ivoiriens-d%C3%A9ploy%C3%A9s-contre-les-gangs-sont-arriv%C3%A9s",
+    "source": "RFI Afrique"
+   },
+   {
+    "title_en": "Gang Suppression Force: UN‑Backed Mission to Fight Haitian Gangs",
+    "title_nl": "Gang Suppression Force: VN‑Steun voor Missie tegen Bendes in Haïti",
+    "link": "https://thedefensepost.com/2026/12/31/gang-suppression-force-haitis-donor-funded-mission-and-who-fills-its-ranks/",
+    "source": "The Defense Post"
+   }
+  ]
  }
 ]

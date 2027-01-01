@@ -838,5 +838,36 @@
     "source": "The Defense Post"
    }
   ]
+ },
+ {
+  "date": "2027-01-01",
+  "count": 4,
+  "fighting": 4,
+  "top": [
+   {
+    "title_en": "Kim Says North Korea’s New Air Defense Missiles Intercepted Ballistic Missiles",
+    "title_nl": "Kim meldt dat Noord‑Koreaanse luchtverdedelingsraketten ballistische raketten onderschepten",
+    "link": "https://thedefensepost.com/2026/12/31/kim-says-north-koreas-new-air-defense-missiles-intercepted-ballistic-missiles/",
+    "source": "The Defense Post"
+   },
+   {
+    "title_en": "Kim Jong Un urges Cuba to ‘safeguard its sovereignty’ after US strikes",
+    "title_nl": "Kim Jong Un roept Cuba op haar soevereiniteit te beschermen na VS-aanval",
+    "link": "https://www.aljazeera.com/news/2027/1/1/kim-jong-un-urges-cuba-to-safeguard-its-sovereignty-following-us-strikes?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "South Korea Receives Eighth Production KF‑21 Fighter Jet",
+    "title_nl": "Zuid‑Korea ontvangt achtste productie‑KF‑21 gevechtsvliegtuig",
+    "link": "https://thedefensepost.com/2026/12/31/south-korea-kf-21-delivery/",
+    "source": "The Defense Post"
+   },
+   {
+    "title_en": "Kim Jong Un pledges support for Russia in New Year’s message to Putin — media",
+    "title_nl": "Kim Jong Un belooft steun aan Rusland in nieuwjaarsboodschap aan Poetin — media",
+    "link": "https://tass.com/world/2243771",
+    "source": "TASS"
+   }
+  ]
  }
 ]

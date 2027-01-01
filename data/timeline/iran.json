@@ -886,5 +886,42 @@
     "source": "Dawn"
    }
   ]
+ },
+ {
+  "date": "2027-01-01",
+  "count": 31,
+  "fighting": 31,
+  "top": [
+   {
+    "title_en": "Israel Says It Carried Out 10,800 Strikes in Iran in 2026 War",
+    "title_nl": "Israël meldt 10.800 aanvallen op Iran in oorlog van 2026",
+    "link": "https://thedefensepost.com/2026/12/31/israel-says-it-carried-out-10800-strikes-in-iran-in-2026-war/",
+    "source": "The Defense Post"
+   },
+   {
+    "title_en": "Trump Says No New Iran Strike Is ‘Imminent’",
+    "title_nl": "Trump zegt dat er geen nieuwe aanval op Iran ‘op handen’ is",
+    "link": "https://thedefensepost.com/2026/12/31/trump-says-no-new-iran-strike-is-imminent/",
+    "source": "The Defense Post"
+   },
+   {
+    "title_en": "Economic Fallout: The Great Energy Shock",
+    "title_nl": "Economische nasleep: De Grote Energieschok",
+    "link": "https://www.dawn.com/news/2055178/economic-fallout-the-great-energy-shock",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "Defence And Defiance",
+    "title_nl": "Verdediging En Weerstand",
+    "link": "https://www.dawn.com/news/2055179/defence-and-defiance",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "Pakistan Mediates Diplomatic Talks Between US and Iran",
+    "title_nl": "Pakistan bemiddelt bij diplomatieke gesprekken tussen VS en Iran",
+    "link": "https://www.dawn.com/news/2055180/cover-story-moments-in-the-sun",
+    "source": "Dawn"
+   }
+  ]
  }
 ]

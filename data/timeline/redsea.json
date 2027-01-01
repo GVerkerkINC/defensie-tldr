@@ -808,5 +808,42 @@
     "source": "TASS"
    }
   ]
+ },
+ {
+  "date": "2027-01-01",
+  "count": 6,
+  "fighting": 6,
+  "top": [
+   {
+    "title_en": "Combined Maritime Forces Patrol Gulf, Red Sea, Indian Ocean",
+    "title_nl": "Combined Maritime Forces patrouilleren Golf, Rode Zee, Indische Oceaan",
+    "link": "https://thedefensepost.com/2026/12/31/combined-maritime-forces-47-navies-no-fixed-mandate-and-pakistan-at-the-helm-25-times/",
+    "source": "The Defense Post"
+   },
+   {
+    "title_en": "Oil Prices Jump 7% on Renewed Iran War Fears",
+    "title_nl": "Olieprijzen stijgen 7 % door hernieuwde Iran‑oorlogsangst",
+    "link": "https://www.dawn.com/news/2055083/oil-surges-7pc-on-renewed-war-fears",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "Yemeni parties demand UN action after Houthi attack kills two in Taiz",
+    "title_nl": "Jemenitische partijen eisen VN-actie na Houthi-aanval die twee doden veroorzaakt in Taiz",
+    "link": "https://www.aljazeera.com/news/2026/12/31/yemeni-parties-demand-un-action-after-houthi-attack-kills-two-in-taiz?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Saudi-led coalition intercepts Houthi missile fired at Riyadh",
+    "title_nl": "Door Saoedi-Arabië geleide coalitie onderschept Houthi-raket gericht op Riyadh",
+    "link": "https://thedefensepost.com/2026/12/31/saudi-houthi-missile-riyadh/",
+    "source": "The Defense Post"
+   },
+   {
+    "title_en": "Starting from nothing: How displaced Yemenis are rebuilding their lives",
+    "title_nl": "Van nul af aan: Hoe ontheemde Jemenieten hun leven herbouwen",
+    "link": "https://www.aljazeera.com/news/2026/12/31/starting-from-nothing-how-displaced-yemenis-are-rebuilding-their-lives?traffic_source=rss",
+    "source": "Al Jazeera"
+   }
+  ]
  }
 ]

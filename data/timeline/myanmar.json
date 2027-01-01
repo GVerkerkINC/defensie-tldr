@@ -688,5 +688,18 @@
     "source": "TASS"
    }
   ]
+ },
+ {
+  "date": "2027-01-01",
+  "count": 1,
+  "fighting": 1,
+  "top": [
+   {
+    "title_en": "Myanmar’s Lost Decade and My Hopes for 2027",
+    "title_nl": "Myanmar's Verloren Decennium en Mijn Hoop voor 2027",
+    "link": "https://www.irrawaddy.com/opinion/commentary/myanmars-lost-decade-and-my-hopes-for-2027.html",
+    "source": "The Irrawaddy"
+   }
+  ]
  }
 ]

@@ -856,5 +856,42 @@
     "source": "Al Jazeera"
    }
   ]
+ },
+ {
+  "date": "2027-01-01",
+  "count": 14,
+  "fighting": 14,
+  "top": [
+   {
+    "title_en": "Pressure builds on Lebanon’s army to confront Hezbollah and keep peace",
+    "title_nl": "Druk op Libanese leger om Hezbollah te confronteren en vrede te bewaren",
+    "link": "https://www.aljazeera.com/news/2026/12/31/pressure-piles-on-lebanons-army-to-confront-hezbollah-keep-civil-peace?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "If Eisenkot doesn't want war with Hezbollah, why did he kill the leader's soldier?",
+    "title_nl": "Als Eisenkot geen oorlog met Hezbollah wil, waarom doodde hij de soldaat van de leider?",
+    "link": "https://www.in.gr/2026/12/31/world/an-o-aizenkot-den-thelei-polemo-me-ti-xezmpolax-giati-skotose-ton-stratiotiko-tis-igeti/",
+    "source": "in.gr"
+   },
+   {
+    "title_en": "UN force mandate in Lebanon expires – troops leave the region",
+    "title_nl": "Mandaat van VN-troepen in Libanon verloopt – troepen verlaten de regio",
+    "link": "https://mignews.com/news/arabisrael/mandat-sil-oon-v-livane-istek-voennye-pokidayut-region.html",
+    "source": "mignews.com"
+   },
+   {
+    "title_en": "UN peacekeeping force in Lebanon stops after nearly 50 years",
+    "title_nl": "VN-vredesmacht in Libanon stopt na bijna 50 jaar",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPaUQxeEZ1QVVheDFwZUdadkdYY1g0Z3FfOVdrRm5NbjMtaG5VRE5GVk1mbTZqcF9lNjRYSURUTVhPaWM3enA2ZmFXQzRJbl9DXzRzb3VwdWlONXUtZUVDWjc0N21vYUN2dUNhcVdtdXVkUHlZZEZCNExHcFFQbjJWbjlaNVRSUlhEbzJ4Qk5YTExPZw?oc=5",
+    "source": "Defensie"
+   },
+   {
+    "title_en": "UNIFIL mission in Lebanon ends: what's next? Key questions and answers",
+    "title_nl": "UNIFIL-missie in Libanon eindigt: wat nu? Belangrijkste vragen en antwoorden",
+    "link": "https://taz.de/Unifil-Mission-im-Libanon-endet-Wie-geht-es-weiter-Die-wichtigsten-Fragen-und-Antworten/!6241719/",
+    "source": "taz.de"
+   }
+  ]
  }
 ]

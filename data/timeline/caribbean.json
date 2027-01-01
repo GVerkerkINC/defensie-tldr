@@ -633,5 +633,42 @@
     "source": "TASS"
    }
   ]
+ },
+ {
+  "date": "2027-01-01",
+  "count": 6,
+  "fighting": 6,
+  "top": [
+   {
+    "title_en": "2026 in review: Wars, elections and the year’s biggest stories",
+    "title_nl": "2026 in review: Oorlogen, verkiezingen en de grootste verhalen van het jaar",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/2026-year-in-review-biggest-world-news-stories?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Pakistan to play in eight‑team men’s cricket Olympic qualifier in February 2028",
+    "title_nl": "Pakistan speelt in achtteam cricket‑olympische kwalificatie in februari 2028",
+    "link": "https://www.dawn.com/news/2054998/pakistan-to-feature-in-eight-team-mens-cricket-olympic-qualifier-in-february-2028",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "Pakistan to take part in eight-team Olympic cricket qualifier in Feb 2028",
+    "title_nl": "Pakistan neemt deel aan achtteam Olympische cricketkwalificatie in februari 2028",
+    "link": "https://www.dawn.com/news/2054998/pakistan-to-feature-in-eight-team-olympic-qualifier-for-mens-cricket-in-february-2028",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "Pakistan to play in eight‑team Olympic cricket qualifier 2028",
+    "title_nl": "Pakistan speelt in acht‑team Olympische cricketkwalificatie 2028",
+    "link": "https://www.dawn.com/news/2054998/pakistan-to-feature-in-eight-team-olympic-qualifier-in-february-2028",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "Cuba is no Venezuela",
+    "title_nl": "Cuba is geen Venezuela",
+    "link": "https://www.aljazeera.com/opinions/2026/12/31/cuba-is-no-venezuela?traffic_source=rss",
+    "source": "Al Jazeera"
+   }
+  ]
  }
 ]

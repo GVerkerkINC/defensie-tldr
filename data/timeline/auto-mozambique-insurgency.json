@@ -35,5 +35,36 @@
     "source": "UK Defence Journal"
    }
   ]
+ },
+ {
+  "date": "2027-01-01",
+  "count": 4,
+  "fighting": 4,
+  "top": [
+   {
+    "title_en": "YEARENDER: Mighty gains versus grim inertia",
+    "title_nl": "JAAROVERZICHT: Grote winsten versus sombere inertie",
+    "link": "https://www.dawn.com/news/2055144/yearender-mighty-gains-versus-grim-inertia",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "Rostec reversed trend on global arms market — CEO",
+    "title_nl": "Rostec keert trend op wereldwijde wapenmarkt om — CEO",
+    "link": "https://tass.com/economy/2243851",
+    "source": "TASS"
+   },
+   {
+    "title_en": "Russia contributed to easing energy crisis consequences — Foreign Ministry",
+    "title_nl": "Rusland droeg bij aan verzachting van gevolgen energiecrisis — Buitenlandse Ministerie",
+    "link": "https://tass.com/economy/2243811",
+    "source": "TASS"
+   },
+   {
+    "title_en": "Mozambique: International condemnation after new northern attacks",
+    "title_nl": "Mozambique: Internationale veroordeling na nieuwe aanvallen in het noorden",
+    "link": "https://www.rfi.fr/fr/afrique/20261231-mozambique-condamnations-internationales-apr%C3%A8s-une-nouvelle-s%C3%A9rie-d-attaques-dans-le-nord-du-pays",
+    "source": "RFI Afrique"
+   }
+  ]
  }
 ]

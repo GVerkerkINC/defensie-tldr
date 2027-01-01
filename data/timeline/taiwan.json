@@ -886,5 +886,42 @@
     "source": "Taipei Times"
    }
   ]
+ },
+ {
+  "date": "2027-01-01",
+  "count": 16,
+  "fighting": 16,
+  "top": [
+   {
+    "title_en": "Xi Urges ‘World-Class Military’ in PLA’s Centenary Year",
+    "title_nl": "Xi roept op tot ‘wereldklasse leger’ in centenniummjaar van het PLA",
+    "link": "https://thedefensepost.com/?p=151538",
+    "source": "The Defense Post"
+   },
+   {
+    "title_en": "Trump signs law to expedite Taiwan arms sales",
+    "title_nl": "Trump ondertekent wet om wapenleveringen aan Taiwan te versnellen",
+    "link": "https://www.taipeitimes.com/News/front/archives/2027/01/01/2003870425",
+    "source": "Taipei Times"
+   },
+   {
+    "title_en": "Taiwan to experience colder weather for seven days",
+    "title_nl": "Taiwan zal zeven dagen kouder weer ervaren",
+    "link": "https://www.taipeitimes.com/News/front/archives/2027/01/01/2003870426",
+    "source": "Taipei Times"
+   },
+   {
+    "title_en": "Taiwan-made ROV reaches 1,059m depth for first time",
+    "title_nl": "Taiwanse ROV bereikt voor het eerst een diepte van 1.059 m",
+    "link": "https://www.taipeitimes.com/News/front/archives/2027/01/01/2003870427",
+    "source": "Taipei Times"
+   },
+   {
+    "title_en": "China’s Xi calls for peaceful Taiwan ties as Trump remarks stir concern",
+    "title_nl": "Xi van China roept op tot vreedzame betrekkingen met Taiwan terwijl Trump‑opmerkingen zorgen baren",
+    "link": "https://www.taipeitimes.com/News/taiwan/archives/2027/01/01/2003870437",
+    "source": "Taipei Times"
+   }
+  ]
  }
 ]

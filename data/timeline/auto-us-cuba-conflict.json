@@ -109,5 +109,42 @@
     "source": "The Defense Post"
    }
   ]
+ },
+ {
+  "date": "2027-01-01",
+  "count": 77,
+  "fighting": 77,
+  "top": [
+   {
+    "title_en": "Trump excludes South Africa and Rwanda from US preferential trade agreement",
+    "title_nl": "Trump sluit Zuid-Afrika en Rwanda uit van Amerikaanse voorkeursdeal",
+    "link": "https://www.rfi.fr/fr/%C3%A9conomie/20270101-trump-exclut-l-afrique-du-sud-et-le-rwanda-d-un-accord-commercial-pr%C3%A9f%C3%A9rentiel-avec-les-%C3%A9tats-unis",
+    "source": "RFI Afrique"
+   },
+   {
+    "title_en": "Trump Says No New Iran Strike Is ‘Imminent’",
+    "title_nl": "Trump zegt dat er geen nieuwe aanval op Iran ‘op handen’ is",
+    "link": "https://thedefensepost.com/2026/12/31/trump-says-no-new-iran-strike-is-imminent/",
+    "source": "The Defense Post"
+   },
+   {
+    "title_en": "Defence And Defiance",
+    "title_nl": "Verdediging En Weerstand",
+    "link": "https://www.dawn.com/news/2055179/defence-and-defiance",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "Pakistan Mediates Diplomatic Talks Between US and Iran",
+    "title_nl": "Pakistan bemiddelt bij diplomatieke gesprekken tussen VS en Iran",
+    "link": "https://www.dawn.com/news/2055180/cover-story-moments-in-the-sun",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "Why Cuba matters",
+    "title_nl": "Waarom Cuba belangrijk is",
+    "link": "https://www.dawn.com/news/2055126/why-cuba-matters",
+    "source": "Dawn"
+   }
+  ]
  }
 ]

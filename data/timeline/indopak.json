@@ -886,5 +886,42 @@
     "source": "Dawn"
    }
   ]
+ },
+ {
+  "date": "2027-01-01",
+  "count": 44,
+  "fighting": 44,
+  "top": [
+   {
+    "title_en": "Pakistan Says Drone-Backed Militant Assault Left 18 Soldiers Dead in Balochistan",
+    "title_nl": "Pakistan meldt dat drone‑ondersteunde aanval 18 soldaten doodde in Balochistan",
+    "link": "https://thedefensepost.com/2026/12/31/pakistan-says-drone-backed-militant-assault-left-18-soldiers-dead-in-balochistan/",
+    "source": "The Defense Post"
+   },
+   {
+    "title_en": "Economic Fallout: The Great Energy Shock",
+    "title_nl": "Economische nasleep: De Grote Energieschok",
+    "link": "https://www.dawn.com/news/2055178/economic-fallout-the-great-energy-shock",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "Pakistan Mediates Diplomatic Talks Between US and Iran",
+    "title_nl": "Pakistan bemiddelt bij diplomatieke gesprekken tussen VS en Iran",
+    "link": "https://www.dawn.com/news/2055180/cover-story-moments-in-the-sun",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "Navigating 2027",
+    "title_nl": "Navigeren naar 2027",
+    "link": "https://www.dawn.com/news/2055122/navigating-2027",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "AJK PM appoints two defeated PML‑N candidates as advisers",
+    "title_nl": "AJK‑premier benoemt twee verslagen PML‑N‑kandidaten tot adviseurs",
+    "link": "https://www.dawn.com/news/2055107/ajk-pm-appoints-two-defeated-pml-n-candidates-as-advisers",
+    "source": "Dawn"
+   }
+  ]
  }
 ]

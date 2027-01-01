@@ -862,5 +862,42 @@
     "source": "RFI Afrique"
    }
   ]
+ },
+ {
+  "date": "2027-01-01",
+  "count": 9,
+  "fighting": 9,
+  "top": [
+   {
+    "title_en": "Mali: teacher-researchers finish tenth week of strike without progress",
+    "title_nl": "Mali: docent-onderzoekers beëindigen tiende week staking zonder vooruitgang",
+    "link": "https://www.rfi.fr/fr/afrique/20270101-mali-les-enseignants-chercheurs-ach%C3%A8vent-leur-dixi%C3%A8me-semaine-de-gr%C3%A8ve-sans-aucune-avanc%C3%A9e",
+    "source": "RFI Afrique"
+   },
+   {
+    "title_en": "DRAP Cancels Registrations of 109 Conventional Disposable Syringes",
+    "title_nl": "DRAP annuleert registratie van 109 conventionele wegwerpspuiten",
+    "link": "https://www.dawn.com/news/2055009/drap-cancels-registrations-of-all-109-conventional-disposable-syringes-to-prevent-reuse",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "Tens of thousands of cattle herders must leave Niger this year",
+    "title_nl": "Tienduizenden veenomaden moeten van regering in Niger dit jaar nog het land uit",
+    "link": "https://nos.nl/l/2646008",
+    "source": "NOS Buitenland"
+   },
+   {
+    "title_en": "Mali: Youth leader Tabital Pulaaku detained by state security",
+    "title_nl": "Mali: voorzitter Jeugd Tabital Pulaaku gearresteerd door staatsveiligheid",
+    "link": "https://www.rfi.fr/fr/afrique/20261231-mali-le-pr%C3%A9sident-de-la-jeunesse-tabital-pulaaku-appr%C3%A9hend%C3%A9-%C3%A0-son-tour-par-la-s%C3%A9curit%C3%A9-d-%C3%A9tat",
+    "source": "RFI Afrique"
+   },
+   {
+    "title_en": "Niger: Mahamid community ordered to leave the country before Dec 31",
+    "title_nl": "Niger: Mahamid-gemeenschap moet het land voor 31 december verlaten",
+    "link": "https://www.france24.com/fr/vid%C3%A9o/20261231-niger-les-mahamid-somm%C3%A9s-de-quitter-le-pays-avant-le-31-d%C3%A9cembre",
+    "source": "France 24 Afrique"
+   }
+  ]
  }
 ]

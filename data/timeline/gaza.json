@@ -886,5 +886,42 @@
     "source": "baijiahao.baidu.com"
    }
   ]
+ },
+ {
+  "date": "2027-01-01",
+  "count": 18,
+  "fighting": 18,
+  "top": [
+   {
+    "title_en": "Israel’s Military Backs Commanders Questioned Over Gaza Human Shields",
+    "title_nl": "Israëlisch leger steunt commandanten ondervraagd over mensenschilden in Gaza",
+    "link": "https://thedefensepost.com/2026/12/31/israels-military-backs-commanders-questioned-over-gaza-human-shields/",
+    "source": "The Defense Post"
+   },
+   {
+    "title_en": "Gaza families live in dire conditions as world ushers in New Year",
+    "title_nl": "Gaza-families leven in erbarmelijke omstandigheden bij nieuwjaar",
+    "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/gaza-families-live-in-dire-conditions-as-world-ushers-in-new-year?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Israel Sets Trump’s Peace Council Deadline for Hamas Disarmament",
+    "title_nl": "Israël Stelt Deadline Van Trumps Vredesraad Voor Hamas-ontwapening",
+    "link": "https://www.vol.at/israel-setzt-trumps-friedensrat-frist-zu-hamas-entwaffnung/11713127",
+    "source": "vol.at"
+   },
+   {
+    "title_en": "The case for hope in Ukraine and Gaza in 2027",
+    "title_nl": "De hoop voor Oekraïne en Gaza in 2027",
+    "link": "https://www.taipeitimes.com/News/editorials/archives/2027/01/01/2003870420",
+    "source": "Taipei Times"
+   },
+   {
+    "title_en": "New Year's Eve … Israel Kills Child and Woman in Gaza Within About an Hour",
+    "title_nl": "Oudejaarsavond … Israël Vermoordt Kind en Vrouw in Gaza Binnen Ongeveer Een Uur",
+    "link": "https://www.shorouknews.com/news/view.aspx?cdate=31122026&id=e913213a-e97c-478f-8109-201084fb7751",
+    "source": "shorouknews.com"
+   }
+  ]
  }
 ]

@@ -754,5 +754,42 @@
     "source": "Al Jazeera"
    }
   ]
+ },
+ {
+  "date": "2027-01-01",
+  "count": 16,
+  "fighting": 16,
+  "top": [
+   {
+    "title_en": "UN condemns drone strike that killed Al Jazeera cameraman in Sudan",
+    "title_nl": "VN veroordeelt droneslag waarbij Al Jazeera‑cameraman in Soedan omkwam",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Could the War in Sudan Spread Beyond Its Borders?",
+    "title_nl": "Kan de Oorlog in Soedan Buiten de Grenzen Verspreiden?",
+    "link": "https://www.aljazeera.com/video/inside-story/2026/12/31/could-the-war-in-sudan-spread-beyond-its-borders?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Sudan accuses Ethiopia of backing FSR paramilitaries",
+    "title_nl": "Soedan beschuldigt Ethiopië van steun aan FSR-paramilitairen",
+    "link": "https://www.france24.com/fr/vid%C3%A9o/20261231-le-soudan-accuse-l-%C3%A9thiopie-de-soutenir-les-paramilitaires-du-fsr",
+    "source": "France 24 Afrique"
+   },
+   {
+    "title_en": "Ukrainian troops fought alongside Sudanese rebels, WSJ reports",
+    "title_nl": "Oekraïense troepen vochten naast Soedanese rebellen, meldt WSJ",
+    "link": "https://meduza.io/en/news/2026/12/31/ukrainian-troops-fought-alongside-sudanese-rebels-accused-of-mass-killings-wsj-reports",
+    "source": "Meduza"
+   },
+   {
+    "title_en": "Al Jazeera staff honour colleague killed in Sudan drone strike",
+    "title_nl": "Al Jazeera-medewerkers eren collega die omkwam bij drone-aanval in Soedan",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-al-jazeera-cameraman-killed-sudan-drone-strike?traffic_source=rss",
+    "source": "Al Jazeera"
+   }
+  ]
  }
 ]

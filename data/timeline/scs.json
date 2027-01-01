@@ -356,5 +356,18 @@
     "source": "The Defense Post"
    }
   ]
+ },
+ {
+  "date": "2027-01-01",
+  "count": 1,
+  "fighting": 1,
+  "top": [
+   {
+    "title_en": "China conducts naval, air patrols near Scarborough",
+    "title_nl": "China voert maritieme en luchtpatrouilles uit nabij Scarborough",
+    "link": "https://www.taipeitimes.com/News/front/archives/2026/12/31/2003870379",
+    "source": "Taipei Times"
+   }
+  ]
  }
 ]
