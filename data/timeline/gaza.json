@@ -926,9 +926,27 @@
  },
  {
   "date": "2027-01-02",
-  "count": 23,
-  "fighting": 23,
+  "count": 26,
+  "fighting": 26,
   "top": [
+   {
+    "title_en": "Protester throws paint at Van Gogh painting in protest against Israel",
+    "title_nl": "Demonstrant gooit verf over schilderij Van Gogh uit protest tegen Israël",
+    "link": "https://nos.nl/l/2646157",
+    "source": "NOS Buitenland"
+   },
+   {
+    "title_en": "IDF approves reopening of beach nearest Gaza after two years of fighting",
+    "title_nl": "De IDF heeft na twee jaar van gevechten de heropening goedgekeurd van het Israëlische strand dat het dichtst bij Gaza ligt.",
+    "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNMUgzSlZnM2FBX1pONFN5ZDhaQTEyMEN2VUFsNFFYOVJRYThvX3JaLVg2UWVwbDJMU2lXb2ptUS1iMVdqeTF1MTRJUHRtUWpFdkJ4Sjg5M1hmOVBLM1Nua2t5cnNrU00wLU01bzJ6eWdLQVBQM0hMZjROV0Y1QnkwbVRuMlRtcFU4Yndyc25JQWZqRnJDTUdaU3d5Vk1DdTJDTTdPU19nQUZxeWpVUDY0SW9QWU1hV1daTl85WWlQenNQWkRnMlZEREN3Sml1WGVsLWZITi1fNzctbjI2b3NMbGRodUZtRDNKeDFLYzhnVlVVYWlXSzFGVDRUYlJ6YmhXSWZGTDFlYWs?oc=5",
+    "source": "Aurora Israel"
+   },
+   {
+    "title_en": "How Hamas views Gadi Eisenkot? Aurora Israel News in Spanish",
+    "title_nl": "Hoe kijkt Hamas aan tegen Gadi Eisenkot? Aurora Israël Nieuws in het Spaans",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBoX0IwUlBnd2hCMUJBOXZpNWl2UlVmS0ZQTzVwUVd1Y2I3dzE3MTZMSjBaeFJjRVZ5NVNkdF9INlRZX216ZjJXMTY4RFdTNUFxUDN0YkJtYmNwNnFudHhGUmx2MGdRZHFxeEl5YVh3WmZBMV80blE?oc=5",
+    "source": "Aurora Israel"
+   },
    {
     "title_en": "Israel and US launch joint operation \"True Alliance\" against Iran",
     "title_nl": "Israël en VS starten gezamenlijke operatie \"True Alliance\" tegen Iran",
@@ -940,24 +958,6 @@
     "title_nl": "Iran lanceert raketten op Israël na VS‑ en Israëlische aanvallen, zegt IDF",
     "link": "https://thedefensepost.com/2027/01/01/iran-launches-missiles-at-israel-after-us-israeli-strikes-idf-says/",
     "source": "The Defense Post"
-   },
-   {
-    "title_en": "Palestinian killed in Israeli strike on Deir al‑Balah",
-    "title_nl": "Palestijn gedood bij Israëlische aanval op Deir al‑Balah",
-    "link": "https://sana.sy/fr/international/2351876/",
-    "source": "sana.sy"
-   },
-   {
-    "title_en": "Israeli test for Hamas in Rafah",
-    "title_nl": "Israëlse test voor Hamas in Rafah",
-    "link": "https://alhurra.com/66082",
-    "source": "alhurra.com"
-   },
-   {
-    "title_en": "Two Palestinian children injured during Israeli settler attack in West Bank",
-    "title_nl": "Twee Palestijnse kinderen gewond bij aanval van Israëlische kolonisten op Westelijke Jordaanoever",
-    "link": "https://www.aljazeera.com/news/2027/1/1/two-palestinian-children-injured-during-israeli-settler-attack-in-west-bank?traffic_source=rss",
-    "source": "Al Jazeera"
    }
   ]
  }

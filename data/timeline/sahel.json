@@ -902,9 +902,15 @@
  },
  {
   "date": "2027-01-02",
-  "count": 10,
-  "fighting": 10,
+  "count": 11,
+  "fighting": 11,
   "top": [
+   {
+    "title_en": "EU urges renewal of Sahel partnership to avoid abandonment",
+    "title_nl": "EU dringt aan op hervatting Sahel-partnerschap om verlating te voorkomen",
+    "link": "https://www.rfi.fr/fr/podcasts/le-grand-invit%C3%A9-afrique/20270102-l-ue-appelle-%C3%A0-renouer-avec-l-aes-il-s-agit-avant-tout-de-ne-pas-abandonner-le-sahel-aux-autres-puissances",
+    "source": "RFI Afrique"
+   },
    {
     "title_en": "Niger: President Tiani gives Mahamid community a one‑week extension to leave the country",
     "title_nl": "Niger: president Tiani geeft Mahamid‑gemeenschap een extra week om het land te verlaten",
@@ -928,12 +934,6 @@
     "title_nl": "Mali: droneslag van het leger doodt 15 burgers in regio Ménaka",
     "link": "https://www.rfi.fr/fr/afrique/20270101-mali-une-frappe-de-drone-de-l-arm%C3%A9e-tue-15-civils-dans-la-r%C3%A9gion-de-m%C3%A9naka",
     "source": "RFI Afrique"
-   },
-   {
-    "title_en": "Chad Criticised After Re‑engaging With France, Deby Says No Change in Leadership",
-    "title_nl": "Tsjaad bekritiseerd na hervatting relaties met Frankrijk, Deby zegt geen leiderschapsverandering",
-    "link": "https://lanouvelletribune.info/2027/01/tchad-critique-apres-le-degel-avec-la-france-deby-assure-ne-pas-avoir-change-de-maitre/",
-    "source": "lanouvelletribune.info"
    }
   ]
  }

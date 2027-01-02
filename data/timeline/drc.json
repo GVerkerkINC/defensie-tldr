@@ -884,9 +884,15 @@
  },
  {
   "date": "2027-01-02",
-  "count": 7,
-  "fighting": 7,
+  "count": 8,
+  "fighting": 8,
   "top": [
+   {
+    "title_en": "RDC: dans les Kivu, une nouvelle forme de solidarité s'organise autour du skate et de la trottinette",
+    "title_nl": "DRC: in Kivu ontstaat nieuwe vorm van solidariteit rond skate en step",
+    "link": "https://www.rfi.fr/fr/afrique/20270102-rdc-dans-les-kivu-une-nouvelle-forme-de-solidarit%C3%A9-s-organise-autour-du-skate-et-de-la-trottinette",
+    "source": "RFI Afrique"
+   },
    {
     "title_en": "East DRC: Truce already fragile, FRN denounces attacks",
     "title_nl": "Oost-DRC: Wapenstilstand al fragiel, FRN veroordeelt aanvallen",
@@ -910,12 +916,6 @@
     "title_nl": "Congo Brazza: op weg naar politieke rust?",
     "link": "https://www.france24.com/fr/vid%C3%A9o/20270101-congo-brazza-vers-un-apaisement-du-climat-politique",
     "source": "France 24 Afrique"
-   },
-   {
-    "title_en": "Historian Gérard Prunier dies, noted Africa expert",
-    "title_nl": "Historicus Gérard Prunier overleden, bekende Afrika-expert",
-    "link": "https://www.rfi.fr/fr/afrique/20270101-d%C3%A9c%C3%A8s-de-l-historien-g%C3%A9rard-prunier-fin-connaisseur-de-l-afrique-il-ne-cachait-pas-son-point-de-vue",
-    "source": "RFI Afrique"
    }
   ]
  }

@@ -646,9 +646,15 @@
  },
  {
   "date": "2027-01-02",
-  "count": 2,
-  "fighting": 2,
+  "count": 3,
+  "fighting": 3,
   "top": [
+   {
+    "title_en": "Footage Released of First MOAB Drop in a Decade as U.S.-Iran War Resumes",
+    "title_nl": "Beelden van eerste MOAB‑val in tien jaar nu oorlog VS‑Iran hervat",
+    "link": "https://theaviationist.com/2027/01/02/footage-moab-drop-epic-fury/",
+    "source": "The Aviationist"
+   },
    {
     "title_en": "How Hezbollah rearmed in Syria after the fall of Bashar al-Assad",
     "title_nl": "Comment le Hezbollah s'est réarmé en Syrie après la chute de Bachar al-Assad",

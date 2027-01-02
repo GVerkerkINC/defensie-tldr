@@ -926,38 +926,38 @@
  },
  {
   "date": "2027-01-02",
-  "count": 79,
-  "fighting": 79,
+  "count": 144,
+  "fighting": 144,
   "top": [
    {
-    "title_en": "US and Israel attack Iran again: What we know so far",
-    "title_nl": "VS en Israël vallen Iran opnieuw aan: wat we tot nu toe weten",
-    "link": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far?traffic_source=rss",
-    "source": "Al Jazeera"
-   },
-   {
-    "title_en": "Iran requests UN Security Council emergency meeting in wake of US-Israeli strikes",
-    "title_nl": "Iran vraagt ​​noodvergadering van de VN-Veiligheidsraad na VS-Israëlische aanvallen",
-    "link": "https://tass.com/world/2244247",
-    "source": "TASS"
-   },
-   {
-    "title_en": "US and Israel launch new strikes on Iran, restarting conflict after months‑long lull",
-    "title_nl": "VS en Israël lanceren nieuwe aanvallen op Iran, hervatten conflict na maandenstilstand",
-    "link": "https://www.dawn.com/news/2055445/us-israel-launch-new-strikes-on-iran-restarting-conflict-after-months-long-lull",
+    "title_en": "US uses GBU-43 Massive Ordnance Air Blast bomb against Iran",
+    "title_nl": "VS gebruikt GBU-43 Massive Ordnance Air Blast bom tegen Iran",
+    "link": "https://www.dawn.com/news/2055541/us-strikes-in-iran-what-is-the-mother-of-all-bombs",
     "source": "Dawn"
    },
    {
-    "title_en": "This Is The GBU-43 Mother Of All Bombs Striking An IRGC Island Outpost In The Persian Gulf",
-    "title_nl": "Dit is de GBU-43 Mother Of All Bombs die een IRGC-eilandpost in de Perzische Golf raakt",
-    "link": "https://www.twz.com/air/this-is-the-gbu-43-mother-of-all-bombs-striking-an-irgc-island-outpost-in-the-persian-gulf",
-    "source": "The War Zone"
+    "title_en": "Israeli army announces large‑scale strike on Iran’s Natanz nuclear facility",
+    "title_nl": "Israïelse strijdkrachten kondigen grootschalige aanval op Iraanse nucleaire faciliteit Natanz aan",
+    "link": "https://tass.com/world/2244395",
+    "source": "TASS"
    },
    {
-    "title_en": "US Congress must rein Trump in on Iran issue — senator",
-    "title_nl": "US-congres moet Trump inperken over Iran‑kwestie — senator",
-    "link": "https://tass.com/world/2244245",
+    "title_en": "Two cargo ships pass Hormuz after attack on Iran",
+    "title_nl": "Twee vrachtschepen passeren Hormuz na aanval op Iran",
+    "link": "https://tass.com/world/2244393",
     "source": "TASS"
+   },
+   {
+    "title_en": "Israeli army says operation against Iran planned in phases with no time limits",
+    "title_nl": "Israëlische strijdkrachten: operatie tegen Iran in fasen zonder tijdslimiet",
+    "link": "https://tass.com/world/2244381",
+    "source": "TASS"
+   },
+   {
+    "title_en": "Iran’s top security official vows retaliation",
+    "title_nl": "Iran’s hoogste veiligheidsfunctionaris belooft vergelding",
+    "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/irans-top-security-official-vows-retaliation?traffic_source=rss",
+    "source": "Al Jazeera"
    }
   ]
  }

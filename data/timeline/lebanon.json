@@ -896,9 +896,27 @@
  },
  {
   "date": "2027-01-02",
-  "count": 13,
-  "fighting": 13,
+  "count": 16,
+  "fighting": 16,
   "top": [
+   {
+    "title_en": "Lebanon partly closes airspace — regulator",
+    "title_nl": "Libanon sluit luchtvaart gedeeltelijk af — regelgever",
+    "link": "https://tass.com/world/2244355",
+    "source": "TASS"
+   },
+   {
+    "title_en": "Lebanon president warns country cannot be drawn into new ‘confrontation’",
+    "title_nl": "Libanese president waarschuwt land kan niet worden meegesleept in nieuw ‘confrontatie’",
+    "link": "https://www.aljazeera.com/news/2027/1/2/lebanon-president-warns-country-cannot-be-drawn-into-new?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Iraq and Lebanon: Is Iran’s regional influence at a turning point?",
+    "title_nl": "Irak en Libanon: Is de regionale invloed van Iran op een keerpunt?",
+    "link": "https://www.aljazeera.com/news/2027/1/2/iraq-and-lebanon-is-irans-regional-influence-at-a-turning-point?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
    {
     "title_en": "UNIFIL Withdraws from Lebanon After 48 Years – Who Will Fill the Gap?",
     "title_nl": "UNIFIL trekt zich na 48 jaar terug uit Libanon – Wie vult de leemte?",
@@ -910,24 +928,6 @@
     "title_nl": "VN-vredeshandhavers beginnen terugtrekking uit Libanon na afloop mandaat",
     "link": "https://www.aljazeera.com/news/2027/1/1/un-peacekeepers-begin-phased-withdrawal-from-lebanon-after-mandate-ends?traffic_source=rss",
     "source": "Al Jazeera"
-   },
-   {
-    "title_en": "Gadi Eisenkotas continues military pressure on Gaza Strip and Lebanon",
-    "title_nl": "Gadi Eisenkotas zet militaire druk op Gazastrook en Libanon voort",
-    "link": "https://www.15min.lt/naujiena/aktualu/pasaulis/gadi-eisenkotas-tesia-karini-spaudima-gazos-ruoze-ir-libane-57-2840364",
-    "source": "15min.lt"
-   },
-   {
-    "title_en": "Military in Lebanon warns demonstrators after clashes",
-    "title_nl": "Militär im Libanon warnt Demonstranten nach Zusammensten",
-    "link": "https://www.news.at/politik/militar-im-libanon-warnt-demonstranten-nach-zusammenstossen",
-    "source": "news.at"
-   },
-   {
-    "title_en": "How Hezbollah rearmed in Syria after the fall of Bashar al-Assad",
-    "title_nl": "Comment le Hezbollah s'est réarmé en Syrie après la chute de Bachar al-Assad",
-    "link": "https://www.ledevoir.com/monde/1035791/comment-chute-regime-assad-permis-hezbollah-renaitre",
-    "source": "ledevoir.com"
    }
   ]
  }
