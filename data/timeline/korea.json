@@ -869,5 +869,42 @@
     "source": "TASS"
    }
   ]
+ },
+ {
+  "date": "2027-01-02",
+  "count": 6,
+  "fighting": 6,
+  "top": [
+   {
+    "title_en": "South Korea Begins Fielding Armed Version of Its Homegrown Reaper-Class Drone",
+    "title_nl": "Zuid‑Korea start met inzet van bewapende versie van eigen Reaper‑klasse drone",
+    "link": "https://thedefensepost.com/2027/01/01/south-korea-begins-fielding-armed-version-of-its-homegrown-reaper-class-drone/",
+    "source": "The Defense Post"
+   },
+   {
+    "title_en": "North Korea Orders Drone Overhaul After Losses in Ukraine, US Intelligence Says",
+    "title_nl": "Noord‑Korea bestelt drone‑herziening na verliezen in Oekraïne, zegt VS‑inlichtingendienst",
+    "link": "https://thedefensepost.com/2027/01/01/north-korea-orders-drone-overhaul-after-losses-in-ukraine-us-intelligence-says/",
+    "source": "The Defense Post"
+   },
+   {
+    "title_en": "Chips lead South Korea’s 19th month of export gains",
+    "title_nl": "Chips leiden Zuid‑Korea’s 19e maand exportgroei",
+    "link": "https://www.taipeitimes.com/News/biz/archives/2027/01/02/2003870472",
+    "source": "Taipei Times"
+   },
+   {
+    "title_en": "South Korea Finishes Developing Unmanned Scout Vehicle to Lead Armored Units",
+    "title_nl": "Zuid-Korea Rondt Ontwikkeling Onbemande Verkenningsvoertuig Af voor Gepantserde Eenheden",
+    "link": "https://thedefensepost.com/2027/01/01/south-korea-finishes-developing-unmanned-scout-vehicle-to-lead-armored-units/",
+    "source": "The Defense Post"
+   },
+   {
+    "title_en": "Kim Says North Korea’s New Air Defense Missiles Intercepted Ballistic Missiles",
+    "title_nl": "Kim meldt dat Noord‑Koreaanse luchtverdedelingsraketten ballistische raketten onderschepten",
+    "link": "https://thedefensepost.com/2026/12/31/kim-says-north-koreas-new-air-defense-missiles-intercepted-ballistic-missiles/",
+    "source": "The Defense Post"
+   }
+  ]
  }
 ]

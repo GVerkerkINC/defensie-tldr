@@ -845,5 +845,42 @@
     "source": "Al Jazeera"
    }
   ]
+ },
+ {
+  "date": "2027-01-02",
+  "count": 8,
+  "fighting": 8,
+  "top": [
+   {
+    "title_en": "Government accuses Houthis of shelling mosque in Yemen’s Taiz",
+    "title_nl": "Government beschuldigt Houthi's van beschieten moskee in Taiz, Jemen",
+    "link": "https://www.aljazeera.com/news/2027/1/1/government-accuses-houthis-of-shelling-mosque-in-yemens-taiz?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Houthis report 11 fatalities in Saudi airstrike on Yemen",
+    "title_nl": "Houthis melden 11 doden door Saoedische luchtaanval in Jemen",
+    "link": "https://tass.com/world/2244115",
+    "source": "TASS"
+   },
+   {
+    "title_en": "Dozens killed in Houthi bombing of mosque during Friday prayers in Taiz",
+    "title_nl": "Tientallen doden bij Houthi‑bommenwerper op moskee tijdens vrijdaggebed in Taiz",
+    "link": "https://www.aljazeera.net/news/2027/1/1/%D8%B3%D9%82%D9%88%D8%B7-%D8%B9%D8%B4%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%B6%D8%AD%D8%A7%D9%8A%D8%A7-%D8%AC%D8%B1%D8%A7%D8%A1-%D9%82%D8%B5%D9%81-%D8%AD%D9%88%D8%AB%D9%8A",
+    "source": "aljazeera.net"
+   },
+   {
+    "title_en": "Raids and battles around Taiz city as coalition affirms support for Yemeni government",
+    "title_nl": "Razzia's en gevechten rond stad Taiz terwijl coalitie steun aan Jemenitische regering bevestigt",
+    "link": "https://www.aljazeera.net/news/2027/1/1/%D8%BA%D8%A7%D8%B1%D8%A7%D8%AA-%D9%88%D9%85%D8%B9%D8%A7%D8%B1%D9%83-%D8%A8%D9%85%D8%AD%D9%8A%D8%B7-%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D8%AA%D8%B9%D8%B2-%D9%88%D8%A7%D9%84%D8%AA%D8%AD%D8%A7%D9%84%D9%81",
+    "source": "aljazeera.net"
+   },
+   {
+    "title_en": "Yemen: Attack on Housing Kills 11, Injures 17",
+    "title_nl": "Jemen: Aanval op woningen doodt 11, verwondt 17",
+    "link": "https://www.haberler.com/guncel/yemen-amran-da-konuta-saldirida-11-kisinin-oldugu-20582486-haberi/",
+    "source": "haberler.com"
+   }
+  ]
  }
 ]

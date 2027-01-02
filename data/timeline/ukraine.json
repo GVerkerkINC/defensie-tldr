@@ -923,5 +923,42 @@
     "source": "Kyiv Independent"
    }
   ]
+ },
+ {
+  "date": "2027-01-02",
+  "count": 66,
+  "fighting": 66,
+  "top": [
+   {
+    "title_en": "New Year passes without mass Russian attack, despite Moscow's ceasefire violations, military says",
+    "title_nl": "Nieuwjaar verloopt zonder massale Russische aanval, ondanks schendingen van wapenstilstand, zegt leger",
+    "link": "https://kyivindependent.com/new-year-passes-without-mass-russian-attack-despite-moscows-9-775-ceasefire-violations-military-says/",
+    "source": "Kyiv Independent"
+   },
+   {
+    "title_en": "Ukraine Reports Ballistic Missile, Drones as New Year Truce With Russia Expires",
+    "title_nl": "Oekraïne meldt ballistische raket en drones na afloop nieuwjaarspauze met Rusland",
+    "link": "https://thedefensepost.com/2027/01/01/ukraine-reports-ballistic-missile-drones-as-new-year-truce-with-russia-expires/",
+    "source": "The Defense Post"
+   },
+   {
+    "title_en": "North Korea Orders Drone Overhaul After Losses in Ukraine, US Intelligence Says",
+    "title_nl": "Noord‑Korea bestelt drone‑herziening na verliezen in Oekraïne, zegt VS‑inlichtingendienst",
+    "link": "https://thedefensepost.com/2027/01/01/north-korea-orders-drone-overhaul-after-losses-in-ukraine-us-intelligence-says/",
+    "source": "The Defense Post"
+   },
+   {
+    "title_en": "Missile alerts issued across Ukraine after New Year ceasefire ends",
+    "title_nl": "Mislade waarschuwingen door heel Oekraïne na einde nieuwjaarswapenstilstand",
+    "link": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Russia unveils ‘decommunization’ bust of Bandera in Ivano‑Frankivsk",
+    "title_nl": "Rusland onthult ‘decommunisatie’-buste van Bandera in Ivano‑Frankivsk",
+    "link": "https://tass.com/politics/2244145",
+    "source": "TASS"
+   }
+  ]
  }
 ]

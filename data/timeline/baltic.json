@@ -923,5 +923,42 @@
     "source": "Ukrainska Pravda"
    }
   ]
+ },
+ {
+  "date": "2027-01-02",
+  "count": 7,
+  "fighting": 7,
+  "top": [
+   {
+    "title_en": "Estonia Stations Troops Permanently in Narva on Russian Border",
+    "title_nl": "Estland stationeert permanent troepen in Narva aan de Russische grens",
+    "link": "https://thedefensepost.com/2027/01/01/estonia-stations-troops-permanently-in-narva-on-russian-border/",
+    "source": "The Defense Post"
+   },
+   {
+    "title_en": "Hackers used AI to gain access to Lithuania’s e‑government services, banks",
+    "title_nl": "Hackers gebruikten AI om toegang te krijgen tot de e‑overheidsdiensten en banken van Litouwen",
+    "link": "https://tass.com/world/2244137",
+    "source": "TASS"
+   },
+   {
+    "title_en": "Lithuania will push for Ukraine's EU accession during Council presidency, president says",
+    "title_nl": "Litouwen zal tijdens voorzitterschap van de Raad de EU-toetreding van Oekraïne bevorderen, zegt president",
+    "link": "https://www.pravda.com.ua/eng/news/2027/01/01/8070376/",
+    "source": "Ukrainska Pravda"
+   },
+   {
+    "title_en": "Poland sends Russia note of protest after Russian drone crash",
+    "title_nl": "Polen stuurt Rusland een protestnota na Russische dronecrash",
+    "link": "https://www.pravda.com.ua/eng/news/2027/01/01/8070371/",
+    "source": "Ukrainska Pravda"
+   },
+   {
+    "title_en": "Foreign minister outlines Ukraine's expectations for Lithuania's EU Council presidency",
+    "title_nl": "Buitenminister schetst Oekraïense verwachtingen voor de EU‑raadspresidentie van Litouwen",
+    "link": "https://www.pravda.com.ua/eng/news/2027/01/01/8070369/",
+    "source": "Ukrainska Pravda"
+   }
+  ]
  }
 ]

@@ -146,5 +146,42 @@
     "source": "Dawn"
    }
   ]
+ },
+ {
+  "date": "2027-01-02",
+  "count": 81,
+  "fighting": 81,
+  "top": [
+   {
+    "title_en": "US readies for possible new strikes against Cuba – WSJ",
+    "title_nl": "VS bereidt zich voor op mogelijke nieuwe aanvallen op Cuba – WSJ",
+    "link": "https://tass.com/world/2244249",
+    "source": "TASS"
+   },
+   {
+    "title_en": "US and Israel launch new strikes on Iran, restarting conflict after months‑long lull",
+    "title_nl": "VS en Israël lanceren nieuwe aanvallen op Iran, hervatten conflict na maandenstilstand",
+    "link": "https://www.dawn.com/news/2055445/us-israel-launch-new-strikes-on-iran-restarting-conflict-after-months-long-lull",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "US Congress must rein Trump in on Iran issue — senator",
+    "title_nl": "US-congres moet Trump inperken over Iran‑kwestie — senator",
+    "link": "https://tass.com/world/2244245",
+    "source": "TASS"
+   },
+   {
+    "title_en": "Trump says uninterested in further negotiations with Iran",
+    "title_nl": "Trump zegt geen interesse in verdere onderhandelingen met Iran",
+    "link": "https://tass.com/world/2244239",
+    "source": "TASS"
+   },
+   {
+    "title_en": "Trump Says US Strikes on Iran Will Continue Until Goal Met",
+    "title_nl": "Trump Verklaart dat Amerikaanse Aanvallen op Iran Voortzetten Tot Doel Bereikt",
+    "link": "https://tass.com/world/2244225",
+    "source": "TASS"
+   }
+  ]
  }
 ]

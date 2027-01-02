@@ -923,5 +923,42 @@
     "source": "shorouknews.com"
    }
   ]
+ },
+ {
+  "date": "2027-01-02",
+  "count": 23,
+  "fighting": 23,
+  "top": [
+   {
+    "title_en": "Israel and US launch joint operation \"True Alliance\" against Iran",
+    "title_nl": "Israël en VS starten gezamenlijke operatie \"True Alliance\" tegen Iran",
+    "link": "https://tass.com/world/2244185",
+    "source": "TASS"
+   },
+   {
+    "title_en": "Iran Launches Missiles at Israel After US, Israeli Strikes, IDF Says",
+    "title_nl": "Iran lanceert raketten op Israël na VS‑ en Israëlische aanvallen, zegt IDF",
+    "link": "https://thedefensepost.com/2027/01/01/iran-launches-missiles-at-israel-after-us-israeli-strikes-idf-says/",
+    "source": "The Defense Post"
+   },
+   {
+    "title_en": "Palestinian killed in Israeli strike on Deir al‑Balah",
+    "title_nl": "Palestijn gedood bij Israëlische aanval op Deir al‑Balah",
+    "link": "https://sana.sy/fr/international/2351876/",
+    "source": "sana.sy"
+   },
+   {
+    "title_en": "Israeli test for Hamas in Rafah",
+    "title_nl": "Israëlse test voor Hamas in Rafah",
+    "link": "https://alhurra.com/66082",
+    "source": "alhurra.com"
+   },
+   {
+    "title_en": "Two Palestinian children injured during Israeli settler attack in West Bank",
+    "title_nl": "Twee Palestijnse kinderen gewond bij aanval van Israëlische kolonisten op Westelijke Jordaanoever",
+    "link": "https://www.aljazeera.com/news/2027/1/1/two-palestinian-children-injured-during-israeli-settler-attack-in-west-bank?traffic_source=rss",
+    "source": "Al Jazeera"
+   }
+  ]
  }
 ]

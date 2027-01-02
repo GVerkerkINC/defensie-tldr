@@ -66,5 +66,42 @@
     "source": "RFI Afrique"
    }
   ]
+ },
+ {
+  "date": "2027-01-02",
+  "count": 5,
+  "fighting": 5,
+  "top": [
+   {
+    "title_en": "Housing market subdued despite year-end buying",
+    "title_nl": "Woningmarkt onderkoeld ondanks eindejaarsaankopen",
+    "link": "https://www.taipeitimes.com/News/biz/archives/2027/01/02/2003870471",
+    "source": "Taipei Times"
+   },
+   {
+    "title_en": "Trump Bans Money Transfers to Somalia, Citing al-Shabaab Funding",
+    "title_nl": "Trump verbiedt geldtransfers naar Somalië vanwege financiering van al-Shabaab",
+    "link": "https://thedefensepost.com/2027/01/01/trump-bans-money-transfers-to-somalia-citing-al-shabaab-funding/",
+    "source": "The Defense Post"
+   },
+   {
+    "title_en": "China uses bridge construction to showcase presence in Africa",
+    "title_nl": "China gebruikt brugbouw om aanwezigheid in Afrika te tonen",
+    "link": "https://www.rfi.fr/fr/afrique/20270101-la-chine-fait-de-la-construction-de-ponts-une-vitrine-de-sa-pr%C3%A9sence-en-afrique",
+    "source": "RFI Afrique"
+   },
+   {
+    "title_en": "Russia loses largest LNG market as EU ban takes effect",
+    "title_nl": "Rusland verliest grootste LNG-markt door EU-verbod",
+    "link": "https://kyivindependent.com/russia-loses-largest-lng-market-as-eu-ban-takes-effect/",
+    "source": "Kyiv Independent"
+   },
+   {
+    "title_en": "YEARENDER: Mighty gains versus grim inertia",
+    "title_nl": "JAAROVERZICHT: Grote winsten versus sombere inertie",
+    "link": "https://www.dawn.com/news/2055144/yearender-mighty-gains-versus-grim-inertia",
+    "source": "Dawn"
+   }
+  ]
  }
 ]

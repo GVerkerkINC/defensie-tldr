@@ -899,5 +899,42 @@
     "source": "France 24 Afrique"
    }
   ]
+ },
+ {
+  "date": "2027-01-02",
+  "count": 10,
+  "fighting": 10,
+  "top": [
+   {
+    "title_en": "Niger: President Tiani gives Mahamid community a one‑week extension to leave the country",
+    "title_nl": "Niger: president Tiani geeft Mahamid‑gemeenschap een extra week om het land te verlaten",
+    "link": "https://www.rfi.fr/fr/afrique/20270102-niger-le-pr%C3%A9sident-tiani-accorde-un-d%C3%A9lai-suppl%C3%A9mentaire-d-une-semaine-%C3%A0-la-communaut%C3%A9-mahamid-pour-quitter-le-pays",
+    "source": "RFI Afrique"
+   },
+   {
+    "title_en": "Burkina Faso: about twenty civilians killed by the army in the north",
+    "title_nl": "Burkina Faso: ongeveer twintig burgers gedood door het leger in het noorden",
+    "link": "https://www.rfi.fr/fr/afrique/20270102-burkina-faso-une-vingtaine-de-civils-tu%C3%A9s-par-l-arm%C3%A9e-dans-le-nord-du-pays",
+    "source": "RFI Afrique"
+   },
+   {
+    "title_en": "Mali: Assimi Goïta announces a second round of political party consultations",
+    "title_nl": "Mali: Assimi Goïta kondigt tweede ronde van partijconsultaties aan",
+    "link": "https://www.rfi.fr/fr/afrique/20270102-mali-assimi-go%C3%AFta-annonce-pour-la-seconde-fois-des-concertations-sur-les-partis-politiques",
+    "source": "RFI Afrique"
+   },
+   {
+    "title_en": "Mali: army drone strike kills 15 civilians in Ménaka region",
+    "title_nl": "Mali: droneslag van het leger doodt 15 burgers in regio Ménaka",
+    "link": "https://www.rfi.fr/fr/afrique/20270101-mali-une-frappe-de-drone-de-l-arm%C3%A9e-tue-15-civils-dans-la-r%C3%A9gion-de-m%C3%A9naka",
+    "source": "RFI Afrique"
+   },
+   {
+    "title_en": "Chad Criticised After Re‑engaging With France, Deby Says No Change in Leadership",
+    "title_nl": "Tsjaad bekritiseerd na hervatting relaties met Frankrijk, Deby zegt geen leiderschapsverandering",
+    "link": "https://lanouvelletribune.info/2027/01/tchad-critique-apres-le-degel-avec-la-france-deby-assure-ne-pas-avoir-change-de-maitre/",
+    "source": "lanouvelletribune.info"
+   }
+  ]
  }
 ]

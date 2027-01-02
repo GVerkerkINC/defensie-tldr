@@ -923,5 +923,42 @@
     "source": "Taipei Times"
    }
   ]
+ },
+ {
+  "date": "2027-01-02",
+  "count": 15,
+  "fighting": 15,
+  "top": [
+   {
+    "title_en": "Taiwan Shows First Interceptor Drones Meant to Guard Bases Out to 50 Kilometers",
+    "title_nl": "Taiwan toont eerste onderscheppende drones voor bescherming tot 50 km",
+    "link": "https://thedefensepost.com/2027/01/01/taiwan-shows-first-interceptor-drones-meant-to-guard-bases-out-to-50-kilometers/",
+    "source": "The Defense Post"
+   },
+   {
+    "title_en": "Taiwan freedom not provocation: Lai",
+    "title_nl": "Taiwan vrijheid geen provocatie: Lai",
+    "link": "https://www.taipeitimes.com/News/front/archives/2027/01/02/2003870484",
+    "source": "Taipei Times"
+   },
+   {
+    "title_en": "Trump signs NASA-Taiwan cooperation act into law",
+    "title_nl": "Trump ondertekent NASA-Taiwan samenwerkingwet",
+    "link": "https://www.taipeitimes.com/News/front/archives/2027/01/02/2003870485",
+    "source": "Taipei Times"
+   },
+   {
+    "title_en": "EDITORIAL: Taiwan’s year in review",
+    "title_nl": "EDITORIAAL: Jaaroverzicht van Taiwan",
+    "link": "https://www.taipeitimes.com/News/editorials/archives/2027/01/02/2003870476",
+    "source": "Taipei Times"
+   },
+   {
+    "title_en": "Cuba is a price signal for Taiwan",
+    "title_nl": "Cuba is een prijssignaal voor Taiwan",
+    "link": "https://www.taipeitimes.com/News/editorials/archives/2027/01/02/2003870479",
+    "source": "Taipei Times"
+   }
+  ]
  }
 ]

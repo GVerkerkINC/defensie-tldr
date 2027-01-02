@@ -791,5 +791,42 @@
     "source": "Al Jazeera"
    }
   ]
+ },
+ {
+  "date": "2027-01-02",
+  "count": 5,
+  "fighting": 5,
+  "top": [
+   {
+    "title_en": "Ethiopia’s PM accuses unnamed ‘external parties’ of exploiting Sudan war",
+    "title_nl": "Ethiopische premier beschuldigt onbekende ‘externe partijen’ van uitbuiting van Soedan-oorlog",
+    "link": "https://www.aljazeera.com/news/2027/1/1/ethiopias-pm-accuses-unnamed-external-parties-of-exploiting-sudan-war?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Ethiopia’s elusive quest for regional hegemony",
+    "title_nl": "Ethiopië’s ongrijpbare streven naar regionale hegemonie",
+    "link": "https://www.aljazeera.com/opinions/2027/1/1/ethiopias-elusive-quest-for-regional-hegemony?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Sudanese pledge to recover losses from war",
+    "title_nl": "Soedanezen beloven verliezen uit oorlog te herstellen",
+    "link": "https://www.aljazeera.com/features/2027/1/1/stolen-cars-lost-livelihoods-sudanese-pledge-to-recover-losses-from-war?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "As Sudan war shifts to Ethiopian border, fears of a wider conflict mount",
+    "title_nl": "Nu de oorlog in Soedan verschuift naar de Ethiopische grens, nemen de vresen voor een breder conflict toe",
+    "link": "https://www.aljazeera.com/news/2027/1/1/as-sudan-war-shifts-to-ethiopian-border-fears-of-a-wider-conflict-mount?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Sudanese army details UAE and Ethiopia involvement in conflict",
+    "title_nl": "Sudanese leger beschrijft betrokkenheid van VAE en Ethiopië in conflict",
+    "link": "https://www.rfi.fr/fr/afrique/20270101-l-arm%C3%A9e-soudanaise-d%C3%A9taille-l-implication-des-%C3%A9mirats-arabes-unis-et-de-l-%C3%A9thiopie-dans-le-conflit",
+    "source": "RFI Afrique"
+   }
+  ]
  }
 ]

@@ -327,5 +327,18 @@
     "source": "Al Jazeera"
    }
   ]
+ },
+ {
+  "date": "2027-01-02",
+  "count": 1,
+  "fighting": 1,
+  "top": [
+   {
+    "title_en": "Trump Bans Money Transfers to Somalia, Citing al-Shabaab Funding",
+    "title_nl": "Trump verbiedt geldtransfers naar Somalië vanwege financiering van al-Shabaab",
+    "link": "https://thedefensepost.com/2027/01/01/trump-bans-money-transfers-to-somalia-citing-al-shabaab-funding/",
+    "source": "The Defense Post"
+   }
+  ]
  }
 ]

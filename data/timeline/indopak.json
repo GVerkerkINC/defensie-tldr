@@ -923,5 +923,42 @@
     "source": "Dawn"
    }
   ]
+ },
+ {
+  "date": "2027-01-02",
+  "count": 38,
+  "fighting": 38,
+  "top": [
+   {
+    "title_en": "Who needs an educated Pakistan?",
+    "title_nl": "Wie heeft een onderwijsgedreven Pakistan nodig?",
+    "link": "https://www.dawn.com/news/2055378/who-needs-an-educated-pakistan",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "Regional foreign ministers to meet Iranian leaders tomorrow",
+    "title_nl": "Regionale buitenlandse ministers ontmoeten Iraanse leiders morgen",
+    "link": "https://www.dawn.com/news/2055357/regional-foreign-ministers-to-meet-iranian-leaders-tomorrow",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "Tourists stranded as Karakoram Highway blocked by landslides and snow",
+    "title_nl": "Toeristen vastgelopen door blokkade van Karakoramweg door aardverschuivingen en sneeuw",
+    "link": "https://www.dawn.com/news/2055358/tourists-stuck-kkh-blocked-again-as-more-snow-forecast-for-gb-ajk",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "Regional foreign ministers to meet Iranian leaders tomorrow",
+    "title_nl": "Regionale ministers ontmoeten Iraanse leiders morgen",
+    "link": "https://www.dawn.com/news/2055357/regional-fms-to-meet-iranian-leaders-tomorrow",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "Ex-LHC judge seeks public input on judges’ evaluation rules",
+    "title_nl": "Voormalig LHC‑rechter vraagt publiek om input op beoordelingsregels voor rechters",
+    "link": "https://www.dawn.com/news/2055336/ex-lhc-judge-seeks-public-input-on-judges-evaluation-rules",
+    "source": "Dawn"
+   }
+  ]
  }
 ]

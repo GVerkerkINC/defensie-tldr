@@ -923,5 +923,42 @@
     "source": "Dawn"
    }
   ]
+ },
+ {
+  "date": "2027-01-02",
+  "count": 79,
+  "fighting": 79,
+  "top": [
+   {
+    "title_en": "US and Israel attack Iran again: What we know so far",
+    "title_nl": "VS en Israël vallen Iran opnieuw aan: wat we tot nu toe weten",
+    "link": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far?traffic_source=rss",
+    "source": "Al Jazeera"
+   },
+   {
+    "title_en": "Iran requests UN Security Council emergency meeting in wake of US-Israeli strikes",
+    "title_nl": "Iran vraagt ​​noodvergadering van de VN-Veiligheidsraad na VS-Israëlische aanvallen",
+    "link": "https://tass.com/world/2244247",
+    "source": "TASS"
+   },
+   {
+    "title_en": "US and Israel launch new strikes on Iran, restarting conflict after months‑long lull",
+    "title_nl": "VS en Israël lanceren nieuwe aanvallen op Iran, hervatten conflict na maandenstilstand",
+    "link": "https://www.dawn.com/news/2055445/us-israel-launch-new-strikes-on-iran-restarting-conflict-after-months-long-lull",
+    "source": "Dawn"
+   },
+   {
+    "title_en": "This Is The GBU-43 Mother Of All Bombs Striking An IRGC Island Outpost In The Persian Gulf",
+    "title_nl": "Dit is de GBU-43 Mother Of All Bombs die een IRGC-eilandpost in de Perzische Golf raakt",
+    "link": "https://www.twz.com/air/this-is-the-gbu-43-mother-of-all-bombs-striking-an-irgc-island-outpost-in-the-persian-gulf",
+    "source": "The War Zone"
+   },
+   {
+    "title_en": "US Congress must rein Trump in on Iran issue — senator",
+    "title_nl": "US-congres moet Trump inperken over Iran‑kwestie — senator",
+    "link": "https://tass.com/world/2244245",
+    "source": "TASS"
+   }
+  ]
  }
 ]
